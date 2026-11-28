@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-11-28 5:55pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -153,7 +153,9 @@ The kept contact gets the duplicate's tickets, campaign history, automations, no
 
 ### Downloading a Person's Data
 
-Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes and tasks, for when they ask for a copy of it.
+Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes, tasks and helpdesk tickets, for when they ask for a copy of it.
+
+The file holds only the tasks and helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
 
 ### Deleting a Contact
 

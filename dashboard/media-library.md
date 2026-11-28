@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-11-17 9:19am
+**Last verified:** 2026-11-28 4:28pm
 
 The File Manager is where every file in your workspace lives — images, videos, documents, helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -38,8 +38,8 @@ Everything starts at **Root** — the top of your workspace's file tree. Inside 
 - **A folder for each of your sites** — files that belong to a specific website.
 - **Your own folders** — create as many as you like, nested however you like.
 - **Managed folders** (marked with a small lock) — folders WebNesting creates and manages for you:
-  - **Helpdesk** — attachments from emails your customers send to your support inbox land here automatically.
-  - **Form Uploads** — files visitors upload through your forms, organized by form.
+  - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. If your workspace has team visibility on, you see only the attachments of tickets you can open. The File Manager's totals count only those, and a site's logo or image setting can't use an attachment you can't see.
+  - **Form Uploads**: files visitors upload through your forms, organized by form.
 
 Managed folders can't be renamed or deleted (files land in them automatically), but you can open them, download from them, and even store your own files in them.
 
