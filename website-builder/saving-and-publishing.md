@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-11-19 10:19pm
+**Last verified:** 2026-11-29 2:09am
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -214,7 +214,7 @@ If the message says "Your site was updated. The editor reloads the updated page 
 
 The email designer does the same for email templates and campaigns. The builder on a content item's edit page (for example a blog post) does the same too.
 
-An import or a change to the code of an HTML component waits for the update. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute.
+An import or a change to the code of an HTML component waits for the update. So do renaming an animation, adding a ready-made section and a change your connected AI app makes. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute.
 
 ### Can other people see my draft changes?
 
