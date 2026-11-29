@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-11-28 10:42am
+**Last verified:** 2026-11-28 5:19pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -319,13 +319,15 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 
 **How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. You can also click **Schedule for Later** now and pick a time after the pause ends.
 
+**When a sending campaign is no longer ready.** If you clear the Company Address, the sender name or an email's subject while a campaign is sending, sending pauses within about a minute. The emails still waiting stay queued, and you get one notice. The campaign page says what is missing. Add it, then click **Send Now** to continue where the campaign stopped. Marketing settings warns you, before you save, when you clear the Company Name or Address while a campaign is sending or scheduled. A scheduled campaign that still lacks them at its send time does not send, and you schedule it again.
+
 > **Tip:** Most pauses come from an old or bought list. Send only to people who asked for your email, and remove contacts that have not opened anything in a long time.
 
 ### Who gets campaign notices
 
 WebNesting emails you when a campaign is paused, when a campaign did not send, and when automation emails are waiting for allowance. You always get these emails.
 
-To send them to your team as well, open the Marketing settings page and find **Campaign Notices**. Pick one or more Teams in **Also send them to these Teams**. Everyone in a chosen Team gets the same notices. If you pick no Team, only you get them.
+To send them to your team as well, open the Marketing settings page and find **Campaign Notices**. Pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. If you pick no Team, only you get them.
 
 ---
 
@@ -447,7 +449,7 @@ Every campaign, A/B test and automation email also tells the reader's email app 
 Click **Settings** under the Marketing section. The page has four tabs:
 
 - **Senders**: the addresses your campaigns and automations are sent from. Click **+ Add Sender** to set one up. It's the same setup as **Workspace Settings > Email**, so a sender you add in either place shows up in both. See [Setting Up Your Sending Domain](#setting-up-your-sending-domain) below.
-- **Email Footer**: your **Company Name** and **Company Address**. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, no campaign or automation email goes out. The same holds for a **Company Name** when the campaign has no **From Name** of its own. Automation emails wait and go out once you save both.
+- **Email Footer**: your **Company Name** and **Company Address**. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless it has a **From Name** of its own on its **Details** tab. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
 - **Custom Fields**: **Campaign Fields** are extra details you can fill in on every campaign. **Per-Recipient Fields** are details recorded for each person a campaign goes to. Click **Add Field** to create one; fields save as soon as you create them.
 - **Signups & Sending**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again.
 
