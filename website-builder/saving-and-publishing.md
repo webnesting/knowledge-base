@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-11-29 6:42am
+**Last verified:** 2026-11-29 9:01am
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -214,7 +214,9 @@ If the message says "Your site was updated. The editor reloads the updated page 
 
 The email designer does the same for email templates and campaigns. The builder on a content item's edit page (for example a blog post) does the same too.
 
-An import, a change to the code of an HTML component in any language, and a copy of a page in another language wait for the update. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute. Any other change to your pages, styles, texts or email designs that does not come from the open builder, for example one an AI assistant makes, gets the same message during the update.
+An import, a change to the code of an HTML component in any language, and a copy of a page in another language wait for the update. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute. Any other change to your pages, styles or texts that does not come from the open builder, for example one an AI assistant makes, gets the same message during the update.
+
+A change to your emails or email templates while WebNesting updates your workspace says "Your workspace is being updated, so nothing was changed. Try again in a minute." A copy you start during an update, of an email, a campaign or a page, is not made at all. So when you do it again, you get one copy, not two.
 
 ### Can other people see my draft changes?
 
