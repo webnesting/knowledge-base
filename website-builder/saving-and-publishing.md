@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-11-29 2:09am
+**Last verified:** 2026-11-29 3:56am
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -208,13 +208,13 @@ The auto-save feature saves your work periodically, so you should not lose much 
 
 WebNesting sometimes updates the content of your site while you work, for example when a new version of the builder needs your pages in a new shape. Your changes stay in the builder the whole time, and you can keep working.
 
-If the message says "Your site is being updated. Your changes are kept and saved in a moment.", the update is running now. The builder saves your changes a few seconds after it ends.
+If the message says "Your site is being updated. Your changes are kept and saved in a moment.", the update is running now. The builder saves your changes a few seconds after it ends. This also covers text you type in another language, on the page, in the Texts panel or in an element's settings.
 
 If the message says "Your site was updated. The editor reloads the updated page and keeps your changes.", the update changed the page you have open. The builder loads the updated page, puts your changes back on it, and saves them.
 
 The email designer does the same for email templates and campaigns. The builder on a content item's edit page (for example a blog post) does the same too.
 
-An import or a change to the code of an HTML component waits for the update. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute.
+An import, a change to the code of an HTML component in any language, and a copy of a page in another language wait for the update. If you start one during the update, the message says "Your site is being updated, so nothing was changed. Try again in a minute." Nothing is lost: do it again after a minute.
 
 ### Can other people see my draft changes?
 
