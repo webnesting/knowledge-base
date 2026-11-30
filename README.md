@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-11-29 7:04pm
+**Last verified:** 2026-11-30 12:31pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -41,6 +41,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Files](dashboard/media-library.md) | Browse, organize, and manage every file your workspace stores |
 | [Site settings](dashboard/site-settings.md) | SEO, Google Analytics, social media profiles, logo, and favicon |
 | [URL redirects](dashboard/url-redirects.md) | Set up redirects for moved or renamed pages |
+| [Micro sites](dashboard/micro-sites.md) | Add a small site inside your site with its own address and home page, and choose what happens to its pages when you remove it |
 | [Modules and features](dashboard/modules-and-features.md) | Enable add-on features like articles, events, and e-commerce |
 | [Put a form on another website](dashboard/embed-a-form-on-another-website.md) | Show a form from your site on your blog or a partner's page, in the page or behind a button |
 | [Team and permissions](dashboard/team-and-permissions.md) | Invite team members, set roles, and manage access |

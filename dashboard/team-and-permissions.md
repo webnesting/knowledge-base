@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-11-28 1:58pm
+**Last verified:** 2026-11-30 1:23pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -216,6 +216,19 @@ Permissions can be set at two levels:
 - **Per-site** — Applies only to a specific site
 
 When editing permissions for a role, use the **Site** list at the top right to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
+
+### Limit a Role to Micro Sites
+
+When the site you pick has micro sites, a **Limit to micro sites** list shows beside the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
+
+1. Pick the site in the **Site** list.
+2. Open **Limit to micro sites**.
+3. Tick **Main site**, the micro sites the role may work in, or both.
+4. Select **Save**.
+
+A role with every box ticked has no limit, and every role starts that way. Save needs at least one ticked box. To stop a role working on the site, untick its permissions on that site.
+
+A person with a limited role sees only the allowed micro sites in the switch above each CMS page. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
 
 ### Builder Access
 

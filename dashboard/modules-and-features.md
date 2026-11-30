@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-11-23 6:39pm
+**Last verified:** 2026-11-30 12:59pm
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -41,6 +41,14 @@ If you cannot see your workspace's billing, the page shows a card for each modul
 **Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
 
 When you turn it off, your site shows one language. Addresses such as `/fr/about` show "page not found". Your text in the other languages stays stored, and comes back when you turn the module on again.
+
+---
+
+## The Micro Sites Module
+
+**Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add micro sites in **Micro sites** in **Settings**. See [Micro sites](micro-sites.md).
+
+When you turn it off, your site shows the main site only. Your micro sites and their content stay stored, and come back when you turn the module on again.
 
 ---
 

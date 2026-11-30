@@ -1,6 +1,6 @@
 # Testimonials
 
-**Last verified:** 2026-11-30 12:55am
+**Last verified:** 2026-11-30 1:25pm
 
 Testimonials hold what your customers say about you, with their name, role and photo. You write each one once and keep them all in one list.
 
@@ -61,6 +61,10 @@ To show only your featured testimonials:
 6. Click **Yes**, then click **Save**.
 
 The section then shows only the testimonials that have **Show as featured** switched on.
+
+## Testimonials in a micro site
+
+In a micro site, open a testimonial you changed for it. A field you have not changed shows the main site's value: grey text, or "Same as main site" with a **Change Here** button. A photo shows faded with **Replace for This Micro Site**. Choose **Use the Main Site's Value** under a changed field to go back to the main site's value. A setting you save stays yours, even when it matches the main site, so a later change on the main site does not replace it.
 
 ## Tips
 

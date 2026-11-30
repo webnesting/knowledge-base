@@ -1,0 +1,119 @@
+# Micro sites
+
+**Last verified:** 2026-11-30 1:25pm
+
+A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
+
+Turn on the Microsites feature first. See [Modules and features](modules-and-features.md).
+
+---
+
+## Add a micro site
+
+1. Open **Settings**, then **Micro sites**.
+2. Select **New**.
+3. Type a **Name**. The **Address** fills in from the name. You can change it.
+4. Pick a **Theme**, or leave it empty to use the main site's theme.
+5. If your site has its own domain, you can type a **Subdomain**.
+6. Select **Save**.
+
+The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. Open the home page, change it, then publish it.
+
+---
+
+## Change the address
+
+You can change the **Address** at any time. Redirects that point to the old address then point to the new address.
+
+An address has 2 to 40 lowercase letters, numbers or dashes, like `business`. It cannot match a language code of your site, the address of a main site page, or a word your site already uses.
+
+---
+
+## Put the micro sites in order
+
+Drag a row by its handle. The switch above your CMS pages shows the micro sites in this order.
+
+---
+
+## Open a micro site
+
+Select **Open** on a row. The micro site opens in a new tab.
+
+---
+
+## Show a main site page in a micro site
+
+1. Pick the micro site in the switch at the top of the CMS.
+2. Open **Pages**.
+3. Select **Add a Main Site Page**.
+4. Choose a page and select **Add Page**.
+
+The page shows at the micro site's address, for example `/business/about`, with the micro site's look and menu. The list marks the row **From main site**. Languages carry over: `/business/fr/about` shows the French version. The page sits in the top level of the micro site's menu. Its own sub-pages do not show in the sub-navigation.
+
+Search engines get the main site's address as the original. Select **Edit Main Site Page** in the row menu to change the page. It opens the main site page. Select **Remove from This Micro Site** to stop showing the page there. The main page stays.
+
+You cannot add a page when the micro site already has a page at the same address.
+
+---
+
+## Remove a micro site
+
+1. Select the row menu, then **Delete**. A box asks "Remove" with the micro site's name.
+2. Pick what happens to its pages and entries:
+   - **Move its pages and entries to the main site.** They stay. If the main site already has a page with the same address, the moved page gets -2 at the end of its address.
+   - **Delete its pages and entries.** They go to the trash.
+3. Select **Remove**. The button works after you pick one of the two choices.
+
+Either way, the micro site's theme files are removed.
+
+---
+
+## Work in one micro site
+
+A switch at the top of the CMS lists **Main site**, each micro site and **All**. Pick one, and every list shows only what belongs to it.
+
+- **All** shows everything and adds a **Micro site** column with the owner of each item. You cannot add an item under **All**: the CMS moves you to the main site first.
+- Pages, entries and settings you add while a micro site is picked belong to that micro site.
+- When you turn the Microsites feature off, your micro sites and their content stay stored. Your site shows the main site only, and turning the feature on again brings them back.
+
+---
+
+## Share entries with the main site
+
+Modules with no pages of their own, such as Events, Testimonials and FAQs, can show main site entries in a micro site. Pick the micro site in the switch, then open the module. Each main site entry says **From main site**.
+
+Use the row menu to change what the micro site shows:
+
+- **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. Select **Use the Main Site's Value** under a changed field to go back to the main site's.
+- **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
+- **Go Back to Main Site** drops your changes, and the micro site uses the main entry again.
+
+An entry you add while a micro site is picked says **Only here**, and the main site never shows it.
+
+To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Use main site entries** switch in the filter bar. Turn it on again to show the main entries.
+
+Pages and forms do not share this way. To show a main site page, use **Add a Main Site Page**. A form entry records the micro site its form was on.
+
+---
+
+## Settings and look in a micro site
+
+A micro site uses the main site's settings until you change one. See [Settings in a micro site](site-settings.md#settings-in-a-micro-site). Settings that apply to the whole site, such as site status, are read only here.
+
+With a micro site picked, open **Settings**, then **Appearance**, then **Theme**, and choose a theme. The micro site gets its own look, including its own header, footer and announcement bar. The main site keeps its theme.
+
+A micro site with no theme of its own shows "Same as main site" on the Theme page. Change its colors or fonts under Color Mode or in the theme editor, and the micro site gets its own copy when you save. The main site stays as it is. Click "Use the Main Site's Value" to put the micro site back on the main theme.
+
+Settings has an Email page with a Sender name. A form notification comes from the name of the micro site the entry was sent to. If that micro site has no name, it uses the main site's name, then your workspace's name. The sending address stays the same.
+
+---
+
+## Let a role work in some micro sites only
+
+Open **Team and permissions**, pick a role and a site, then use **Limit to micro sites**. See [Team and permissions](team-and-permissions.md).
+
+---
+
+## Use an AI tool with micro sites
+
+An AI tool can list your micro sites. Name a micro site, and the tool can read and change its pages, entries and settings. It can also change, hide or reset an entry for a micro site. See [Connecting an AI tool](connecting-ai-tools.md).

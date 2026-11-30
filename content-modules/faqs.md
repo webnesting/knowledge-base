@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-11-30 12:55am
+**Last verified:** 2026-11-30 1:25pm
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -57,6 +57,21 @@ The section shows every published question in your order. When you publish a new
 The builder lists your drafts too, each with a note that says visitors do not see it yet. A count in the builder, such as `{{ count.faq }}`, leaves your drafts out, so it shows the same number as your live page. **Preview** counts your drafts, so its number can be higher.
 
 The section is marked as an FAQ for search engines, so Google can show your questions and answers in its results. Google reads the same text your visitors see.
+
+## FAQs in a micro site
+
+In a micro site, the FAQs list shows a tag on each question that says where it comes from.
+
+- **From main site**: the question is the main site's. The micro site shows it as it is.
+- **Changed here**: the micro site has its own version of a main site question.
+- **Hidden here**: the micro site hides a main site question. The main site keeps it.
+- **Only here**: you wrote the question for this micro site only.
+
+Open the menu at the end of a row to change a question for this micro site, hide it, show it again, or go back to the main site's version. Use the **Sharing** filter to see one kind only.
+
+When you open a question you changed for a micro site, each empty field shows the main site's text in grey. Type in the field to use your own words. Choose **Use the Main Site's Value** under a field to return to the main site's text.
+
+A micro site cannot delete a main site question, so a shared row has no **Delete**. On the main site, the list says how many micro sites changed or hid each question.
 
 ## Writing good questions
 

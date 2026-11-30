@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-11-30 12:46am
+**Last verified:** 2026-11-30 1:11pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -608,6 +608,24 @@ Code does not run there. If you paste a script, or a tag with code inside it, We
 > **Tip:** After making changes to any settings, visit your live site in a new browser tab to confirm everything looks the way you expect.
 
 ---
+
+## Settings in a Micro Site
+
+If your site has micro sites, pick one in the switch above the page, then open Settings. A micro site uses the main site's settings until you change one.
+
+A text setting shows the main site's text in grey. Type your own text to change it for this micro site. Clear the box to use the main site's text again.
+
+A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Value** to undo it.
+
+A logo, icon or share image shows the main picture faded. Click **Replace for This Micro Site** to pick another.
+
+Some settings apply to the whole site, such as site status and secure addresses. They say "Set for the whole site" and you can only read them. Change them on the main site.
+
+A micro site can have its own theme. Open **Appearance**, then **Theme**, with the micro site picked, and choose one. The micro site gets its own copy, and the main site keeps its theme. Colors and fonts work the same way: saving a change gives the micro site its own copy. See [Micro sites](micro-sites.md#settings-and-look-in-a-micro-site).
+
+The Email page has a Sender name. A form notification comes from that name, so a micro site can send in its own name.
+
+Click **Save** to keep your changes. Saving in a micro site never changes the main site.
 
 ## Custom Domain
 
