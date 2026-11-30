@@ -1,0 +1,51 @@
+# FAQs
+
+**Last verified:** 2026-11-29 7:12pm
+
+FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
+
+## Where to find your FAQs
+
+**FAQs** is in your site menu, next to Pages. Every site has it, and it needs no setup.
+
+The first time you open it, the list is empty. It says **No questions yet** and shows an **Add question** button.
+
+## Adding a question
+
+1. In the site menu, click **FAQs**.
+2. Click **Add question**. Once you have questions, the button at the top of the list reads **+ New FAQ**.
+3. Type the **Question** the way a visitor would ask it.
+4. Write the **Answer**. You can add bold text, links and lists.
+5. Pick a **Group** if you want one. This is optional.
+6. Click **Publish** to show the question on your site, or **Save draft** to keep it private for now.
+
+A draft shows nowhere on your live site until you publish it.
+
+## Grouping questions
+
+A group keeps related questions together, such as "Shipping" or "Billing".
+
+To make a group, click the **Group** box on a question and type a new name. Choose **Create** followed by your name, and the group is ready to use. Questions without a group are fine.
+
+To see one group only, open the filters on the FAQs list and pick the group. Clear the filter to see every question again.
+
+## Putting questions in order
+
+Drag a question by the handle at the left of its row. Your visitors see the questions in the order you set here. A new question goes to the end of the list.
+
+## Deleting and restoring
+
+Open the menu at the end of a row and choose **Delete**. The question moves to the trash and leaves your site. To bring it back, open the trash view of the list and restore it.
+
+## Showing your questions on a page
+
+1. Open a page in the builder and click **Add**.
+2. Open **FAQ** and pick **Questions from your FAQ list**.
+
+The section shows every published question in your order. When you publish a new question or an edit, the page updates. A draft stays off the page.
+
+The section is marked as an FAQ for search engines, so Google can show your questions and answers in its results. Google reads the same text your visitors see.
+
+## Writing good questions
+
+Use your visitors' own words in the question. Keep each answer short, and link to a page when you need to say more. Groups help once you have more than about eight questions.

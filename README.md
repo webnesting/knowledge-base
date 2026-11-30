@@ -90,6 +90,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 |-------|-------------|
 | [Articles and blog posts](content-modules/articles.md) | Create and manage blog posts and news articles |
 | [Events](content-modules/events.md) | Create events with dates, showings, and tickets |
+| [FAQs](content-modules/faqs.md) | Write the questions visitors ask, group them and put them in order |
 | [Products and e-commerce](content-modules/products-and-ecommerce.md) | Manage products and record orders |
 | [Email marketing](content-modules/email-marketing.md) | Collect signups, manage contacts, mailing lists, tags, and email campaigns |
 | [Custom data tables](content-modules/custom-data-tables.md) | Create custom content types like team members, FAQs, and portfolios |

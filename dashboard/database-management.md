@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-11-20 7:30pm
+**Last verified:** 2026-11-29 7:25pm
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -15,7 +15,7 @@ Most of the time, the built-in content modules will cover what you need. But som
 - A **team directory** with custom fields like department, phone number, and bio
 - A **portfolio** with project descriptions, categories, and client names
 - A **product catalog** with specifications, pricing tiers, and availability
-- A **testimonials** collection with customer names, quotes, and ratings
+- A **menu** with dishes, prices, and dietary notes
 - A **FAQ list** with questions, answers, and categories
 
 If you can imagine it as a spreadsheet with rows and columns, you can build it as a database table.
@@ -45,7 +45,7 @@ Setting up a new table is straightforward. You will give it a name and some basi
 1. Go to **Settings → Database Tables** in your site menu.
 2. Select **+ Create Table**.
 3. Fill in the following:
-   - **Display Name** -- A friendly name for your table. This is what you will see in menus and lists. For example, "Team Members" or "Client Testimonials."
+   - **Display Name**: a friendly name for your table. This is what you will see in menus and lists. For example, "Team Members" or "Client Projects."
    - **Description** -- A short note about what this table is for. This is optional but helpful if you have many tables.
    - **Parent table** -- Use this when entries belong under another table -- for example, "Chapters" under "Books", or "Team Members" under "Departments". For most tables, leave this set to "None." If you pick one and change your mind, click the small **x** on the field to clear it.
    - **Advanced → Internal name** -- You can leave this alone. It is generated from the display name and used behind the scenes (in code and the API). It can only contain letters and numbers, and it can't be changed after the table is created.
