@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-11-29 7:05pm
+**Last verified:** 2026-11-30 12:46am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -167,9 +167,9 @@ Your homepage can tell search engines who you are, so Google can show your busin
 2. Leave **Show my business details in Google search** on. Turn it off to share nothing from this section with search engines.
 3. Under **Kind of business**, choose the kind that fits you: **Company or organization**, **Local business**, **Restaurant, cafe or bar**, **Hair or beauty salon**, **Medical or dental clinic**, **Plumber**, **Hotel, inn or rental stay**, **Place of worship**, **School or training provider** or **Nonprofit or charity**. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
 4. Add your **Logo**. Without one, search engines use your site logo, then your site icon. A square picture at least 112 pixels wide works best.
-5. Fill in your **Phone number**, **Email address** and address. Leave a field blank to share nothing for it.
-6. Under **Opening hours**, switch on each day you are open and set the times. Use **Add Hours** for a second set of times on the same day, such as after a lunch break. A set of times cannot run past midnight, so split it into two days.
-7. Add an optional **Hours note**, such as "Closed on public holidays". Enter **Year founded** as a four digit year from 1800 to this year, or leave it blank.
+5. Fill in your **Phone number**, **Email address** and address. Your site shows them, and search engines get them too. Pick your **Country** from the list, which shows country names in your language. Leave a field blank to share nothing for it.
+6. Under **Opening hours**, switch on each day you are open and set the times. Your site shows these hours, and search engines get them too. On a narrow screen, **Add Hours** sits under the day's last set of times. Click **Add Hours** for a second set of times on the same day, such as after a lunch break. The new set starts when the day's last set ends and lasts one hour, so you only change the times. To remove a second or later set, click the trash can beside it. **Add Hours** turns grey when the day already runs to midnight (11:59 PM). A set of times cannot run past midnight, so split it into two days. If two sets overlap or a time is empty, **Save Changes** shows the problem in red under that day and marks only the times to fix.
+7. Add an optional **Hours note**, such as "Closed on public holidays". Enter **Year founded** as a four digit year from 1800 to this year. Your site shows it as "Since 2009". Leave it blank to hide it.
 8. Under **Link your social profiles**, choose **Yes, link them** to share the profiles from **Social**, or **No, keep them out**.
 9. Save your changes.
 
@@ -293,7 +293,7 @@ Your own pasted code can wait too. Change its opening tag to `<script type="text
 The **Legal** card on the Site Settings page holds one page, **Policies**. You write your own terms of use, privacy policy, cookie policy and refund policy there. WebNesting does not write them for you, so all four boxes start empty. If you are unsure what a policy should say, ask a lawyer.
 
 1. Open **Site Settings**, then click **Policies** under **Legal**.
-2. Type your text in the box for each policy you need. You can format it and add links.
+2. Type your text in the box for each policy you need. The toolbar has paragraph or heading, bold, italic, links, bulleted and numbered lists, and clear formatting.
 3. Click **Save Changes**.
 
 A policy shows on your site only where you place it. Add the **Legal text** component to a page and pick which policy it shows. A policy you leave empty shows nothing to visitors. If your site has more than one language, switch language at the top of the page and write each policy in that language.

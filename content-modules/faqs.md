@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-11-29 11:28pm
+**Last verified:** 2026-11-30 12:55am
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -13,7 +13,7 @@ The first time you open it, the list is empty. It says **No questions yet** and 
 ## Adding a question
 
 1. In the site menu, click **FAQs**.
-2. Click **Add question**. Once you have questions, the button at the top of the list reads **+ New FAQ**.
+2. Click **Add Question**. Once you have questions, the button at the top of the list reads **+ New Question**.
 3. Type the **Question** the way a visitor would ask it.
 4. Write the **Answer**. You can add bold text, links and lists. The box grows as you type.
 5. Pick a **Group** if you want one. The box reads **No group** until you pick one.

@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-11-30 3:11am
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -156,7 +156,7 @@ When you set up the authenticator app, WebNesting generates **8 recovery codes**
 
 **To use a recovery code:**
 
-1. On the **Enter your sign-in code** screen, select **Can't get a code? Use a recovery code**.
+1. On the **Enter your sign-in code** screen, select **Can't Get a Code? Use a Recovery Code**.
 2. Enter one of your saved recovery codes in the **Recovery code** field.
 3. Select **Verify and Sign In**.
 
