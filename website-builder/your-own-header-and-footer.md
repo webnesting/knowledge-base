@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-11-29 7:09pm
 
 Your site's header and footer usually use one of the layouts in **Site Settings → Appearance → Header & Footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
@@ -17,6 +17,8 @@ The quickest start is a copy of the header you have now.
 You get a new header named after your site, for example "Acme header". It holds **Site logo**, **Site menu** and **Menu button** components laid out like your current layout. It opens in the builder and you can change anything in it. Your site keeps showing your layout until you publish the header with **Publish & Set as Header**.
 
 Select your footer instead to make your own footer. The copy keeps everything your footer layout shows: your logo and footer text, your social links, your footer details, your footer menus and their titles, your copyright line and your extra footer text. The social links, footer details, copyright line, extra footer text, text under the logo and button are **Site details** components. The social links still change when you change them in **Site Settings**. The footer details, extra text, text under the logo and button keep the words you typed in the footer's **Settings**. The copyright line always shows this year.
+
+A **Site details** component can also show your business info: phone, email, address, opening hours and year founded. Pick the one you want in the component's **Show** list. Each one reads what you entered in **Site Settings**, and it stays off the page while that setting is empty. The opening hours list highlights today's row for each visitor.
 
 The copy keeps what you set on your header or footer. A part you turned on is in the copy, and a part you turned off is not. The parts are the button, the social links, the top bar, and the language or light and dark switch. The logo choice, the menus you picked and how many menu levels show carry over too. The words (site name, button, top bar text) stay in your header's **Settings**, so they stay the same.
 

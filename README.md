@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-11-29 7:04pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -75,6 +75,8 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Saving and publishing](website-builder/saving-and-publishing.md) | Save drafts, publish changes, undo mistakes, and keyboard shortcuts |
 | [Synced sections](website-builder/synced-sections.md) | Reuse one section on many pages and change it everywhere at once |
 | [Your own header and footer](website-builder/your-own-header-and-footer.md) | Build your own header or footer and show it on every page |
+| [Show your business info and counts](website-builder/show-your-business-info-and-counts.md) | Show your phone, email, address and opening hours on any page from one place |
+| [Add your terms and privacy policy](website-builder/add-your-terms-and-privacy-policy.md) | Write your own policies once and show them on any page |
 | [Managing pages in the builder](website-builder/page-management.md) | Switch pages, create new pages, edit properties, and work with layouts |
 | [SEO best practices](website-builder/seo-best-practices.md) | Practical tips for improving your site's search engine visibility |
 | [Site navigation](website-builder/site-navigation.md) | Set up header menus, footer links, dropdowns, and breadcrumbs |

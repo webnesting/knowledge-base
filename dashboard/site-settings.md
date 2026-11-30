@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-11-29 7:05pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -10,7 +10,7 @@ Site Settings is where you control the behind-the-scenes details of your website
 
 1. Open your WebNesting dashboard.
 2. In the site menu, open **Settings** and click **Site Settings**.
-3. The page groups its settings in cards: **Your site**, **Appearance**, **Content**, **Connections** and **Advanced**. Click a card to open that page.
+3. The page groups its settings in cards: **Your site**, **Legal**, **Appearance**, **Content**, **Connections** and **Advanced**. Click a card to open that page.
 
 ![The site menu with Settings open and Site Settings ringed](../images/dashboard/site-settings-site-menu.png)
 
@@ -168,8 +168,10 @@ Your homepage can tell search engines who you are, so Google can show your busin
 3. Under **Kind of business**, choose the kind that fits you: **Company or organization**, **Local business**, **Restaurant, cafe or bar**, **Hair or beauty salon**, **Medical or dental clinic**, **Plumber**, **Hotel, inn or rental stay**, **Place of worship**, **School or training provider** or **Nonprofit or charity**. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
 4. Add your **Logo**. Without one, search engines use your site logo, then your site icon. A square picture at least 112 pixels wide works best.
 5. Fill in your **Phone number**, **Email address** and address. Leave a field blank to share nothing for it.
-6. Under **Link your social profiles**, choose **Yes, link them** to share the profiles from **Social**, or **No, keep them out**.
-7. Save your changes.
+6. Under **Opening hours**, switch on each day you are open and set the times. Use **Add Hours** for a second set of times on the same day, such as after a lunch break. A set of times cannot run past midnight, so split it into two days.
+7. Add an optional **Hours note**, such as "Closed on public holidays". Enter **Year founded** as a four digit year from 1800 to this year, or leave it blank.
+8. Under **Link your social profiles**, choose **Yes, link them** to share the profiles from **Social**, or **No, keep them out**.
+9. Save your changes.
 
 Your business name is your **Site name** from Site Configuration. This information appears on your homepage only. Search engines decide whether and when to show it.
 
@@ -283,6 +285,18 @@ If you use Google Analytics or Tag Manager, your cookie banner decides when that
 With the banner on, WebNesting's built-in analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Google Analytics on its own starts at once, but saves no cookie until the visitor agrees. Maps, YouTube and Vimeo videos, 3D scenes, booking forms, social posts, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
 Your own pasted code can wait too. Change its opening tag to `<script type="text/plain" data-consent-category="marketing">`. Use `analytics` for visitor counting. The code starts after the visitor agrees. With the banner off, everything loads at once.
+
+---
+
+## Legal Policies
+
+The **Legal** card on the Site Settings page holds one page, **Policies**. You write your own terms of use, privacy policy, cookie policy and refund policy there. WebNesting does not write them for you, so all four boxes start empty. If you are unsure what a policy should say, ask a lawyer.
+
+1. Open **Site Settings**, then click **Policies** under **Legal**.
+2. Type your text in the box for each policy you need. You can format it and add links.
+3. Click **Save Changes**.
+
+A policy shows on your site only where you place it. Add the **Legal text** component to a page and pick which policy it shows. A policy you leave empty shows nothing to visitors. If your site has more than one language, switch language at the top of the page and write each policy in that language.
 
 ---
 
