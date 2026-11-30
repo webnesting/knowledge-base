@@ -1,6 +1,6 @@
 # Testimonials
 
-**Last verified:** 2026-11-29 8:40pm
+**Last verified:** 2026-11-29 11:28pm
 
 Testimonials hold what your customers say about you, with their name, role and photo. You write each one once and keep them all in one list.
 
@@ -15,18 +15,20 @@ The first time you open it, the list is empty. It says **No testimonials yet** a
 1. In the site menu, click **Testimonials**.
 2. Click **Add testimonial**. Once you have testimonials, the button at the top of the list reads **+ New Testimonial**.
 3. Type **What they said**, in the person's own words.
-4. Type the person's **Name**. Add their **Role** and **Company** if you want them shown.
+4. Type the person's **Name**. Add their **Job title** and **Company** if you want them shown.
 5. Pick a **Rating** from 1 to 5 stars, or leave it on **No rating**.
-6. Click **Add Image** and pick a **Photo** from your media library. A small preview appears under the field.
-7. Set a **Date** if you want one.
-8. Switch on **Featured** for the testimonials you want to stand out.
+6. Click **Add Image** and pick a **Photo** from your media library. A small preview appears under the field. A square photo of the face works best, and it shows as a small circle.
+7. Set the **Date they said it** if you want one. It is for your own records, and your site does not show it.
+8. Switch on **Show as featured** for your best testimonials. A Testimonials section can show only the featured ones.
 9. Click **Create**. On the next screen, click **Save & Publish** to show it on your site, or **Save** to keep it private for now.
 
 A draft shows nowhere on your live site until you publish it.
 
 ## Reading the list
 
-Each row shows the person's name, the date of the last change, **Published** or **Draft**, what they said, their rating, and **Yes** or **No** for Featured. A testimonial with no rating has an empty rating cell. The list cuts a long quote short; open the testimonial to read all of it.
+Each row shows the person's name, the date of the last change, **Published** or **Draft**, what they said, their rating as stars, and a **Featured** tag when you switched Featured on. A testimonial with no rating, or not featured, shows a dash. The list shows the first two lines of a long quote. Hover over it to read more, or open the testimonial to read all of it.
+
+When you open a testimonial, its name shows under the page heading, cut after two lines if it is long.
 
 To see some testimonials only, click **Filters** and pick a status, a rating or Featured.
 
@@ -47,6 +49,8 @@ Open the menu at the end of a row, choose **Delete**, and confirm. The testimoni
 
 The section shows up to six published testimonials in your order, each with its photo, name, role and rating. A testimonial with no photo shows the person's initials, and one with no rating shows no stars. When you publish a new testimonial or an edit, the page updates. A draft stays off the page.
 
+The builder lists your drafts too, each with a note that says visitors do not see it yet. A count in the builder leaves your drafts out, so it shows the same number as your live page. **Preview** counts your drafts, so its number can be higher.
+
 To show only your featured testimonials:
 
 1. Click one testimonial card on the page.
@@ -56,7 +60,7 @@ To show only your featured testimonials:
 5. Open the first box, type `feat`, and pick **featured**.
 6. Click **Yes**, then click **Save**.
 
-The section then shows only the testimonials that have **Featured** switched on.
+The section then shows only the testimonials that have **Show as featured** switched on.
 
 ## Tips
 

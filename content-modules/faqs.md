@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-11-29 8:40pm
+**Last verified:** 2026-11-29 11:28pm
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -15,8 +15,8 @@ The first time you open it, the list is empty. It says **No questions yet** and 
 1. In the site menu, click **FAQs**.
 2. Click **Add question**. Once you have questions, the button at the top of the list reads **+ New FAQ**.
 3. Type the **Question** the way a visitor would ask it.
-4. Write the **Answer**. You can add bold text, links and lists.
-5. Pick a **Group** if you want one. This is optional.
+4. Write the **Answer**. You can add bold text, links and lists. The box grows as you type.
+5. Pick a **Group** if you want one. The box reads **No group** until you pick one.
 6. Click **Create**. On the next screen, click **Save & Publish** to show the question on your site, or **Save** to keep it private for now.
 
 A draft shows nowhere on your live site until you publish it.
@@ -26,6 +26,8 @@ A draft shows nowhere on your live site until you publish it.
 A group keeps related questions together, such as "Shipping" or "Billing".
 
 To make a group, click the **Group** box on a question and type a new name. Choose **Create** followed by your name, and the group is ready to use. Questions without a group are fine.
+
+A question with no group shows a dash in the **Group** column of the list. When you open a question, it shows under the page heading, cut after two lines if it is long.
 
 To see one group only, open the filters on the FAQs list and pick the group. Clear the filter to see every question again.
 
@@ -51,6 +53,8 @@ To bring it back:
 4. Find **Questions from your FAQ list** and click **Add**.
 
 The section shows every published question in your order. When you publish a new question or an edit, the page updates. A draft stays off the page.
+
+The builder lists your drafts too, each with a note that says visitors do not see it yet. A count in the builder, such as `{{ count.faq }}`, leaves your drafts out, so it shows the same number as your live page. **Preview** counts your drafts, so its number can be higher.
 
 The section is marked as an FAQ for search engines, so Google can show your questions and answers in its results. Google reads the same text your visitors see.
 
