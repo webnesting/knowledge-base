@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-11-29 7:12pm
+**Last verified:** 2026-11-29 8:40pm
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -17,7 +17,7 @@ The first time you open it, the list is empty. It says **No questions yet** and 
 3. Type the **Question** the way a visitor would ask it.
 4. Write the **Answer**. You can add bold text, links and lists.
 5. Pick a **Group** if you want one. This is optional.
-6. Click **Publish** to show the question on your site, or **Save draft** to keep it private for now.
+6. Click **Create**. On the next screen, click **Save & Publish** to show the question on your site, or **Save** to keep it private for now.
 
 A draft shows nowhere on your live site until you publish it.
 
@@ -35,12 +35,20 @@ Drag a question by the handle at the left of its row. Your visitors see the ques
 
 ## Deleting and restoring
 
-Open the menu at the end of a row and choose **Delete**. The question moves to the trash and leaves your site. To bring it back, open the trash view of the list and restore it.
+Open the menu at the end of a row and choose **Delete**. A box asks you to confirm, and then the question moves to the trash and leaves your site.
+
+To bring it back:
+
+1. Click **Filters** at the top of the list.
+2. Set **Status** to **Trashed**.
+3. Open the menu at the end of the question's row and choose **Restore**.
 
 ## Showing your questions on a page
 
-1. Open a page in the builder and click **Add**.
-2. Open **FAQ** and pick **Questions from your FAQ list**.
+1. Open your site in the website builder and open the page.
+2. Click the **Add section** button above the page.
+3. In the list on the left, click **FAQ**.
+4. Find **Questions from your FAQ list** and click **Add**.
 
 The section shows every published question in your order. When you publish a new question or an edit, the page updates. A draft stays off the page.
 

@@ -1,6 +1,6 @@
 # Add your terms and privacy policy
 
-**Last verified:** 2026-11-29 7:12pm
+**Last verified:** 2026-11-29 8:21pm
 
 <!-- doc-ref-ignore: guide this step creates -->
 
@@ -23,7 +23,7 @@ You can format the text and add links. If your site has more than one language, 
 2. Open the page in the builder.
 3. Open the **Add** panel and search for **privacy**. The **Legal text** component appears. You can also find it in the **Site modules** group.
 4. Add it to the page.
-5. In its settings, under **Show**, pick the policy, such as **Privacy policy**.
+5. In its settings, under **Show**, pick the policy, such as **Privacy policy**. The text under it says where the policy comes from. Click **Edit Policies** there to change the text.
 6. Publish the page.
 
 If the policy is empty, the editor shows a line that says where to write it. Visitors see nothing until you write the text.

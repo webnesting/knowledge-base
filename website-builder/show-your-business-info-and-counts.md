@@ -1,6 +1,6 @@
 # Show your business info and counts
 
-**Last verified:** 2026-11-29 7:16pm
+**Last verified:** 2026-11-29 8:21pm
 
 Type your phone number, email, address and opening hours once in **Site Settings**. Any page can then show them. When you change them in **Site Settings**, every page that shows them changes too.
 
@@ -54,6 +54,7 @@ The number counts every record the list matches, including those past its limit.
 ## What your visitors see
 
 - A visitor reads the hours and any text you translated in the language of the page.
+- On the page, today's row in **Opening hours** is shaded and its times are bold, so a visitor sees today's hours at once.
 - Days you are closed are left out of **Opening hours**.
 - Neighboring days with the same times share one line, such as `Mon–Fri`.
 - Your details show on the page even when **Show my business details in Google search** is off. That switch controls what search engines get.

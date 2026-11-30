@@ -1,6 +1,6 @@
 # Testimonials
 
-**Last verified:** 2026-11-29 7:25pm
+**Last verified:** 2026-11-29 8:40pm
 
 Testimonials hold what your customers say about you, with their name, role and photo. You write each one once and keep them all in one list.
 
@@ -40,12 +40,23 @@ Open the menu at the end of a row, choose **Delete**, and confirm. The testimoni
 
 ## Showing your testimonials on a page
 
-1. Open a page in the builder and click **Add**.
-2. Open **Testimonials** and pick **Testimonials from your list**.
+1. Open your site in the website builder and open the page.
+2. Click the **Add section** button above the page.
+3. In the list on the left, click **Testimonials**.
+4. Find **Testimonials from your list** and click **Add**.
 
 The section shows up to six published testimonials in your order, each with its photo, name, role and rating. A testimonial with no photo shows the person's initials, and one with no rating shows no stars. When you publish a new testimonial or an edit, the page updates. A draft stays off the page.
 
-To show only your featured testimonials, select the card and add a **Featured** filter to its data source.
+To show only your featured testimonials:
+
+1. Click one testimonial card on the page.
+2. In the small bar above the card, click the green database button. **Data source** opens.
+3. Scroll down and switch on **Advanced filters**.
+4. Under **Match ALL of these**, click **Add condition**.
+5. Open the first box, type `feat`, and pick **featured**.
+6. Click **Yes**, then click **Save**.
+
+The section then shows only the testimonials that have **Featured** switched on.
 
 ## Tips
 

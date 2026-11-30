@@ -197,7 +197,7 @@ A sitemap is a file that lists all the pages on your site (at `example.com/sitem
 
 Two on/off switches control how the addresses inside it are written:
 
-- **Use secure (https) links in your sitemap** -- leave this on if your site uses a secure `https://` address (almost all do).
+- **Use https links in your sitemap**: leave this on if your site uses a secure `https://` address (almost all do).
 - **Start sitemap links with "www."** -- turn this on only if your site's address includes `www.`
 
 Pick the form that matches how visitors reach your site so search engines see one consistent address for every page. These two switches only apply while **Always use a secure address?** or **Should your address start with "www."?** on the **Site Configuration** page is set to **Either works**. Otherwise the sitemap follows that choice.
