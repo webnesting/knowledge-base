@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-11-30 7:02pm
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -438,7 +438,7 @@ Under the choices, two pictures show your own home page in light mode and in dar
 
 You can give your visitors a sun and moon button, so each person picks light or dark for themselves. Their choice is remembered on their device.
 
-1. On the **Color Mode** page, turn on **Show a light / dark switch on my site**. The pictures of your site show the switch in the header at once.
+1. On the **Color Mode** page, turn on **Show a light / dark switch**. The pictures of your site show the switch in the header at once.
 2. Click **Save Changes**.
 
 The switch shows in your site's header, beside the menu. Visitors start in the mode you picked, and can switch.

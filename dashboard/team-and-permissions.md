@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-11-30 1:23pm
+**Last verified:** 2026-11-30 7:21pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -143,6 +143,17 @@ Allows the person to remove items. For example, Delete permission on Files lets 
 5. Click **Save Permissions** when you are finished.
 
 > **Tip:** Start with fewer permissions and add more as needed. It is safer to give someone limited access and expand it later than to give them too much access from the start.
+
+### Limit a role to some micro sites
+
+A site with [micro sites](micro-sites.md) shows **Limit to micro sites** beside the **Site** picker.
+
+1. Open the role's **Edit Permissions** page and pick the site.
+2. Open **Limit to micro sites**.
+3. Untick each place this role should not work in: **Main site** or a micro site.
+4. Click **Save Permissions**.
+
+With every box ticked, the role works across the whole site. You need at least one box ticked. To keep a role off a site, turn off its permissions there.
 
 ---
 

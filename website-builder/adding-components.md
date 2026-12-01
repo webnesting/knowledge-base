@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-11-29 7:12pm
+**Last verified:** 2026-11-30 7:02pm
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the Website Builder.
 
@@ -208,7 +208,7 @@ The parts that frame every page, and blocks that show content from your site's m
 - **Language switcher**: Links from a page to the same page in your other languages. It only appears in the **Add** panel once your site has two or more languages (add them in **Languages** in the site menu). Each language shows in its own name, such as "Français" or "العربية", with no flags. The language the visitor is reading is underlined. Under **Show as**, pick **Dropdown** (one button that opens the list) or **List** (every language side by side; on phones and tablets it shows as the dropdown, so your header keeps one row). Under **When a page has no translation**, pick **Hide it** or **Link to that language's home page**. A language counts only once its page has text in that language and is published. A site with one language, or a page with no other language to go to, shows nothing. Put it in your header to make it part of your menu, or anywhere else on the page.
 - **Menu button**: the button that opens your menu on smaller screens. Drop a **Site menu** (or a button, or some text) into it. In its settings, **Show it on** picks the screens that show the button (phones, tablets and phones, laptops, tablets and phones, or every screen); wider screens show the menu itself. **Menu slides in from** picks the side. Leave it on **Header side** to use the side your header's phone menu uses. **Button shows** picks three lines or the word Menu. While you work on it, the builder shows your page at phone width with the menu open, so you can drop blocks into it.
 - **Site details** -- One of your site's details: your social links, your footer details, your copyright line (with this year and your business name), your extra footer text, the text under your logo or your footer's button. In its settings, **Show** picks which one. Your social links come from **Site Settings**. The footer details, extra text, text under the logo and button are the words you typed in your footer's **Settings**. If the detail is empty, your page shows nothing there, and the builder shows a note that says where to add it.
-- **Light / dark switch** -- A sun and moon button that lets each visitor pick light or dark mode. It shows on your site once **Show a light / dark switch on my site** is on in **Site Settings → Appearance → Color Mode** (see [Light and Dark Mode](../dashboard/themes-and-customization.md#light-and-dark-mode)).
+- **Light / dark switch**: a sun and moon button that lets each visitor pick light or dark mode. It shows on your site once **Show a light / dark switch** is on in **Site Settings → Appearance → Color Mode** (see [Light and Dark Mode](../dashboard/themes-and-customization.md#light-and-dark-mode)).
 - **Breadcrumbs** -- A trail of links showing where the visitor is (for example: Home > Services > Web Design).
 - **Site Map** -- An automatically generated list of all the pages on your site.
 - **Article List / Article Detail** -- Articles from your Articles module.

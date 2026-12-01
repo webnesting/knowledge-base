@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-11-30 1:25pm
+**Last verified:** 2026-11-30 8:05pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -11,9 +11,9 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 ## Add a micro site
 
 1. Open **Settings**, then **Micro sites**.
-2. Select **New**.
+2. Select **New Micro Site**.
 3. Type a **Name**. The **Address** fills in from the name. You can change it.
-4. Pick a **Theme**, or leave it empty to use the main site's theme.
+4. Pick a **Theme**, or leave it at **Same as main site** to use the main site's theme.
 5. If your site has its own domain, you can type a **Subdomain**.
 6. Select **Save**.
 
@@ -25,7 +25,7 @@ The micro site gets a draft home page with its own header and footer. They start
 
 You can change the **Address** at any time. Redirects that point to the old address then point to the new address.
 
-An address has 2 to 40 lowercase letters, numbers or dashes, like `business`. It cannot match a language code of your site, the address of a main site page, or a word your site already uses.
+An address has 2 to 40 lowercase letters, numbers or dashes, like `business`. It cannot match a language code such as `fr` or `pt-br`, even for a language your site does not use yet. It also cannot match the address of a main site page, or a word your site already uses, such as `main` or `all`.
 
 ---
 
@@ -37,7 +37,7 @@ Drag a row by its handle. The switch above your CMS pages shows the micro sites 
 
 ## Open a micro site
 
-Select **Open** on a row. The micro site opens in a new tab.
+Select **Open** on a row. The micro site opens in a new tab. A micro site shows **Open** once its home page is published.
 
 ---
 
@@ -58,9 +58,9 @@ You cannot add a page when the micro site already has a page at the same address
 
 ## Remove a micro site
 
-1. Select the row menu, then **Delete**. A box asks "Remove" with the micro site's name.
+1. Select the row menu, then **Remove**. The menu at the top of the micro site's page has **Remove** too. A box asks "Remove" with the micro site's name.
 2. Pick what happens to its pages and entries:
-   - **Move its pages and entries to the main site.** They stay. If the main site already has a page with the same address, the moved page gets -2 at the end of its address.
+   - **Keep its pages and entries.** They move to the main site. If the main site already has a page with the same address, the moved page gets -2 at the end of its address.
    - **Delete its pages and entries.** They go to the trash.
 3. Select **Remove**. The button works after you pick one of the two choices.
 
@@ -86,7 +86,8 @@ Use the row menu to change what the micro site shows:
 
 - **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. Select **Use the Main Site's Value** under a changed field to go back to the main site's.
 - **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
-- **Go Back to Main Site** drops your changes, and the micro site uses the main entry again.
+- **Go Back to Main Site** drops your changes, and the micro site uses the main entry again. A changed entry has no **Delete**, so use this to remove your version.
+- **Edit** on a main site entry changes it on the main site and in every micro site. The save line says "Saving to Main site".
 
 An entry you add while a micro site is picked says **Only here**, and the main site never shows it.
 
@@ -106,11 +107,15 @@ A micro site with no theme of its own shows "Same as main site" on the Theme pag
 
 Settings has an Email page with a Sender name. A form notification comes from the name of the micro site the entry was sent to. If that micro site has no name, it uses the main site's name, then your workspace's name. The sending address stays the same.
 
+A micro site has its own **Code from Other Services**. Code you add there, in any language, runs only on that micro site's pages, and the main site's code does not run on them. The Security Policy mode (Report only or Enforce) is one setting for the whole site, which you switch in the main site.
+
 ---
 
 ## Let a role work in some micro sites only
 
-Open **Team and permissions**, pick a role and a site, then use **Limit to micro sites**. See [Team and permissions](team-and-permissions.md).
+Go to **Settings → Members & Permissions**, select **Edit Permissions** on a role, pick the site, then use **Limit to micro sites**. See [Team and permissions](team-and-permissions.md#limit-a-role-to-some-micro-sites).
+
+A person with a limited role sees only their own micro sites in the Micro sites list and cannot rename or remove any other. Search and the all-sites dashboard leave out a site whose main site the role does not allow.
 
 ---
 
