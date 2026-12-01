@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-11-30 8:05pm
+**Last verified:** 2026-11-30 9:41pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -87,7 +87,7 @@ Use the row menu to change what the micro site shows:
 - **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. Select **Use the Main Site's Value** under a changed field to go back to the main site's.
 - **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
 - **Go Back to Main Site** drops your changes, and the micro site uses the main entry again. A changed entry has no **Delete**, so use this to remove your version.
-- **Edit** on a main site entry changes it on the main site and in every micro site. The save line says "Saving to Main site".
+- **Edit in Main Site** opens the main site entry in the main site. A change there shows on the main site and in every micro site. Publish the entry or take it offline in the main site too.
 
 An entry you add while a micro site is picked says **Only here**, and the main site never shows it.
 
