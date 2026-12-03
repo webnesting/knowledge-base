@@ -64,7 +64,7 @@ The section then shows only the testimonials that have **Show as featured** swit
 
 ## Testimonials in a micro site
 
-In a micro site, open a testimonial you changed for it. A field you have not changed shows the main site's value: a "Main site:" line under an empty box, or "Same as main site" with a **Change Here** button. A photo shows as it is, with **Change Here**. Text fields say "Leave it blank to use the main site's text." A changed field has a **Changed here** tag and a "Main site:" line with the full main text. Choose **Use the Main Site's Version** under it to go back to the main site's value. The tag under the page title updates as you edit, before you save. A setting you save stays yours, even when it matches the main site, so a later change on the main site does not replace it.
+In a micro site, open a testimonial you changed for it. A field you have not changed shows the main site's value: a "Main site:" line under an empty box, or a "Main site:" line with a **Change Here** button under it, such as "Main site: 5 stars". A photo shows as a circle, as your site shows it, with **Change Here**. A long quote shows 3 lines and a **Show All** button. Text fields say "Leave it blank to use the main site's text." A changed field has a **Changed here** tag and a "Main site:" line with the full main text. Choose **Use the Main Site's Version** under it to go back to the main site's value. The tag under the page title updates as you edit, before you save. A setting you save stays yours, even when it matches the main site, so a later change on the main site does not replace it.
 
 ## Tips
 
