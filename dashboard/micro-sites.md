@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-03 5:07pm
+**Last verified:** 2026-12-03 5:37pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -18,7 +18,7 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
-The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. The message after you create it has a **Build Home Page** button. Select it to open the Builder on that micro site. Change the home page, then publish it. Until you publish it, the micro site's page shows a notice with the same button.
+The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. A short message confirms the micro site was added. Its page then shows a notice with a **Build Home Page** button. Select the button to open the Builder on that micro site. The notice stays until you publish the home page.
 
 If you see "Micro sites will be ready on this site after a WebNesting update.", an update is still finishing on your site. Nothing is saved. Try again later.
 
@@ -83,7 +83,7 @@ A switch at the top of the CMS lists **Main site**, each micro site and **All si
 
 The switch lists **Main site** and each micro site under **Edit in**. It lists **All sites** under **Browse only**. While you pick **All sites**, the label reads **Viewing**.
 
-- **All sites** shows everything and adds a **Site** column with the owner of each item. You cannot change or sort items under **All sites**, so the list has no checkboxes or drag handles. **New** there makes the item in the main site, and a note above the list says so. A row there says **Changed in a micro site** or **Only in a micro site**, and the **Sharing** filter has **From main site** and those two.
+- **All sites** shows everything and adds a **Site** column with the owner of each item. You cannot change or sort items under **All sites**, so the list has no checkboxes or drag handles. **New** there makes the item in the main site, and a note above the list says so. Each row there has a **Sharing** label. An item of the main site says **From main site**, **Changed in 1 micro site** or **Hidden in 1 micro site**. A micro site's own version of an item says **Micro site version**. An item made for one micro site says **Only in a micro site**. The **Sharing** filter has one choice for each label.
 - Pages, entries and settings you add while a micro site is picked belong to that micro site.
 - When you turn the Microsites feature off, your micro sites and their content stay stored. Your site shows the main site only, and turning the feature on again brings them back.
 
@@ -104,7 +104,7 @@ An entry you add while a micro site is picked says **Only here**, and the main s
 
 A micro site keeps its changed version and its **Hidden here** choice when the main site entry goes to the Trash, goes offline or is published again. While the main entry is offline, the micro site's pages do not show its changed version. When you empty the Trash, each changed version stays in its micro site as **Only here**, with the values it showed. A micro site holds one changed version of an entry at a time: to restore an older one from the Trash, select **Go Back to Main Site** on the current one first.
 
-To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The list then shows the entries made for the micro site and the main entries you changed for it. If the switch is off and the micro site has no entries of its own yet, the list says so. It offers **Show Main Site Entries** and a button to add a new entry. A main entry you opened to change but left as it was goes back to the main site's version, because it holds no change. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
+To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The list then shows the entries made for the micro site and the main entries you changed for it. If the switch is off and the micro site has no entries of its own yet, the list says so. It offers **Show Main Site Entries** and a button to add a new entry. A main entry you opened to change but left as it was goes back to the main site's version, because it holds no change. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden here** as its status. Turn it on again to show the main entries.
 
 Pages and forms do not share this way. To show a main site page, use **Add a Main Site Page**. A form entry records the micro site its form was on.
 
