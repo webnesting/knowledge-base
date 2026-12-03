@@ -613,7 +613,7 @@ Code does not run there. If you paste a script, or a tag with code inside it, We
 
 If your site has micro sites, pick one in the switch above the page, then open Settings. A micro site uses the main site's settings until you change one.
 
-A text setting shows the main site's text in grey. Type your own text to change it for this micro site. Clear the box to use the main site's text again.
+A text setting has an empty box with a "Main site:" line under it that shows the main site's text. Type your own text to change it for this micro site. Clear the box to use the main site's text again.
 
 A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Version** to undo it. In a micro site, a text box you change has a **Changed here** tag, a "Main site:" line and a **Use the Main Site's** button named after the box. A blank box uses the main site's text, or says "The main site has nothing here yet." The Design card names the theme the micro site uses. The save bar says "Saving to" and the micro site's name.
 

@@ -79,11 +79,11 @@ Either way, the micro site's theme files are removed. Its settings, redirects an
 
 ## Work in one micro site
 
-A switch at the top of the CMS lists **Main site**, each micro site and **All sites (for browsing)**, after the label **Editing**. Pick one, and every list shows only what belongs to it.
+A switch at the top of the CMS lists **Main site**, each micro site and **All sites**, after the label **Editing**. Pick one, and every list shows only what belongs to it.
 
-The switch lists **Main site** and each micro site under **Edit in**. It lists **All sites (for browsing)** under **Browse only**. While you pick **All sites (for browsing)**, the label reads **Viewing**.
+The switch lists **Main site** and each micro site under **Edit in**. It lists **All sites** under **Browse only**. While you pick **All sites**, the label reads **Viewing**.
 
-- **All sites (for browsing)** shows everything and adds a **Micro site** column with the owner of each item. You cannot add an item under **All sites (for browsing)**: the CMS moves you to the main site first.
+- **All sites** shows everything and adds a **Site** column with the owner of each item. You cannot change or sort items under **All sites**, so the list has no checkboxes or drag handles. **New** there makes the item in the main site, and a note above the list says so.
 - Pages, entries and settings you add while a micro site is picked belong to that micro site.
 - When you turn the Microsites feature off, your micro sites and their content stay stored. Your site shows the main site only, and turning the feature on again brings them back.
 
@@ -95,7 +95,7 @@ Modules with no pages of their own, such as Events, Testimonials and FAQs, can s
 
 Use the row menu to change what the micro site shows:
 
-- **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. The page title also has a **Changed here** tag. A changed field, or a changed link to another list, has a **Changed here** tag, a "Main site:" line with the main site's text, and a button named after the field, such as **Use the Main Site's Question**. An empty text box says the main site's text is used until you write your own. Select it to go back to the main site's version.
+- **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. The page title also has a **Changed here** tag. A changed field, or a changed link to another list, has a **Changed here** tag, a "Main site:" line with the main site's text, and a button named after the field, such as **Use the Main Site's Question**. An empty text box says the main site's text is used until you write your own. For a rich text field such as an FAQ answer, the main site's text shows under **Main site's answer** above the editor. Select it to go back to the main site's version.
 - **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
 - **Go Back to Main Site** drops your changes, and the micro site uses the main entry again. A changed entry has no **Delete**, so use this to remove your version.
 - **Edit in Main Site** opens the main site entry in the main site. A change there shows on the main site and in every micro site. Publish the entry or take it offline in the main site too.
@@ -104,7 +104,7 @@ An entry you add while a micro site is picked says **Only here**, and the main s
 
 A micro site keeps its changed version and its **Hidden here** choice when the main site entry goes to the Trash, goes offline or is published again. While the main entry is offline, the micro site's pages do not show its changed version. When you empty the Trash, each changed version stays in its micro site as **Only here**, with the values it showed. A micro site holds one changed version of an entry at a time: to restore an older one from the Trash, select **Go Back to Main Site** on the current one first.
 
-To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
+To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The list then shows the entries made for the micro site and the main entries you changed for it. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
 
 Pages and forms do not share this way. To show a main site page, use **Add a Main Site Page**. A form entry records the micro site its form was on.
 

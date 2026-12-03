@@ -146,7 +146,7 @@ Allows the person to remove items. For example, Delete permission on Files lets 
 
 ### Limit a role to some micro sites
 
-A site with [micro sites](micro-sites.md) shows **Where this role can work** under the role description.
+A site with [micro sites](micro-sites.md) shows **Where this role can work** under the **Site** list. Its help text names the site you picked.
 
 1. Open the role's **Edit Permissions** page and pick the site.
 2. Open **Where this role can work**.
@@ -230,7 +230,7 @@ When editing permissions for a role, use the **Site** list at the top right to s
 
 ### Limit a Role to Micro Sites
 
-When the site you pick has micro sites, a **Where this role can work** list shows under the role description. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
+When the site you pick has micro sites, a **Where this role can work** list shows under the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
 
 1. Pick the site in the **Site** list.
 2. Open **Where this role can work**.
