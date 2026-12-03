@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-03 12:48pm
+**Last verified:** 2026-12-03 3:31pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -104,7 +104,7 @@ An entry you add while a micro site is picked says **Only here**, and the main s
 
 A micro site keeps its changed version and its **Hidden here** choice when the main site entry goes to the Trash, goes offline or is published again. While the main entry is offline, the micro site's pages do not show its changed version. When you empty the Trash, each changed version stays in its micro site as **Only here**, with the values it showed. A micro site holds one changed version of an entry at a time: to restore an older one from the Trash, select **Go Back to Main Site** on the current one first.
 
-To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The list then shows the entries made for the micro site and the main entries you changed for it. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
+To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The list then shows the entries made for the micro site and the main entries you changed for it. A main entry you opened to change but left as it was goes back to the main site's version, because it holds no change. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
 
 Pages and forms do not share this way. To show a main site page, use **Add a Main Site Page**. A form entry records the micro site its form was on.
 
