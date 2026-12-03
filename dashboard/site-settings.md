@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-02 7:57pm
+**Last verified:** 2026-12-03 12:48pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -615,7 +615,7 @@ If your site has micro sites, pick one in the switch above the page, then open S
 
 A text setting shows the main site's text in grey. Type your own text to change it for this micro site. Clear the box to use the main site's text again.
 
-A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Value** to undo it.
+A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Version** to undo it. In a micro site, a text box you change has a **Changed here** tag, a "Main site:" line and a **Use the Main Site's** button named after the box. A blank box uses the main site's text, or says "The main site has nothing here yet." The Design card names the theme the micro site uses. The save bar says "Saving to" and the micro site's name.
 
 A logo, icon or share image shows the main picture faded. Click **Replace for This Micro Site** to pick another.
 

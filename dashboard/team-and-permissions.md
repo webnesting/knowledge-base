@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-02 7:45pm
+**Last verified:** 2026-12-03 12:48pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -146,14 +146,14 @@ Allows the person to remove items. For example, Delete permission on Files lets 
 
 ### Limit a role to some micro sites
 
-A site with [micro sites](micro-sites.md) shows **Limit to micro sites** beside the **Site** picker.
+A site with [micro sites](micro-sites.md) shows **Where this role can work** under the role description.
 
 1. Open the role's **Edit Permissions** page and pick the site.
-2. Open **Limit to micro sites**.
-3. Untick each place this role should not work in: **Main site** or a micro site.
+2. Open **Where this role can work**.
+3. Clear each place this role should not work in: **Main site** or a micro site.
 4. Click **Save Permissions**.
 
-With every box ticked, the role works across the whole site. You need at least one box ticked. To keep a role off a site, turn off its permissions there.
+With every place picked, the role works across the whole site. You need at least one place picked. To keep a role off a site, turn off its permissions there.
 
 ---
 
@@ -230,14 +230,14 @@ When editing permissions for a role, use the **Site** list at the top right to s
 
 ### Limit a Role to Micro Sites
 
-When the site you pick has micro sites, a **Limit to micro sites** list shows beside the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
+When the site you pick has micro sites, a **Where this role can work** list shows under the role description. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
 
 1. Pick the site in the **Site** list.
-2. Open **Limit to micro sites**.
-3. Tick **Main site**, the micro sites the role may work in, or both.
+2. Open **Where this role can work**.
+3. Pick **Main site**, the micro sites the role may work in, or both.
 4. Select **Save**.
 
-A role with every box ticked has no limit, and every role starts that way. Save needs at least one ticked box. To stop a role working on the site, untick its permissions on that site.
+A role with every place picked has no limit, and every role starts that way. Save needs at least one place picked. To stop a role working on the site, untick its permissions on that site.
 
 A person with a limited role sees only the allowed micro sites in the switch above each CMS page. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
 

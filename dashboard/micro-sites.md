@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-03 3:46am
+**Last verified:** 2026-12-03 12:48pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -12,10 +12,11 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 
 1. Open **Settings**, then **Micro sites**.
 2. Select **New Micro Site**.
-3. Type a **Name**. The **Address** fills in from the name. You can change it.
-4. Pick a **Theme**, or leave it at **Same as main site** to use the main site's theme.
-5. If your site has its own domain, you can type a **Subdomain**.
-6. Select **Save**.
+3. Type a **Name**. The **Address** fills in from the name. You can change it. A line under the box shows the full web address.
+4. If your site has its own domain, you can type a **Subdomain**.
+5. Select **Save**.
+
+A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
 The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. Open the home page, change it, then publish it.
 
@@ -43,7 +44,7 @@ Drag a row by its handle. The switch above your CMS pages shows the micro sites 
 
 ## Open a micro site
 
-Select **Open** on a row. The micro site opens in a new tab. A micro site shows **Open** once its home page is published.
+Select **Open** on a row, or select its address in the list. The micro site opens in a new tab. **Open** and the address link appear once the home page is published. The **Status** column says **Draft** until then, and **Live** after.
 
 ---
 
@@ -78,9 +79,11 @@ Either way, the micro site's theme files are removed. Its settings, redirects an
 
 ## Work in one micro site
 
-A switch at the top of the CMS lists **Main site**, each micro site and **All**. Pick one, and every list shows only what belongs to it.
+A switch at the top of the CMS lists **Main site**, each micro site and **All sites (for browsing)**, after the label **Editing**. Pick one, and every list shows only what belongs to it.
 
-- **All** shows everything and adds a **Micro site** column with the owner of each item. You cannot add an item under **All**: the CMS moves you to the main site first.
+The switch lists **Main site** and each micro site under **Edit in**. It lists **All sites (for browsing)** under **Browse only**. While you pick **All sites (for browsing)**, the label reads **Viewing**.
+
+- **All sites (for browsing)** shows everything and adds a **Micro site** column with the owner of each item. You cannot add an item under **All sites (for browsing)**: the CMS moves you to the main site first.
 - Pages, entries and settings you add while a micro site is picked belong to that micro site.
 - When you turn the Microsites feature off, your micro sites and their content stay stored. Your site shows the main site only, and turning the feature on again brings them back.
 
@@ -92,7 +95,7 @@ Modules with no pages of their own, such as Events, Testimonials and FAQs, can s
 
 Use the row menu to change what the micro site shows:
 
-- **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. Select **Use the Main Site's Value** under a changed field to go back to the main site's.
+- **Change for This Micro Site** makes a copy for this micro site, and the row says **Changed here**. A field you leave empty keeps the main site's text. Select **Change Here** on a field to set your own. The page title also has a **Changed here** tag. A changed field, or a changed link to another list, has a **Changed here** tag, a "Main site:" line with the main site's text, and a button named after the field, such as **Use the Main Site's Question**. An empty text box says the main site's text is used until you write your own. Select it to go back to the main site's version.
 - **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
 - **Go Back to Main Site** drops your changes, and the micro site uses the main entry again. A changed entry has no **Delete**, so use this to remove your version.
 - **Edit in Main Site** opens the main site entry in the main site. A change there shows on the main site and in every micro site. Publish the entry or take it offline in the main site too.
@@ -101,7 +104,7 @@ An entry you add while a micro site is picked says **Only here**, and the main s
 
 A micro site keeps its changed version and its **Hidden here** choice when the main site entry goes to the Trash, goes offline or is published again. While the main entry is offline, the micro site's pages do not show its changed version. When you empty the Trash, each changed version stays in its micro site as **Only here**, with the values it showed. A micro site holds one changed version of an entry at a time: to restore an older one from the Trash, select **Go Back to Main Site** on the current one first.
 
-To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Use main site entries** switch in the filter bar. Turn it on again to show the main entries.
+To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Show main site entries in** switch in the box above the list. The switch changes your live micro site, and a line under it confirms each change. An entry you hid shows **Hidden on** your micro site as its status. Turn it on again to show the main entries.
 
 Pages and forms do not share this way. To show a main site page, use **Add a Main Site Page**. A form entry records the micro site its form was on.
 
@@ -113,7 +116,7 @@ A micro site uses the main site's settings until you change one. See [Settings i
 
 With a micro site picked, open **Settings**, then **Appearance**, then **Theme**, and choose a theme. The micro site gets its own look, including its own header, footer and announcement bar. The main site keeps its theme.
 
-A micro site with no theme of its own shows "Same as main site" on the Theme page. Change its colors or fonts under Color Mode or in the theme editor, and the micro site gets its own copy when you save. The main site stays as it is. Click "Use the Main Site's Value" to put the micro site back on the main theme.
+A micro site with no theme of its own shows "Same as main site" on the Theme page. Change its colors or fonts under Color Mode or in the theme editor, and the micro site gets its own copy when you save. The main site stays as it is. Click "Use the Main Site's Theme" to put the micro site back on the main theme.
 
 Settings has an Email page with a Sender name. A form notification comes from the name of the micro site the entry was sent to. If that micro site has no name, it uses the main site's name, then your workspace's name. The sending address stays the same.
 
@@ -123,7 +126,7 @@ A micro site has its own **Code from Other Services**. Code you add there, in an
 
 ## Let a role work in some micro sites only
 
-Go to **Settings → Members & Permissions**, select **Edit Permissions** on a role, pick the site, then use **Limit to micro sites**. See [Team and permissions](team-and-permissions.md#limit-a-role-to-some-micro-sites).
+Go to **Settings → Members & Permissions**, select **Edit Permissions** on a role, pick the site, then use **Where this role can work**. See [Team and permissions](team-and-permissions.md#limit-a-role-to-some-micro-sites).
 
 A person with a limited role sees only their own micro sites in the Micro sites list and cannot rename or remove any other. Search and the all-sites dashboard leave out a site whose main site the role does not allow.
 

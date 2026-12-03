@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-11-30 6:45pm
+**Last verified:** 2026-12-03 12:48pm
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -69,7 +69,7 @@ In a micro site, the FAQs list shows a tag on each question that says where it c
 
 Open the menu at the end of a row to change a question for this micro site, hide it, show it again, or go back to the main site's version. Use the **Sharing** filter to see one kind only.
 
-When you open a question you changed for a micro site, each empty field shows the main site's text in grey. Type in the field to use your own words. Choose **Use the Main Site's Value** under a field to return to the main site's text.
+When you open a question you changed for a micro site, each empty field shows the main site's text in grey, and an empty Answer says the main site's text is used. Type in the field to use your own words. A changed field has a **Changed here** tag and a "Main site:" line. Choose **Use the Main Site's Question** (it carries the field's name) to return to the main site's text.
 
 A micro site cannot delete a main site question, so a row from the main site has no **Delete**. A row marked **Changed here** has no **Delete** either. Choose **Go Back to Main Site** to drop your version. **Edit** on a row from the main site changes the question on the main site and in every micro site, and the save line says "Saving to Main site". On the main site, the list says how many micro sites changed or hid each question.
 
