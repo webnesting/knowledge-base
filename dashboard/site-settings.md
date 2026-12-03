@@ -615,11 +615,11 @@ If your site has micro sites, pick one in the switch above the page, then open S
 
 A text setting has an empty box with a "Main site:" line under it that shows the main site's text. Type your own text to change it for this micro site. Clear the box to use the main site's text again.
 
-A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Version** to undo it. In a micro site, a text box you change has a **Changed here** tag, a "Main site:" line and a **Use the Main Site's** button named after the box. A blank box uses the main site's text, or says "The main site has nothing here yet." The Design card names the theme the micro site uses. The save bar says "Saving to" and the micro site's name.
+A switch, choice or list says "Same as main site" and shows the main value. Click **Change Here** to set your own, and **Use the Main Site's Version** to undo it. In a micro site, a text box you change has a **Changed here** tag, a "Main site:" line and a **Use the Main Site's Version** button under it. A blank box uses the main site's text, or says "The main site has nothing here yet." The Design card names the theme the micro site uses. The save bar says "Saving to" and the micro site's name.
 
 A logo, icon or share image shows the main picture faded. Click **Replace for This Micro Site** to pick another.
 
-Some settings apply to the whole site, such as site status and secure addresses. They say "Set for the whole site" and you can only read them. Change them on the main site.
+Some settings apply to the whole site, such as site status and secure addresses. In a micro site they say "Set on the main site for every micro site. Pick Main site above to change it." You can read them there but not change them. Pick Main site in the site switch to change them.
 
 A micro site can have its own theme. Open **Appearance**, then **Theme**, with the micro site picked, and choose one. The micro site gets its own copy, and the main site keeps its theme. Colors and fonts work the same way: saving a change gives the micro site its own copy. See [Micro sites](micro-sites.md#settings-and-look-in-a-micro-site).
 
