@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-03 4:23pm
+**Last verified:** 2026-12-03 5:07pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -18,7 +18,7 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
-The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. The message after you create it has a **Build Home Page** button. Select it to open the Builder on that micro site. Change the home page, then publish it.
+The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. The message after you create it has a **Build Home Page** button. Select it to open the Builder on that micro site. Change the home page, then publish it. Until you publish it, the micro site's page shows a notice with the same button.
 
 If you see "Micro sites will be ready on this site after a WebNesting update.", an update is still finishing on your site. Nothing is saved. Try again later.
 
@@ -83,7 +83,7 @@ A switch at the top of the CMS lists **Main site**, each micro site and **All si
 
 The switch lists **Main site** and each micro site under **Edit in**. It lists **All sites** under **Browse only**. While you pick **All sites**, the label reads **Viewing**.
 
-- **All sites** shows everything and adds a **Site** column with the owner of each item. You cannot change or sort items under **All sites**, so the list has no checkboxes or drag handles. **New** there makes the item in the main site, and a note above the list says so.
+- **All sites** shows everything and adds a **Site** column with the owner of each item. You cannot change or sort items under **All sites**, so the list has no checkboxes or drag handles. **New** there makes the item in the main site, and a note above the list says so. A row there says **Changed in a micro site** or **Only in a micro site**, and the **Sharing** filter has **From main site** and those two.
 - Pages, entries and settings you add while a micro site is picked belong to that micro site.
 - When you turn the Microsites feature off, your micro sites and their content stay stored. Your site shows the main site only, and turning the feature on again brings them back.
 
