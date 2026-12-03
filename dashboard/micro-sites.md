@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-11-30 9:41pm
+**Last verified:** 2026-12-03 3:46am
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -18,6 +18,12 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 6. Select **Save**.
 
 The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. Open the home page, change it, then publish it.
+
+If you see "Micro sites will be ready on this site after a WebNesting update.", an update is still finishing on your site. Nothing is saved. Try again later.
+
+If a save says an address or name is already in use, pick another one. When a micro site has it, the message names that micro site.
+
+If a save says "Another address change is in progress for this site. Try again in a moment.", someone else is saving an address at the same time. Your change is not saved. Save again after a few seconds.
 
 ---
 
@@ -54,6 +60,8 @@ Search engines get the main site's address as the original. Select **Edit Main S
 
 You cannot add a page when the micro site already has a page at the same address.
 
+When you rename or move the main site page, its micro site address changes with it. This also happens while the Microsites feature is off. A micro site in the trash gets the new addresses when you restore it, unless another page took an address in the meantime.
+
 ---
 
 ## Remove a micro site
@@ -64,7 +72,7 @@ You cannot add a page when the micro site already has a page at the same address
    - **Delete its pages and entries.** They go to the trash.
 3. Select **Remove**. The button works after you pick one of the two choices.
 
-Either way, the micro site's theme files are removed.
+Either way, the micro site's theme files are removed. Its settings, redirects and saved sections go too, along with its **Hidden here** choices. Restoring its pages and entries does not bring them back.
 
 ---
 
@@ -90,6 +98,8 @@ Use the row menu to change what the micro site shows:
 - **Edit in Main Site** opens the main site entry in the main site. A change there shows on the main site and in every micro site. Publish the entry or take it offline in the main site too.
 
 An entry you add while a micro site is picked says **Only here**, and the main site never shows it.
+
+A micro site keeps its changed version and its **Hidden here** choice when the main site entry goes to the Trash, goes offline or is published again. While the main entry is offline, the micro site's pages do not show its changed version. When you empty the Trash, each changed version stays in its micro site as **Only here**, with the values it showed. A micro site holds one changed version of an entry at a time: to restore an older one from the Trash, select **Go Back to Main Site** on the current one first.
 
 To show only the micro site's own entries in one module, open the module in the micro site and turn off the **Use main site entries** switch in the filter bar. Turn it on again to show the main entries.
 

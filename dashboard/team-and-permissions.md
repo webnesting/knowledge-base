@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-11-30 7:21pm
+**Last verified:** 2026-12-02 7:45pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -240,6 +240,14 @@ When the site you pick has micro sites, a **Limit to micro sites** list shows be
 A role with every box ticked has no limit, and every role starts that way. Save needs at least one ticked box. To stop a role working on the site, untick its permissions on that site.
 
 A person with a limited role sees only the allowed micro sites in the switch above each CMS page. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
+
+The **Site** list tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
+
+A person whose role allows only micro sites in the Trash or removed micro sites, or whose role needs the Micro Sites module while it is off, sees why on the site's card. The card asks them to contact a workspace owner. You can give them access again by restoring the micro site, turning the module back on, or changing the role.
+
+The site styles apply to the whole site, so only a person who can edit pages on the **Main site** can change them in the Builder. See [Styling elements](../website-builder/styling-elements.md#site-styles-and-micro-site-roles).
+
+If two people change the same role at the same moment, the second person sees "Another change to this role is in progress. Try again in a moment." Save again after a few seconds.
 
 ### Builder Access
 

@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-02 7:45pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -836,6 +836,16 @@ When your site or the page also loads code from other services, a line under the
 ## Breakpoint Indicators
 
 Some properties in the Styler show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). You will learn more about this in the Responsive Design guide.
+
+---
+
+## Site Styles and Micro Site Roles
+
+The styles you set in the Styler are saved for the whole site, so they can change pages in every [micro site](../dashboard/micro-sites.md). Only a person who can edit pages on the **Main site** can change them. A person whose role is [limited to micro sites](../dashboard/team-and-permissions.md#limit-a-role-to-micro-sites) without the main site sees the Styler as read-only, with the words "Only people who can edit pages on the main site can change the site styles. Ask your site owner."
+
+That person can still style an element they add or paste. Its styling is saved with the page, and they can keep changing it for 12 hours, until someone else changes it. If the styling cannot be saved, the Builder says "Your new element's styling was not saved. Ask someone who can edit pages on the main site."
+
+When that person publishes a page while the site styles have changes nobody published yet, the page goes live and the site styles stay as they are. A notice says the changes go live when someone who can edit pages on the main site publishes.
 
 ---
 

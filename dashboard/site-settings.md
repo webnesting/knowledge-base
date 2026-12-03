@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-11-30 1:11pm
+**Last verified:** 2026-12-02 7:57pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -81,7 +81,7 @@ Each language you add gets its own address. Your main language stays at the root
 4. Write the missing texts in that language, then click **Make Main Language** again.
 5. Read what changes, then click **Make Main Language** to confirm.
 
-Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working. Your redirects to a page that moved point at its new address. While the change runs, the Website Builder closes and opens again with the new text. If the change fails, your site stays as it was.
+Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working. Your redirects to a page that moved point at its new address. While the change runs, the Website Builder closes and opens again with the new text. A page you save during the change says "Your site is being updated, so nothing was changed. Try again in a minute." An entry or setting you save during the change keeps your text, and the change moves it too. If the change fails, your site stays as it was.
 
 **Things to know**
 

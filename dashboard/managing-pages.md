@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-03 6:01am
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -318,6 +318,8 @@ Accidentally deleted a page? You may be able to bring it back.
 2. Find the page you want to restore.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The page returns to your page list.
+
+A child page keeps its web address while its parent is in the Trash. For example, `/services/seo` stays `/services/seo` after you delete Services, so links to it keep working. Restoring Services changes no address.
 
 To remove a page from the Trash for good, choose **Permanently Delete** in the same menu instead. This cannot be undone.
 
