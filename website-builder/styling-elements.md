@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-04 12:39pm
+**Last verified:** 2026-12-04 1:08pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -141,7 +141,7 @@ While you drag, the element snaps to the edges and centres of nearby elements an
 
 A line under the toolbar says which screen sizes the position applies to. Click Free position again to put the element back in the flow.
 
-To free every child of a section at once, select the section and click Free layout on its toolbar. Each child keeps the place it has now. Click Free layout again to go back to the normal flow.
+To free every child of a section at once, select the section and click Free layout on its toolbar. Each child keeps the place it has now. Click Free layout again to go back to the normal flow. [Place things freely](place-things-freely.md) covers phones, overlap and AI assistants.
 
 ### Moving and sizing the items of a Free layout section
 

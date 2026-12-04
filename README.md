@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-11-30 12:31pm
+**Last verified:** 2026-12-04 1:08pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -83,6 +83,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Site navigation](website-builder/site-navigation.md) | Set up header menus, footer links, dropdowns, and breadcrumbs |
 | [Accessibility guide](website-builder/accessibility-guide.md) | Make your site usable for everyone with alt text, headings, contrast, and more |
 | [Animations and interactions](website-builder/animations-and-interactions.md) | Entrance effects, scroll effects, and other motion for your blocks |
+| [Place things freely](website-builder/place-things-freely.md) | Put an element or a whole section exactly where you want it, and edit grids by hand |
 | [Telling us what the builder can't do](website-builder/telling-us-what-the-builder-cannot-do.md) | Report custom code you or your AI added, so we can build it in |
 
 ## Content modules
