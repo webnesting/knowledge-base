@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-04 1:05pm
+**Last verified:** 2026-12-04 3:15pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 
@@ -26,7 +26,9 @@ One drag, one resize or one button press is one **Undo** step.
 
 The element snaps to the edges and centers of nearby elements and to your ruler guides. Hold Alt while you drag to move without snapping.
 
-A note under the toolbar says which screen sizes the position covers, such as "On this screen and wider". Pick another screen size to give the element another position there.
+While you drag, a line joins the element to each element it lines up with. A label shows the distance to the nearest element, and a small label under the pointer shows the position, such as "x 32 · y 140".
+
+The button then reads **Free position ✓**. A note under the toolbar says which screen sizes the position covers, such as "**Free position** · On this screen and wider". Pick another screen size to give the element another position there.
 
 Select **Free position** again to put the element back in the normal flow.
 
@@ -35,7 +37,7 @@ Select **Free position** again to put the element back in the normal flow.
 1. Select a section or a container.
 2. Select **Free layout** on its toolbar.
 
-The children of the section keep the place they have, so nothing jumps. A grid of cells shows while you drag.
+The children of the section keep the place they have, so nothing jumps. A grid of cells shows while you drag, and a small label under the pointer names the cells the child covers, such as "Column 2 · Row 1".
 
 - To move a child, drag it. It lands in whole cells.
 - To resize a child, drag a handle on its edge or corner.
@@ -51,18 +53,20 @@ Search engines and screen readers read your page in the order of its content. Wh
 
 ## Phones
 
-On a phone, a free-layout section stacks its children in one column for you. The phone preview shows **Arranged for you**. Only sections and elements that use free placement get this. All other content keeps the normal phone layout.
+On a phone, a free-layout section stacks its children in one column for you. The phone preview shows **Arranged for you** on the top edge of the section's outline. Point at the label to see what it means. Only sections and elements that use free placement get this. All other content keeps the normal phone layout.
 
-To arrange a phone yourself, switch to a phone size and move a child. The label changes to **Your arrangement**. To let the builder stack the children again, select **Go back to arranged for you** in the box under the section's toolbar.
+To arrange a phone yourself, switch to a phone size and move a child. The label changes to **Your arrangement** and gets a pencil. To let the builder stack the children again, select **Go back to arranged for you** in the box under the section's toolbar.
 
-An element with **Free position** returns to its place in the page on a phone, until you give it a phone position of its own.
+An element with **Free position** returns to its place in the page on a phone, until you give it a phone position of its own. To do that, select a phone size and drag the element. While you edit any other size, the phone preview keeps it in its place in the page, and you cannot drag it freely there.
 
 ## Edit a grid by hand
 
 1. Select a grid.
 2. Select **Edit grid** on its toolbar.
 
-The builder draws the column lines, the row lines, the gaps and any named areas on the page. You can add or remove columns and rows, set the gaps or drag one, drag a child across cells to make it span them, and drag over empty cells to name them as an area.
+The builder draws the column lines, the row lines, the gaps and any named areas on the page. You can add or remove columns and rows, set the gaps or drag one, drag an item across cells to make it wider, and drag over empty cells to name them as an area (for example "header").
+
+On a tablet or phone, the Edit grid controls open in a panel at the bottom of the screen. Drag its handle down to see more of the grid.
 
 In a free-layout section you can change the columns only. Adding a column keeps every child where it is.
 
@@ -70,11 +74,15 @@ In a free-layout section you can change the columns only. Adding a column keeps 
 
 A change applies to the screen size you have selected, such as "On every screen" or "On this screen and wider". The builder also makes it on the wider sizes it covers, so a change always shows.
 
-A size can have its own setting that hides your change. The box under the toolbar then names it, for example "A Tablet and narrower setting overrides this here". Switch to that size and make the change there.
+A size can have its own setting that hides your change. The box under the toolbar then says so, for example "Tablets and phones use a different position", with a button such as **Edit for tablet**. Select the button to switch to that size, then make the change there.
+
+An element that the Styles panel pinned to the screen shows "Pinned: stays in place while visitors scroll" in that box. To change it, select **Change in Styles › Position**.
 
 ## Warnings
 
 The box under the toolbar warns you when text is covered by another element, when an element sits outside its section, and when text over a picture is hard to read. Site Audit lists the same warnings for the whole page.
+
+The page also marks covered text while you work. An orange dashed box goes around the text and the element over it, with a **!** at its corner. Select the **!** to select the element and read the warning. An element pinned to the screen, one that stays in place while visitors scroll, gets a pin at its corner. Change that in the Styler.
 
 ## Ask your AI assistant
 
