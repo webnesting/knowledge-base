@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-02 7:45pm
+**Last verified:** 2026-12-04 10:26am
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -126,6 +126,24 @@ Two notes show under **Applies to** when they apply:
 
 - A text size set on **Behind the page** changes the size of all text on your site, and text stops growing with the screen.
 - A color you type stays the same in dark mode. Pick a color from your theme to follow light and dark mode.
+
+---
+
+## Placing an Element Freely
+
+An element normally sits in the flow of its section. Free position puts it exactly where you want it.
+
+1. Select the element. Save the page first if the element is new.
+2. Click Free position on its toolbar. The button turns on.
+3. Drag the element, or press an arrow key to move it 1 px. Hold Shift to move it 10 px.
+
+While you drag, the element snaps to the edges and centres of nearby elements and to your ruler guides. Hold Alt to move without snapping. Press Esc to cancel the drag. A drag under 4 px counts as a click and only selects the element. One drag is one Undo.
+
+A line under the toolbar says which screen sizes the position applies to. Click Free position again to put the element back in the flow.
+
+To free every child of a section at once, select the section and click Free layout on its toolbar. Each child keeps the place it has now. Click Free layout again to go back to the normal flow.
+
+Both buttons stay off for a person who cannot edit site styles, and while the language lock is on.
 
 ---
 
