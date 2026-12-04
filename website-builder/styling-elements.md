@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-04 10:26am
+**Last verified:** 2026-12-04 12:39pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -143,7 +143,30 @@ A line under the toolbar says which screen sizes the position applies to. Click 
 
 To free every child of a section at once, select the section and click Free layout on its toolbar. Each child keeps the place it has now. Click Free layout again to go back to the normal flow.
 
+### Moving and sizing the items of a Free layout section
+
+1. Drag an item to move it. It moves by whole cells, and the cell grid shows while you drag.
+2. Drag a handle on an edge or a corner to make the item bigger or smaller, by whole cells.
+3. To put one item over another, drag it onto the other. Then open the box under the toolbar and click Bring forward or Send back.
+
+Each move, resize or stack change is one Undo. The page's reading order follows what you see, top to bottom, so search engines and screen readers read the items in that order.
+
+The line under the toolbar names the screen sizes a change applies to.
+
+On a phone, the section stacks its items for you, and the phone view shows "Arranged for you". After you move an item there, it shows "Your arrangement". To stack the items for you again, click Go back to arranged for you in the box under the section's toolbar.
+
 Both buttons stay off for a person who cannot edit site styles, and while the language lock is on.
+
+### Editing a grid on the canvas
+
+1. Select a grid, then click Edit grid on its toolbar. The canvas draws the column and row lines, the gaps and any named areas.
+2. In the box under the toolbar, press + or - to add or remove a column or a row. Type a length in a gap field, or drag the hatched gap on the canvas.
+3. Drag a line to resize the two columns or rows beside it.
+4. Drag a child across cells to make it span them.
+5. Drag over empty cells, type a name such as header, and click Name cells to make an area.
+6. Click Done.
+
+The box opens with a line that names the screen sizes the change applies to. The Styles panel shows each change as the usual grid values, and one edit is one Undo. On a Free layout section the columns are equal and the rows grow with their content, so Rows and Area name stay off. Adding a column there keeps every item in place.
 
 ---
 
