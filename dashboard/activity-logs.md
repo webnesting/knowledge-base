@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-04 12:22pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -22,7 +22,7 @@ Your activity log captures actions taken by you and your team members in the das
 - Changing roles and permissions
 - Enabling or disabling modules
 
-Each log entry includes what happened, who did it, and when it occurred.
+Each log entry includes what happened, who did it, and when it occurred. A change to content names the item by its own title, for example: Updated the "Summer Sale" Product. When you edit an item, the entry also lists the fields you changed, for example "Changed Price and Status".
 
 ---
 
@@ -110,9 +110,9 @@ In addition to workspace-level events, the log also shows activity from all your
 
 The page is titled **Activity Log**, and its list is called **Event History**. Each entry shows:
 - **Time** the action occurred
-- **Event** — What happened (described in plain language)
-- **Source** — Whether it was a workspace-level action or which site it occurred on
-- **Resource** — The type of content or setting that was affected
+- **Event**: what happened, in plain language. A change to content names the item by its title, and an edit lists the fields that changed below it
+- **Source**: whether it was a workspace-level action or which site it occurred on
+- **Resource**: the type of content or setting that was affected
 
 Click on any entry to expand it and see additional details about the action under **Technical details**. With the keyboard, press Tab until the entry's time is selected, then press Enter. Press Enter again to close it.
 
@@ -143,7 +143,7 @@ The workspace activity log updates in real time. When a team member makes a chan
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
-Click the bell icon to see recent activity. Click on any notification to view more details.
+Click the bell icon to see recent activity. A change to content reads as one sentence with the person, the item's title, its type and the site, for example: Ana updated the "Summer Sale" Product in Shop. An edit also lists the fields that changed. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
 The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log.
 
