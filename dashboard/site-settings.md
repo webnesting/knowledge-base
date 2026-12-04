@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-03 3:30pm
+**Last verified:** 2026-12-04 4:00pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -236,11 +236,11 @@ Only people with the **Custom Code** permission can change this field, because i
 
 ## Cookie Banner
 
-The **Cookie banner** page asks visitors before your site uses cookies for tracking. Until a visitor chooses, tracking stays off. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
+The **Cookie banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
 
 1. Turn on **Show a cookie banner on this site**.
 2. Under **Who do you ask before using cookies?**, pick one:
-   - **Visitors in the EU and UK.** These visitors must say yes first. Everyone else is told about cookies and can say no. This is the default.
+   - **Visitors in the EU, EEA and UK.** These visitors must say yes first. Everyone else is told about cookies and can say no. This is the default.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
@@ -248,7 +248,7 @@ The defaults work as they are, so for most sites the switch is the only step.
 
 ### See the banner before you publish
 
-Under **How it looks to visitors**, the page shows the banner your visitors see, with your words. It changes as you type. Choose **EU and UK visitors** or **Everyone else** to see what each group sees. Click **Manage preferences** in the preview to see the choices behind it. To see the banner on your real site as a first-time visitor, click **Open my site and see the banner**. Save first, so your site has your latest changes.
+Under **How it looks to visitors**, the page shows the banner your visitors see, with your words. It changes as you type. Choose **EU, EEA and UK visitors** or **Everyone else** to see what each group sees. Click **Manage preferences** in the preview to see the choices behind it. To see the banner on your real site as a first-time visitor, click **Open my site and see the banner**. Save first, so your site has your latest changes.
 
 ### Customize the banner
 
