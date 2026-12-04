@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-04 12:04pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -44,7 +44,7 @@ Under each ticket title, small grey text shows the first lines of the customer's
 
 The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back.
 
-You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, assignee, or tag.
+You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, assignee, or tag. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
 
 Above the list, quick tabs let you switch what you're looking at with one click:
 

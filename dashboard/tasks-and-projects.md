@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-11-23 6:39pm
+**Last verified:** 2026-12-04 12:04pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -100,7 +100,7 @@ The List view shows your tasks in a table format with rows and columns. Each row
 This view is great for:
 
 - Scanning through a large number of tasks quickly
-- Sorting and filtering tasks by different fields
+- Sorting and filtering tasks by different fields. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area or pressing Esc
 - Getting a detailed overview of all task information in one place
 
 ### Timeline View
