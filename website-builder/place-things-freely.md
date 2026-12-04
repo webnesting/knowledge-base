@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-04 3:15pm
+**Last verified:** 2026-12-04 3:43pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 
@@ -80,7 +80,9 @@ An element that the Styles panel pinned to the screen shows "Pinned: stays in pl
 
 ## Warnings
 
-The box under the toolbar warns you when text is covered by another element, when an element sits outside its section, and when text over a picture is hard to read. Site Audit lists the same warnings for the whole page.
+The box under the toolbar warns you when text is covered by another element, when an element sits outside its section, and when text over a picture is hard to read. Each warning names the screens it shows on, such as "On tablets and wider"; point at those words to see the exact widths. Select **Show** to outline both elements in orange for a moment.
+
+Site Audit lists the same warnings for the whole page. When the page has any, a "Layout · 2 issues" line sits above the scores; select it to jump to them. Select **Show on page** on a warning to see the elements on the page.
 
 The page also marks covered text while you work. An orange dashed box goes around the text and the element over it, with a **!** at its corner. Select the **!** to select the element and read the warning. An element pinned to the screen, one that stays in place while visitors scroll, gets a pin at its corner. Change that in the Styler.
 
