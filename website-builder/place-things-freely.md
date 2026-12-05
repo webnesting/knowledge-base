@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-04 5:45pm
+**Last verified:** 2026-12-04 6:52pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 
@@ -26,9 +26,9 @@ One drag, one resize or one button press is one **Undo** step.
 
 The element snaps to the edges and centers of nearby elements and to your ruler guides. Hold Alt while you drag to move without snapping.
 
-While you drag, a pink line joins the element to each element it lines up with. Numbers on short lines give the distance to the nearest element or to the edge of the box the element sits in. A small label just below the element shows its position in that box, such as "x 32 · y 140".
+While you drag, a pink line joins the element to each element it lines up with, with a short tick at each end. Numbers on short lines give the distance to the nearest element or to the edge of the box the element sits in. A small label just below the element gives its position in that box in words, such as "32 px from the left · 140 px from the top". The small round buttons on the page hide while you drag, so they never cover the element.
 
-The button then reads **Free position ✓**. A note under the toolbar says which screen sizes the position covers, such as "**Free position** · On tablets and wider". Pick another screen size to give the element another position there. On a phone the toolbar has less room, so the button shows only its icon and the check mark. The actions you use less often move into the **⋯** menu.
+The button then reads **Free position ✓**. A note under the toolbar says which screen sizes the position covers, such as "**Free position** · Changes you make now show on tablets and wider". Pick another screen size to give the element another position there. When the toolbar has less room, as on a phone, the actions you use less often move into the **⋯** menu first. Only after that does the button show just its icon and the check mark. On a tablet or phone the box under the toolbar sits at the bottom of the screen and starts with the element's name. The page scrolls so the element stays in view above it.
 
 Select **Free position** again to put the element back in the normal flow.
 
@@ -37,11 +37,11 @@ Select **Free position** again to put the element back in the normal flow.
 1. Select a section or a container.
 2. Select **Free layout** on its toolbar.
 
-The children of the section keep the place they have, so nothing jumps. A grid of cells shows while you drag. An outline marks the cells where the child lands, and a small label just below the child names them, such as "Columns 3 to 10 of 24 · row 8" or "Full width · row 2".
+The children of the section keep the place they have, so nothing jumps. A grid of cells covers the section while you drag. A blue tint and an outline mark the cells where the child lands. A small label just below the child says how wide it is and where it sits, such as "Half width · at the left" or "Full width".
 
 - To move a child, drag it. It lands in whole cells.
 - To resize a child, drag a handle on its edge or corner. On a tablet or phone the handles are larger, so they are easy to drag with a finger.
-- To overlap two children, let them share cells. Select **Bring forward** or **Send back** in the box under the toolbar to choose which one sits in front.
+- To overlap two children, let them share cells. Under **Layer order** in the box under the toolbar, select **Bring forward** or **Send back** to choose which one sits in front. When no other child shares the cells, the box says "Nothing overlaps this item".
 
 Select **Free layout** again to go back to the normal flow. The columns and rows the section had before come back.
 
@@ -53,9 +53,9 @@ Search engines and screen readers read your page in the order of its content. Wh
 
 ## Phones
 
-On a phone, a free-layout section stacks its children in one column for you. Select the section or anything in it, and the phone preview shows a switch at its top right: **Arranged for you | Your arrangement**. The filled side is the one the section uses now. Point at it to see what it means. Only sections and elements that use free placement get this. All other content keeps the normal phone layout.
+On a phone, a free-layout section stacks its children in one column for you. Preview a phone size and select the section or anything in it. A button then shows in the builder's top bar, next to the screen sizes. It names the arrangement the section uses now: **Arranged for you** or **Your arrangement**. When the bar is narrow, the button shows only its icon; point at it to read the name. Select it to see what each choice means. Only sections and elements that use free placement get this button. All other content keeps the normal phone layout.
 
-To arrange a phone yourself, switch to a phone size and move a child. The switch then fills **Your arrangement**. To let the builder stack the children again, select **Arranged for you** on the switch, or **Use “Arranged for you”** in the box under the section's toolbar. One **Undo** brings your arrangement back.
+To arrange a phone yourself, switch to a phone size and move a child. The button then says **Your arrangement**. To let the builder stack the children again, select **Arranged for you** in the button's menu, or **Use “Arranged for you”** in the box under the section's toolbar. In the button's menu, a note above **Arranged for you** says that your phone changes are removed. After the reset, a message with **Undo** shows for 8 seconds. Select **Undo** to get your arrangement back.
 
 An element with **Free position** returns to its place in the page on a phone, until you give it a phone position of its own. To do that, select a phone size and drag the element. While you edit any other size, the phone preview keeps it in its place in the page, and you cannot drag it freely there.
 
@@ -64,9 +64,15 @@ An element with **Free position** returns to its place in the page on a phone, u
 1. Select a grid.
 2. Select **Edit grid** on its toolbar.
 
-The builder draws the column lines, the row lines, the gaps and any named areas on the page. You can add or remove columns and rows, set the gaps or drag one, drag an item across cells to make it wider, and drag over empty cells to name them as an area (for example "header"). In a free-layout section, a big column gap never makes the section wider than the page: the gaps stop growing when they fill the section.
+The builder tints each cell and stripes each gap. A named area has an outline, with its name at its top left. The spacing handles of the selection hide while Edit grid is open, so a drag on the grid always reaches its cells.
 
-On a tablet or phone, the Edit grid controls open in a panel at the bottom of the screen. On a phone the panel opens small, with the column and row counts and Done. Drag its handle up to see the gaps and the area name, or down to see more of the grid.
+On the **Grid** tab you add or remove columns and rows. Set a gap in pixels with its **−** and **+** buttons, or type a number. You can also drag a gap on the page, or drag an item across cells to make it wider.
+
+To name an area, open the **Areas** tab and drag across the grid to select cells. The panel counts them, for example "2 cells selected". Type a name such as "header" and select **Save name**.
+
+In a free-layout section, a big column gap never makes the section wider than the page: the gaps stop growing when they fill the section.
+
+On a tablet or phone, the Edit grid controls open in a panel at the bottom of the screen, with every control of the tab in view. Drag its handle down to see more of the grid, or up to see the controls again.
 
 In a free-layout section you can change the columns only. Adding a column keeps every child where it is.
 
@@ -74,17 +80,17 @@ In a free-layout section you can change the columns only. Adding a column keeps 
 
 A change applies to the screen size you have selected, such as "On every screen" or "On tablets and wider". The builder also makes it on the wider sizes it covers, so a change always shows.
 
-A size can have its own setting that hides your change. The box under the toolbar then says so, for example "On tablets only: a different position", with a button such as **Edit for tablet**. Select the button to switch to that size, then make the change there.
+A size can have its own setting that hides your change. The box under the toolbar then says so, for example "On tablets only: a different position", with a button such as **Edit for tablets**. Select the button to switch to that size, then make the change there.
 
 An element that the Styles panel pinned to the screen shows "Pinned: stays in place while visitors scroll" in that box. To change it, select **Change in Styles › Position**.
 
 ## Warnings
 
-The box under the toolbar warns you when text is covered by another element, when an element sits outside its section, and when text over a picture is hard to read. Each warning names the screens it shows on, such as "On tablets and wider"; point at those words to see the exact widths. A warning that does not show at the screen size you have open says "Not on this screen". Select **Show** to outline both elements in orange for a moment.
+The box under the toolbar warns you when text is covered by another element, when an element sits outside its section, and when text over a picture is hard to read. Each warning names the screens it shows on, such as "On tablets and wider"; point at those words to see the exact widths. A warning that does not show at the screen size you have open says "Not on this screen". Select **Show on page** to outline both elements in orange for a moment.
 
-Site Audit lists the same warnings for the whole page. When the page has any, a "Layout · 2 issues" line sits above the scores; select it to jump to them. Select **Show on page** on a warning to see the elements on the page.
+Site Audit lists the same warnings for the whole page. When the page has any, a "Layout · 2 issues" line sits above the scores; select it to jump to them. The Layout section checks every screen size, so the Mobile and Desktop choice leaves it as it is. Select **Show on page** on a warning to see the elements on the page.
 
-The page also marks covered text while you work. An orange dashed box goes around the text and the element over it, with a **!** at its corner. Select the **!** to select the element and read the warning. An element pinned to the screen, one that stays in place while visitors scroll, gets a pin at its corner. Change that in the Styler.
+The page also marks covered text while you work. An orange dashed box goes around the text and the element over it, with a **!** at its corner. Select the **!** to select the element and read the warning. An element pinned to the screen, one that stays in place while visitors scroll, gets a "Pinned" label at its corner. Change that in the Styler.
 
 ## Ask your AI assistant
 
