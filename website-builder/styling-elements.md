@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-04 4:54pm
+**Last verified:** 2026-12-05 7:51am
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -727,7 +727,7 @@ As you type a name in the **+ New style** field, the Styles you already have sho
 
 ### Choose What You Edit
 
-The menu lists the element's Styles under **On this element**, with a tick on the one you are editing. Click another Style to edit it instead. Under **By selector**, pick the element itself (its `#` name) or every element of its kind.
+The menu lists the element's Styles under **On this element**, with a tick on the one you are editing. Click another Style to edit it instead. Under **By selector**, pick **Only this element** or every element of its kind.
 
 To take a Style off an element, click **Remove** beside it. The Style stays on its other elements.
 
