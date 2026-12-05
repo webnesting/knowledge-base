@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-05 8:03am
+**Last verified:** 2026-12-05 2:25pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -72,7 +72,7 @@ The toolbar always stays on one line. When the Builder has less room, some tools
 
 - **On a smaller laptop screen**, with side panels open, the save status shows only its cloud icon. Point at it to read the status. **Preview motion** and **Manage breakpoints** move into **More**.
 - **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in short words, such as **Every size**. **Canvas View**, **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**.
-- **On a phone**, the toolbar shows **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**. **More** also holds the save status, **Save draft**, the edit mode and who is editing with you. If a save fails, a red dot appears on **More**. When the size in **Editing for** does not fit, **Undo** and **Redo** move into **More**, so you can read the whole size.
+- **On a phone**, the toolbar shows **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**. **More** also holds the save status, **Save draft**, the edit mode and who is editing with you. If a save fails, a red dot appears on **More**. **Editing for** always shows its whole size. When it does not fit, **Undo** and **Redo** move into **More**, and then **Preview**. On a screen narrower than 480 pixels, the phone arrangement button and **Publish** show only their icons. Point at one to read its name. While the panel at the bottom of a phone screen is open, the bar under the page and the panel rail hide.
 
 Press **Esc** or tap outside **More** to close it.
 
@@ -93,7 +93,7 @@ Everything else lives in a single column of icon buttons down the **right** side
 
 ![The panel rail on the right side of the builder, ringed](../images/website-builder/builder-overview-panel-rail.png)
 
-Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking.
+Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a screen narrower than 1024 pixels, a panel opens over the page with its name and a **×** at the top. Select **×** to close it. The panel ends above the bar under the page.
 
 On a window narrower than 1200px, such as a tablet, the workspace menu on the far left opens over the Builder instead of pushing it aside. The page you build keeps its room. The menu is pinned again when you leave the Builder or widen the window.
 
