@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-04 11:52pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -39,7 +39,7 @@ You can:
 
 The Canvas updates instantly as you make changes.
 
-When you pick a device width that is wider than the Canvas, the Builder zooms out so the whole page fits. It zooms out again when you make the window narrower. The zoom box in the top toolbar shows the zoom.
+When you pick a device width that is wider than the Canvas, the Builder zooms out so the whole page fits. It zooms out again when you make the window narrower. The zoom box in the top toolbar shows the zoom. On a tablet or phone the zoom box moves into the **More tools** menu, and a small chip next to the screen sizes shows the zoom instead, such as "50%".
 
 The Builder opens ready to edit both your page **and** its shared header and footer, so you can fix a nav link or a footer address without switching anywhere else.
 
