@@ -41,15 +41,15 @@ In the middle of the top toolbar you will find the device controls that resize y
 
 The preview frame will resize to match the selected breakpoint, so you can see exactly what your visitors will see on that device.
 
-![The page on the Tablet view, with the Tablet button ringed, the picker reading "md · ≤1023px" and the width box reading 1023](../images/website-builder/responsive-tablet-view.png)
+![The page on the Tablet view, with the Tablet button ringed, the picker reading "Tablets and narrower" and the width box reading 1023](../images/website-builder/responsive-tablet-view.png)
 
-![The page on the Mobile view, with the Mobile button ringed, the picker reading "xs · ≤575px" and the width box reading 575](../images/website-builder/responsive-mobile-view.png)
+![The page on the Mobile view, with the Mobile button ringed, the picker reading "Phones only" and the width box reading 575](../images/website-builder/responsive-mobile-view.png)
 
 On a tablet or phone, the toolbar has less room. The device buttons become one button that shows the current device: tap it and pick a size. The breakpoint picker, the width box and the zoom controls are in the **More** button (three dots), next to **Publish**.
 
 > **Tip:** The breakpoint picker always shows which breakpoint you are currently authoring at, and the width box shows the exact pixel width of the preview.
 
-![The breakpoint picker showing "md · ≤1023px", with its tooltip explaining which screen widths your style edits apply to](../images/website-builder/responsive-breakpoint-picker.png)
+![The breakpoint picker showing "Tablets and narrower", with its tooltip explaining which screen widths your style edits apply to](../images/website-builder/responsive-breakpoint-picker.png)
 
 ---
 
