@@ -1,6 +1,6 @@
 # Responsive design
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-04 8:31pm
 
 Your visitors will view your website on all kinds of screens -- large desktop monitors, tablets, and small phone screens. Responsive design means your site automatically adjusts to look good on every device. This guide explains how WebNesting helps you create a site that works everywhere.
 
@@ -35,7 +35,7 @@ In the middle of the top toolbar you will find the device controls that resize y
 
 1. Look at the top toolbar of the builder.
 2. You will see buttons for **Mobile**, **Tablet**, **Laptop**, **Desktop**, and **Auto**. Click one to jump straight to that device width. (**Auto** simply follows the space available on your screen.)
-3. Next to them is a **breakpoint picker** for finer control, listing each band -- XS, SM, MD, LG, XL -- and whether the rule applies above or below that width, then any breakpoints you added yourself (see [Adding Your Own Breakpoints](#adding-your-own-breakpoints)). There is also a box for typing an exact width in pixels.
+3. Next to them is a **breakpoint picker** for finer control, listing each screen size by name (Phones, Large phones, Tablets, Laptops and Desktops) with its widths. For each size you pick whether a style applies to that size and wider, that size and narrower, or that size only, such as "Tablets and wider". After them come any breakpoints you added yourself (see [Adding Your Own Breakpoints](#adding-your-own-breakpoints)). There is also a box for typing an exact width in pixels.
 4. Your page will update to show how it looks at that size.
 5. To go back to the full desktop view, click the auto/reset option.
 
@@ -80,7 +80,7 @@ This means:
 
 In other words, start by designing for desktop. Then switch to the tablet view and adjust anything that does not look right. Finally, switch to the mobile view and make your final tweaks.
 
-This is how the device buttons work by default. To change it, open **Builder settings** in the panel rail, then open **Advanced**. **Follow the canvas size** is on by default. While it is on, **Apply changes to** has three choices: **Current & larger**, **Current & smaller** (the default) and **Only current (in range)**. The breakpoint picker also lets you pick one size and one direction yourself, such as "md · ≤1023px". **Auto · All widths** applies a style at every width.
+This is how the device buttons work by default. To change it, open **Builder settings** in the panel rail, then open **Advanced**. **Follow the canvas size** is on by default. While it is on, **Apply changes to** has three choices: **Current & larger**, **Current & smaller** (the default) and **Only current (in range)**. The breakpoint picker also lets you pick one size and one direction yourself, such as "Tablets and narrower". **Every screen size** applies a style at every width.
 
 ![Builder settings with Advanced open: Follow the canvas size is on and the Apply changes to menu is ringed, set to Current and smaller](../images/website-builder/responsive-advanced-settings.png)
 
