@@ -1,6 +1,6 @@
 # Quick start guide
 
-**Last verified:** 2026-11-22 3:12pm
+**Last verified:** 2026-12-05 11:25pm
 
 Welcome to WebNesting! This guide will get you up and running in about 10 minutes. Follow these steps to set up your site, make your first edits, and publish your changes.
 
@@ -28,7 +28,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 ![The Website Builder interface with the canvas, the toolbar and the panel rail](../images/getting-started/builder-first-open.png)
 
-> **Tip:** The icon rail on the right opens panels for Pages, Add (components), Settings, Styles, Site design, Layers, Audit and Builder settings. You will use these throughout this guide.
+> **Tip:** The icon rail on the right opens panels for Pages, Add (components), Settings, Styles, Site design, Layers, Site Audit and Builder settings. You will use these throughout this guide.
 
 ---
 

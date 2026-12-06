@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-05 7:32pm
+**Last verified:** 2026-12-05 11:25pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -88,7 +88,7 @@ Everything else lives in a single column of icon buttons down the **right** side
 | **Styles** | Colors, spacing, size, fonts, borders, shadows, and layout for the selected element |
 | **Site design** | Change your whole site's look while you build. The panel opens on your theme, shown in its own fonts and colors. Click it to try another theme. Below it, change the colors, fonts, sizes and shapes, header and footer, and light or dark mode. Every change shows on the page at once. **Save Changes** and **Cancel** appear once you change something. Click **Save Changes** (**Use This Theme** after you pick a theme) to keep it, or **Cancel** to put the page back. Site design changes go live as soon as you save them, without **Publish** |
 | **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things |
-| **Audit** | Scores your page on performance, accessibility, best practices, and SEO before you publish |
+| **Site Audit** | Scores your page on performance, accessibility, best practices, and SEO before you publish |
 | **Builder settings** | Your own preferences -- canvas overlays, guide colors, default measurement unit |
 
 ![The panel rail on the right side of the builder, ringed](../images/website-builder/builder-overview-panel-rail.png)
