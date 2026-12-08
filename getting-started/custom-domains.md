@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-08 2:35pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -39,7 +39,7 @@ To connect a custom domain, you will need:
 
 > **Tip:** If you are not sure who your domain registrar is, search for your domain at [who.is](https://who.is) -- it shows where the domain is registered.
 
-The steps at the registrar are in [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md).
+The steps at the registrar are in [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md). Step-by-step guides with the exact buttons: [GoDaddy](connect-your-domain/godaddy.md), [Namecheap](connect-your-domain/namecheap.md), [Cloudflare](connect-your-domain/cloudflare.md), [Squarespace Domains](connect-your-domain/squarespace-domains.md), [IONOS](connect-your-domain/ionos.md) and [Porkbun](connect-your-domain/porkbun.md).
 
 ---
 

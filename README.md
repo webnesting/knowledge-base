@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-04 1:08pm
+**Last verified:** 2026-12-08 2:35pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -31,7 +31,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Troubleshooting](getting-started/troubleshooting.md) | Solutions for common issues like login problems, missing changes, and slow loading |
 | [Glossary of terms](getting-started/glossary.md) | Definitions of common terms used throughout WebNesting |
 | [Connecting a custom domain](getting-started/custom-domains.md) | What you can do today with your own domain name, and where to get help |
-| [Connect a domain from another registrar](getting-started/connect-a-domain-from-another-registrar.md) | Find your DNS settings at GoDaddy, Namecheap or Cloudflare and add the records |
+| [Connect a domain from another registrar](getting-started/connect-a-domain-from-another-registrar.md) | Add the DNS records at any provider, with step-by-step guides for GoDaddy, Namecheap, Cloudflare, Squarespace Domains, IONOS and Porkbun |
 
 ## Dashboard
 
