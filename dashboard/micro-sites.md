@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-03 5:37pm
+**Last verified:** 2026-12-08 3:53pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -15,6 +15,8 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 3. Type a **Name**. The **Address** fills in from the name. You can change it. A line under the box shows the full web address.
 4. If your site has its own domain, you can type a **Subdomain**.
 5. Select **Save**.
+
+When you type a **Subdomain** such as `business`, the micro site also opens at `https://business.example.com`. The new address needs a few minutes to get its security certificate. Until it is ready, the micro site opens at its path, like `example.com/business`. Once it is ready, the path sends visitors to the subdomain. The micro site's menus, language links, search engine address and sitemap then use the subdomain too.
 
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
