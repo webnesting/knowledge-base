@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-05 11:25pm
+**Last verified:** 2026-12-07 7:08pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -72,7 +72,7 @@ The toolbar always stays on one line. When the Builder has less room, some tools
 
 - **On a smaller laptop screen**, with side panels open, the save status shows only its cloud icon. Point at it to read the status. **Preview motion** and **Manage breakpoints** move into **More**.
 - **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in words, such as **Every screen size**. **Canvas View**, **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**.
-- **On a phone**, the toolbar shows **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**. **More** also holds the save status, **Save draft**, the edit mode and who is editing with you. If a save fails, a red dot appears on **More**. **Editing for** always shows its whole size. When it does not fit, **Preview** moves into **More**, and then the device button. **Undo** and **Redo** always stay in the toolbar. On a screen narrower than 480 pixels, the phone arrangement button and **Publish** show only their icons. Point at one to read its name. While the panel at the bottom of a phone screen is open, the bar under the page and the panel rail hide.
+- **On a phone**, the toolbar shows **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**. **More** also holds the save status, **Save draft**, the edit mode and who is editing with you. If a save fails, a red dot appears on **More**. **Editing for** always shows its whole size. When it does not fit, **Preview** moves into **More**, and then the device button. If it still does not fit, its words take two lines. **Undo** and **Redo** always stay in the toolbar. On a screen narrower than 480 pixels, the phone arrangement button and **Publish** show only their icons. Point at one to read its name. While the panel at the bottom of a phone screen is open, the bar under the page and the panel rail hide.
 
 Press **Esc** or tap outside **More** to close it.
 

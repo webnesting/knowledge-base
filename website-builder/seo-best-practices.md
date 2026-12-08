@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-05 7:32pm
+**Last verified:** 2026-12-07 7:08pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -21,7 +21,7 @@ The **SEO** check also looks for the page's search result link (canonical) and i
 
 ![The four scores after a quick check, with a finding listed under Accessibility](../images/website-builder/seo-audit-results.png)
 
-Select **Full report** for a slower test of your published page, the way a visitor loads it. It takes about half a minute. Use **Phones** or **Desktops**, under **Scores for a test visit**, to pick the screen size to test.
+Select **Full report** for a slower test of your published page, the way a visitor loads it. It takes about half a minute. Use **Phone** or **Desktop**, under **Test device for scores**, to pick the device to test as.
 
 Running the audit before you publish is the quickest way to catch issues while you can still do something about them, rather than discovering them later.
 

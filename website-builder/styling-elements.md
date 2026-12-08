@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-05 7:51am
+**Last verified:** 2026-12-07 7:08pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -649,12 +649,16 @@ The Position controls determine where an element sits on the page.
 
 ### Position Types
 
-Most of the time, you will not need to change an element's position. But when you do, the **Position** row shows **Relative**, **Absolute** and **Fixed**. The menu arrow at the end of the row has the other choices, such as **Static**. Here are the options:
+Most of the time, you will not need to change an element's position. When you do, the **Position** row uses the words of the element's toolbar. Point at a choice to see its CSS name.
 
-- **Static** -- The default. The element flows naturally with the rest of the page content.
-- **Relative** -- The element stays in its normal place but can be nudged up, down, left, or right from where it would normally be.
-- **Absolute** -- The element is removed from the normal flow and placed at a specific spot within its parent container. Useful for overlays and badges.
-- **Fixed** -- The element stays in the same spot on the screen even when the visitor scrolls. Useful for sticky headers or floating buttons.
+- **In flow** is the default. The element sits in its place among the rest of the page content.
+- **Nudged** keeps the element's place and moves it a little up, down, left or right from there.
+- **Free position** takes the element out of the flow and sets it at a spot in its section, as **Free position** on the toolbar does. Use it for overlays and badges. See [Place things freely](place-things-freely.md).
+- **Pinned** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons.
+
+The offsets show whole pixels, such as **24 px**, and keep the exact value you set.
+
+**Layer order** sets which of two overlapping elements shows on top: the higher number does. Select **Bring forward** or **Send back** to change it by one.
 
 ### Stick While Scrolling
 
@@ -664,7 +668,7 @@ Under the position choices, **Stick while scrolling** keeps an element on screen
 
 ### Anchor Presets
 
-When you choose Absolute, Fixed, or Stick at the top, a set of nine anchor points appears in the Styler. These let you quickly position the element:
+When you choose Free position, Pinned, or Stick at the top, a set of nine anchor points appears in the Styler. These let you quickly position the element:
 
 - Top-left, top-center, top-right
 - Middle-left, center, middle-right
