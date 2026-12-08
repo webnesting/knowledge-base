@@ -16,7 +16,7 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 4. If your site has its own domain, you can type a **Subdomain**.
 5. Select **Save**.
 
-When you type a **Subdomain** such as `business`, the micro site also opens at `https://business.example.com`. The new address needs a few minutes to get its security certificate. Until it is ready, the micro site opens at its path, like `example.com/business`. Once it is ready, the path sends visitors to the subdomain. The micro site's menus, language links, search engine address and sitemap then use the subdomain too.
+If your site has its own domain connected (see [Connecting a custom domain](../getting-started/custom-domains.md)), a **Subdomain** such as `business` can give the micro site its own address, like `https://business.example.com`. To turn it on, add the record that **Domains** shows for it at your DNS provider. The address then takes a few minutes to get its security certificate. Until then, the micro site opens at its path, like `example.com/business`. After that, the path sends visitors to the subdomain. The micro site's menus, language links, search engine address and sitemap then use the subdomain too.
 
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
