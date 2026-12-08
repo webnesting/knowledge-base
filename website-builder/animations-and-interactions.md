@@ -1,6 +1,6 @@
 # Animations and interactions
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-08 1:16am
 
 Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the Website Builder. Every effect on a block lives in one place: **Motion**, in the Styler.
 
@@ -343,7 +343,7 @@ A block can stay on screen while visitors scroll. A whole section can hold its c
 ### Stick a Block at the Top
 
 1. Click the block, then open **Position** in **Styles**.
-2. Under **Stick while scrolling**, pick **Stick at the top**.
+2. Under **Sticky**, pick **Stick at the top**.
 3. Click **Publish**.
 
 The block scrolls as normal until it reaches the top of the screen. Then it stays there while the block around it scrolls past. A heading above a long article is a good use. To stop it, pick **Off**.
@@ -353,7 +353,7 @@ If you set **Position** for one screen size only, such as a computer, the block 
 ### Hold a Section for a Few Screens
 
 1. Click the section, then open **Position** in **Styles**.
-2. Under **Stick while scrolling**, pick **Hold its content for 1 screen**, **1.5 screens**, **2 screens** or **3 screens**.
+2. Under **Sticky**, pick **Hold its content for 1 screen**, **1.5 screens**, **2 screens** or **3 screens**.
 3. Click **Publish**.
 
 The first block inside the section stays on screen while visitors scroll that far. Put the headline, picture and text you want to keep in view inside that first block. Only sections can do this, and it holds the section the same way at every screen size. To stop it, pick **Off**.

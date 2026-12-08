@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-07 7:08pm
+**Last verified:** 2026-12-08 1:16am
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -656,25 +656,25 @@ Most of the time, you will not need to change an element's position. When you do
 - **Free position** takes the element out of the flow and sets it at a spot in its section, as **Free position** on the toolbar does. Use it for overlays and badges. See [Place things freely](place-things-freely.md).
 - **Pinned** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons.
 
-The offsets show whole pixels, such as **24 px**, and keep the exact value you set.
+The field takes the name of your choice, such as **Free position**. With **In flow**, offsets have no effect, and a short line says to choose **Nudged**, **Free position**, **Pinned** or **Sticky** to use them. The offsets show whole pixels, such as **24 px**, and keep the exact value you set. An offset you have not set shows **Auto**.
 
-**Layer order** sets which of two overlapping elements shows on top: the higher number does. Select **Bring forward** or **Send back** to change it by one.
+**Layer order** sets which of two overlapping elements shows on top. It is the same control as **Layer order** in the toolbar's box. Select **Bring forward** or **Send back** to move the element one layer. **Send back** stops at the page's own layer, so the element stays in front of its section's background.
 
-### Stick While Scrolling
+### Sticky
 
-Under the position choices, **Stick while scrolling** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, then stay there while the block around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
+Under the position choices, **Sticky** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, then stay there while the block around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
 
-![The Position section with a ring on the Stick while scrolling menu, set to Off](../images/website-builder/styling-elements-position.png)
+![The Position section with a ring on the Sticky menu, set to Off](../images/website-builder/styling-elements-position.png)
 
-### Anchor Presets
+### Pin to
 
-When you choose Free position, Pinned, or Stick at the top, a set of nine anchor points appears in the Styler. These let you quickly position the element:
+When you choose **Free position**, **Pinned** or **Sticky**, a **Pin to** grid of nine buttons shows above the offsets. Each button sits in the place it pins the element to. Point at a button to see its name:
 
-- Top-left, top-center, top-right
-- Middle-left, center, middle-right
-- Bottom-left, bottom-center, bottom-right
+- **Top left corner**, **Across the top**, **Top right corner**
+- **Down the left side**, **Fill its parent**, **Down the right side**
+- **Bottom left corner**, **Across the bottom**, **Bottom right corner**
 
-Click any anchor point to snap the element to that position.
+Select a button to set the offsets for that place.
 
 ---
 
