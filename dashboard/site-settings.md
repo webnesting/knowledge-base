@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-04 4:00pm
+**Last verified:** 2026-12-08 4:31pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -631,7 +631,7 @@ Click **Save** to keep your changes. Saving in a micro site never changes the ma
 
 When you go live, your website is available on a WebNesting address. A custom domain is a web address you own, like `www.example.com`.
 
-Site Settings has no screen to connect a domain yet. You can enter a domain in the **Custom Domain (optional)** box when you create a site, and **Site Configuration** decides how the address is written (see **Secure (HTTPS) Addresses** and **WWW Preferences** above). To connect or change a domain later, email Support. The steps, and what to expect at your domain registrar, are in [Connecting a custom domain](../getting-started/custom-domains.md).
+You connect a domain from the **Domains** screen. To open it, select **Connect your own domain** under **Web address** on the **Site Configuration** page. **Site Configuration** also decides how the address is written (see **Secure (HTTPS) Addresses** and **WWW Preferences** above). The steps, and what to expect at your domain registrar, are in [Connecting a custom domain](../getting-started/custom-domains.md).
 
 ## Sites Overview
 

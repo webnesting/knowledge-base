@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-08 4:31pm
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -42,7 +42,7 @@ The form has three parts: the site details, how you want to start, and the look.
 
 Enter a name in **Site Name**. You will see it in your site list and in the builder. It can include letters, numbers, and spaces, for example "My Bakery".
 
-![The Site Name field filled in, with the site address and custom domain fields below it](../images/getting-started/setting-up-your-site-name.png)
+![The Site Name field filled in, with the site address field below it](../images/getting-started/setting-up-your-site-name.png)
 
 ### Your site address
 
@@ -56,7 +56,7 @@ You can change the address before creating the site; if you do and want it to fo
 
 ### Connecting a custom domain (optional)
 
-If you already own a domain name (like example.com), you can type it in **Custom Domain (optional)** during setup. This is completely optional. To connect one later, see [Connecting a custom domain](../getting-started/custom-domains.md).
+If you already own a domain name (like example.com), you connect it after you create the site, from the **Domains** screen. See [Connecting a custom domain](../getting-started/custom-domains.md).
 
 ### How you want to start, and the look
 
