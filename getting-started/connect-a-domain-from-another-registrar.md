@@ -1,6 +1,6 @@
 # Connect a domain from another registrar
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 You own a domain, for example `example.com`, and you want your WebNesting site to open at that address. This guide works at any registrar or DNS provider. Your domain stays registered where you bought it. You add a few DNS records there.
 
@@ -13,13 +13,13 @@ If your domain is at one of these providers, use its own guide. It names the exa
 - [IONOS](connect-your-domain/ionos.md)
 - [Porkbun](connect-your-domain/porkbun.md)
 
-For what the app offers today, read [Connecting a custom domain](custom-domains.md) first.
+To start from the app, read [Connecting a custom domain](custom-domains.md) first.
 
 ## Before you start
 
-- Your site is published, and you can open it from **Sites** > **Overview** with **Manage Site**.
+- Your site is published, and you can open its **Domains** screen. [Connecting a custom domain](custom-domains.md) shows where it is.
 - You can sign in to the website of the company that holds your domain's DNS. Use the account that owns the domain.
-- You have the list of records for your site. It shows each record's **Type**, **Name** and **Value**. Support sends you the same list. Never guess a value, because a wrong value can take your domain offline.
+- You have added your domain on the **Domains** screen. It lists each record's **Type**, **Name** and **Value**. Never guess a value, because a wrong value can take your domain offline.
 - You know whether your domain already runs a website or email. If it does, change only the records in this guide.
 
 > **Tip:** Not sure who holds your domain's DNS? Search for your domain at [who.is](https://who.is). The result shows the name servers, and their names usually show the company. For example, `ns.cloudflare.com` means Cloudflare.

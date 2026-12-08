@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-04 12:04pm
+**Last verified:** 2026-12-08 6:36pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -441,7 +441,7 @@ Use this table to match your situation to a setup option. You can always change 
 | **I want to send marketing emails from my own domain** | Option 4 — Verified domain (DKIM-signed outbound) | The setup our **deliverability** rests on. Required for marketing campaigns. Works alongside any of the inbound options above. |
 | **I use a niche email provider (Zoho, FastMail, my own server)** | Option 5 — IMAP / SMTP | Works with any provider that supports IMAP + an app password. |
 
-> **Already using a custom domain for your website?** That's separate from email DNS — your website domain handles where visitors browse, your email setup handles where mail arrives + gets signed. See [Custom Domains](../getting-started/custom-domains.md) for the website side.
+> **Already using a custom domain for your website?** That's separate from email DNS. Your website domain decides where visitors browse. Your email setup decides where mail arrives and gets signed. See [Connecting a custom domain](../getting-started/custom-domains.md) for the website side.
 
 ### Option 0: WebNesting-hosted (fastest)
 

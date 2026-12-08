@@ -1,6 +1,6 @@
 # Connect a Namecheap domain
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 This guide shows how to point a domain you bought at Namecheap to your WebNesting site. The domain stays at Namecheap. You add records on its **Advanced DNS** tab.
 
@@ -10,7 +10,7 @@ Namecheap offers an ALIAS record for the bare domain. For `example.com` you add 
 
 ## Before you start
 
-- Your list of records for the site. It shows the **Type**, **Name** and **Value** of each record. Support sends you the same list.
+- Your domain added on the **Domains** screen of your site. It lists the **Type**, **Name** and **Value** of each record.
 - Your Namecheap sign-in. Use the account that owns the domain.
 - Your domain uses Namecheap's own DNS: BasicDNS, FreeDNS or PremiumDNS. Namecheap shows **Host Records** only for those. If your domain uses other name servers, add the records at that company instead.
 

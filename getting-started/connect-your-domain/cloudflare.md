@@ -1,6 +1,6 @@
 # Connect a Cloudflare domain
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 This guide shows how to point a domain whose DNS is at Cloudflare to your WebNesting site. This covers domains bought at Cloudflare and domains that use Cloudflare's name servers.
 
@@ -10,7 +10,7 @@ Cloudflare supports a CNAME on the bare domain. It turns the record into an addr
 
 ## Before you start
 
-- Your list of records for the site. It shows the **Type**, **Name** and **Value** of each record. Support sends you the same list.
+- Your domain added on the **Domains** screen of your site. It lists the **Type**, **Name** and **Value** of each record.
 - Your Cloudflare sign-in. Use the account that owns the domain.
 
 ## Open the DNS page

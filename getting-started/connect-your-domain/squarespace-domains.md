@@ -1,6 +1,6 @@
 # Connect a Squarespace Domains domain
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 This guide shows how to point a domain you bought through Squarespace Domains to your WebNesting site. The domain stays at Squarespace. You add records in its DNS settings.
 
@@ -10,7 +10,7 @@ Squarespace offers an ALIAS record for the bare domain. For `example.com` you ad
 
 ## Before you start
 
-- Your list of records for the site. It shows the **Type**, **Name** and **Value** of each record. Support sends you the same list.
+- Your domain added on the **Domains** screen of your site. It lists the **Type**, **Name** and **Value** of each record.
 - Your Squarespace sign-in and password. Squarespace asks for the password again before it saves a record. If you use two-factor sign-in, have your second step ready.
 - Your domain uses Squarespace's default name servers. They end in `squarespacedns.com`, `googledomains.com`, `nsone.net` or `systemdns.com`. To see yours, select your domain, then **DNS**, then **Domain Nameservers**. If your domain uses other name servers, add the records at that company instead.
 

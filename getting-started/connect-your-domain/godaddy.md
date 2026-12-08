@@ -1,6 +1,6 @@
 # Connect a GoDaddy domain
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 This guide shows how to point a domain you bought at GoDaddy to your WebNesting site. The domain stays at GoDaddy. You add records on its DNS page.
 
@@ -10,7 +10,7 @@ GoDaddy does not offer an ALIAS record, and it does not allow a CNAME on the bar
 
 ## Before you start
 
-- Your list of records for the site. It shows the **Type**, **Name** and **Value** of each record. Support sends you the same list.
+- Your domain added on the **Domains** screen of your site. It lists the **Type**, **Name** and **Value** of each record.
 - Your GoDaddy sign-in. Use the account that owns the domain.
 - Your domain's name servers still end in `domaincontrol.com`. If you moved them to another company, add the records there instead.
 

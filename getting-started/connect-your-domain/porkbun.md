@@ -1,6 +1,6 @@
 # Connect a Porkbun domain
 
-**Last verified:** 2026-12-08 2:35pm
+**Last verified:** 2026-12-08 6:36pm
 
 This guide shows how to point a domain you bought at Porkbun to your WebNesting site. The domain stays at Porkbun. You add records in its DNS settings.
 
@@ -10,7 +10,7 @@ Porkbun offers an ALIAS record for the bare domain. For `example.com` you add an
 
 ## Before you start
 
-- Your list of records for the site. It shows the **Type**, **Name** and **Value** of each record. Support sends you the same list.
+- Your domain added on the **Domains** screen of your site. It lists the **Type**, **Name** and **Value** of each record.
 - Your Porkbun sign-in. Use the account that owns the domain.
 - Your domain uses Porkbun's own name servers. They end in `ns.porkbun.com`. If your domain uses other name servers, add the records at that company instead.
 

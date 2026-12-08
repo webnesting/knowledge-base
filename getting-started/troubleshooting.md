@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-11-24 4:52pm
+**Last verified:** 2026-12-08 6:36pm
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -199,9 +199,11 @@ When you update your domain's DNS records, the changes can take time to spread a
 If your domain is still not working after 48 hours, double-check that your DNS records are set up correctly.
 
 1. Log in to your domain registrar (the company where you purchased your domain).
-2. Compare the DNS records you entered with the values Support gave you. See [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md).
-3. Make sure the **A record** or **CNAME record** matches exactly.
-4. Save any corrections and allow time for the changes to take effect.
+2. Open the **Domains** screen of your site. It lists the records to add.
+3. Compare each record at your registrar with that list. The type, name and value must match exactly.
+4. Save any corrections. Select **Check now** on the **Domains** screen, then allow time for the changes to take effect.
+
+Step-by-step guides: [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md), with a guide for GoDaddy, Namecheap, Cloudflare, Squarespace Domains, IONOS and Porkbun.
 
 ### SSL Certificate Is Still Being Set Up
 
