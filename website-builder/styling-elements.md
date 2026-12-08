@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-08 1:16am
+**Last verified:** 2026-12-08 6:55am
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -658,23 +658,25 @@ Most of the time, you will not need to change an element's position. When you do
 
 The field takes the name of your choice, such as **Free position**. With **In flow**, offsets have no effect, and a short line says to choose **Nudged**, **Free position**, **Pinned** or **Sticky** to use them. The offsets show whole pixels, such as **24 px**, and keep the exact value you set. An offset you have not set shows **Auto**.
 
+A line under the field says where a change shows, in the words of **Editing for** in the top bar, such as "Changes show on every screen size." A free position says "Changes show on tablets and wider only." The builder arranges phones for you.
+
 **Layer order** sets which of two overlapping elements shows on top. It is the same control as **Layer order** in the toolbar's box. Select **Bring forward** or **Send back** to move the element one layer. **Send back** stops at the page's own layer, so the element stays in front of its section's background.
-
-### Sticky
-
-Under the position choices, **Sticky** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, then stay there while the block around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
-
-![The Position section with a ring on the Sticky menu, set to Off](../images/website-builder/styling-elements-position.png)
 
 ### Pin to
 
 When you choose **Free position**, **Pinned** or **Sticky**, a **Pin to** grid of nine buttons shows above the offsets. Each button sits in the place it pins the element to. Point at a button to see its name:
 
 - **Top left corner**, **Across the top**, **Top right corner**
-- **Down the left side**, **Fill its parent**, **Down the right side**
+- **Down the left side**, **Fill the section around it**, **Down the right side**
 - **Bottom left corner**, **Across the bottom**, **Bottom right corner**
 
-Select a button to set the offsets for that place.
+Select a button to set the offsets for that place. The button for the place in use is dark blue. It follows the offsets you set: with a top and a left offset, **Top left corner** is dark blue, whatever the numbers are.
+
+### Sticky
+
+Under the offsets, **Sticky** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, then stay there while the section around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
+
+![The Position section with a ring on the Sticky menu, set to Off](../images/website-builder/styling-elements-position.png)
 
 ---
 
