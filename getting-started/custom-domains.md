@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-08 4:31pm
+**Last verified:** 2026-12-08 6:37pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -26,9 +26,11 @@ Using your own domain makes your site look more professional, builds trust with 
 
 - **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Plan** button instead.
 
-A screen in the app where you connect, check and change a domain later is not available yet. Until it is, email Support at support@webnesting.com with your site name and your domain name. Support tells you what to do next.
+- Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. A subdomain such as `shop.example.com` needs no pick. A site on the Free plan needs a plan first.
+- Add the records. A card lists each DNS record with its Type, Name and Value and a **Copy** button on each. It links to a step-by-step guide for your DNS provider.
+- Check your progress. After you add the records, select **Check Now**. The card changes from waiting for your DNS change, to getting your security certificate, to live. It updates without a reload and says what is wrong when something is, such as a security rule at your DNS provider that blocks the certificate.
 
-> **Tip:** Do not change anything at your registrar before Support answers. A wrong record can take your email or an existing website offline.
+> **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
 
 ---
 
@@ -54,11 +56,11 @@ The steps at the registrar are in [Connect a domain from another registrar](conn
 
 ## If your domain is not working
 
-- **Check your DNS records.** Sign in at your registrar and confirm the record matches what Support gave you, with no typos in the host name or the value.
+- **Check your DNS records.** Sign in at your registrar and confirm the record matches the card on the **Domains** screen, with no typos in the host name or the value.
 - **Wait for DNS to update.** Changes can take up to 48 hours.
 - **Try a private window.** Your browser may remember the old address. Open your domain in a private or incognito window.
 - **Security warning in the browser.** The certificate may still be on its way. Wait and try again. It can only be issued once your domain points to WebNesting.
-- **Wrong site appears.** The record may point to another host. Check the value against what Support gave you.
+- **Wrong site appears.** The record may point to another host. Check the value against the card on the **Domains** screen.
 - **Works without "www." but not with it, or the other way round.** Add a record for both versions, then check **Should your address start with "www."?** in **Site Configuration**. A subdomain such as `help.example.com` needs only its own record, with no "www." version.
 
 Still not working after 48 hours? Email Support at support@webnesting.com. Include your domain name and a screenshot of your DNS settings so Support can help you quickly.
