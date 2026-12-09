@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-09 5:24pm
+**Last verified:** 2026-12-09 6:31pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -24,15 +24,16 @@ Using your own domain makes your site look more professional, builds trust with 
 
 ![The two web address questions on the Site Configuration page, each with its choices ringed](../images/getting-started/custom-domains-web-address-settings.png)
 
-- **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Plan** button instead.
+- **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". Once the site has a live domain, the button reads **Manage Domain**. Members who can only browse the site do not see it. The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Plan** button instead.
 
-- Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. A site on the Free plan needs a plan first.
+- Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. When your site already has a main address, Add Domain asks no pick for any domain, and visitors who type the new domain go to your main address. A site on the Free plan needs a plan first.
 - Add the records. A card lists each DNS record with its Type, Name and Value and a **Copy** button on each. It links to a step-by-step guide for your DNS provider.
 - Check your progress. After you add the records, select **Check Now**. The card changes from waiting for your DNS change, to getting your security certificate, to live. It updates without a reload and says what is wrong when something is, such as a security rule at your DNS provider that blocks the certificate.
 - Give it a minute after **Check Now**. The check starts within a minute, and the card updates by itself. Selecting it again is not needed.
 - Try again after a failure. A domain that failed keeps its **Check Now** button. Fix the problem the card names, then select **Check Now** to start the checks again. A site on the Free plan needs a plan first.
 - Remove a domain. Select **Remove Domain** and type the address to confirm. A slow removal shows **Being removed** in your address list and finishes by itself. Its row has no **Remove Domain** while it finishes. Until it is gone, you cannot add the same domain again. Try again afterward.
-- Visitors reach your main address once it is live. Until then, visitors stay on the address they typed.
+- Visitors reach your main address once it is live. Until then, visitors stay on the address they typed, and the list shows no **Main address** badge on the one still being set up.
+- Bring back a paused domain. On a site with a paid plan, select **Check Now** on the paused card. A site with no paid plan shows **Choose a Plan** instead.
 
 > **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
 
