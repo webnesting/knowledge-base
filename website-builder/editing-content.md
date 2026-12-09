@@ -495,7 +495,7 @@ Basic Markdown formatting:
 - `1. item` for numbered lists
 - `[link text](URL)` for links
 
-> **Tip:** Most users will find the **Text** component easier to work with, since it has a visual toolbar for formatting. The Markdown Block is best for people who are already familiar with Markdown syntax.
+> **Tip:** Most users will find the **Inline Text** component easier to work with, since it has a visual toolbar for formatting. The Markdown Block is best for people who are already familiar with Markdown syntax.
 
 ---
 

@@ -148,7 +148,7 @@ The boxes that hold and organize everything else. Using them correctly also help
 
 Written content.
 
-- **Text**: A rich text area with a floating formatting toolbar. This is the one you will reach for most often.
+- **Inline Text**: A rich text area with a floating formatting toolbar. This is the one you will reach for most often.
 - **Markdown Block** -- A text area that uses Markdown formatting.
 - **HTML** -- A block where you can paste raw HTML, useful for embedding third-party widgets.
 - **Alert** -- A highlighted message box, good for notices, warnings, or tips.
