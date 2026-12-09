@@ -1,6 +1,6 @@
 # Testimonials
 
-**Last verified:** 2026-12-03 12:48pm
+**Last verified:** 2026-12-08 7:04pm
 
 Testimonials hold what your customers say about you, with their name, role and photo. You write each one once and keep them all in one list.
 
@@ -20,7 +20,7 @@ The first time you open it, the list is empty. It says **No testimonials yet** a
 6. Click **Add Image** and pick a **Photo** from your media library. A small preview appears under the field. A square photo of the face works best, and it shows as a small circle.
 7. Set the **Date they said it** if you want one. The hint under the field says it is for your records only, and your site does not show this date.
 8. Switch on **Show as featured** for your best testimonials. A Testimonials section can show only the featured ones.
-9. Click **Create**. On the next screen, click **Save & Publish** to show it on your site, or **Save** to keep it private for now.
+9. Click **Create & Publish** to show it on your site, or **Create** to keep it private for now.
 
 A draft shows nowhere on your live site until you publish it.
 

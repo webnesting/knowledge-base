@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-11-29 7:25pm
+**Last verified:** 2026-12-08 7:04pm
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -185,14 +185,16 @@ Each table has additional options that control how its entries are displayed and
 
 You can set the following:
 
-- **Default Label** -- Which column's value is used as the main label when showing entries in lists and dropdowns.
-- **Default Query Field** -- Which column is used by default when searching or filtering entries.
-- **Paginate** -- How many entries to show per page when browsing. Leave blank to show all entries at once.
-- **Group By** -- Organize entries into groups based on a specific column's value.
-- **Group Direction** -- Whether groups are sorted in ascending (A to Z) or descending (Z to A) order.
-- **Sort By** -- Which column is used to sort entries within each group.
-- **Sort Direction** -- Whether entries are sorted ascending or descending.
-- **Children Depth** -- If your table supports nested entries (parent/child), this controls how many levels deep the nesting goes.
+- **Default Label**: which column's value is the main label for entries in lists and dropdowns.
+- **Default Query Field**: which column searches and filters use by default.
+- **Paginate**: how many entries to show per page when browsing. Leave blank to show all entries at once.
+- **Group By**: puts entries into groups by a column's value. It can also group by a field of a linked entry. **Group → Name** puts each FAQ under its group's name.
+- **Group Direction**: whether groups run ascending (A to Z) or descending (Z to A).
+- **Sort By**: which column sorts the entries within each group.
+- **Sort Direction**: whether entries sort ascending or descending.
+- **Children Depth**: if your table supports nested entries (parent and child), how many levels deep the nesting goes.
+
+Each list offers the table's built-in fields, the columns you added, and the dates each entry was created and updated. **Manual order** sorts by the order you drag entries into.
 
 Click **Save Options** to apply your changes.
 
