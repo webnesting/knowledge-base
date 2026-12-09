@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-09 11:58am
+**Last verified:** 2026-12-09 5:24pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -29,7 +29,9 @@ Using your own domain makes your site look more professional, builds trust with 
 - Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. A site on the Free plan needs a plan first.
 - Add the records. A card lists each DNS record with its Type, Name and Value and a **Copy** button on each. It links to a step-by-step guide for your DNS provider.
 - Check your progress. After you add the records, select **Check Now**. The card changes from waiting for your DNS change, to getting your security certificate, to live. It updates without a reload and says what is wrong when something is, such as a security rule at your DNS provider that blocks the certificate.
+- Give it a minute after **Check Now**. The check starts within a minute, and the card updates by itself. Selecting it again is not needed.
 - Try again after a failure. A domain that failed keeps its **Check Now** button. Fix the problem the card names, then select **Check Now** to start the checks again. A site on the Free plan needs a plan first.
+- Remove a domain. Select **Remove Domain** and type the address to confirm. A slow removal shows **Being removed** in your address list and finishes by itself. Its row has no **Remove Domain** while it finishes. Until it is gone, you cannot add the same domain again. Try again afterward.
 - Visitors reach your main address once it is live. Until then, visitors stay on the address they typed.
 
 > **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
