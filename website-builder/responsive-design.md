@@ -1,6 +1,6 @@
 # Responsive design
 
-**Last verified:** 2026-12-05 2:25pm
+**Last verified:** 2026-12-09 12:12pm
 
 Your visitors will view your website on all kinds of screens -- large desktop monitors, tablets, and small phone screens. Responsive design means your site automatically adjusts to look good on every device. This guide explains how WebNesting helps you create a site that works everywhere.
 
@@ -45,7 +45,7 @@ The preview frame will resize to match the selected breakpoint, so you can see e
 
 ![The page on the Mobile view, with the Mobile button ringed, the picker reading "Small phones only" and the width box reading 575](../images/website-builder/responsive-mobile-view.png)
 
-On a tablet or phone, the toolbar has less room. The device buttons become one button that shows the current device: tap it and pick a size. The breakpoint picker, named **Editing for**, stays in the toolbar and always shows its whole size. The width box and the zoom controls are in the **More** button (three dots), next to **Publish**.
+On a tablet or phone, the toolbar has less room. The device buttons become one button that shows the current device: tap it and pick a size. The breakpoint picker, named **Editing for**, stays in the toolbar and shows its whole size. On a phone with no room left, the size stays on one line and ends in "…". Point at it to read all of it. The width box and the zoom controls are in the **More** button (three dots), next to **Publish**.
 
 > **Tip:** The breakpoint picker always shows which breakpoint you are currently authoring at, and the width box shows the exact pixel width of the preview.
 
