@@ -649,22 +649,22 @@ The Position controls determine where an element sits on the page.
 
 ### Position Types
 
-Most of the time, you will not need to change an element's position. When you do, the **Position** row uses the words of the element's toolbar. Point at a choice to see its CSS name.
+Most of the time, you will not need to change an element's position. The **Position** field uses the CSS values:
 
-- **In flow** is the default. The element sits in its place among the rest of the page content.
-- **Nudged** keeps the element's place and moves it a little up, down, left or right from there.
-- **Free position** takes the element out of the flow and sets it at a spot in its section, as **Free position** on the toolbar does. Use it for overlays and badges. See [Place things freely](place-things-freely.md).
-- **Pinned** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons. The element also goes in front of the rest of the page, so you can select it and drag it in any corner of the screen. A later section can still cover it when it sits in a **Page heading** or **Photo** section set to a dark or a theme color, in a **Video background**, or in the first section under a **Glass** header. **Layer order** shows its layer, and you can still move it. When you choose another position, that layer goes away again, unless you changed it with **Layer order**.
+- **Static** is the default. The element sits in its place among the rest of the page content. Find it, with **Initial** and **Inherit**, under the arrow at the end of the row.
+- **Relative** keeps the element's place and moves it a little up, down, left or right from there.
+- **Absolute** takes the element out of the flow and sets it at a spot in its section, as **Free position** on the toolbar does. Use it for overlays and badges. See [Place things freely](place-things-freely.md).
+- **Fixed** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons. The element also goes in front of the rest of the page, so you can select it and drag it in any corner of the screen. A later section can still cover it when it sits in a **Page heading** or **Photo** section set to a dark or a theme color, in a **Video background**, or in the first section under a **Glass** header. **Z-index** shows its layer, and you can still change it. When you choose another position, that layer goes away again, unless you changed it.
 
-The field takes the name of your choice, such as **Free position**. With **In flow**, offsets have no effect, and a short line says to choose **Nudged**, **Free position**, **Pinned** or **Sticky** to use them. The offsets show whole pixels, such as **24 px**, and keep the exact value you set. An offset you have not set shows **Auto**.
+With **Static**, offsets have no effect, and a short line says to set position to relative, absolute, fixed or sticky to use them. The offsets show whole pixels, such as **24 px**, and keep the exact value you set. An offset you have not set shows **Auto**.
 
 A line under the field says where a change shows, in the words of **Editing for** in the top bar, such as "Changes show on every screen size." A free position says "Changes show on tablets and wider only." The builder arranges phones for you.
 
-**Layer order** sets which of two overlapping elements shows on top. The toolbar's **Layer order** button has the same moves. Select **Bring forward** or **Send back** to move the element one layer. **Send back** stops at the page's own layer, so the element stays in front of its section's background.
+**Z-index** sets which of two overlapping elements shows on top: the higher number does. Type any number, or use **Bring forward** and **Send backward** under the field to change it by one. The toolbar's **Layer order** button has the same moves.
 
-### Pin to
+### Anchor
 
-When you choose **Free position**, **Pinned** or **Sticky**, a **Pin to** grid of nine buttons shows above the offsets. Each button sits in the place it pins the element to. Point at a button to see its name:
+When you choose **Absolute**, **Fixed** or **Sticky**, a grid of nine anchor buttons shows above the offsets. Each button sits in the place it pins the element to. Point at a button to see its name:
 
 - **Top left corner**, **Across the top**, **Top right corner**
 - **Down the left side**, **Fill the section around it**, **Down the right side**

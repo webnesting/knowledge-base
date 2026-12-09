@@ -49,7 +49,7 @@ The edge you drag moves, and the edge across from it stays. An element pinned to
 When you first select **Free position**, the builder measures the element from the section's top-left corner: from the left as a percentage of the section's width, and from the top in pixels. You can change both in **Styles**, under **Position**:
 
 1. Select **Unit** and pick px, %, rem, em, vw or vh. The element stays where it is, and its position is now in that unit.
-2. Under **Pin to**, pick a corner or an edge, such as **Bottom right corner**. The element is then measured from that corner.
+2. In the grid of nine anchor buttons above the offsets, pick a corner or an edge, such as **Bottom right corner**. The element is then measured from that corner.
 
 When you drag the element after that, the builder keeps your unit and your corner. A percentage from the top or the bottom counts from the section's height. An element pinned to both sides, such as with **Across the top**, keeps its width, and a drag moves both sides by the same amount. An element that is pinned to the screen follows the same rules, measured from the screen.
 
