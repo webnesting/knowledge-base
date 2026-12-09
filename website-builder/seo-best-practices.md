@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-08 1:35am
+**Last verified:** 2026-12-08 4:28pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -8,18 +8,18 @@ Search engine optimization (SEO) is one of the most powerful ways to bring visit
 
 ## Check Your Page with Site Audit
 
-The builder has a built-in **Audit** panel that checks the page you are working on and scores it in four categories: **Performance**, **Accessibility**, **Best Practices**, and **SEO**.
+The builder has a built-in **Site Audit** panel that checks the page you are working on and scores it in four categories: **Performance**, **Accessibility**, **Best Practices**, and **SEO**.
 
 1. Open the page in the **Website Builder**.
-2. Select the **Audit** icon in the column of icons on the right.
-3. Select **Quick check**. It tests the page as it is in the builder, including changes you have not saved.
+2. Select the **Site Audit** icon in the column of icons on the right.
+3. Select **Quick scan**. It tests the page as it is in the builder, including changes you have not saved.
 4. Read the four scores, then open a category to see its findings. Each finding points at the element it is about, so you can jump straight to the problem and fix it.
 
 The **SEO** check also looks for the page's search result link (canonical) and its search data (JSON-LD). A page with no share picture gets a note that does not lower its score, because shared links to it show text only.
 
-![The Audit panel with the Quick check button ringed](../images/website-builder/seo-audit-panel.png)
+![The Site Audit panel beside the page, with the Quick scan button ringed](../images/website-builder/seo-audit-panel.png)
 
-![The four scores after a quick check, with a finding listed under Accessibility](../images/website-builder/seo-audit-results.png)
+![The four scores after a quick scan, each 100, with one SEO note about the share picture listed under them](../images/website-builder/seo-audit-results.png)
 
 Select **Full report** for a slower test of your published page, the way a visitor loads it. It takes about half a minute. Use **Phone** or **Desktop**, after **Test device:**, to pick the device to test as.
 

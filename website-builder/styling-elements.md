@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-08 6:55am
+**Last verified:** 2026-12-08 6:00pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -139,21 +139,21 @@ An element normally sits in the flow of its section. Free position puts it exact
 
 While you drag, the element snaps to the edges and centres of nearby elements and to your ruler guides. Hold Alt to move without snapping. Press Esc to cancel the drag. A drag under 4 px counts as a click and only selects the element. One drag is one Undo.
 
-A line under the toolbar says which screen sizes the position applies to. Click Free position again to put the element back in the flow.
+**Messages** says which screen sizes the position applies to. Click Free position again to put the element back in the flow.
 
-To free every child of a section at once, select the section and click Free layout on its toolbar. Each child keeps the place it has now. Click Free layout again to go back to the normal flow. [Place things freely](place-things-freely.md) covers phones, overlap and AI assistants.
+To free every child of a section at once, select the section and click the grid button (**Lay out on a grid**) on its toolbar. Each child keeps the place it has now, and the grid editor opens. To go back to the normal flow, click the grid button and then **Back to normal flow**. [Place things freely](place-things-freely.md) covers phones, overlap and AI assistants.
 
 ### Moving and sizing the items of a Free layout section
 
 1. Drag an item to move it. It moves by whole cells, and the cell grid shows while you drag.
 2. Drag a handle on an edge or a corner to make the item bigger or smaller, by whole cells.
-3. To put one item over another, drag it onto the other. Then open the box under the toolbar and click Bring forward or Send back.
+3. To put one item over another, drag it onto the other. Then click **Layer order** on the toolbar and click **Bring forward** or **Send backward**.
 
 Each move, resize or stack change is one Undo. The page's reading order follows what you see, top to bottom, so search engines and screen readers read the items in that order.
 
-The line under the toolbar names the screen sizes a change applies to.
+**Messages** names the screen sizes a change applies to.
 
-On a phone, the section stacks its items for you, and the phone view shows "Arranged for you". After you move an item there, it shows "Your arrangement". To stack the items for you again, click **Use “Arranged for you”** in the box under the section's toolbar.
+On a phone, the section stacks its items for you, and the phone view shows "Arranged for you". After you move an item there, it shows "Your arrangement". To stack the items for you again, click **Use “Arranged for you”** in **Styles › Position**.
 
 Both buttons stay off for a person who cannot edit site styles, and while the language lock is on.
 
@@ -654,13 +654,13 @@ Most of the time, you will not need to change an element's position. When you do
 - **In flow** is the default. The element sits in its place among the rest of the page content.
 - **Nudged** keeps the element's place and moves it a little up, down, left or right from there.
 - **Free position** takes the element out of the flow and sets it at a spot in its section, as **Free position** on the toolbar does. Use it for overlays and badges. See [Place things freely](place-things-freely.md).
-- **Pinned** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons.
+- **Pinned** keeps the element in the same spot on the screen while the visitor scrolls. Use it for floating buttons. The element also goes in front of the rest of the page, so you can select it and drag it in any corner of the screen. A later section can still cover it when it sits in a **Page heading** or **Photo** section set to a dark or a theme color, in a **Video background**, or in the first section under a **Glass** header. **Layer order** shows its layer, and you can still move it. When you choose another position, that layer goes away again, unless you changed it with **Layer order**.
 
 The field takes the name of your choice, such as **Free position**. With **In flow**, offsets have no effect, and a short line says to choose **Nudged**, **Free position**, **Pinned** or **Sticky** to use them. The offsets show whole pixels, such as **24 px**, and keep the exact value you set. An offset you have not set shows **Auto**.
 
 A line under the field says where a change shows, in the words of **Editing for** in the top bar, such as "Changes show on every screen size." A free position says "Changes show on tablets and wider only." The builder arranges phones for you.
 
-**Layer order** sets which of two overlapping elements shows on top. It is the same control as **Layer order** in the toolbar's box. Select **Bring forward** or **Send back** to move the element one layer. **Send back** stops at the page's own layer, so the element stays in front of its section's background.
+**Layer order** sets which of two overlapping elements shows on top. The toolbar's **Layer order** button has the same moves. Select **Bring forward** or **Send back** to move the element one layer. **Send back** stops at the page's own layer, so the element stays in front of its section's background.
 
 ### Pin to
 

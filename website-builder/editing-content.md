@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-11-20 7:30pm
+**Last verified:** 2026-12-08 3:21pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
 
@@ -495,7 +495,7 @@ Basic Markdown formatting:
 - `1. item` for numbered lists
 - `[link text](URL)` for links
 
-> **Tip:** Most users will find the **Inline Text** component easier to work with, since it has a visual toolbar for formatting. The Markdown Block is best for people who are already familiar with Markdown syntax.
+> **Tip:** Most users will find the **Text** component easier to work with, since it has a visual toolbar for formatting. The Markdown Block is best for people who are already familiar with Markdown syntax.
 
 ---
 

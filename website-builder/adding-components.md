@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-11-30 7:02pm
+**Last verified:** 2026-12-08 3:21pm
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the Website Builder.
 
@@ -148,7 +148,7 @@ The boxes that hold and organize everything else. Using them correctly also help
 
 Written content.
 
-- **Inline Text** -- A rich text area with a floating formatting toolbar. This is the one you will reach for most often.
+- **Text**: A rich text area with a floating formatting toolbar. This is the one you will reach for most often.
 - **Markdown Block** -- A text area that uses Markdown formatting.
 - **HTML** -- A block where you can paste raw HTML, useful for embedding third-party widgets.
 - **Alert** -- A highlighted message box, good for notices, warnings, or tips.

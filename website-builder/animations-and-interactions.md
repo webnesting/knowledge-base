@@ -1,6 +1,6 @@
 # Animations and interactions
 
-**Last verified:** 2026-12-08 1:16am
+**Last verified:** 2026-12-08 2:41pm
 
 Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the Website Builder. Every effect on a block lives in one place: **Motion**, in the Styler.
 
@@ -263,7 +263,7 @@ Like other page settings, these can apply to every page, to one layout or to one
 
 ### Check Your Page
 
-Open **Site audit** in the builder and click **Quick check**. The **Accessibility** score counts four motion checks: motion that never ends, motion longer than 5 seconds, motion only a mouse can stop, and a video that plays by itself with no controls. Click a finding to select its block. The **Full report** runs the same checks.
+Open **Site audit** in the builder and click **Quick scan**. The **Accessibility** score counts four motion checks: motion that never ends, motion longer than 5 seconds, motion only a mouse can stop, and a video that plays by itself with no controls. Click a finding to select its block. The **Full report** runs the same checks.
 
 ### See It in the Builder
 

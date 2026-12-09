@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-11-20 7:30pm
+**Last verified:** 2026-12-08 3:21pm
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -420,7 +420,7 @@ This is perfect for an "About" section or a feature highlight.
 
 1. Add a Section to your page.
 2. Add a Blank box inside the section.
-3. Add an Inline Text block and an Image block inside the box.
+3. Add a Text block and an Image block inside the box.
 4. Select the box and set its display to **Flex**.
 5. Both items will sit side by side -- text on the left, image on the right.
 
@@ -535,7 +535,7 @@ Nesting is when you place one component inside another. This is how you build co
 
 For example:
 - A **Section** contains a **Blank box**.
-- That box contains an **Inline Text** block and an **Image**.
+- That box contains a **Text** block and an **Image**.
 - Or that box contains two more **Blank boxes**, each with their own content.
 
 You can nest components several levels deep. The structure works like a family tree -- each component can have children, and those children can have their own children.
@@ -639,4 +639,4 @@ A dramatic full-width image with text overlay.
 
 6. **Use the component hierarchy.** The **Layers** panel in the panel rail shows a tree view of all your components. Use it to check your structure and make sure everything is nested correctly.
 
-![The Layers panel, opened from the ringed button in the panel rail, showing the Content area with its Sections, Elements and Inline Text nested inside](../images/website-builder/layouts-layers-panel.png)
+![The Layers panel, opened from the ringed button in the panel rail, showing the Content area with its Sections, Elements and Text nested inside](../images/website-builder/layouts-layers-panel.png)
