@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-09 10:38am
+**Last verified:** 2026-12-09 11:58am
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -29,6 +29,8 @@ Using your own domain makes your site look more professional, builds trust with 
 - Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. A site on the Free plan needs a plan first.
 - Add the records. A card lists each DNS record with its Type, Name and Value and a **Copy** button on each. It links to a step-by-step guide for your DNS provider.
 - Check your progress. After you add the records, select **Check Now**. The card changes from waiting for your DNS change, to getting your security certificate, to live. It updates without a reload and says what is wrong when something is, such as a security rule at your DNS provider that blocks the certificate.
+- Try again after a failure. A domain that failed keeps its **Check Now** button. Fix the problem the card names, then select **Check Now** to start the checks again. A site on the Free plan needs a plan first.
+- Visitors reach your main address once it is live. Until then, visitors stay on the address they typed.
 
 > **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
 
@@ -61,6 +63,7 @@ The steps at the registrar are in [Connect a domain from another registrar](conn
 - **Try a private window.** Your browser may remember the old address. Open your domain in a private or incognito window.
 - **Security warning in the browser.** The certificate may still be on its way. Wait and try again. It can only be issued once your domain points to WebNesting.
 - **Wrong site appears.** The record may point to another host. Check the value against the card on the **Domains** screen.
+- **Some visitors see another site.** Your domain may also have an IPv6 record (type `AAAA`) that points to another service. The card tells you when it finds one. Delete the `AAAA` record at your DNS provider.
 - **Works without "www." but not with it, or the other way round.** Add a record for both versions, then check **Should your address start with "www."?** in **Site Configuration**. A subdomain such as `help.example.com` needs only its own record, with no "www." version.
 
 Still not working after 48 hours? Email Support at support@webnesting.com. Include your domain name and a screenshot of your DNS settings so Support can help you quickly.
