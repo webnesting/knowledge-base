@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-08 4:31pm
+**Last verified:** 2026-12-09 10:38am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -590,6 +590,8 @@ Most modern sites use the non-www version. Choose whichever you prefer and stick
 3. Save your changes.
 
 If you choose **With "www."** or **Without "www."**, WebNesting automatically redirects visitors who type the other form, so no one lands on the wrong one.
+
+If your own domain is connected, this choice also sets its main address on the **Domains** screen. Picking the main address on the **Domains** screen changes this choice too. If the version you pick is still being set up, WebNesting does not save the change and tells you which address to wait for.
 
 ### Site Messages and HTML Blocks
 
