@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-09 6:31pm
+**Last verified:** 2026-12-09 7:09pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -34,6 +34,7 @@ Using your own domain makes your site look more professional, builds trust with 
 - Remove a domain. Select **Remove Domain** and type the address to confirm. A slow removal shows **Being removed** in your address list and finishes by itself. Its row has no **Remove Domain** while it finishes. Until it is gone, you cannot add the same domain again. Try again afterward.
 - Visitors reach your main address once it is live. Until then, visitors stay on the address they typed, and the list shows no **Main address** badge on the one still being set up.
 - Bring back a paused domain. On a site with a paid plan, select **Check Now** on the paused card. A site with no paid plan shows **Choose a Plan** instead.
+- Watch for a notice in the bell. We tell you when we stop checking a domain whose records did not show up in 14 days, and when a live domain did not point at WebNesting for 3 days in a row. The notice names the site and opens its **Domains** page. Fix the records there, then select **Check Now**.
 
 > **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
 
