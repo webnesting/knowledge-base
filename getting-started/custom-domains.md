@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-09 7:09pm
+**Last verified:** 2026-12-09 7:52pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -68,6 +68,7 @@ The steps at the registrar are in [Connect a domain from another registrar](conn
 - **Security warning in the browser.** The certificate may still be on its way. Wait and try again. It can only be issued once your domain points to WebNesting.
 - **Wrong site appears.** The record may point to another host. Check the value against the card on the **Domains** screen.
 - **Some visitors see another site.** Your domain may also have an IPv6 record (type `AAAA`) that points to another service. The card tells you when it finds one. Delete the `AAAA` record at your DNS provider.
+- **"We're still moving … to this page."** Your site already showed at your own domain, and WebNesting is moving that domain onto the **Domains** screen. Wait a few minutes, then select **Add Domain** again.
 - **Works without "www." but not with it, or the other way round.** Add a record for both versions, then check **Should your address start with "www."?** in **Site Configuration**. A subdomain such as `help.example.com` needs only its own record, with no "www." version.
 
 Still not working after 48 hours? Email Support at support@webnesting.com. Include your domain name and a screenshot of your DNS settings so Support can help you quickly.
