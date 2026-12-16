@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-11-30 3:11am
+**Last verified:** 2026-12-16 4:33pm
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -33,11 +33,14 @@ If you want to update your password, you can do so from your account security pa
 
 3. Enter your password in **Current Password**, then your new password in **New Password**.
 4. Enter the new password again in **Confirm New Password**.
-5. Select **Update Password**.
+5. If you connected an AI tool to your account, the box **Also disconnect my AI tools** is on. Turn it off to keep your tools connected.
+6. Select **Update Password**.
 
 Your new password must be at least 8 characters long.
 
-When you change your password, WebNesting signs you out on every other device. The device you changed it on stays signed in. A password reset from the sign-in page signs you out everywhere.
+When you change your password, WebNesting signs you out on every other device. The device you changed it on stays signed in.
+
+Leave the box on if someone else may know your password. That person could have connected an AI tool of their own, and it would keep working with your old password gone. If WebNesting cannot disconnect a tool, your new password is still saved and the page tells you to disconnect the tool in **Connected Apps**. See [Connecting an AI tool](connecting-ai-tools.md#disconnecting).
 
 > **Tip:** Use a mix of letters, numbers, and symbols to create a strong password. Avoid using the same password you use on other websites.
 
@@ -60,7 +63,9 @@ If you see a device you don't recognize, or you signed in somewhere you no longe
 
 A signed-out device is logged out the next time it does anything; whoever is using it will have to sign in again, even if "Keep me signed in" was checked there. Signing a device out also ends "Keep me signed in" on your other devices, so they will ask for your password once their current session ends. Your own device is never signed out from this list. Use **Sign Out** in the avatar menu for that.
 
-> **Tip:** If you find a sign-in you don't recognize, change your password right after signing it out.
+AI tools stay connected when you sign out a device. To disconnect one, select **Open Connected Apps** under the list.
+
+> **Tip:** If you find a sign-in you don't recognize, change your password right after signing it out, and leave **Also disconnect my AI tools** on.
 
 ---
 
@@ -241,7 +246,9 @@ If you can't remember your password, you can reset it by email.
 9. Type your new password once more in the **Confirm new password** field.
 10. Select **Reset Password**.
 
-You will be signed in automatically with your new password.
+The sign-in page opens. Sign in with your new password.
+
+A reset signs you out on every device and disconnects every AI tool. If you think someone got into your account, this is the one thing to do first. If the sign-in page says that an AI tool is still connected, sign in and disconnect it in **Connected Apps**.
 
 > **Tip:** The reset link is sent to the email on file for your account. If you don't see it within a few minutes, check your spam or junk folder. If you still can't find it, make sure you are entering the same email address you used to create your account.
 
@@ -257,4 +264,4 @@ Here are some simple things you can do to protect your WebNesting account:
 - **Log out on shared devices.** If you sign in from a computer that other people use, always log out when you are done.
 - **Keep your email secure.** Your email is used for password resets and email-based 2FA codes. If your email account is compromised, your WebNesting account could be at risk too.
 - **Save your recovery codes.** If you use 2FA, store your recovery codes somewhere safe, like a password manager or a printed copy in a secure location.
-- **Watch for suspicious activity.** If you receive a password reset email you didn't request, or notice sign-ins you don't recognize, change your password right away and contact support.
+- **Watch for suspicious activity.** If you receive a password reset email you didn't request, an email about an AI tool you didn't approve, or notice sign-ins you don't recognize, reset your password right away and contact support.

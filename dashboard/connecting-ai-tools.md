@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-16 3:03pm
+**Last verified:** 2026-12-16 4:33pm
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -60,7 +60,7 @@ The AI is signed in as **your** WebNesting account, so:
 - Turn on a content module for a site — but only after it shows you the monthly price and you say yes.
 - Delete a record — but only after it describes what will be removed and you confirm.
 - Work with your contacts, companies, lists and tags; your Marketing campaigns, automations and templates; your Help Desk tickets and settings; your Tasks projects, tasks and time; and your Internal Docs — the same things you can do on those pages.
-- Change an element on a page, a layout, a synced section or an email that is built in the Builder: its text, its settings, or its HTML. Anyone with that page open in the Builder sees the change as it happens. They can revert it or pause AI edits on that page. While a page is paused, the AI tells you it cannot change that page or the styles of its elements.
+- Change an element on a page, a layout, a synced section or an email that is built in the Builder: its text, its settings, or its HTML. Anyone with that page open in the Builder sees the change as it happens. They can revert it or pause AI edits on that page. While a page is paused, the AI can't change its elements and their styles, its text in any language, its settings, its custom code or the synced sections on it, and it tells you so.
 - Add, move, copy, group, ungroup and remove elements on a page, a layout, a synced section or an email built in the Builder, one at a time, the way you do with the Add panel, by dragging, or with **Duplicate**, **Group**, **Ungroup** and **Delete**. A new element comes with the same starting content as one you drop in yourself. Removing an element needs your yes first, after the AI tells you what goes. Anyone with the page open sees each change at once and can revert it.
 - Fill a synced section and place it on your pages, even before the synced section's first publish. A placed synced section shows what you last published in it, and a change to the synced section shows everywhere it is placed. A synced section has one content for every place it is used.
 - Add a ready-made section to a page, a layout or a synced section in one step, such as **Customer reviews**: a heading and three reviews in a grid. It lists the sections WebNesting offers on every site, the ones your theme brings and the ones your team saved, and adds the one you pick with its designed content. Then it changes the words and pictures to yours. Anyone with that page open in the Builder sees the section arrive and can revert it.
@@ -138,10 +138,17 @@ The app stops working on its next request. Your other connections and your own s
 
 ![The Connected Apps page with two AI tools, the workspaces each can reach and when each was last used](../images/dashboard/connecting-ai-tools-connected-apps.png)
 
-A few things to know about the list:
+### The email after each new connection
+
+Each time someone approves an AI tool from your account, WebNesting emails you. The email gives the name the tool uses, the web address it connected from, the time, and a button to **Connected Apps**. Any tool can choose its own name, so check the address too. A tool that runs on a computer shows `localhost` or `127.0.0.1` as its address.
+
+If you did not approve the tool, use the link in the email to reset your password. A reset signs you out on every device and disconnects every AI tool.
+
+### Good to know
 
 - The **Last used** time can be up to an hour behind.
-- Signing out of WebNesting or changing your password leaves your AI tools connected. If you lost a laptop or stopped trusting a tool, disconnect it on this page.
+- Signing out leaves your AI tools connected, on one device or everywhere. If you lost a laptop or stopped trusting a tool, disconnect it on this page.
+- Resetting a forgotten password disconnects every AI tool. When you change your password on the **Security** page, you choose: the box **Also disconnect my AI tools** is on until you turn it off. You can connect each tool again later.
 - Some AI apps cancel the connection when you remove the connector inside the app, and some don't. If the app is still in your list afterwards, disconnect it here.
 - A connection nobody uses for 30 days stops working, and the app needs your approval again. It stays in your list until you disconnect it.
 
