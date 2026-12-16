@@ -1,6 +1,6 @@
 # Your account portal
 
-**Last verified:** 2026-11-23 4:39pm
+**Last verified:** 2026-12-16 3:03pm
 
 Your account portal is where you manage personal account details and jump into your workspaces. Workspaces are where your websites, billing, usage, team members, and workspace-level features live.
 
@@ -8,9 +8,9 @@ Your account portal is where you manage personal account details and jump into y
 
 ## The Account Portal Cards
 
-When you open your account portal, you'll see three cards: **Profile**, **Security** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
+When you open your account portal, you'll see four cards: **Profile**, **Security**, **Connected Apps** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
 
-![The My Account page with the Profile, Security and Workspaces cards](../images/account/your-account-portal-cards.png)
+![The My Account page with the Profile, Security, Connected Apps and Workspaces cards](../images/account/your-account-portal-cards.png)
 
 ### Profile
 
@@ -37,6 +37,10 @@ Keep your account safe with:
 See [Account security](../dashboard/account-security.md) for each step.
 
 > **Tip:** We recommend turning on two-factor authentication. It only takes a minute and makes your account much more secure.
+
+### Connected Apps
+
+Lists the AI tools you connected to WebNesting, such as Claude or Cursor, with the workspaces each one can reach and when it was last used. You can disconnect one app or all of them. See [Connecting an AI tool](../dashboard/connecting-ai-tools.md#disconnecting).
 
 ### Workspaces
 
@@ -66,6 +70,7 @@ These are three different places, and it's helpful to understand the difference.
 
 - Your personal profile
 - Your account security
+- The AI tools you connected
 - The list of workspaces you belong to
 
 **Workspace** -- A workspace groups one or more websites together with a shared team, billing, and usage. From a workspace you can:

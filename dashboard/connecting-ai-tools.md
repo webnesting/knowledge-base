@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-11-30 12:42pm
+**Last verified:** 2026-12-16 3:03pm
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -74,7 +74,7 @@ The AI is signed in as **your** WebNesting account, so:
 - Send a campaign's test email — always to your own email address, never to anyone else.
 - Send a campaign, schedule it, pick an A/B test's winning version, email a ticket reply, merge two tags, or remove a contact from a site — but only after it shows you exactly what will happen (who gets the email, what it says, what is removed) and you say yes.
 - Read your Help Desk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app, for example "via Claude Desktop".
-- Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as a reCAPTCHA key, is never shown to it. Hiding your whole site from search engines needs your yes first.
+- Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as an ad platform token, is never shown to it. Hiding your whole site from search engines needs your yes first.
 - Add, change and list your **URLs and Redirects**: send an old address to a new page, show a page at a second address, or send visitors to another website. It checks that the page exists and that an outside address is a full web address, so a redirect never silently does nothing.
 - Work in a micro site. Name the micro site and the AI reads and changes that micro site's pages, entries, settings, redirects, custom code, theme and Builder content. Leave the micro site out and it works in the main site. It can list your micro sites. It can also change a main site entry for one micro site, hide it there, show it again, or go back to the main site's version, like the row menu in a micro site's list. It can also show you a picture of a micro site's page with that micro site's look, search one micro site, and copy the theme a micro site wears. If your role works in only some micro sites, the AI works in only those.
 - Remove a redirect — but only after it shows you the rule and you say yes. A removed redirect cannot be brought back, but the AI can add it again.
@@ -93,6 +93,7 @@ The AI is signed in as **your** WebNesting account, so:
 - Change members, roles, or permissions.
 - Change billing or payment details.
 - Turn off a module or a workspace product (which would delete its data).
+- Disconnect an AI tool from your account.
 
 For any of those, the AI won't act — it will hand you a direct link to the right page in WebNesting so you can do it yourself.
 
@@ -126,11 +127,23 @@ Some older AI apps can only connect to tools running on your own computer (a "st
 
 ## Disconnecting
 
-A **Connected apps** page — where you'll see every AI tool you've connected and remove any one of them yourself — is still being built. Until it's ready, here's what's true today:
+Your account has a **Connected Apps** page with every AI tool you connected. It shows the workspaces each one can reach, when it was last used and when you connected it. Nobody else in your workspace sees your list, and you don't see theirs.
 
-- **Removing the connector inside your AI app** stops that app from using WebNesting. Some apps also tell WebNesting they've disconnected, which cancels the connection on our side straight away — but not every app does, and nothing on screen tells you which happened. If you're switching tools, removing the connector is usually all you need. If you're worried about who can reach your workspace, it isn't enough on its own.
-- **A connection you stop using expires by itself.** Access is short-lived and renews quietly while the tool is in use; once it goes unused for 30 days, it stops working and the tool has to be reconnected with your approval.
-- **To cancel a connection right away** — a lost laptop, a tool you no longer trust — contact support and we'll revoke it for you immediately. Revoking one connection never affects your other connections or your own sign-in.
+1. Click your avatar in the top-right corner of any page and choose **Manage Account**.
+2. Select **Connected Apps**.
+3. Open the menu at the end of the app's row and choose **Disconnect**.
+4. Select **Disconnect** again to confirm.
+
+The app stops working on its next request. Your other connections and your own sign-in stay as they are. If you have two or more apps, **Disconnect All** cuts them all at once.
+
+![The Connected Apps page with two AI tools, the workspaces each can reach and when each was last used](../images/dashboard/connecting-ai-tools-connected-apps.png)
+
+A few things to know about the list:
+
+- The **Last used** time can be up to an hour behind.
+- Signing out of WebNesting or changing your password leaves your AI tools connected. If you lost a laptop or stopped trusting a tool, disconnect it on this page.
+- Some AI apps cancel the connection when you remove the connector inside the app, and some don't. If the app is still in your list afterwards, disconnect it here.
+- A connection nobody uses for 30 days stops working, and the app needs your approval again. It stays in your list until you disconnect it.
 
 ---
 
