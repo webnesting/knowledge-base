@@ -1,6 +1,6 @@
 # Connect a domain from another registrar
 
-**Last verified:** 2026-12-08 6:36pm
+**Last verified:** 2026-12-16 10:40am
 
 You own a domain, for example `example.com`, and you want your WebNesting site to open at that address. This guide works at any registrar or DNS provider. Your domain stays registered where you bought it. You add a few DNS records there.
 
@@ -80,7 +80,7 @@ This record makes your security certificate ready before visitors move. Add the 
 A CAA record limits who may issue a certificate for your domain. If your domain has one that blocks WebNesting, your list shows the records to add.
 
 1. Open the DNS records of your domain.
-2. Add one CAA record for each line your list shows. Enter the **Name** (usually `@`), the **Flags** (usually `0`), the **Tag** and the **Value**.
+2. Add each CAA record your list shows. Use the same **Name** as the CAA records you have (usually `@`). If your provider has a box for each part of the value, `0` is the **Flags**, `issue` is the **Tag**, and the text in quotes is the **Value**.
 3. Keep the CAA records you already have. Other services may use them.
 
 ## Check it worked

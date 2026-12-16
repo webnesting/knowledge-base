@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-08 4:31pm
+**Last verified:** 2026-12-16 11:13am
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -20,8 +20,8 @@ You can create a site from two places. Both ask the same questions:
 ## Step 1: Name Your Site
 
 1. In **Site Name**, type the name you want (for example, "Sunny Day Bakery" or "Alex's Portfolio").
-2. Check **Site address**. WebNesting fills it in from the name, and it becomes your site's web address when you go live. You can change it before you create the site.
-3. Check **Site language**. It is the language your site is written in. WebNesting picks it from your browser. Choose another language if your site uses one. You can change it later in **Settings → General**.
+2. Check **Site address**. WebNesting fills it in from the name, and it becomes your site's web address when you go live. You can change it before you create the site. Type lowercase letters, numbers and underscores. An underscore shows as a hyphen in the web address.
+3. Check **Site language**. It is the language your site is written in. WebNesting picks it from your browser. Choose another language if your site uses one. You can change it later in **Site Settings**, under **Site Configuration**.
 
 ![The Create Site page with the Site Name filled in, the Site address field, and the three ways to start](../images/getting-started/setting-up-your-site-name.png)
 

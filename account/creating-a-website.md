@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-08 4:31pm
+**Last verified:** 2026-12-16 11:13am
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -46,7 +46,7 @@ Enter a name in **Site Name**. You will see it in your site list and in the buil
 
 ### Your site address
 
-As you type the name, **Site address** fills itself in (lowercase letters, numbers, and underscores) and the form shows the exact address your site will get, for example:
+As you type the name, **Site address** fills itself in (lowercase letters, numbers, and underscores) and the form shows the exact address your site will get. An underscore shows as a hyphen there, for example:
 
 **my-bakery.webnesting.site**
 
