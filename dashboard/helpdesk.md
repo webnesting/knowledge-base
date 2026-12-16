@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-16 4:30pm
+**Last verified:** 2026-12-16 6:18pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -541,6 +541,7 @@ Customers reply to this address, so before you switch, make sure mail sent to th
 If you start adding a domain but don't finish publishing the DNS records:
 
 - A **countdown banner** appears on the domain's DNS Records page showing how many days until we auto-clean it up. After 12 days unfinished, you'll get a reminder email; after 14 days, we automatically remove the domain so it doesn't sit pending forever (and to keep our email provider's identity quota tidy).
+- We never remove a domain that was verified once. If its DNS records break later, the domain and its sender addresses stay until you fix the records or remove it yourself.
 - You can also **Remove Now** any time from the same page if you've decided you don't need that domain after all.
 
 This is intentional — it prevents typos and abandoned setups from creating long-running orphans on either your side or ours.
