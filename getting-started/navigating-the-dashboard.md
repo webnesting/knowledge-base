@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-11-28 2:10pm
+**Last verified:** 2026-12-16 2:45pm
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -142,7 +142,7 @@ The Settings section is where you configure how your site works and looks. Setti
 - **Your site**: **Site Configuration** (name, whether visitors can see it yet, web address, timezone), **SEO Defaults** (the fallback title and description for pages that do not have their own) and **Languages** (once you turn on the Language module)
 - **Appearance** -- **Theme**, **Header & Footer** and **Color Mode**
 - **Content** -- **Site Messages** and **Site Images** (your logo, favicon and social sharing image)
-- **Connections** -- **Social Settings**, **Google Settings** (Google Analytics, Google Tag Manager and reCAPTCHA) and **Code from Other Services**
+- **Connections**: **Social Settings**, **Google Settings** (Google Analytics and Google Tag Manager) and **Code from Other Services**
 - **Advanced** -- **Security Policy**, **Site Image Groups**, **HTML Blocks** and **All Settings**, every raw setting in one place
 
 ![The Site Settings page with the groups Your site, Appearance, Content and Connections](../images/getting-started/navigating-site-settings.png)

@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-11-30 12:59pm
+**Last verified:** 2026-12-16 2:45pm
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -187,7 +187,7 @@ What you get when you enable it:
 
 **Cost:** 1 module slot
 
-The Forms module lets you build custom forms for your website -- contact forms, surveys, registration forms, feedback forms, and more. Includes conditional logic, multi-page forms, file uploads, reCAPTCHA, webhooks, and submission management.
+The Forms module lets you build custom forms for your website, such as contact forms, surveys, registration forms and feedback forms. It includes conditional logic, multi-page forms, file uploads, built-in spam protection, webhooks, and submission management.
 
 What you get when you enable it:
 - A **Forms** section in your site menu for building and managing forms

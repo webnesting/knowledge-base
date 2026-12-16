@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-09 10:38am
+**Last verified:** 2026-12-16 2:45pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -302,9 +302,9 @@ A policy shows on your site only where you place it. Add the **Legal text** comp
 
 ## Google Settings
 
-**Google Settings** (under **Connections** on the Settings page) adds Google's tracking code to your site and holds the reCAPTCHA keys that protect your forms from spam. It has two sections: **Visitor tracking** and **Spam protection**.
+**Google Settings** (under **Connections** on the Settings page) adds Google's tracking code to your site. It has one section, **Visitor tracking**.
 
-![The Google Settings page with Visitor tracking and Spam protection](../images/dashboard/site-settings-google.png)
+![The Google Settings page with Visitor tracking](../images/dashboard/site-settings-google.png)
 
 ### Google Analytics and Tag Manager (Visitor tracking)
 
@@ -320,17 +320,9 @@ To see Google Analytics numbers inside WebNesting, connect Google Analytics unde
 
 > **Tip:** It can take 24 to 48 hours for data to start appearing in Google Analytics after you first add your ID.
 
-### reCAPTCHA keys (Spam protection)
+### Spam protection for forms
 
-reCAPTCHA stops bots from submitting your forms. A form uses these keys when its spam protection is set to reCAPTCHA.
-
-1. Go to [google.com/recaptcha/admin](https://www.google.com/recaptcha/admin) and register your site's domain.
-2. Copy the **Site key** into **reCAPTCHA site key**, and the **Secret key** into **reCAPTCHA secret key**.
-3. Save your changes.
-
-The secret key is stored encrypted and never shown again after you save -- the box says **Saved** instead. Leave it empty to keep the saved key, or type a new one to replace it. If the box says the saved key can't be read, enter it again.
-
-To test your keys, submit one of your forms that uses reCAPTCHA. Google only accepts reCAPTCHA on the domains you registered, so it can't be tested from the settings page.
+Forms need no Google keys. Every form has a hidden trap field and a quick check that runs in the visitor's browser, with no Google service. A post that fails the check stays in **Submissions** as spam, so you can still find it.
 
 ### WebNesting's Built-In Analytics
 
