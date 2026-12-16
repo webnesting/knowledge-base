@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-12-08 7:04pm
+**Last verified:** 2026-12-16 1:56pm
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -228,9 +228,10 @@ You can also choose whether the relationship allows one or many connections:
 4. Choose **Has (this table owns children)** or **Belongs To (this table references parent)** in **Direction**.
 5. Choose the table you want to link to in **Related Table**.
 6. Check the **Multiple** box if the relationship should allow many connections.
-7. Click **Create Column** (or **Save Changes** on an existing column).
+7. With **Has** and **Multiple** both on, check **Allow selecting existing records** if a form should offer an entry that already exists, as well as a new one.
+8. Click **Create Column** (or **Save Changes** on an existing column).
 
-"Has" relationships will show an inline form when editing entries, letting you add related items directly. "Belongs to" relationships will show a dropdown selector where you pick from existing entries in the related table.
+"Has" relationships will show an inline form when editing entries, letting you add related items directly. With **Allow selecting existing records** on, the form also has a search box beside **+ New**, so you can pick an entry that exists instead of making a new one. A picked entry is one record used in several forms: a change to it shows in every form that uses it, and removing it from one form only unlinks it. The search box lists published entries only, and a line under it says so. "Belongs to" relationships will show a dropdown selector where you pick from existing entries in the related table.
 
 ---
 
