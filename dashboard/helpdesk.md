@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-08 6:36pm
+**Last verified:** 2026-12-16 4:30pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -449,6 +449,8 @@ The default. Every workspace already has a hosted address we manage, `support@yo
 
 Trade-off: the address shows our brand (`@webnesting.email`) rather than yours. Good for trying things out or for internal-only support; upgrade to Options 1-4 whenever you want branded mail.
 
+Replies sent from this address have a limit of 1,000 a month and 200 a day. See [Email sending limits on the shared address](email-sending-limits.md).
+
 ### Option 1: Connect Gmail (OAuth)
 
 Best for teams already running on Google Workspace or personal Gmail with a `support@example.com` address you've been using for a while.
@@ -483,6 +485,8 @@ Example: keep your existing Gmail at `you@example.com` for personal mail, but ro
    help.example.com   MX 10 inbound-smtp.us-east-1.amazonaws.com
    ```
 5. Click **Verify** on the records list. When DNS has updated (usually 5-15 minutes), we find the record and switch on incoming mail for you. If we cannot switch it on, the page says why and you can click **Verify** again. Then **every address at `*@help.example.com` works automatically**, including `support@`, `billing@`, `careers@` and any other name you want. We catch them all and route by recipient prefix to the right team.
+
+One workspace can receive mail for an address domain such as `help.example.com`, and a second workspace that tries to use it sees "This domain already receives mail in another workspace."
 
 **Why this is different from Option 4 (verified domain):**
 - Option 4 sets up *outbound* signing on your apex domain. It doesn't change where mail arrives.
