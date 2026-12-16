@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-16 4:40pm
+**Last verified:** 2026-12-16 4:55pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -130,6 +130,8 @@ Allows the person to edit existing items. For example, Edit permission on Pages 
 ### Delete
 
 Allows the person to remove items. For example, Delete permission on Files lets them delete uploaded files.
+
+If someone turns off the page of an event or a product, WebNesting deletes that page, so they need Delete permission on Pages. Anyone with Edit permission on Events can remove the dates and tickets inside an event.
 
 ### How to Set Permissions
 
