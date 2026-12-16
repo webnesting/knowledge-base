@@ -1,10 +1,10 @@
 # Synced sections
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-16 4:02pm
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 
-Synced sections are free on every plan. Making and changing them needs the **Synced sections** permission. See [Team and permissions](../dashboard/team-and-permissions.md).
+Synced sections are free on every plan. Making and changing them needs the **Synced Sections** permission. See [Team and permissions](../dashboard/team-and-permissions.md).
 
 ## Synced section or copy?
 
@@ -34,7 +34,7 @@ An **HTML** component comes into a synced section empty unless you have the **Cu
 
 | The line says | What to do |
 |---|---|
-| Ask a team member who can make synced sections. | You do not have the **Synced sections** permission. Ask a team member who has it. |
+| Ask a team member who can make synced sections. | You do not have the **Synced Sections** permission. Ask a team member who has it. |
 | Not available inside a synced section. | You are changing a synced section. Make a new one from a page. |
 | This section is already synced. | Nothing to do. The section is already a synced section. |
 
@@ -65,7 +65,7 @@ You can use the same synced section on as many pages as you like, and more than 
 You change a synced section in its own editor, not on the pages that show it.
 
 1. Open a page that shows the synced section and select the section.
-2. Select **Edit everywhere** in the small toolbar on the section. You can also open **Settings** and select **To change every page, edit it everywhere**.
+2. Select **Edit everywhere** in the small toolbar on the section. The button shows its name beside its icon. You can also open **Settings** and select **To change every page, edit it everywhere**.
 3. The builder saves your page, then opens the synced section by itself. Its name is at the top.
 4. Make your changes. The canvas, components and styles are the same as on a page.
 5. Select **Publish everywhere**.
@@ -142,7 +142,7 @@ In the **Add section** window, choose **Saved by you** and open the **⋮** menu
 - **Rename** gives the section a new name everywhere it is listed. It needs permission to edit synced sections.
 - **Delete** asks first. Deleting completely needs permission to delete synced sections.
 
-If pages show the section, the window says "On 3 pages: they keep it. Stop syncing there to make each page's own copy." The section leaves your list and every page keeps showing it, so no page breaks. **Edit everywhere** and **Stop syncing** still work on those pages. A section that no page shows leaves your synced sections for good.
+If pages show the section, the window says "This section is on 3 pages. Each page keeps showing it, but it leaves your list. To give a page its own copy, select the section there and choose Stop syncing." With one page, it says "That page keeps showing it". No page breaks. **Edit everywhere** and **Stop syncing** still work on those pages. A section that no page shows leaves your synced sections for good.
 
 To clean up, use **Stop syncing** on each page that should keep its own copy, then delete the section.
 

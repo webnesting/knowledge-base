@@ -105,7 +105,7 @@ On a window narrower than 1200px, such as a tablet, the workspace menu on the fa
 
 Building a page follows a simple pattern. Here is the basic workflow:
 
-1. **Pick a ready-made section or a block.** A new, empty page opens on a list of [ready-made sections](adding-components.md#start-a-new-page): select one to add it. To add a section later, press **Add section** at the top of the builder, or use the **+** under a section ([Add a Section](adding-components.md#add-a-section)). For a single block, use the **Add** panel. Type a name or a plain word in **Search blocks** ("movie" finds Video), or open a group such as Layout, Text or Media (a text block, an image, a button, and so on).
+1. **Pick a ready-made section or a block.** A new, empty page opens on a list of [ready-made sections](adding-components.md#start-a-new-page): select one to add it. To add a section later, press **Add section** at the top of the builder, or use the **+** under a section ([Add a Section](adding-components.md#add-a-section)). For a single block, use the **Add** panel. Type a name or a plain word in **Search components** ("movie" finds Video), or open a group such as Layout, Text or Media (a text block, an image, a button, and so on).
 2. **Drag a block onto your page.** Drop it wherever you want it to appear on the Canvas. A section needs no dragging: it goes in when you press **Add**.
 3. **Click to select and edit.** Click on the component you just added. If it has text, click the text to start typing. If it is an image, click it to change the picture.
 4. **Style it in the Styles panel.** With the component selected, open **Styles** to adjust colors, spacing, fonts, and other visual settings.

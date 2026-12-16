@@ -33,7 +33,7 @@ The sections at the top of the list, under **Made for your site's design**, come
 ## How to Add a Component
 
 1. Open the **Website Builder** for the page you want to edit.
-2. Click **Add** in the panel rail on the **right** side of the screen. You will see every available block, organized into groups. To find one fast, type a name or a plain word, such as "movie", in **Search blocks**. To add a whole designed section instead, see [Add a Section](#add-a-section).
+2. Click **Add** in the panel rail on the **right** side of the screen. You will see every available component, organized into groups. To find one fast, type a name or a plain word, such as "movie", in **Search components**. To add a whole designed section instead, see [Add a Section](#add-a-section).
 3. Find the component you want to add.
 4. **Click and hold** on the component, then **drag it** onto the Canvas (the main area showing your page).
 5. Drop it where you want it to appear. You will see a visual guide showing you where the component will land.
@@ -51,11 +51,11 @@ The component will appear on your page immediately. You can now click on it to e
 
 ![The Add panel after a search for movie, showing one match: the Video block](../images/website-builder/adding-components-search.png)
 
-At the top of the **Add** panel, the **Search blocks** box finds a block by its name or by a plain word. Type "movie" and **Video** appears; "newsletter" finds **Email Signup**. A longer search needs every word to match. Under the box, a line says how many blocks you see, such as "56 blocks." The count depends on your site, because a block for a module you have not turned on is not listed. While you search, the line reads like "2 blocks match "hero"." Press **Esc** or choose **Clear search** to see everything again.
+At the top of the **Add** panel, the **Search components** box finds a component by its name or by a plain word. Type "movie" and **Video** appears; "newsletter" finds **Email Signup**. A longer search needs every word to match. Under the box, a line says how many components you see, such as "56 components in 9 groups." The count depends on your site, because a component for a module you have not turned on is not listed. While you search, the line reads like "2 components match "hero"." Press **Esc** or choose **Clear search** to see everything again.
 
-When no block matches but your words fit a section, the panel shows **Looking for a section?** with an **Add section** button under it. Select **Add section** and the **Add section** window opens with your words in its search box. When nothing matches at all, the panel says so. Choose **Clear search** to see every block again.
+When no component matches but your words fit a section, the panel shows **Looking for a section?** with an **Add section** button under it. Select **Add section** and the **Add section** window opens with your words in its search box. When nothing matches at all, the panel says so. Choose **Clear search** to see every component again.
 
-![The Add panel after a search for restaurant: no block matches, so the panel offers Add section](../images/website-builder/add-panel-section-line.png)
+![The Add panel after a search for restaurant: no component matches, so the panel offers Add section](../images/website-builder/add-panel-section-line.png)
 
 The blocks sit in groups by what you want to do. Select a group's name to open or close it. The first time you open the panel, **Layout** is open. After that the panel remembers which groups you opened. While you search, every group with a match opens by itself.
 
@@ -122,7 +122,7 @@ You cannot save the page content area itself, or a part of the page that holds i
 - **Rename** gives it a new name.
 - **Delete** asks first. It removes the section from your saved sections for good. Pages that already use it keep their copy.
 
-Saving, renaming and deleting a section needs permission to edit the website builder. A synced section also needs the **Synced sections** permission, and it wears a **Synced** badge. See [Synced sections](synced-sections.md#rename-or-delete-a-synced-section).
+Saving, renaming and deleting a section needs permission to edit the website builder. A synced section also needs the **Synced Sections** permission, and it wears a **Synced** badge. See [Synced sections](synced-sections.md#rename-or-delete-a-synced-section).
 
 ## Component Categories
 
