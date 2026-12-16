@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-11-26 3:54pm
+**Last verified:** 2026-12-16 2:56pm
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -142,6 +142,7 @@ Try Helpdesk or Marketing free for 14 days, on the Starter plan. You pay nothing
 The row then shows a chip with the days left, such as "Trial · 9 days left".
 
 - **When the card is charged:** On the day the trial ends, we charge your saved card for the rest of that month. After that, the plan is billed on the 1st of each month, until you cancel. The window shows the exact date, time and amount before you start.
+- **If the plan's price changes during the trial:** You pay the price you agreed to when you started the trial. If the plan costs less on the day the trial ends, you pay the lower price. A higher price starts later, after the notice described in [When You Pay](#when-you-pay).
 - **How to cancel:** Open **Billing**, find the trial under **Free trials** and select **Cancel Trial**. Any member with billing rights can do this. Cancel before the first charge and you pay nothing. The window asks when the trial ends:
   - **End the trial now:** The product turns off at once. Your data stays saved for 30 days, then we delete it.
   - **End the trial on** the last day: The product stays on until the time shown, then turns off. We do not charge your card. The trial row then reads "Cancelled. Ends on" that day. To end it sooner, select **End Trial Now**.
@@ -235,7 +236,7 @@ All your storage is one pool for the whole workspace. It is the storage of each 
 - **The price you renew at:** A plan or add-on renews at the price you agreed to when you turned it on. If its price goes down, you pay the lower price from the next 1st.
 - **If a price goes up:** Everyone who can manage billing gets a bell entry, an email and a phone or browser push. The message names the old and new price and the date of your first bill at the new price, at least 30 days away. A second email comes about 28 days before the new price starts, and at least 10 days before it (15 for a yearly plan). If you cancel within 14 days after the first charge at the new price, we refund the unused part of the period, counted from the moment you confirm. See [Cancel a plan](#cancel-a-plan). It gives the last day to cancel, a **Review or Turn Off** link and our support address. If that email cannot reach you in time, the new price starts one renewal later. You pay the old price until then. To stop the item first, follow the link in the message. Losing the multi-product discount, when you turn a product off, changes your total on the next 1st with no 30-day wait.
 - **If a usage price goes up, or a plan loses something:** The same two emails come when the price of a usage charge goes up, or when a plan or add-on loses a feature, a module slot or part of its allowance. A usage price email reaches every workspace whose plan or add-on can use that charge, even one that has not used it yet. An email about a loss says what goes and what stays the same. Each email says how to avoid the change and has a **Review or Turn Off** link. If the second email cannot reach you in time, the change starts one billing month or renewal later.
-- **Moving to a bigger plan:** It starts right away. You pay the difference for the rest of the month. If the bigger plan includes an add-on or extra module slots you pay for, we end them at once and take their unused days off the bill. Before you confirm, the review window lists each one with "Ends today".
+- **Moving to a bigger plan:** It starts right away. You pay the difference for the rest of the month. If the bigger plan includes an add-on or extra module slots you pay for, we end them at once and take their unused days off the bill. We take off what you paid for those days. If you got a special price or a discount on the add-on, we use the lower amount you paid. An add-on you got free takes nothing off. Before you confirm, the review window lists each one with "Ends today".
 - **Moving to a smaller plan:** It starts on the next 1st. You keep the bigger plan until then.
 - **Small charges:** A part-month charge under $0.50 is not sent to your card. It is added to your next renewal.
 - **The card fee is in the price.** New invoices have no separate processing fee. An older invoice sent with one still shows it, and you pay the total it was sent with.
