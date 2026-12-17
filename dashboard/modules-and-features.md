@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-16 4:33pm
+**Last verified:** 2026-12-17 10:43am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -99,7 +99,7 @@ Here is how it works:
 - **Add a slot partway through the month** and you pay only for the days left. After that it renews on the 1st with your other plans.
 - **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the 1st, when the lower plan and its extra slots start.
 - **Extra slot prices appear on your plan invoice.**
-- **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a grey **Coming soon** label, with no switch and no slot count. You cannot turn them on yet, and they never change your slot count or your price.
+- **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a grey **Coming soon** label and a greyed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
 
 > **Tip:** Visit the **Billing** section of your account to see exactly what you are being charged for each month.
 
@@ -197,6 +197,45 @@ What you get when you enable it:
 - Built-in form templates to get started quickly
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
 - An **Analytics** page for each form (the **Analytics** button on the form's **Submissions** tab) that shows which sources and campaigns bring you signups, such as "facebook · social" ([how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
+
+**How much one message can hold**
+
+| What | Limit |
+|---|---|
+| A short answer, such as a name or an email address | 1,000 characters |
+| A long answer | 20,000 characters |
+| Files | 10 files, up to 30 MB together |
+
+The form tells the visitor before it sends when something is too long or too large. If you set a lower limit on a field, yours applies.
+
+**When a form gets many messages.** A form sends you at most 20 emails an hour. After that, each address on the form's email notifications gets one summary email an hour, with the number of new messages and a link to them. Every message is still saved under **Submissions**.
+
+**What the automatic reply says.** The automatic reply tells the visitor you got their message. It repeats their answers only where your own reply text names them. We cut such an answer to 100 characters and leave out any web address in it, so nobody can use your form to send their own message to someone else.
+
+**Files from visitors, per day.** Your workspace takes in up to 2 GB of files a day from form visitors and incoming helpdesk email together. After that you still get every message, but its files are not kept until the next day. The visitor reads "Your files did not come through. Please send them another way." The workspace owner gets one email that day.
+
+**When automatic replies come back.** Someone can type made-up addresses into your form. If too many of its automatic replies go to addresses that do not work, or get marked as spam, we pause that form's automatic reply and email the workspace owner. The form still works and you get every message. To start the replies again:
+
+1. Open the form.
+2. Read the message that says the automatic reply is paused, and look at your latest submissions for made-up addresses.
+3. Click **Turn Back On**.
+
+**Rules you set on a field.** Every rule you set on a field, such as the choices, a minimum or maximum, a pattern or a time, is checked when the visitor sends the form. A visitor who sends a wrong answer sees the problem next to that field, in the language of the form. A rule that cannot be read is skipped, so it never breaks the form. When you save a field with a rule that cannot be read, the editor tells you why.
+
+**Versions of a form (A/B test).** The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
+
+**Messages kept as spam.** A message that fails the spam check is kept under **Spam** on the **Submissions** tab. A real message can land there too, for example when the visitor has JavaScript turned off or sends a page that was open for more than 30 days. If it is real, select it and click **Not Spam**. You can do this for one message or for many. The message then counts as a normal one: it makes the contact and the ticket, and you get your email. The visitor gets no automatic reply.
+
+Spam is deleted 30 days after it arrived or was last changed. To keep a message, open it and change its status. Each day a form keeps up to 200 spam messages, and your workspace keeps up to 10 MB of spam. We count spam over that and do not keep it, and the **Spam** list says how many messages that was in the last 30 days. A message you mark as spam or delete does not count toward the form's maximum number of submissions.
+
+**When your webhook fails.** If a message cannot reach your webhook after every try, we email the workspace owner. The form's page shows a notice with the day it failed. The form still works and you still get every message. To clear the notice:
+
+1. Open the form and check the **Webhook URL**.
+2. Click **Test Webhook**.
+
+The notice goes away when a message gets through.
+
+**Contacts who were deleted.** When a person you deleted writes in again, the same contact comes back. It keeps every opt-out it had, and it is not made subscribed again.
 
 > **Tip:** When both Forms and Email Marketing are enabled, form submissions automatically flow into your marketing contacts. This is one of the easiest ways to grow your email list.
 
