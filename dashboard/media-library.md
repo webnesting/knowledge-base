@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-11-28 4:28pm
+**Last verified:** 2026-12-16 6:32pm
 
 The File Manager is where every file in your workspace lives — images, videos, documents, helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -27,7 +27,7 @@ A search also finds free photos, shown after your own files in the same list. We
 
 To look through every WebNesting photo without typing a search, click **WebNesting photos** beside the search box. The search box then searches only those photos. Click the button again, or click any folder, to go back to your files.
 
-The first list narrows the view to one kind of file: **Images**, **Missing Alt Text**, **Videos**, **Documents**, **Audio**, **Archives** or **Animations**. The second list sorts by **Date**, **Name**, **Size** or **Type**, and the two buttons after it switch between a grid and a list. When no file is selected, the panel on the right shows how many files you have and how much storage they use.
+The first list narrows the view to one kind of file: **Images**, **Missing Alt Text**, **Videos**, **Documents**, **Audio**, **Archives**, **Animations** or **3D Models**. The second list sorts by **Date**, **Name**, **Size** or **Type**, and the two buttons after it switch between a grid and a list. When no file is selected, the panel on the right shows how many files you have and how much storage they use.
 
 ---
 
@@ -56,7 +56,7 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 
 > **Tip:** Files you upload into the Helpdesk or Form Uploads folders are automatically kept private, since those folders usually hold customer information.
 
-**A video over 50 MB shows a note.** When an upload has a video over 50 MB (up to the 100 MB limit), a strip above the file list names the video and says: "Videos use your site's included bandwidth each time they're watched, and then credits ($0.39 per GB). For long videos, embedding from YouTube or Vimeo costs nothing." The credit price in the strip is the price on your [credit price list](../account/usage-and-billing.md#credits). The strip shows once for each upload. It stays until you click **Got it** or start another upload. It does not stop the upload. See [Website bandwidth](billing-and-usage.md#website-bandwidth) for what is counted.
+**A video over 50 MB shows a note.** When an upload has a video over 50 MB (up to the 100 MB limit), a strip above the file list names the video and says: "Videos use your site's included bandwidth each time they're watched, and then credits ($0.39 per GB). A shorter or smaller video uses less." The credit price in the strip is the price on your [credit price list](../account/usage-and-billing.md#credits). The strip shows once for each upload. It stays until you click **Got it** or start another upload. It does not stop the upload. See [Website bandwidth](billing-and-usage.md#website-bandwidth) for what is counted.
 
 ---
 
@@ -132,6 +132,8 @@ Every file is either **public** or **private**:
 
 When you're picking a file for a public page (for example in the website builder), private files appear greyed out — they can't be placed on a public site.
 
+A private file that arrived by email or a form can be of a type that Files does not accept, such as a web page or a program. You can download it, but you can't make it public. WebNesting says "That file type cannot be made public."
+
 ---
 
 ## Virus Scanning
@@ -173,7 +175,11 @@ WebNesting supports a wide range of file types:
 
 When you upload a video, your browser takes a still from it, one second in (sooner in a very short clip). The still shows on the video's tile in Files, in its details, and on your page under the play button until a visitor presses play. If your browser can't read the video, it uploads without a still and shows a play icon instead. In the **Video** block, a **Cover image** you choose shows in place of the still.
 
-A video can be up to 100 MB, like any file. A video you upload uses your site's included bandwidth each time a visitor watches it, and then credits. For a longer video, put it on YouTube or Vimeo and paste its link into the **Video** block: that costs nothing.
+A video can be up to 100 MB, like any file. A video you upload uses your site's included bandwidth each time a visitor watches it, and then credits. If a video is larger than 100 MB, export it again at a smaller size, such as 1080 or 720 lines, or cut it into parts.
+
+**A Processing badge on a video.** When you make a public video available, WebNesting makes smaller copies of it (1080, 720 and 480 lines) on its own servers. The video's tile shows a spinning badge until they are ready. Point at it to read "Processing". The video plays from the original in the meantime. A private video gets no copies. Once the copies are ready, a Video block on your page plays the smallest copy that fits its frame, so a phone downloads less data. A video that is already small and light keeps its original for its own size.
+
+The smaller copies count toward your storage, and they are deleted with the video. If your workspace has no storage left, WebNesting makes no copies and the original plays.
 
 **A pause badge on a video.** When WebNesting pauses video playback for billing, each public video in Files shows a pause badge. Its details say **Playback: Paused on your sites. See the Billing page.** The video stays in Files, and you can still open and use it in the editor. Only visitors to your sites cannot play it. The **Billing** page says why playback is paused and how to bring it back. See [Paused sites and videos](billing-and-usage.md#paused-sites-and-videos).
 
@@ -184,9 +190,14 @@ A video can be up to 100 MB, like any file. A video you upload uses your site's 
 - Plain text and CSV
 - ZIP archives
 
+### 3D models
+- GLB (`.glb`), up to 100 MB
+
+A 3D model shows a cube icon in Files. If your 3D program saves a `.gltf` file with separate pictures, export it again as one `.glb` file.
+
 ### Files that are not accepted
 
-Files that can run on a web page or on a computer cannot be uploaded to your Files, whatever their name says. These are web pages and scripts (`.html`, `.js`, `.php`, `.xml`), programs (`.exe`, `.sh`), and a file whose content is one of these under a picture's name. WebNesting stops the upload and says "Unsupported file type." If one such file is in a batch, none of the batch uploads. A file in your site's `media` folder that has one of these types is skipped when the site updates.
+Files that can run on a web page or on a computer cannot be uploaded to your Files, whatever their name says. These are web pages and scripts (`.html`, `.js`, `.php`, `.xml`), programs (`.exe`, `.sh`), and a file whose content is one of these under a picture's name. A `.glb` file that is not a real 3D model is refused too. WebNesting stops the upload and says "Unsupported file type." If one such file is in a batch, none of the batch uploads. A file in your site's `media` folder that has one of these types is skipped when the site updates.
 
 > **Tip:** When in doubt, JPEG and PNG are the safest choices for images. Use JPEG for photographs and PNG for graphics with transparent backgrounds.
 

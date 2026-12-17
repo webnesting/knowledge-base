@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-16 2:45pm
+**Last verified:** 2026-12-16 4:33pm
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -103,7 +103,7 @@ Here is how it works:
 
 > **Tip:** Visit the **Billing** section of your account to see exactly what you are being charged for each month.
 
-**Website bandwidth comes with your Websites plan, not with modules.** It is the data one site sends to its visitors: pages, pictures, videos and files. Each site has its own included bandwidth. You do not turn it on or off. The **Usage** page shows it, with the files that sent the most. To lower it, embed long videos from YouTube or Vimeo. See [Website bandwidth](billing-and-usage.md#website-bandwidth).
+**Website bandwidth comes with your Websites plan, not with modules.** It is the data one site sends to its visitors: pages, pictures, videos and files. Each site has its own included bandwidth. You do not turn it on or off. The **Usage** page shows it, with the files that sent the most. To lower it, use shorter or smaller videos. See [Website bandwidth](billing-and-usage.md#website-bandwidth).
 
 ---
 

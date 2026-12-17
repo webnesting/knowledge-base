@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-11-23 6:39pm
+**Last verified:** 2026-12-16 4:33pm
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -73,8 +73,8 @@ While a site is held, its pages do not open. Its pictures, videos and other file
 
 **Ways to lower it:**
 
-- **Put long videos on YouTube or Vimeo** and paste the link into the **Video** block. An embedded video costs nothing in website bandwidth.
 - Look at **Files that sent the most**. If a video is at the top, use a shorter or smaller version of it.
+- **Leave Play on its own off** for a long video. A video that plays by itself is sent to every visitor who reaches it.
 - A visitor loads a video only when they press play. A video no one watches sends almost nothing.
 
 When you upload a video over 50 MB in **Files**, a note reminds you that videos use website bandwidth.
@@ -283,7 +283,7 @@ Each feature add-on and each extra module slot adds to your monthly bill. If you
 
 ### Keep Website Bandwidth Low
 
-To keep a site under its included bandwidth, put long videos on YouTube or Vimeo instead of uploading them. Check **Files that sent the most** on the **Usage** page now and then. See [Website bandwidth](#website-bandwidth).
+To keep a site under its included bandwidth, keep your videos short and upload them at 1080 lines or fewer. Check **Files that sent the most** on the **Usage** page now and then. See [Website bandwidth](#website-bandwidth).
 
 ### Manage Your Files
 

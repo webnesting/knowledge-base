@@ -1,6 +1,6 @@
 # Synced sections
 
-**Last verified:** 2026-12-16 4:02pm
+**Last verified:** 2026-12-16 6:32pm
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 
@@ -91,6 +91,8 @@ To make a property:
 7. Select **Publish everywhere**, so your live pages can use the property.
 
 To see every property of the section, select nothing and open **Settings**. Each property shows how many pages set their own value. You can rename a property there, and every page keeps its value. Deleting a property first tells you how many pages lose their own value.
+
+A property can say "This property no longer changes anything." It filled a link to another website, such as a YouTube link on a **Video**, and that component now shows only what you add yourself. You can delete the property. To show a video again, select the **Video** in the synced section, pick a file under **Video file** and select **Publish everywhere**.
 
 To give one page its own value:
 

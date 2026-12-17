@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-08 3:21pm
+**Last verified:** 2026-12-16 4:33pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
 
@@ -61,9 +61,7 @@ The **Block** dropdown lets you change the type of text block. Options include:
 - **Label (no dot)** -- The same small, spaced-out label as Eyebrow, but never with a dot or line before it. Use it for tags, such as "Brand · Website".
 - **Paragraph (muted)** -- A paragraph in a softer color. Use it for the line under a number or a title. In a Primary or Secondary section it uses the section's text color, and in a Dark section it uses a softer light color, so it stays easy to read. The larger opening paragraph also stays easy to read in those sections.
 - **Display heading** -- The one big title at the top of a page, larger than Heading 1. In a narrow column it gets smaller by itself, so a word stays whole.
-<!-- qc-ignore: seeded-copy-tells until 2026-12-11 owner marketing — the " -- " is this list's own separator, every Block option line uses it -->
-- **Poster heading** -- A name or one short word set as large as your theme's text scale goes, for the top of a portfolio or studio page. In a narrow column it gets smaller by itself, so a word stays whole. Use a short name, because a long word runs wider than a phone screen.
-<!-- qc-ignore: seeded-copy-tells until 2026-12-11 owner marketing — the " -- " is this list's own separator, every Block option line uses it -->
+- **Poster heading**: A name or one short word set as large as your theme's text scale goes, for the top of a portfolio or studio page. In a narrow column it gets smaller by itself, so a word stays whole. Use a short name, because a long word runs wider than a phone screen.
 - **Small heading**: A heading or paragraph that is a little larger and bolder than body text. Use it for the title of a card or a list item. It keeps its own level, so a Heading 2 stays a Heading 2 and your page's heading order does not change. Pick another option in the menu to remove it.
 - **Fit to width** -- Text on one line that fills the width of its column, on a phone and on a wide screen. Use it for an email address or a name that must never wrap. The text size follows the words you type and the width of the column. A very short word, such as "Hi", becomes very large, so your theme may set a limit. A link inside the text still works.
 - **Heading 1** through **Heading 4** -- Different heading levels, from the largest (Heading 1) to the smallest (Heading 4). Use headings to create titles and section headers on your page.
@@ -413,21 +411,24 @@ To animate how a caption appears, select the card, open the **Styler**, pick **f
 
 ### Adding Video
 
-You can add video to your pages within a text block:
+Use the **Video** component:
 
-1. Click into a text block.
-2. Use the **Insert video** button in the text toolbar.
-3. Enter the video URL and (optionally) a poster image URL.
+1. Add a **Video** from the **Media** group in the **Add** panel.
+2. In its settings, under **Video file**, pick a video from **My media**, or upload one there. A video can be up to 100 MB.
+3. Pick a **Shape**. Under **More options**, pick a **Cover image** if you want one.
 
-Videos from YouTube, Vimeo, and other major platforms will embed automatically when you paste the video URL. The video will display as a responsive player that adjusts to fit the available space, so it looks good on all screen sizes.
+To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar and type the address of a video file, such as one that ends in `.mp4`. The address of a YouTube or Vimeo page does not work there.
 
-You can also embed videos using the **HTML** component by pasting an embed code from YouTube, Vimeo, or any other video platform.
-
-> **Tip:** For the best viewing experience, use videos hosted on YouTube or Vimeo. These platforms handle video streaming and quality adjustment automatically, so your visitors always get smooth playback.
+If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. That service can then set its own cookies on your visitors, and your cookie banner does not hold it back.
 
 ### Adding Maps
 
-There is no map block in the **Add** panel. To show a map, add an **HTML** component and paste the embed code from your map service (see below).
+1. Add a **Map** from the **Media** group in the **Add** panel.
+2. In its settings, under **Place**, search for your town and pick it.
+3. Zoom in, then drag the pin, or click the map, to put it on your door.
+4. Type a **Caption**, such as your shop's name. For a "Get directions" link, type your address under **Address for directions**.
+
+The map loads from WebNesting. If you need a map from another service, add an **HTML** component and paste its embed code (see below).
 
 ### Using the HTML Component
 
