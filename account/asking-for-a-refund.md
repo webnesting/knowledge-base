@@ -1,6 +1,6 @@
 # Asking for a refund
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-17 3:42pm
 
 This guide shows how to ask Support for a refund of a charge that was billed in error, and what happens next.
 
@@ -14,6 +14,10 @@ This guide shows how to ask Support for a refund of a charge that was billed in 
 - **Who can ask.** You need permission to manage billing in the workspace.
 
 The full policy is in [Billing and usage](../dashboard/billing-and-usage.md#refund-policy).
+
+## If you want to stop paying
+
+You do not need a refund to stop a plan. You can cancel any plan at any time on the Billing page. **Cancel Plan** ends one plan. **Cancel Everything** ends every plan, site plan and trial at once. Each plan keeps working until the end of the month you already paid for, and ends on the 1st. We do not refund part of a month. A plan whose renewal is unpaid ends at once, and you do not pay for that month. No bill comes after you cancel everything, and it turns auto top-up off, so we do not charge your card again. If you cancel plans one by one, turn auto top-up off yourself. Extra usage from your last month is paid from your credits. What credits do not cover comes off what your workspace includes the next month, and we bill it only if you buy a plan again. Your credits stay on your account and never expire. When you close your account, Support can refund credits you bought and did not use, to the card that paid. Credits we gave you are not refunded.
 
 ---
 
@@ -39,9 +43,9 @@ Select **Download PDF** if you want to attach a copy to your request.
 
 ## Ask Support
 
-1. Select the **⋮** menu in the top bar, then **Get Support**. It opens the contact form on webnesting.com. Or email Support at support@webnesting.com.
+1. Select the **⋮** menu in the top bar, then **Talk to a Person…**. A message box opens, and your message goes to Support with the workspace you have open. Or email Support at support@webnesting.com.
 
-   ![The top bar menu with Get Support highlighted](../images/account/asking-for-a-refund-get-support-menu.png)
+   ![The top bar menu with Talk to a Person highlighted](../images/account/asking-for-a-refund-talk-to-a-person-menu.png)
 
 2. Write from the email address on your account.
 3. Give your workspace name and the invoice number.
@@ -67,6 +71,7 @@ Open the invoice again. Its summary shows the amount under **Refunded**. When th
 
 - **You have no reply.** Send your message again and mention the invoice number.
 - **The 30 days have passed.** Still write to Support and give the dates. Support tells you what is possible.
+- **The bank sent the refund back.** This can happen when the card is closed. The invoice then shows that amount as not refunded, and we email you. We contact you to send the money another way.
 - **The charge was billed correctly.** Use [Usage and billing](usage-and-billing.md) to see how plans and credits are charged.
 
 ---

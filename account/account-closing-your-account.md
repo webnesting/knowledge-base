@@ -1,6 +1,6 @@
 # Closing your workspace or account
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-17 3:42pm
 
 This guide shows how to save what you want to keep, and how to ask Support to close a workspace or your account.
 
@@ -43,8 +43,11 @@ Closing removes your sites, pages, files and contact data. Do these first.
 ## What is kept and for how long
 
 - **A product you turn off.** Its data is permanently deleted 30 days after it turns off, unless you turn it back on. **Delete now** deletes it at once.
-- **Backups.** WebNesting keeps backups of its databases for 30 days. A deletion reaches the backups when that time passes.
-- **Your final invoice.** Plans you already paid for are not refunded when you close. See [Billing and usage](../dashboard/billing-and-usage.md).
+- **A product's files and emails.** After a product's data is deleted, WebNesting deletes the files its records held, usually within a few minutes. For Helpdesk, that includes the saved copy of each email it received. A file that something else still uses stays. Pictures in your **Files** library stay until you delete them there. See [Workspace products](../dashboard/workspace-products.md#disabling-a-product).
+- **A person you erase.** **Erase for Good** on a contact deletes their contact record at once. The form entries linked to their contact, and the files sent with them, usually go a few minutes later. Their Helpdesk tickets and some other records stay. See [Requesting a copy of your data](requesting-your-data.md#if-they-ask-you-to-remove-them) for the full list.
+- **Backups.** WebNesting keeps backups of its databases, and the files you delete, for 30 days. A deletion reaches them when that time passes. If WebNesting restores a backup before then, it erases each person you erased again.
+- **Your final invoice.** Support confirms your closing date in writing. We do not refund the month in progress. An invoice we sent before the closing date stays due, unless a cancel voided it. No new bill comes for a prepaid plan. A contract plan bills its use up to the closing date. See [Billing and usage](../dashboard/billing-and-usage.md#refund-policy).
+- **Your credits.** Support can refund the credits you bought and did not use, to the card that paid. Your newest purchase is refunded first. If the card does not take the refund, the credits stay on your account and Support contacts you to send the money another way. Credits we gave you are not refunded. Mention the credits when you ask Support to close your account.
 
 ---
 

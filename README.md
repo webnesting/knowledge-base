@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-08 6:36pm
+**Last verified:** 2026-12-17 3:42pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -13,6 +13,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Creating a website](account/creating-a-website.md) | Create a new website and launch its admin dashboard |
 | [Managing your websites](account/managing-your-websites.md) | View, access, edit, and delete your websites |
 | [Usage and billing](account/usage-and-billing.md) | Understand pricing, view usage, pay bills, and manage costs |
+| [Getting help](account/getting-help.md) | Reach Support, when a person answers, and what to put in your message |
 | [Asking for a refund](account/asking-for-a-refund.md) | Find the invoice, ask Support, and see how a refund reaches you |
 | [Closing your workspace or account](account/account-closing-your-account.md) | Save what you need, then ask Support to close a workspace or your account |
 | [Moving a site to someone else](account/moving-a-site-to-someone-else.md) | Add a team member or ask Support to transfer a workspace |

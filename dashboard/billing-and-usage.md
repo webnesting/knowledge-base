@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-12-16 4:33pm
+**Last verified:** 2026-12-17 3:42pm
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -134,7 +134,7 @@ If you turn a site module off, it becomes read-only and frees its slots. Nothing
 
 ### Cancel a Plan and Where We Sell
 
-To stop a Marketing, Helpdesk, Tasks or API plan, select **Cancel Plan** on its row under **Your Plans** on the **Billing** page. The plan runs to the end of the month you paid for. Until then, select **Keep Plan** to undo the cancel. See [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+To stop a Marketing, Helpdesk, Tasks or API plan, select **Cancel Plan** on its row under **Your Plans** on the **Billing** page. The plan runs to the end of the month you paid for. Until then, select **Keep Plan** to undo the cancel. See [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan). To end every plan, live website and trial at once, select **Cancel Everything** under **Your Plans**. See [Cancel everything](../account/usage-and-billing.md#cancel-everything).
 
 Paid plans, free trials and credits are for billing addresses in the United States for now. See [Where paid plans are available](../account/usage-and-billing.md#where-paid-plans-are-available).
 
@@ -224,11 +224,13 @@ The Usage page shows counts, never money.
 
 **What is refunded.** WebNesting refunds a charge it billed in error in full. An error is a bug, a duplicate charge or a wrong figure.
 
-**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either.
+**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either, with one exception. When you close your account, Support can refund the credits you bought and did not use, to the card that paid. Credits we gave you are not refunded.
 
 **How long you have.** Ask within 30 days of the invoice date.
 
-**How to ask.** Open a Billing ticket with Support. WebNesting approves each refund, and Support tells you the result. Step by step: [Asking for a refund](../account/asking-for-a-refund.md).
+**How to ask.** Select the **⋮** menu in the top bar, then **Talk to a Person…**, or email support@webnesting.com. WebNesting approves each refund, and Support tells you the result. Step by step: [Asking for a refund](../account/asking-for-a-refund.md). A person answers within one business day: see [Getting help](../account/getting-help.md).
+
+**When you cancel.** You can cancel any plan at any time on the Billing page. **Cancel Plan** ends one plan. **Cancel Everything** ends every plan, site plan and trial at once. Each plan keeps working until the end of the month you already paid for, and ends on the 1st. We do not refund part of a month. A plan whose renewal is unpaid ends at once, and you do not pay for that month. No bill comes after you cancel everything, and it turns auto top-up off, so we do not charge your card again. If you cancel plans one by one, turn auto top-up off yourself. Extra usage from your last month is paid from your credits. What credits do not cover comes off what your workspace includes the next month, and we bill it only if you buy a plan again. Your credits stay on your account and never expire. A plan that went up in price less than 14 days ago ends at once when you cancel, and we refund the unused part to your card. See [Cancel everything](../account/usage-and-billing.md#cancel-everything).
 
 ### How a refund reaches you
 
@@ -236,6 +238,7 @@ An approved refund goes back to the card that paid the invoice, or WebNesting ca
 
 - **A plan invoice refunded in full** ends those plans on the next 1st. You keep them until then. A live website whose plan ends goes offline on that 1st. To keep it live, pick a plan for it again before then.
 - **A credit purchase refunded** takes back the credits you have not spent first.
+- **A card refund the bank sends back.** Sometimes a bank cannot put a refund on the card, for example when the card is closed. The invoice then shows that amount as not refunded. We email you and contact you to send the money another way.
 
 Your activity log records each refund.
 

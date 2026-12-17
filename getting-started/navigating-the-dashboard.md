@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-16 2:45pm
+**Last verified:** 2026-12-17 3:42pm
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -58,9 +58,9 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 - **Files** -- Opens the File Manager, where you can browse everything your workspace stores.
 - **Notification bell** -- Shows what needs your attention. Click through to your activity feed.
-- **⋮ menu** -- Quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Get Support**.
+- **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Talk to a Person…**. **Talk to a Person…** opens a message box that goes to our Support team. A person answers within one business day.
 
-![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback…, Documentation and Get Support](../images/getting-started/navigating-toolbar-menu.png)
+![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback…, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)
 - **Your avatar** -- Opens a menu with **Manage Account**, an out-of-office setting, a **Dark Mode** switch, the language choice and **Sign Out**.
 
 > **Tip:** Dark mode lives in the avatar menu on the far right. It is not just a style preference -- if you work in a dimly lit room, dark mode can be easier on your eyes. Your choice is remembered.
