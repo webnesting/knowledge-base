@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-16 4:33pm
+**Last verified:** 2026-12-16 7:30pm
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -27,7 +27,7 @@ The exact button labels vary by app, but the flow is always the same:
 1. In your AI app, open its **Connectors** (sometimes called "MCP servers" or "Integrations") settings and choose to **add a connector**.
 2. Paste the WebNesting address: `https://webnesting.app/mcp`.
 3. Your browser opens to **WebNesting**. Sign in the way you normally do (your browser may already have you signed in).
-4. You'll see a short approval screen titled **Connect {your AI app}**. It says the app wants to connect and act as you, with your account and your permissions. Pick **which workspaces** the AI may access — tick one or several. If you only have one workspace, it's selected for you.
+4. You'll see a short approval screen titled **Connect {your AI app}**. It says the app wants to connect and act as you, with your account and your permissions. Check the web address beside the name: that is where your approval goes, and any app can choose its own name. An app on your own computer says so. Pick **which workspaces** the AI may access. Tick one or several. If you only have one workspace, it's selected for you.
 5. Click **Connect {your AI app}**. A page says **You're connected**, and you can return to your AI app, which is now linked. That's it — no token to copy, nothing to keep secret.
 
 ![The approval screen, with its list of workspaces and the Example workspace ticked in orange](../images/dashboard/connecting-ai-tools-approval-screen.png)
@@ -45,7 +45,7 @@ The AI is signed in as **your** WebNesting account, so:
 - **It can only do what you can do.** If you can't edit a site, neither can the AI. If your access changes later, the AI's access changes with it — instantly.
 - **It meets the same account and billing checks as you.** Your email address must be verified, as it must be for the dashboard. If you change your email, the AI stops working until you verify the new address. If a product's plan goes on hold for an unpaid invoice, the AI can still read that product but cannot change it, and it gives you the link to the **Billing** page.
 - **It only touches the workspaces you picked** when connecting. It can never reach a workspace you didn't select, and never one you're not a member of.
-- **Your changes are labelled.** Anything the AI does shows up in your **Activity Log** marked with the app that made it — for example "via Claude Desktop" — right next to changes you made yourself in the browser.
+- **Your changes are labelled.** Anything the AI does shows up in your **Activity Log** marked with the app that made it and its address, for example "via Claude (claude.ai)", right next to changes you made yourself in the browser.
 - **Teammates in the Builder see the AI work.** When the AI changes a page someone has open in the Builder, they see the change live, with a chip that names the AI. They can revert its last change or pause AI edits on that page. See [When an AI Tool Edits the Page](../website-builder/builder-overview.md#when-an-ai-tool-edits-the-page).
 
 ---
@@ -56,9 +56,9 @@ The AI is signed in as **your** WebNesting account, so:
 
 - Read your content, sites, contacts, usage, and billing summary. It is told your timezone and each site's, so when it tells you when something happened, it can say it in your time.
 - Tell you where your website bandwidth went this month, with the same numbers as the **Usage** page: the GB your sites sent so far, the GB for each site and the 10 files that sent the most. With an Enterprise contract, it also tells you the free GB you have left. It also tells you when video playback on your sites is paused for billing, and why. You need permission to view billing information, the same as for the Billing page.
-- Create and update content — pages, articles, events, products, and other module records.
+- Create and update content: pages, articles, events, products, and other module records. It needs your yes first when a change would delete items inside a record, such as some of an event's dates, or would send a form's answers to a new email address or web address.
 - Turn on a content module for a site — but only after it shows you the monthly price and you say yes.
-- Delete a record — but only after it describes what will be removed and you confirm.
+- Delete a record, but only after it describes what will be removed and you confirm. If the record changes after you said yes, the AI has to show it to you again.
 - Work with your contacts, companies, lists and tags; your Marketing campaigns, automations and templates; your Help Desk tickets and settings; your Tasks projects, tasks and time; and your Internal Docs — the same things you can do on those pages.
 - Change an element on a page, a layout, a synced section or an email that is built in the Builder: its text, its settings, or its HTML. Anyone with that page open in the Builder sees the change as it happens. They can revert it or pause AI edits on that page. While a page is paused, the AI can't change its elements and their styles, its text in any language, its settings, its custom code or the synced sections on it, and it tells you so.
 - Add, move, copy, group, ungroup and remove elements on a page, a layout, a synced section or an email built in the Builder, one at a time, the way you do with the Add panel, by dragging, or with **Duplicate**, **Group**, **Ungroup** and **Delete**. A new element comes with the same starting content as one you drop in yourself. Removing an element needs your yes first, after the AI tells you what goes. Anyone with the page open sees each change at once and can revert it.
@@ -72,8 +72,9 @@ The AI is signed in as **your** WebNesting account, so:
 - Read your site's theme, make a custom theme from it with your own colors, and switch your site to a theme, after it tells you that the whole site's look changes and you say yes.
 - Do what the buttons on those pages do: add a contact to a list, assign or close a ticket, add an internal note, mark a task done, start a timer, copy a campaign, and more.
 - Send a campaign's test email — always to your own email address, never to anyone else.
-- Send a campaign, schedule it, pick an A/B test's winning version, email a ticket reply, merge two tags, or remove a contact from a site — but only after it shows you exactly what will happen (who gets the email, what it says, what is removed) and you say yes.
-- Read your Help Desk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app, for example "via Claude Desktop".
+- Send a campaign, schedule it, pick an A/B test's winning version, email a ticket reply, merge two tags, or remove a contact from a site, but only after it shows you exactly what will happen (who gets the email, what it says, what is removed) and you say yes. If the email or its list of people changes before it goes out, the AI shows you the new version and asks again.
+- Turn on a Marketing automation, change one that is already on, or change a campaign that is scheduled or sending. Each of these also needs your yes.
+- Read your Help Desk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app and its address, for example "via Claude (claude.ai)".
 - Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as an ad platform token, is never shown to it. Hiding your whole site from search engines needs your yes first.
 - Add, change and list your **URLs and Redirects**: send an old address to a new page, show a page at a second address, or send visitors to another website. It checks that the page exists and that an outside address is a full web address, so a redirect never silently does nothing.
 - Work in a micro site. Name the micro site and the AI reads and changes that micro site's pages, entries, settings, redirects, custom code, theme and Builder content. Leave the micro site out and it works in the main site. It can list your micro sites. It can also change a main site entry for one micro site, hide it there, show it again, or go back to the main site's version, like the row menu in a micro site's list. It can also show you a picture of a micro site's page with that micro site's look, search one micro site, and copy the theme a micro site wears. If your role works in only some micro sites, the AI works in only those.
@@ -127,7 +128,7 @@ Some older AI apps can only connect to tools running on your own computer (a "st
 
 ## Disconnecting
 
-Your account has a **Connected Apps** page with every AI tool you connected. It shows the workspaces each one can reach, when it was last used and when you connected it. Nobody else in your workspace sees your list, and you don't see theirs.
+Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. Nobody else in your workspace sees your list, and you don't see theirs.
 
 1. Click your avatar in the top-right corner of any page and choose **Manage Account**.
 2. Select **Connected Apps**.
@@ -150,7 +151,7 @@ If you did not approve the tool, use the link in the email to reset your passwor
 - Signing out leaves your AI tools connected, on one device or everywhere. If you lost a laptop or stopped trusting a tool, disconnect it on this page.
 - Resetting a forgotten password disconnects every AI tool. When you change your password on the **Security** page, you choose: the box **Also disconnect my AI tools** is on until you turn it off. You can connect each tool again later.
 - Some AI apps cancel the connection when you remove the connector inside the app, and some don't. If the app is still in your list afterwards, disconnect it here.
-- A connection nobody uses for 30 days stops working, and the app needs your approval again. It stays in your list until you disconnect it.
+- A connection nobody uses for 30 days stops working, and it leaves this list. To use the app again, connect it and approve it again.
 
 ---
 
