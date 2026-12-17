@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-11-28 5:19pm
+**Last verified:** 2026-12-16 7:12pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -326,6 +326,10 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 ### Who gets campaign notices
 
 WebNesting emails you when a campaign is paused, when a campaign did not send, and when automation emails are waiting for allowance. You always get these emails.
+
+You get a notice when an automation stops. An email step with no template (deleted or empty) stops it. So does a step that fails three times. WebNesting tries a failed step again after 5 minutes and after 30 minutes. The automation pauses at that step, so no email is skipped. You get one notice a day for each automation.
+
+If you press **Send** again while a campaign is sending, the page says "This campaign is already sending." Your contacts get the email once. A campaign that stops part way finishes by itself within the hour. The emails that did not leave are marked failed and are not sent later. Their share of your allowance comes back.
 
 To send them to your team as well, open the Marketing settings page and find **Campaign Notices**. Pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. If you pick no Team, only you get them.
 
