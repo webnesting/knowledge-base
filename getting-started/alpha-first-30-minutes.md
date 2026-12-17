@@ -1,6 +1,6 @@
 # Your first 30 minutes
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-16 7:22pm
 
 WebNesting is in alpha. This checklist shows what you should be able to do in your first 30 minutes. Work through it in order. If a step does not work, or takes longer than it should, that is a finding: tell us with **Send feedback** (see the last section).
 
@@ -38,6 +38,6 @@ You are done when you can tick all six boxes.
 
 ## Tell us what went wrong
 
-Click the **⋮** menu in the top bar, then **Send Feedback…**. Pick what it is about (something is not working, an idea, or a question), say which step you were on and what you expected, and click **Send**. Your message goes to our helpdesk. The box works on every screen.
+Click the **⋮** menu in the top bar, then **Send Feedback…**. Pick what it is about (something is not working, an idea, or a question), say which step you were on and what you expected, and click **Send**. Your message goes to our helpdesk. If the answer is lost and you click **Send** again, we still get one message. Text you typed before your session ended is waiting in the box after you sign in. You can send 10 messages an hour, and the box shows its messages in your language. The box works on every screen.
 
 ![The top bar menu with Send Feedback… ringed below Workspace Settings](../images/getting-started/alpha-first-30-minutes-send-feedback.png) Before you write, you can check the [known issues and recent changes](https://webnesting.app/whats-new).
