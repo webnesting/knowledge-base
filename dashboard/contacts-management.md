@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-11-28 5:55pm
+**Last verified:** 2026-12-17 2:35pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -124,6 +124,8 @@ This section holds the settings that decide what you may send this person.
 
 Setting someone to **Subscribed** is what makes them reachable by workspace-wide campaigns, so only do it for people who have genuinely agreed to hear from you.
 
+Setting someone to **Subscribed** does not put them back on a list they left. The **Lists** section shows such a list as **Left on** with the date, and campaigns to that list skip them. When they ask to join again, choose **Add Back** next to the list and confirm. Adding them from the picker or importing their address in a CSV keeps them off the list too, and tells you so. After you set a contact to **Subscribed**, the page says how many lists they stay off.
+
 You can't pick **Bounced** yourself. WebNesting sets it when an email to the contact fails for good (the address does not exist), and campaigns then skip the contact. If the address was wrong and you have fixed it, you can set the status back to **Subscribed**. An email that fails only for now, for example because the mailbox is full, does not change the status.
 
 When a contact marks one of your emails as spam, WebNesting sets them to **Unsubscribed** and unsubscribes them from your lists, the same as if they had used the unsubscribe link. Campaigns skip them. The **Lists** section on their page still names each list, marked **Unsubscribed**. Point at it to see when they unsubscribed. The campaign's **Marked as spam** count on its **Performance** tab goes up by one.
@@ -135,7 +137,7 @@ When a contact marks one of your emails as spam, WebNesting sets them to **Unsub
 When someone creates an account on one of your websites, they appear in your Contacts, and their page shows a **Sites** section: which sites they belong to, when they joined, when they last signed in, and whether they opted in to marketing email on each site. Site opt-ins are separate from the workspace-wide email marketing setting above -- a campaign sent to one site's audience reaches the people who opted in on that site.
 
 - **Remove from this site** takes away their account on that one site and leaves the rest alone.
-- Removing them from their **last** site deletes the whole contact -- their login, marketing history, and record. The confirmation message tells you when that is about to happen.
+- Removing them from their **last** site erases the whole contact for good, the same as **Erase for Good** below. The confirmation message tells you when that is about to happen.
 
 You can also filter your contact list by site. **Export CSV** always downloads exactly what the list is showing -- the same filters, search, and sort order -- and confirms what the file held ("Downloaded contacts.csv -- 23 contacts matching your filters"). The file includes each contact's email, name, phone, company, status, tags, sites, and when they were added -- in your own timezone (the one on your profile, or your workspace's), which the column heading names, for example **Created (America/New_York)**.
 
@@ -149,7 +151,9 @@ Sometimes one person ends up as two contacts, for example after signing up with 
 4. Where the two records disagree, for example on email or phone, choose which value to keep.
 5. Click **Merge and Delete Duplicate**.
 
-The kept contact gets the duplicate's tickets, campaign history, automations, notes, tasks, lists, tags, site memberships and form submissions, and then the duplicate is deleted. Custom table entries that name the duplicate in an Owner Contact column move to the kept contact too. If either record unsubscribed from email or from a list, the kept contact stays unsubscribed. A merge never makes anyone receive email they opted out of. If both records have their own password for the same website, WebNesting asks you to remove one of them from that site first.
+The kept contact gets the duplicate's tickets, campaign history, automations, notes, tasks, lists, tags, site memberships and form submissions, and then the duplicate is deleted. Custom table entries that name the duplicate in an Owner Contact column move to the kept contact too. Form entries and those custom table entries move in the background, so they reach the kept contact within a few minutes. If either record unsubscribed from email or from a list, the kept contact stays unsubscribed. A merge never makes anyone receive email they opted out of. If both records have their own password for the same website, WebNesting asks you to remove one of them from that site first.
+
+When a person can sign in to your website and the merge drops the address they use for that, WebNesting sends that address one email about the change. Links in older emails to the dropped address, such as a password reset or a sign-up link, stop working.
 
 ### Downloading a Person's Data
 
@@ -163,7 +167,32 @@ The file holds only the tasks and helpdesk tickets you can open. Your role decid
 2. At the bottom of the right side, click **Delete Contact**.
 3. Confirm the deletion.
 
-Deleted contacts are moved to the trash and can be restored if needed.
+Deleted contacts are moved to the trash and can be restored if needed. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
+
+### Erasing a Contact for Good
+
+Use **Erase for Good** when a person asks you to remove their data. You cannot undo it, and the contact does not go to the trash. You need permission to delete contacts.
+
+1. Open the contact.
+2. At the bottom of the right side, click **Erase for Good**.
+3. Read the list of what goes. It shows how many form entries the person sent on your sites.
+4. Type the person's email address.
+5. Click **Erase for Good**.
+
+WebNesting deletes the person's contact record, website login, lists, tags, marketing history and your team's notes about them at once. Next it deletes the form entries linked to their contact on every site in your workspace, and the files sent with those entries. This usually takes a few minutes, and the **Contacts** page shows a note while it runs.
+
+Some data stays after the erase:
+
+- Helpdesk tickets no longer link to the contact, but their messages still show the person's name, email address and words. To delete them for good, email Support and name the tickets.
+- A file that another form entry or a ticket reply also uses stays there.
+- Form entries sent with the same email address but not linked to the contact stay.
+- Tasks about the person stay. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
+- The workspace activity log can still show their email address. To remove those entries, email Support.
+- Copies outside WebNesting stay, such as a CSV you exported or data an integration sent to another service.
+
+[If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.
+
+If WebNesting cannot reach one of your sites, the note says the erase stopped, and some form entries or files are still there. Click **Try Again** on the note. If it stops again, email Support.
 
 ---
 
@@ -249,7 +278,7 @@ If you end up with duplicate or overlapping tags (like "VIP" and "Vip"), you can
 3. Choose which tag to keep.
 4. Click **Merge Tags**.
 
-Every contact that had one of the merged tags keeps the tag you kept, and the other tags are deleted. This can't be undone, so double-check your choice before merging.
+Every contact that had one of the merged tags keeps the tag you kept, and the other tags are deleted. A form that added a merged tag to its contacts now adds the tag you kept. The forms change in the background, so on a large account this can take a few minutes. A form entry sent in the meantime still gets the tag you kept. This can't be undone, so double-check your choice before merging.
 
 ---
 

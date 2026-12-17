@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-16 6:18pm
+**Last verified:** 2026-12-17 2:04pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -188,6 +188,10 @@ When the customer's email program quoted earlier messages below the reply, the H
 
 Every email and attachment gets a virus check when it arrives. While the check runs, you see the start of the email's text and a note, and the full email appears when the check is done. An email with a threat is quarantined. You can read the start of its text, but you cannot open or download it. A picture in the email that is quarantined or still being checked is listed by name above the email.
 
+Your workspace takes in up to 2 GB of files a day from incoming email and form visitors together. After that, emails still become tickets, but their files are not kept until the next day. The ticket's activity says so, and the workspace owner gets one email that day. Ask the customer to send the files again.
+
+The ticket's activity also names a file we could not keep for another reason, for example an empty file. When we cannot finish the virus check of an email after a week of tries, the email stays locked, and the ticket's activity says so. If it had files, ask the customer to send them again.
+
 If an email cannot be shown, you still see the start of its text and a **Download Original** link, so you can open it in your own email program.
 
 ---
@@ -212,11 +216,39 @@ To copy a colleague or another person on a reply, click **CC** and type their em
 
 > **Important:** Double-check whether you are writing a reply or an internal note before sending. Replies are visible to the customer, so make sure internal discussions stay in internal notes.
 
+### When a Reply Was Not Sent
+
+A reply can be saved in the conversation while its email does not leave. It then has a red **Not sent** label, and the reason is under it. For example, the workspace reached a sending limit, or the customer's address was not accepted.
+
+1. Read the reason under the reply.
+2. Fix what it names, such as a wrong email address.
+3. Click **Send Again**.
+
+The label goes away when the email leaves. If you click the button twice, the customer still gets one email. Your first-response time counts from the reply that was sent.
+
+**Not confirmed** means the email service did not answer us, so the customer may already have the reply. Ask them first, because **Send Again** can give them a second copy.
+
+A reply never leaves without a file you attached to it. When we cannot send one of its files, the reply shows **Not sent**, and the ticket's activity names the file. The reason under the reply tells you what to do:
+
+- The virus check has not released the file yet. Wait for the check, then click **Send Again**.
+- The file is not in your files any more. Delete the reply, write it again and attach the file.
+- We could not read the file. Click **Send Again** in a few minutes.
+
+### When a Customer's Reply Opens a New Ticket
+
+An email to a ticket's reply address joins that ticket when it comes from the customer, from a person copied on the ticket, from someone who wrote on the ticket, or from a member of your workspace. Any other email to that address opens a new ticket, so a stranger never reads along on your customer's ticket. We keep the text and the files of the email in every case. A line in the new ticket's activity says why:
+
+- The sender is not on the ticket, for example because the customer answered from a second address. The line names the first ticket. Later emails from that address stay in the new ticket.
+- The ticket is not here any more, because someone deleted it or the Helpdesk data was deleted. The line names the old ticket number. Ticket numbers go on after a deletion, so an old reply never reaches a new customer's ticket.
+- The reply address was damaged on the way, so we cannot tell which ticket it answers.
+
+An email that does not become a ticket at all, for example one with no sender address, gets a line in your workspace's activity log with its sender and subject.
+
 ### Editing and Deleting Your Notes
 
 To fix or remove an internal note you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. An edited note is marked **edited**, and anyone you newly @-mention while editing is notified. Deleting asks you to confirm and can't be undone.
 
-Replies can't be edited or deleted once they're sent — they've already been emailed to the customer, so the ticket always matches what's in their inbox. Messages from the customer can't be changed either. You can only edit or delete your own notes.
+Once a reply is sent, you can't edit or delete it, so the ticket always matches what's in the customer's inbox. Messages from the customer can't be changed either. You can edit or delete your own notes, and your own replies that show **Not sent**.
 
 ### Attaching Files to a Reply
 
@@ -465,6 +497,8 @@ If you've already connected a Google account in this workspace that isn't poweri
 
 **Fastest setup — no DNS changes required.** Existing email history at that address can be imported into tickets in one click after OAuth completes. Importing is quiet: nobody is emailed about the old messages, they don't start SLA timers or automations, and conversations older than the window you choose come in already closed.
 
+The import window shows how many emails it could not read, as **not read**. Click **Import Again** to go through the same dates once more. Emails that are already here are not added twice.
+
 ### Option 2: Connect Outlook / Microsoft 365 (OAuth)
 
 > **Coming soon.** Outlook OAuth is not yet available. In the meantime, use Option 3 (your own subdomain) or Option 5 (IMAP with an Outlook app password) instead.
@@ -486,7 +520,7 @@ Example: keep your existing Gmail at `you@example.com` for personal mail, but ro
    ```
 5. Click **Verify** on the records list. When DNS has updated (usually 5-15 minutes), we find the record and switch on incoming mail for you. If we cannot switch it on, the page says why and you can click **Verify** again. Then **every address at `*@help.example.com` works automatically**, including `support@`, `billing@`, `careers@` and any other name you want. We catch them all and route by recipient prefix to the right team.
 
-One workspace can receive mail for an address domain such as `help.example.com`, and a second workspace that tries to use it sees "This domain already receives mail in another workspace."
+One workspace can receive mail for an address domain such as `help.example.com`, and a second workspace that tries to use it sees "This domain already receives mail in another workspace. If the domain is yours, contact support." If another domain in your own workspace already receives that mail, the page says so. Turn incoming mail off there first.
 
 **Why this is different from Option 4 (verified domain):**
 - Option 4 sets up *outbound* signing on your apex domain. It doesn't change where mail arrives.
@@ -521,6 +555,10 @@ For Zoho, FastMail, ProtonMail (via Bridge), your own SMTP server, or any provid
 3. The wizard offers one-click presets for common providers (Gmail, Outlook, Fastmail, iCloud, Yahoo, ProtonMail) — pick one or fill in custom server + port + TLS.
 4. Enter your username + **app password** (not your regular account password — most providers block IMAP with the regular password for security).
 5. Save → we run a live LOGIN + SELECT INBOX test → you're live.
+
+We check the inbox for new mail every minute. After an interruption we read on from the last email we saved, so mail that arrived in between still becomes tickets.
+
+When we cannot reach your mail server or sign in to it for an hour, **Settings → Email** shows a message with the inbox's name and the time the trouble began. Your new mail waits on your server until we can read it again. Click **Check Settings** to correct the server, the user name or the password. The server needs a public address: we do not connect to an address on a private network.
 
 ### Multiple inboxes (`support@`, `billing@`, `careers@`)
 
@@ -639,9 +677,9 @@ Open **All** in the Helpdesk menu and click the **Filtered** tab. Each email sho
 
 - **Restore** turns the email into a normal open ticket. Notifications, the automatic reply and automations run then, as if the email had just arrived.
 - **Always Allow Sender** adds the sender to Never Filter and restores the email.
-- **Delete Forever** deletes the email now.
+- **Delete Forever** deletes the email now, with its attached files and the saved copy of the email.
 
-The Helpdesk deletes each filtered email 30 days after it was filtered. Filtered email stays out of your ticket counts, the sidebar numbers, reports and SLA times.
+The Helpdesk deletes each filtered email 30 days after it was filtered, with its attached files and the saved copy of the email. Filtered email stays out of your ticket counts, the sidebar numbers, reports and SLA times.
 
 ### Filter Sender From a Ticket
 
@@ -653,7 +691,7 @@ When a ticket does not belong in your list, open it and click **Filter Sender**.
 
 If the sender has other open tickets, a checkbox offers to move those too, and says how many it moves. It stays off until you tick it.
 
-> **Tip:** A ticket counts on your plan once a reply goes out for it. An email that a filter moves to Filtered, and that nobody answers, does not count. A ticket you delete stops counting.
+> **Tip:** A ticket counts on your plan once a reply goes out for it. An email that a filter moves to Filtered, and that nobody answers, does not count. A ticket you delete stops counting. If the customer replies to it later, the reply opens a new ticket.
 
 ---
 
@@ -679,7 +717,11 @@ Your team is also notified inside the app either way, so turning a team email of
 
 **Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
 
-**Replies your team writes always go out.** Someone chose to send those, so no switch stops them.
+**When automatic emails come back.** If too many automatic emails from one inbox go to addresses that do not work, or get marked as spam, we pause the automatic emails of that inbox and email the workspace owner. New tickets still open. To start them again, open **Settings**, then **Email**, look at your latest tickets for made-up addresses, and click **Turn Back On** beside the inbox. An inbox connected to Gmail or Outlook is never paused this way.
+
+**When an automatic email could not be sent.** The ticket says so, with the reason. Open the ticket and look for the line in its activity. The customer did not get the email, so write a reply if they need to know.
+
+**Your team's own replies ignore these switches.** Someone chose to send them, so turning an automatic email off never holds back a reply.
 
 ### Turning Off Automatic Emails for One Person
 

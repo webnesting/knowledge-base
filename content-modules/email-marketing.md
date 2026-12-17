@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-16 7:12pm
+**Last verified:** 2026-12-17 2:04pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -108,7 +108,7 @@ More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them)
 2. Tick the box on its row, then click **Delete** in the bar that appears. You can tick several contacts to remove them together.
 3. Confirm the deletion.
 
-Deleted contacts are moved to the trash and can be restored if needed.
+Deleted contacts are moved to the trash and can be restored if needed. When a person asks you to remove their data, open the contact and use **Erase for Good** instead. See [Erasing a Contact for Good](../dashboard/contacts-management.md#erasing-a-contact-for-good).
 
 ---
 
@@ -212,7 +212,11 @@ The Email Marketing product includes an **Email Signup** component that you can 
 4. Drag the component onto your page.
 5. Save your page.
 
-The signup form includes an email field and a subscribe button. Visitors enter their email, click subscribe, and they are added to your contact database and see your thank-you message. If you've turned on **Ask new subscribers to confirm by email** (see [Marketing Settings](#marketing-settings)), they're asked to check their email instead, and they start getting your marketing emails once they click the link in it.
+The signup form includes an email field and a subscribe button. Visitors enter their email, click subscribe, and they are added to your contact database and see your thank-you message. If you've turned on **Ask new subscribers to confirm by email** (see [Marketing Settings](#marketing-settings)), they're asked to check their email instead, and they start getting your marketing emails once they click the link in it. One address gets at most one of these emails an hour and three a day.
+
+A signup joins only the list your component shows, and it starts that list's automations. A person you deleted from Contacts can sign up again. With confirm by email on, they get the link, and their click brings the contact back. With it off, the contact comes back at once and keeps its opt-outs.
+
+A spam check runs in the visitor's browser with each signup. If it fails, for example on a page that was open for more than 30 days, the form asks the visitor to reload the page and send again. With JavaScript turned off, a line on the form says it needs JavaScript.
 
 ### Customizing the Signup Form
 
@@ -293,7 +297,7 @@ You can show or hide part of an email depending on the recipient -- for example,
 
 > **Tip:** Send yourself a test before sending to a real list. It is the fastest way to catch a broken link or an image that did not load.
 
-You can send 20 test emails an hour. This counts every **Send Test** you click, on campaigns and on inboxes. When you reach it, WebNesting tells you how many minutes until you can send the next one. A test email also counts toward your **Daily Send Limit**, if you set one. When today's limit is used up, the test is not sent until midnight.
+You can send 20 test emails an hour. This counts every **Send Test** you click, on campaigns and on inboxes. When you reach it, WebNesting tells you how many minutes until you can send the next one. A test email also counts toward your **Daily Send Limit**, if you set one. When today's limit is used up, the test is not sent until midnight. If the shared WebNesting address has reached its limit, or sending from it is slowed or stopped, the message after you click says so and tells you what to do.
 
 ### Seeing how a campaign did
 

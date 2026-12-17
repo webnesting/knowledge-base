@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-11-24 9:22am
+**Last verified:** 2026-12-17 2:35pm
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -115,7 +115,7 @@ Each product is a plan with a flat monthly price and an included amount that sta
 
 With two or more paid plans, your highest-priced plan is full price and every other plan is 5% off with two plans and 10% off with three or more. The details, what happens at a limit, and how credits work: [Usage and billing](../account/usage-and-billing.md).
 
-Plans also list items we plan to launch, marked **Coming soon**. This includes AI search optimization on every Websites plan and the Payments, Memberships, Bookings, Restaurant ordering and Online courses modules. A coming soon item shows no price and no switch. You cannot buy or turn it on yet, and it never changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
+Plans also list items we plan to launch, marked **Coming soon**. These are AI search optimization on every Websites plan, the Payments, Memberships, Bookings, Restaurant ordering and Online courses modules, and 21 add-ons for Helpdesk, Tasks, Marketing and API plans. An add-on shows its name and the **Coming soon** label. A module shows the label and a greyed slot count. Neither shows a price or a switch. You cannot buy or turn any of them on yet, and none changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
 
 The **Cost Calculator** on the **Billing** page only works out a price. Nothing you pick there changes your plans or charges you. Select **Change your plans in Products** to go to **Settings** > **Products**.
 
@@ -172,13 +172,19 @@ Once a product is off, its row shows a banner with:
 
 - **Turn back on** -- turns the product back on with its data, as long as it's before the deletion date.
 - **Delete now** -- permanently deletes the product's data right away instead of waiting. You'll be asked to type your workspace name to confirm, because this can't be undone.
-- **Download a copy** -- makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails you a download link that works for 7 days. Your contacts are not included -- they stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
+- **Download a copy** makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails you a download link that works for 7 days. If a file could not go in, `files-left-out.txt` in the copy names it and says why. Your contacts are not included. They stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
 
 > **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that -- turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception -- it is free, so its documents are kept for as long as you like.
 
 > **Helpdesk and your sites' knowledge bases:** once Helpdesk is off, the public knowledge base comes off each of your sites, but its articles are kept with the rest of your Helpdesk data. Turn Helpdesk back on and the knowledge base returns to your sites as it was; if the 30 days run out (or you choose **Delete now**), the articles are deleted along with your tickets.
 
-> **Storage:** files the product stored (for example ticket attachments or campaign images) still count toward your workspace storage while they are being kept.
+> **Files and emails:** when the 30 days end, or you select **Delete now**, WebNesting deletes the product's records. Next it deletes the files those records held, usually within a few minutes. For Helpdesk, that is each file that came in with an email and the saved copy of each email. A file that something else still uses stays. Pictures in your **Files** library stay too, including the pictures you placed in campaigns, docs, tasks and articles. Delete those from **Files** if you no longer want them.
+>
+> Form entries belong to a site's **Forms** module, so this clock does not delete them. Their files go when you select **Delete records** on that module (see [Modules and features](modules-and-features.md#how-to-disable-a-module)).
+>
+> WebNesting keeps database backups and deleted files for 30 days more, then deletes them.
+
+> **Storage:** files the product stored (for example ticket attachments) still count toward your workspace storage until WebNesting deletes them.
 
 > **Websites** has no **Turn off** button -- it is always on, so the steps above don't apply to it.
 
@@ -187,6 +193,8 @@ Once a product is off, its row shows a banner with:
 ## Who Can Manage Products?
 
 Only workspace members with **Settings** edit permission can turn products on or off. If you do not see the buttons, ask your workspace owner or an admin with settings access to make the change for you. Plans and prices show only to members who can see **Billing**.
+
+A product with a paid plan or a free trial also needs the right to manage billing. Without it, you cannot turn the product off or keep it on, and its row in **Settings** > **Products** says so.
 
 Agreeing to a charge also needs the right to manage billing. Workspace owners have it, and so do members whose role allows it. If you can turn on products but cannot manage billing, the button in the plan window reads **Ask a Workspace Owner**. It sends a request to the owners. A window called **Approval needed** says **Request sent**. A window called **A charge needs your OK** opens for the owners, and you get a notice when they answer. Nothing is charged until an owner selects **Approve**. After that, open the same plan again. The button then names the payment, and selecting it charges the card on file.
 
