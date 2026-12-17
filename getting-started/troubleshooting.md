@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-08 6:36pm
+**Last verified:** 2026-12-16 9:35pm
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -33,7 +33,7 @@ When you first create your account, WebNesting sends a verification email. If yo
 If you have two-factor authentication enabled and your authentication app is not working:
 
 1. Try using one of the **recovery codes** you were given when you first set up two-factor authentication.
-2. If you have lost your recovery codes, contact our support team (see the bottom of this guide) and we will help you regain access to your account.
+2. If you have lost your recovery codes too, Support can give your account back after you prove that it is yours. See [If You Are Locked Out, or Somebody Took Your Account](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
 
 ### Browser Cache Problems
 

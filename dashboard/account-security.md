@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-12-16 7:22pm
+**Last verified:** 2026-12-16 10:10pm
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -142,11 +142,13 @@ Once 2FA is turned on, the sign-in process adds one extra step:
 4. Type the code into the **6-digit code** field.
 5. Select **Verify and Sign In**.
 
-Each code signs you in only once. If a code was just used, wait for your authenticator app to show the next one, or select **Send a new code**.
+Each code signs you in only once. If a code was just used, wait for your authenticator app to show the next one, or select **Send a New Code**.
 
-If you have both methods enabled, you will see a link to switch between them. For example, if the page asks for your authenticator code, you can select **Email me a code instead** to get a code by email, or **Use my authenticator app instead** to switch back.
+Enter the code within 15 minutes of your password. After that, or when the password was changed in the meantime, you start again at the sign-in page.
 
-> **Tip:** If your email code doesn't arrive, select **Send a new code** below the form to get a fresh one.
+If you have both methods enabled, you will see a link to switch between them. For example, if the page asks for your authenticator code, you can select **Email Me a Code Instead** to get a code by email, or **Use My Authenticator App Instead** to switch back.
+
+> **Tip:** If your email code doesn't arrive, select **Send a New Code** below the form to get a fresh one.
 
 ### Setting Your Preferred 2FA Method
 
@@ -178,7 +180,7 @@ Each recovery code can only be used once. After using one, it is removed from yo
 4. Enter your password, then select **Make New Codes**.
 5. Save the new codes shown under **Recovery Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
 
-> **Tip:** Did you leave the page before you saved your codes? Select **Regenerate Recovery Codes** to make new ones. If you lose both your authenticator and your recovery codes, you will need to contact support to regain access.
+> **Tip:** Did you leave the page before you saved your codes? Select **Regenerate Recovery Codes** to make new ones. Did you lose both your authenticator and your recovery codes? See [getting your account back](#if-you-are-locked-out-or-somebody-took-your-account).
 
 ### Turning Off 2FA
 
@@ -207,7 +209,7 @@ If someone uses a computer you left signed in, they still cannot change how you 
 About the window:
 
 - A wrong password changes nothing. The window says so and stays open for another try.
-- After 5 wrong tries in one minute, wait a minute, then try again.
+- After 5 tries in one minute, wait a minute, then try again. After 30 tries in one hour, wait an hour.
 - Forgot your password? Select **Forgot your password?** in the window to reset it by email.
 - Select **Cancel** to close the window. Nothing changes.
 
@@ -217,11 +219,56 @@ Every team member sees the same window for their own account.
 
 WebNesting emails you when:
 
-- your email address changes. This email goes to your old address.
+- your password changes
+- somebody asks for a new email address on your account, and when the address has changed. Both emails go to your old address.
 - an authenticator app or email codes are turned on or off
 - you get new recovery codes
+- somebody enters many wrong passwords for your account within an hour. You get this email once a day at most.
+- somebody enters your right password and then too many wrong sign-in codes
 
-If you did not make the change, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. If the email says your address was changed and it was not you, write to the support address in that email. A reset cannot help there, because the link would go to the new address.
+If it was not you, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. It also cancels a new address that is still waiting, and a sign-in that is waiting for a code.
+
+If the email says your address has already changed, write to the support address in that email. A reset cannot help there, because the link would go to the new address. The next section says what happens then.
+
+Wrong passwords never lock your account, so a stranger cannot keep you out that way. After 30 sign-in codes in an hour, WebNesting takes no more codes for your account until the hour is over. If somebody else used them up, reset your password and you can sign in at once.
+
+### If You Are Locked Out, or Somebody Took Your Account
+
+Support can give your account back when you cannot get in by yourself. This is for you when:
+
+- somebody changed the email address of your account, and it was not you
+- you lost your authenticator app and your recovery codes
+- you can no longer read the mailbox you sign in with
+
+**What to do:**
+
+1. Email Support at support@webnesting.com. Write from the address you used to sign in, if you can still read it.
+2. Say when the trouble began and what you saw.
+3. Answer the email with a code that Support sends to the address you used before.
+
+**What Support asks for.** Support has to be sure that the account is yours, so you need two of these:
+
+- your answer to that email with the code
+- a record that you add to the DNS of your own domain. Support gives you the text.
+- the last four digits of the card you pay with, and the date of one charge
+- the number of one of your invoices
+
+If only an authenticator app protects your account, one of the two must be the DNS record. An email alone never turns your app off. If you have no domain, a second team looks at your request, and that takes longer.
+
+**What Support never asks for:** your password, a sign-in code, a recovery code, your full card number or a picture of your ID. If somebody asks you for one of these, it is not us.
+
+**What happens when you get your account back:**
+
+- Your old password stops working, and two-factor authentication goes off.
+- Every device is signed out, and every AI tool is disconnected. The API tokens you made stop working.
+- You get an email with a link to choose a new password. It works once, for 60 minutes.
+- If your account moves to another address, the old address gets an email about it.
+
+Your websites, your workspaces and your plans stay as they are.
+
+**After you sign in:** turn two-factor authentication on again and save the new recovery codes. Then look at the members, the pending invitations and the domains of each workspace, and remove what you do not know.
+
+> **Tip:** Keep your recovery codes in a password manager or on paper. With one of them you get in without waiting for Support.
 
 ---
 
@@ -230,9 +277,20 @@ If you did not make the change, [reset your password](#what-to-do-if-you-forget-
 1. Select your avatar (top right), then **Manage Account**, then the **Profile** card.
 2. Enter the new address in **Email**, then select **Save Changes**.
 3. A window shows the address you sign in with now and after the change. Enter your password, then select **Change Email Address**.
-4. Open the email that WebNesting sends to the new address, and follow the link in it.
+4. Open the email that WebNesting sends to the new address, and select **Use This Address**. If you are signed out, sign in with your current address first.
 
-Your workspaces open again after you follow that link. From then on you sign in with the new address. WebNesting also emails your old address to say that it changed.
+Until you open that link, nothing changes. You sign in with your current address, and all your email goes there. Your workspaces stay open the whole time. After you open the link, you sign in with the new address.
+
+The **Profile** page shows the address that is waiting:
+
+- **Send the Link Again** sends a new link, and the one before it stops working. You can ask for up to 10 links an hour.
+- **Cancel** keeps the address you have.
+
+Did you type the address wrong? Enter the right one and save again. The new request replaces the first.
+
+The link works once, for 24 hours, and only while you are signed in to your own account. It also stops working when you change or reset your password. If another account took the address in the meantime, the page says so and your address stays as it was.
+
+WebNesting emails your current address when you ask for the change, and again when the change is made.
 
 ---
 
