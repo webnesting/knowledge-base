@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-16 4:55pm
+**Last verified:** 2026-12-16 7:22pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -29,7 +29,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
 
-The person receives an email with an invite link that is valid for 7 days. If it expires, you can send a new one.
+The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send a new one, invite the same email address again.
 
 > **Tip:** The person you invite will need a WebNesting account. If they do not have one yet, they can create one when they accept your invitation.
 
@@ -52,7 +52,7 @@ The person receives an email with an invite link that is valid for 7 days. If it
 
 If you invite the same person again later, they get only the roles in the new invitation, after they accept it.
 
-To cancel a pending invitation that has not been accepted yet, find it in the same list, open its ⋮ menu and choose **Revoke Invitation**.
+To cancel a pending invitation that has not been accepted yet, find it in the same list, open its ⋮ menu and choose **Revoke Invitation**. The link in the email stops working, and the person cannot join unless you invite them again.
 
 > **Tip:** Removing someone's access does not delete any content they created. All pages, articles, and other content remain on your site.
 

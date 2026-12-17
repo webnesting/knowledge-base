@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-16 3:03pm
+**Last verified:** 2026-12-16 7:50pm
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -64,7 +64,7 @@ Before you can create a website, you need to verify your email address. This con
 - Wait a minute or two. Sometimes emails take a moment to arrive.
 - Check your spam or junk folder.
 - Make sure you entered the correct email address when you signed up.
-- Select **Resend Verification Email** on your account portal. The page shows it above the cards until your email is verified.
+- Select **Resend Verification Email** on your account portal. The page shows it above the cards until your email is verified. You can ask for three emails a minute and ten an hour. A new email makes the older link stop working. If your address is already verified, the page says so.
 
 > **Tip:** If you still can't find the email after checking your spam folder, try adding WebNesting to your email contacts and requesting the verification again.
 

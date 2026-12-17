@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-12-16 4:33pm
+**Last verified:** 2026-12-16 7:22pm
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -95,12 +95,14 @@ You can enable one or both methods. If you have both enabled, you can pick which
 
 1. Sign in to your account.
 2. Open the **Security** page (avatar > **Manage Account** > **Security**).
-3. Under **Authenticator App**, select **Enable Authenticator App**. A QR code appears.
-4. Open your authenticator app on your phone (see suggestions below).
-5. Use the app to scan the QR code shown on screen.
-6. Your app will begin displaying a 6-digit code that changes every 30 seconds.
-7. Type that code into the **Verification Code** field on the WebNesting page.
-8. Select **Confirm** to finish setup.
+3. Under **Authenticator App**, select **Enable Authenticator App**.
+4. Enter your password, then select **Set Up Authenticator App**. A QR code appears.
+5. Open your authenticator app on your phone (see suggestions below).
+6. Use the app to scan the QR code shown on screen.
+7. Your app will begin displaying a 6-digit code that changes every 30 seconds.
+8. Type that code into the **Verification Code** field on the WebNesting page.
+9. Select **Confirm** within 15 minutes to finish setup. After that, start again from step 3.
+10. Save the 8 codes shown under **Recovery Codes** before you leave the page. WebNesting shows them only once.
 
 You will see a confirmation message once the authenticator app is connected.
 
@@ -120,8 +122,9 @@ Any authenticator app will work. Here are some popular free options:
 
 1. Sign in to your account.
 2. Open the **Security** page.
-3. Under **Email Codes**, select **Enable Email 2FA**. WebNesting emails you a 6-digit code.
-4. Enter that code in **Verification Code**, then select **Confirm**. If the email does not come, select **Resend Code**.
+3. Under **Email Codes**, select **Enable Email 2FA**.
+4. Enter your password, then select **Send Me a Code**. WebNesting emails you a 6-digit code.
+5. Enter that code in **Verification Code**, then select **Confirm**. If the email does not come, select **Resend Code**.
 
 From then on, a 6-digit code is sent to your email each time you sign in. Enter that code to complete your sign-in.
 
@@ -173,9 +176,9 @@ Each recovery code can only be used once. After using one, it is removed from yo
 2. Open the **Security** page.
 3. Under **Authenticator App**, select **Regenerate Recovery Codes**.
 4. Enter your password, then select **Make New Codes**.
-5. Save the new codes shown under **Recovery Codes**. Your old codes will no longer work.
+5. Save the new codes shown under **Recovery Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
 
-> **Tip:** Write down your recovery codes or save them in a secure place as soon as you see them. If you lose both your authenticator and your recovery codes, you will need to contact support to regain access.
+> **Tip:** Did you leave the page before you saved your codes? Select **Regenerate Recovery Codes** to make new ones. If you lose both your authenticator and your recovery codes, you will need to contact support to regain access.
 
 ### Turning Off 2FA
 
@@ -191,14 +194,45 @@ If you no longer want to use two-factor authentication:
 
 ### Why WebNesting asks for your password
 
-Some changes make your account easier to get into: turning 2FA or one method off, changing which method sign-in asks for first, and making new recovery codes. Each one asks for your password first. If someone uses a computer you left signed in, they still cannot turn off your 2FA.
+Every change to how you sign in asks for your password first:
+
+- a new email address, on your **Profile** page
+- setting up the authenticator app or email codes
+- turning 2FA or one method off
+- changing which method sign-in asks for first
+- making new recovery codes
+
+If someone uses a computer you left signed in, they still cannot change how you sign in.
+
+About the window:
 
 - A wrong password changes nothing. The window says so and stays open for another try.
 - After 5 wrong tries in one minute, wait a minute, then try again.
 - Forgot your password? Select **Forgot your password?** in the window to reset it by email.
 - Select **Cancel** to close the window. Nothing changes.
 
-Every team member sees the same window on their own **Security** page.
+Every team member sees the same window for their own account.
+
+### Emails about changes to your sign-in
+
+WebNesting emails you when:
+
+- your email address changes. This email goes to your old address.
+- an authenticator app or email codes are turned on or off
+- you get new recovery codes
+
+If you did not make the change, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. If the email says your address was changed and it was not you, write to the support address in that email. A reset cannot help there, because the link would go to the new address.
+
+---
+
+## Changing Your Email Address
+
+1. Select your avatar (top right), then **Manage Account**, then the **Profile** card.
+2. Enter the new address in **Email**, then select **Save Changes**.
+3. A window shows the address you sign in with now and after the change. Enter your password, then select **Change Email Address**.
+4. Open the email that WebNesting sends to the new address, and follow the link in it.
+
+Your workspaces open again after you follow that link. From then on you sign in with the new address. WebNesting also emails your old address to say that it changed.
 
 ---
 
@@ -264,4 +298,4 @@ Here are some simple things you can do to protect your WebNesting account:
 - **Log out on shared devices.** If you sign in from a computer that other people use, always log out when you are done.
 - **Keep your email secure.** Your email is used for password resets and email-based 2FA codes. If your email account is compromised, your WebNesting account could be at risk too.
 - **Save your recovery codes.** If you use 2FA, store your recovery codes somewhere safe, like a password manager or a printed copy in a secure location.
-- **Watch for suspicious activity.** If you receive a password reset email you didn't request, an email about an AI tool you didn't approve, or notice sign-ins you don't recognize, reset your password right away and contact support.
+- **Watch for suspicious activity.** If you receive a password reset email you didn't request, an email about an AI tool you didn't approve or a sign-in change you didn't make, or notice sign-ins you don't recognize, reset your password right away and contact support.
