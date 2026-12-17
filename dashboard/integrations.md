@@ -1,6 +1,6 @@
 # Integrations
 
-**Last verified:** 2026-11-23 8:20pm
+**Last verified:** 2026-12-17 10:19am
 
 Integrations connect WebNesting to the other tools you already use — your Google or Microsoft account for email and analytics, and GitHub for content. Everything lives on one page: **Settings** > **Integrations** in your workspace (the **⋮** menu in the top bar also opens **Workspace Settings**). You can also reach the same page from a site's settings, where it shows just the connections that power that site.
 
@@ -74,3 +74,5 @@ Every connection has a **Test** button that performs a real round-trip — sendi
 ## Disconnecting
 
 Open the connection and click **Disconnect** at the bottom of the panel. Anything the connection powers stops working until you connect again — WebNesting keeps your setup so reconnecting the same account picks up where you left off.
+
+When another of your workspaces uses the same Google account, that workspace keeps working. Only this workspace is disconnected.

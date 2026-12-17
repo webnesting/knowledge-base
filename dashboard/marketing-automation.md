@@ -1,6 +1,6 @@
 # Marketing automations
 
-**Last verified:** 2026-11-24 5:00pm
+**Last verified:** 2026-12-16 9:44pm
 
 Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -243,6 +243,16 @@ If you need to stop an automation temporarily:
 3. New trigger events will no longer enroll contacts.
 
 Contacts who are already in the automation will remain where they are. They will not continue to the next step until you reactivate the automation.
+
+### People Who Stopped Part Way
+
+A person stops part way when the automation was paused, an email step has no template, a step failed three times, or a webhook did not answer. They stay stopped until you choose what happens to them.
+
+When you switch the automation to **Active** and people are waiting, a window shows how many there are and since when the first one waits. You pick one of two choices. **Continue them (recommended)** puts each person back on the step where they stopped. **Take them out** ends their run, so they get no more steps from this automation.
+
+While people wait, the automation page shows a notice with how many, at which step and why. **Try Again** puts them back on their step. **Remove Them** takes them out. Fix the cause first, for example the missing template.
+
+Each email still checks consent and your sending limits when its step runs. A person who unsubscribed in the meantime gets nothing, and the notice does not count them.
 
 ### Editing an Automation
 
