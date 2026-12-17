@@ -1,6 +1,6 @@
 # Track signups from your ads
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-16 6:08pm
 
 Paste one ID per ad platform, and each platform learns which of its ad clicks became signups. The built-in page covers Meta, Reddit, Google Ads, TikTok, LinkedIn, Pinterest and Microsoft Advertising. For another platform, see [Count signups from any other ad platform](count-signups-any-ad-platform.md).
 
@@ -49,27 +49,38 @@ For Google Ads:
 
 WebNesting stores every token and key encrypted. After you save one, the field says it is saved but never shows the value again. To replace it, paste the new one and save. A field you leave empty keeps the saved value. To stop the server send, select the bin icon beside the field and confirm.
 
+The server send uses your main site's ID and token. A micro site with its own ID for a platform reports its signups from the visitor's browser only, so they never reach your main site's ad account.
+
 ## Check that it works
 
-Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The test does not change your own signup numbers.
+Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The test does not change your own signup numbers. You need permission to edit the site's settings to send one.
+
+On a site with micro sites, the test uses the IDs of the micro site whose settings you have open.
 
 The platform can take a few minutes to show the test. Look on its events or diagnostics page.
 
 ## What visitors see
 
-Your tags start when advertising cookies are on for the visitor. Outside the EU, EEA and UK they are on when the visitor arrives, and the cookie banner offers a Reject button. In the EU, EEA and UK, and for a site set to ask every visitor, the tags start after the visitor allows marketing cookies. A visitor who says no is never sent to an ad platform. **Signups by ad** still counts their signup, because that count stays inside WebNesting.
+Your tags start when advertising cookies are on for the visitor. In the EU, EEA and UK, the tags start only after the visitor allows marketing cookies. Switzerland, Gibraltar, the Channel Islands and the Isle of Man work the same way, and so does a site set to ask every visitor. Everywhere else the tags are on when the visitor arrives, and the cookie banner offers a Reject button. A visitor who says no is never sent to an ad platform. Their no holds on every page until they choose again, even after you ask everyone again. **Signups by ad** still counts their signup, because that count stays inside WebNesting.
 
 When you save your first ID, WebNesting turns your cookie banner on, because a site with no banner never asks and the tags would never start. A line at the top of the page tells you, with a link to the banner settings. If you turn the banner off later, it stays off.
 
-The tag in the browser tells the platform that a signup happened. It never sends what the visitor typed, such as a name or an email address.
+The tag in the browser tells the platform that a signup happened. The platform also sees the visitor's IP address, their browser and device type, and the address of the page. The tag never sends what the visitor typed, such as a name or an email address. Signups that WebNesting keeps as spam are not reported.
 
 A form with a follow-up question (**After sending: ask one more question**) counts as one signup. The first form tells your ad platforms about it. The answer to the follow-up question stays in WebNesting.
 
-When you save a server token, your server also sends that platform a scrambled (hashed) copy of the visitor's email address, so the platform can match the signup to an ad click. It sends it only when advertising cookies are on for that visitor, and never for a browser with Global Privacy Control turned on. The plain email address stays in WebNesting.
+When you save a server token, your server also sends that platform these details about each signup, so it can match the signup to an ad click:
+
+- a scrambled (hashed) copy of the visitor's email address
+- the time of the signup and a random ID for it
+- the ID of the ad the visitor clicked
+- for Meta, Reddit and TikTok, also the visitor's IP address, their browser and device type, the address of the page, and the ID the platform's cookie gave the browser
+
+Your server cuts the page address at the `?`, because the part after it can hold personal details. It sends all this only when advertising cookies are on for that visitor, and never for a browser with Global Privacy Control turned on. The plain email address stays in WebNesting.
 
 ## Add the privacy paragraph to your site
 
-When an ID is saved, a ready-made paragraph appears under that platform's fields. It names your business and says what that platform does with a visit. Its last lines say who your site asks before using these cookies: visitors in the EU, EEA and UK only, or every visitor, whichever your cookie banner is set to. Elsewhere the cookies are on unless the visitor turns them off. When you also save a server token, one more sentence appears that tells visitors about the hashed email address. Select **Copy**, then paste the text into your privacy page. Read it first and change anything that does not match how you run your business.
+When an ID is saved, a ready-made paragraph appears under that platform's fields. It names your business and says what that platform learns from a visit. Its last lines say who your site asks before using these cookies: every visitor, or only those in the EU, the UK and the other places asked first, whichever your cookie banner is set to. When you also save a server token, one more sentence appears that names every detail your server sends. Select **Copy**, then paste the text into your privacy page. Read it first and change anything that does not match how you run your business.
 
 ## Related
 

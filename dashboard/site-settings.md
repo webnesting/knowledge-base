@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-16 2:45pm
+**Last verified:** 2026-12-16 6:08pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -236,11 +236,11 @@ Only people with the **Custom Code** permission can change this field, because i
 
 ## Cookie Banner
 
-The **Cookie banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
+The **Cookie banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. The same goes for Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
 
 1. Turn on **Show a cookie banner on this site**.
 2. Under **Who do you ask before using cookies?**, pick one:
-   - **Visitors in the EU, EEA and UK.** These visitors must say yes first. Everyone else is told about cookies and can say no. This is the default.
+   - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
@@ -258,10 +258,10 @@ Click **Customize the banner** to change the banner message, the button words, t
 
 A visitor who has not chosen yet sees the banner at the bottom of the page. It sits on top of the page, so nothing on the page moves.
 
-- A visitor in the EU or UK gets a question. Tracking stays off until they click **Accept all**, **Reject non-essential** or **Manage preferences**. The same applies when WebNesting cannot tell the visitor's country, or when the visitor's browser sends the Global Privacy Control signal.
+- A visitor in one of the places asked first gets a question. Tracking stays off until they say yes, with **Accept all** or in **Manage preferences**. The same applies when WebNesting cannot tell the visitor's country, when the visitor's browser sends the Global Privacy Control signal, or when the browser blocks the storage that remembers their choice.
 - A visitor anywhere else gets a notice. Analytics and Marketing run, and the visitor can click **Reject non-essential** to stop them.
 - **Manage preferences** opens one switch for Analytics and one for Marketing, each with a sentence about what it does. Necessary cookies stay on because the site needs them.
-- The banner stays away on later visits. It comes back after you click **Ask everyone again**, or after the visitor clears their browser data.
+- The banner stays away on later visits. It comes back after you click **Ask everyone again**, or after the visitor clears their browser data. When you ask again, whatever a visitor turned off before stays off until they choose.
 - Every page has a **Cookie settings** link in the footer. It opens the choices so a visitor can change their mind. A page with no footer gets a small **Cookie settings** button in the bottom corner.
 - A visitor using the keyboard stays inside the choices until they close them. The **Escape** key closes them.
 
