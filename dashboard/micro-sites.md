@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-08 3:53pm
+**Last verified:** 2026-12-17 3:37pm
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -21,8 +21,6 @@ If your site has its own domain connected (see [Connecting a custom domain](../g
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
 The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. A short message confirms the micro site was added. Its page then shows a notice with a **Build Home Page** button. Select the button to open the Builder on that micro site. The notice stays until you publish the home page.
-
-If you see "Micro sites will be ready on this site after a WebNesting update.", an update is still finishing on your site. Nothing is saved. Try again later.
 
 If a save says an address or name is already in use, pick another one. When a micro site has it, the message names that micro site.
 
