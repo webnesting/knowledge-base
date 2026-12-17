@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-16 4:33pm
+**Last verified:** 2026-12-17 2:23pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
 
@@ -585,6 +585,21 @@ The canvas shows every element so you can edit it. To see the page the way a vis
 Click **Reset** to go back to a plain preview.
 
 > **Note:** If an element's rule is incomplete or no longer works, your live site hides that element. Open its **Logic** settings to fix the rule.
+
+---
+
+## Categories and tags
+
+When Categories or Tags is on for your site, each category and each tag has its own page. A new page opens with a heading that shows the category's name and a list of the posts in that category. Open the page in the Website Builder to change the heading, add text, or move the list.
+
+To make a post list show only the posts of the category or tag whose page it sits on:
+
+1. Select the post list and open its **Data source**.
+2. Turn on **Advanced filters** and open **Related info & filters**.
+3. Under **Only items linked to this page's category/tag**, choose **Categories** or **Tags**.
+4. Save the page.
+
+Leave that choice empty and the list shows every post. On a page that has no category or tag, a list with the choice set shows nothing.
 
 ---
 

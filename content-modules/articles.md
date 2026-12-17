@@ -1,6 +1,6 @@
 # Articles and blog posts
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-17 3:15pm
 
 The Articles module gives your website a full blog and news section. Use it to share company updates, how-to guides, industry news, or anything else you want to write about. Articles are one of the best ways to keep your website fresh and attract new visitors.
 
@@ -41,7 +41,7 @@ Ready to write your first post? Here is how to create a new article.
 1. In the site menu, open **Pages**, then select **Articles**.
 2. Select **+ New Article** at the top of the page.
 3. The article editor opens with three tabs: **Article**, **Page** and **Content**.
-4. Open the **Page** tab. Fill in **Title**, **Page URI** and **Layout**. The page needs all three before you can create the article. The **Page URI** fills in from the title, and you can change it. For **Layout**, choose **Article**.
+4. Open the **Page** tab. Fill in **Title**, **Page URI** and **Layout**. The page needs all three before you can create the article. The **Page URI** fills in from the title, and you can change it. **Layout** starts on the design your articles use (**Article**). You can choose another for this article.
 5. Select **Create**. The editor stays open so you can add the rest.
 
 ![The New Article editor on its Article tab, with the Media image and the Preview text box](../images/content-modules/article-editor.png)
@@ -105,6 +105,39 @@ You can credit any of your team members as the author of an article.
 
 1. On the **Article** tab, open the **Article Settings** group and find the **Author** dropdown.
 2. Choose the person from the list. It shows everyone on your team who has access to this website -- invite someone under **Team** first if the person you want is not listed.
+
+### Choosing a Category and Tags
+
+Categories and tags group posts by topic. A post has one category, such as "Recipes", and any number of tags, such as "Vegan" and "Quick".
+
+Turn them on first:
+
+1. In the site menu, open **Settings** and click **Modules**.
+2. Turn on **Categories**, **Tags**, or both, and confirm.
+
+**Categories** and **Tags** then appear under **Pages** in your site menu. If the Modules list does not show them, your site does not have them yet.
+
+To make a category or a tag:
+
+1. In the site menu, open **Pages**, then select **Categories** (or **Tags**).
+2. Select **+ New Category** (or **+ New Tag**) and type its **Name**.
+3. Open the **Page** tab and fill in **Title** and **Layout**. The **Page URI** fills in from the title.
+4. Select **Create**.
+
+To put one category inside another, such as "Desserts" inside "Recipes", drag it onto the other category in the Categories list.
+
+To give a post its category and tags:
+
+1. Open the post, then open the **Article Settings** group on the **Article** tab.
+2. In **Category**, choose one category, or **No category**.
+3. In **Tags**, choose as many tags as you like. You can type to search the list. Click the **×** on a tag to take it off the post.
+4. Save the post.
+
+Under each field, **View all categories** and **View all tags** open the full lists.
+
+Each category and each tag has its own page on your site. The page shows the name as a heading and lists the posts in it. To change how these pages look, open one in the Website Builder (see [Categories and tags](../website-builder/editing-content.md#categories-and-tags)). Your AI assistant can read and set a post's category and tags too.
+
+> **Note:** When you turn off Tags (or Categories), its field leaves the post editor. WebNesting keeps your tags and their links to posts, read-only. Turn the module back on and each post shows its tags again. Deleting a tag takes it off every post.
 
 ### Setting the Publish Status
 
@@ -234,6 +267,20 @@ An Article Detail component displays the full content of a single article. This 
 6. Save your page.
 
 > **Tip:** When you create an article, it can be linked to its own page automatically. The Article Detail component pulls in all the content from that article, so you do not need to copy and paste anything.
+
+### Design every post page at once
+
+Your posts can share one page design. You pick it once, and each post page uses it.
+
+1. Go to **Articles** in your dashboard.
+2. Click **Settings** at the top of the list.
+3. Under **Detail page design**, open the **Design** list. Your current design has "(current)" after its name.
+4. Pick a design. New posts get it right away. Posts you already wrote keep their own design for now.
+5. Click **Design Your Detail Page** to open the page builder on that design. A change you make there shows on every post that uses it.
+6. To move your existing posts to the design, click **Use This Design for All** followed by the number of posts.
+7. The question tells you how many posts will change. Click **Use for All** to go ahead, or **Cancel** to stop.
+
+Your live site changes as soon as you click **Use for All**. A post already on the design does not count. Posts on a micro site keep the design their owner chose.
 
 ---
 

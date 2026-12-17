@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-03 6:01am
+**Last verified:** 2026-12-17 1:52pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -66,6 +66,14 @@ You can update any page's basic information at any time.
 The settings are in groups: **Page Settings**, **Navigation**, **Advanced** and **SEO**. Under **Navigation**, **Menu Description** is one short line, up to 80 characters, that shows under the page's name in drop-down and mega menus. Under **Advanced**, **Page Icon** is the small picture shown with it. **Lock Page** set to **Site Admin** shows the page only to people who can edit your site.
 
 To edit the actual content of the page (text, images, sections), you will use the Website Builder. Click **Open in Builder** at the top of the page settings, or see the "Opening a Page in the Website Builder" section below. The **Content** tab next to the **Page** tab holds the builder inside the page settings, so you can change the content without leaving.
+
+### Changing a page's web address
+
+You can give a published page a new **Page URI**, or move it under another page, and its old address keeps working. WebNesting adds a permanent (301) redirect from the old address to the new one, so old links and search results still reach the page. Each page under it gets one too, in every language your site uses. A blog post or another item with its own page works the same way.
+
+On a published page, the **Page URI** field says "Changing this keeps the old address working." The redirect is added when you click **Save & Publish**. A plain **Save** keeps the change in the draft and moves no live address. After the publish, a note tells you the old address still works, and the new redirects appear on the [URL Redirects](url-redirects.md) page.
+
+A page cannot take an address that one of your redirects uses to send visitors somewhere else. The **Page URI** field then says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect on the URL Redirects page, or pick another address. A redirect that sends visitors to this same page is removed for you, so moving a page back to its old address works.
 
 ### Custom Code for One Page
 

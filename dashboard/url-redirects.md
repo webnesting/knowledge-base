@@ -1,6 +1,6 @@
 # URL redirects
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-17 1:52pm
 
 Sometimes you need to change a page's web address, or you want to point an old address to a new one. Redirects make sure that anyone who visits the old address is automatically sent to the right place -- no dead ends, no error pages.
 
@@ -12,7 +12,7 @@ A redirect is like a forwarding address for a web page. When someone visits the 
 
 Here are some common reasons to use redirects:
 
-- **You renamed or moved a page.** If you changed a page's URL from `example.com/services` to `example.com/what-we-do`, a redirect ensures visitors and search engines can still find it.
+- **You renamed or moved a page.** If you changed a page's URL from `example.com/services` to `example.com/what-we-do`, a redirect ensures visitors and search engines can still find it. For a published page, WebNesting adds this redirect for you.
 - **You deleted a page but want to send visitors somewhere useful.** Instead of showing an error page, send them to a related page or your homepage.
 - **You changed your site structure.** If you reorganized your pages, redirects keep all your old links working.
 - **Someone linked to your site with the wrong URL.** If another website linked to a page that does not exist, you can redirect that address to the correct page.
@@ -134,7 +134,9 @@ Once deleted, visitors who go to the old source URL will no longer be redirected
 
 **Situation:** You changed your "About Us" page URL from `/about-us` to `/about`.
 
-**What to do:** Create a permanent (301) redirect from `/about-us` to `/about`.
+**What to do:** For a published page, WebNesting adds a permanent (301) redirect from `/about-us` to `/about` for you. It does the same when you move a page under another page, and it adds a redirect for each page under the moved one and for the page in your other languages. After the save, a note tells you the old address still works. The new rules appear in your redirects list, where you can edit or delete them.
+
+A page cannot take an address that one of your redirects uses to send visitors somewhere else, because the redirect answers first and visitors would never see the page. If you try, the page's **Page URI** field says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect here, or give the page another address. A redirect that sends visitors to the same page is removed for you when the page takes its address, so you can move a page back to its old address.
 
 ---
 
