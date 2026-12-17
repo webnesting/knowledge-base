@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-16 6:32pm
+**Last verified:** 2026-12-16 11:06pm
 
 The File Manager is where every file in your workspace lives — images, videos, documents, helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -140,10 +140,20 @@ A private file that arrived by email or a form can be of a type that Files does 
 
 Every file is scanned for viruses, but the rules differ by where it came from:
 
-- **Files from outside** — helpdesk email attachments and form uploads — stay locked until their scan comes back clean. While scanning (or if a scan flags a problem), they show a badge and can't be downloaded or picked.
-- **Files you upload** are usable immediately — the scan runs in the background, and a file is only locked afterwards if something is found.
+- **Files from outside** (helpdesk email attachments and form uploads) stay locked until their scan comes back clean. Until then they show a badge, and you can't download or pick them.
+- **Files you upload** are ready to use at once. The scan runs in the background, and we lock the file if it finds malware.
 
-Either way, a flagged file is quarantined everywhere at once. A flagged file that was public becomes private, and you cannot make it public again.
+Click a file to see its scan result in the detail panel:
+
+| What you see | What it means |
+|---|---|
+| **Being scanned…** | The scan is still running. Most scans take a few seconds to a few minutes. The hourglass on the file clears by itself when the scan ends. |
+| **Scanned and clean** | The scan found nothing. |
+| **Locked: malware found** | Nobody can open the file, download it or use it. |
+| **Locked: the scan did not finish** | A file from outside stays locked while the scan runs again by itself, for up to a week. If it still can't finish, ask support to run it again. |
+| **The scan did not finish** | You can keep using your own file while the scan runs again. |
+
+When the scan finds malware in a public file, the file becomes private and stops showing on your pages. You cannot make it public again.
 
 ---
 
@@ -179,7 +189,14 @@ A video can be up to 100 MB, like any file. A video you upload uses your site's 
 
 **A Processing badge on a video.** When you make a public video available, WebNesting makes smaller copies of it (1080, 720 and 480 lines) on its own servers. The video's tile shows a spinning badge until they are ready. Point at it to read "Processing". The video plays from the original in the meantime. A private video gets no copies. Once the copies are ready, a Video block on your page plays the smallest copy that fits its frame, so a phone downloads less data. A video that is already small and light keeps its original for its own size.
 
-The smaller copies count toward your storage, and they are deleted with the video. If your workspace has no storage left, WebNesting makes no copies and the original plays.
+The smaller copies count toward your storage, and they are deleted with the video. WebNesting makes them only when they fit the storage in your plan, so they never spend credits.
+
+**A video with no smaller copies.** Visitors get the full-size video. Open the video in **Files** and look at **Smaller copies** in its details for the reason:
+
+- Your plan's storage has no room for them.
+- The video is larger than 8K (7680 x 4320).
+- WebNesting could not read the video to its end. Play it through once. If it stops early, upload it again.
+- The video takes too long to make copies of. Upload a shorter video, or one exported at 1080 lines.
 
 **A pause badge on a video.** When WebNesting pauses video playback for billing, each public video in Files shows a pause badge. Its details say **Playback: Paused on your sites. See the Billing page.** The video stays in Files, and you can still open and use it in the editor. Only visitors to your sites cannot play it. The **Billing** page says why playback is paused and how to bring it back. See [Paused sites and videos](billing-and-usage.md#paused-sites-and-videos).
 
