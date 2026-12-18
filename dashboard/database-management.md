@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-12-16 1:56pm
+**Last verified:** 2026-12-18 9:09am
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -240,9 +240,20 @@ You can also choose whether the relationship allows one or many connections:
 1. Go to **Settings → Database Tables** in your site menu.
 2. Find the table you want to delete.
 3. Open the **⋮** menu on the table's row, choose **Delete**, then click **Delete** to confirm.
-4. The table, its columns and its entries no longer show anywhere on your site or dashboard.
+4. The table, its columns and its entries no longer show anywhere on your site or dashboard. The table moves to the trash.
 
-You cannot bring a deleted table back from this page, so check first that you no longer need it. Some tables cannot be deleted: tables that are part of built-in modules are protected.
+Tables that are part of built-in modules cannot be deleted.
+
+### Bringing a deleted table back
+
+1. Go to **Settings → Database Tables** in your site menu.
+2. Open the filters. Under **Show**, choose **Trash**.
+3. Find the table and click **Restore**.
+4. The table returns with its columns and permissions, and a message says "Table restored".
+
+To remove a table for good, open its **⋮** menu in the trash and choose **Delete Permanently**. You confirm first. The table and its columns are gone, and you cannot undo it.
+
+The trash lists only tables you may delete, so built-in tables never show there. If a micro site now uses the table's address, **Restore** tells you and the table stays in the trash. Change the micro site, then restore the table.
 
 ---
 
