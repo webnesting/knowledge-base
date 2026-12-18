@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-16 9:35pm
+**Last verified:** 2026-12-18 8:30am
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -313,7 +313,7 @@ When reaching out, the more information you provide, the faster we can help.
 
 ### How to Reach Us
 
-Send an email to our support team with the details listed above. We aim to respond as quickly as possible and will work with you until the issue is resolved.
+Select the **⋮** menu in the top bar, then **Talk to a Person…**, or email support@webnesting.com. A person sends the first answer within one business day. See [Getting help](../account/getting-help.md) for the hours and what to write.
 
 > **Tip:** The more details you include upfront, the fewer back-and-forth messages it takes to solve the problem. A screenshot and a brief description of what happened go a long way.
 

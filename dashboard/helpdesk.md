@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-17 2:04pm
+**Last verified:** 2026-12-18 8:30am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -488,7 +488,7 @@ Replies sent from this address have a limit of 1,000 a month and 200 a day. See 
 Best for teams already running on Google Workspace or personal Gmail with a `support@example.com` address you've been using for a while.
 
 1. Go to **Settings → Email** → click **+ Add Inbox**.
-2. Pick **Helpdesk** (or **Both** if you also want to send marketing from the same address).
+2. Pick **Helpdesk**. Marketing campaigns use their own sender, added with **Marketing**.
 3. Enter the email address customers send to (e.g. `support@example.com`).
 4. Choose **Gmail** as the inbound source (it covers Google Workspace too). Save → we'll open Google's OAuth consent screen.
 5. Authorize WebNesting to read + send. Helpdesk now receives every email that reaches the inbox of that address as a ticket. Mail your Gmail filters archive or send to spam, and drafts, do not become tickets. Replies go out through your existing Gmail account.

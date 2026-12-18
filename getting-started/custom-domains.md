@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-16 11:13am
+**Last verified:** 2026-12-18 8:30am
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -77,6 +77,8 @@ Still not working after 48 hours? Email Support at support@webnesting.com. Inclu
 
 ## Related Guides
 
-- **[Connect a domain from another registrar](connect-a-domain-from-another-registrar.md)** -- Where to find DNS settings, what to add and what to leave alone
+- **[Connect a domain from another registrar](connect-a-domain-from-another-registrar.md)**: Where to find DNS settings, what to add and what to leave alone
+- **[Website records and email records](dns-records-website-and-email.md)**: Which records do which job, and which to keep
+- **[Set up email on your own domain](email-for-your-domain.md)**: Support mail and campaigns from your own domain
 - **[Site settings](../dashboard/site-settings.md)**: Full overview of all site settings
-- **[Troubleshooting](troubleshooting.md)** -- Solutions for other common issues
+- **[Troubleshooting](troubleshooting.md)**: Solutions for other common issues
