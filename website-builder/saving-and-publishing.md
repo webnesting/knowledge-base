@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-11-29 5:39pm
+**Last verified:** 2026-12-18 9:34am
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -56,7 +56,14 @@ When you are happy with your changes and ready for visitors to see them, it is t
 
 1. Look at the top right of the builder's toolbar.
 2. Select the blue **Publish** button.
-3. Your changes are saved to your site within moments. (There is no extra confirmation step, so publish when you mean to.)
+3. Your changes are saved to your site within moments.
+4. If the site checks find serious issues, a window lists them. Select **Fix** to go to an issue, **Publish Anyway** to publish with them, or **Not Now** to keep your changes as a draft.
+
+A small dot beside the toolbar shows how your last save went: green, amber or red. Select it to read the issues. At the **Strict** level the window has an **OK** button only, and you fix the issues before you publish. If it says "Checks are still running. Try again in a few seconds.", wait and select **Publish** again. The builder saves your changes in every case. [Site settings](../dashboard/site-settings.md) explains the levels.
+
+After you publish, WebNesting measures how fast the page loads on a phone. It runs in the background, so your publish takes no longer and is never held up. Open **Site Audit** and find **Speed after your last publish** to see the scores. The dot beside the toolbar turns amber when a score is under 90 and nothing more serious is open. When the panel says "Speed not checked", it gives the reason, such as when you can run a check again. The **Full report** button measures the page whenever you ask.
+
+If you think a check is wrong, tick **Notify WebNesting that this check is wrong** under the issue. The box is in the window and in the **Site Audit** panel. We receive the check, the part of the page it named, the page address and your site's level, and we reply by email to your account address. The issue stays on the list, and at Strict the page stays held until the check passes. If the report does not go, the box unticks and says "We couldn't send that. Try again."
 
 > **Note:** **Publish** here is not **Go Live**. **Publish** saves your pages to your site. **Go Live** puts the whole site on the web and starts its plan. You find **Go Live** on the site's card or dashboard. Until the site is live, visitors cannot see it, and you check your changes with **Preview** or **Share**.
 

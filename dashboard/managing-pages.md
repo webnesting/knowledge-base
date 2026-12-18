@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-17 1:52pm
+**Last verified:** 2026-12-18 8:34am
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -305,6 +305,8 @@ If you no longer need a page, you can delete it.
 4. Confirm that you want to delete the page.
 
 The page will be removed from your page list and will no longer be visible on your site.
+
+When the page is published, the confirmation also asks **Send visitors to:**. Your home page is chosen. Pick another page from the list to send visitors there. Anyone who opens the page's old address, in any language, goes to that page by a permanent (301) redirect, so old links and search results keep working. The new redirects show on the [URL Redirects](url-redirects.md) page. Choose **Nowhere (page not found)** and the old address shows the page not found message. A page you never published asks nothing. When you bring a deleted page back from the Trash, its redirects are removed and the page answers at its own address again.
 
 When your site has more than one language, the confirmation has two choices, for example **French version** and **All versions**. **French version** removes only the French text. The page then shows the main language text in that language. **All versions** deletes the page. In your main language, only **All versions** is offered.
 

@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-17 10:17pm
+**Last verified:** 2026-12-18 8:43am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -225,6 +225,21 @@ WebNesting checks your pages for common problems, such as a picture with no desc
 3. Save your changes.
 
 A site starts at **Standard**. Your drafts always save, whichever you choose.
+
+The checks run each time a page goes live: from the Pages list, the page form, the API or an AI assistant. They also run when you restore a deleted page or widget. When the checks stop a restore, the page comes back as a draft only, and the message names what to fix.
+
+While the checks are on, WebNesting refuses two changes that would rewrite live pages with no draft to check:
+
+- Changing one field on many live pages at once. Edit each page and publish it instead.
+- Applying a starter template to a site you have already edited. To use a template on that site, set **Site checks** to **Off** first.
+
+- **Strict**: a page that fails a check stays a draft. The message names what to fix.
+- **Standard**: a serious issue stops the publish and names the issue.
+- **Off**: the page goes live with no check.
+
+When you click **Publish** in the builder or on a page's form, a window lists the issues the checks found. At **Standard**, click **Publish Anyway** to publish with the issues, or **Not Now** to keep your changes as a draft. At **Strict**, the window lists what to fix before the page can go live, and it has only an **OK** button. Next to each issue, **Fix** takes you to the element in the builder. If the checks have not finished, the window says "Checks are still running. Try again in a few seconds." The builder saves your changes in every case. The same window opens when you publish or restore from the Pages list or publish many pages at once.
+
+In the builder, a small dot in the top bar shows the result of your last save: green for no issues, amber for small ones, red for serious ones. Click it to open **Site Audit** and read them. At **Off** there is no dot.
 
 Only the site owner or a site admin can change this choice. Other people see it read-only, with the line "Only the site owner or a site admin can change the Site checks level." An AI assistant or an API key cannot change it either. The activity log records each change, with the old and the new choice.
 
