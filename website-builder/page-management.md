@@ -1,6 +1,6 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-17 9:49pm
+**Last verified:** 2026-12-18 2:30am
 
 The Website Builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
@@ -39,6 +39,8 @@ You can jump to any page on your site directly from the builder.
 2. Browse the list of pages.
 3. Click the name of the page you want to edit.
 4. The builder will load that page in the main editing area.
+
+Before it opens the other page, the builder saves your changes on the page you were on, including text you are still typing. If that save fails, it asks **Leave without saving?**. Choose **Keep Editing** to stay on your page.
 
 The page you are currently editing is highlighted in the list so you always know which one you are working on.
 
