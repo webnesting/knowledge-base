@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-12-17 3:42pm
+**Last verified:** 2026-12-18 10:07am
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -224,7 +224,7 @@ The Usage page shows counts, never money.
 
 **What is refunded.** WebNesting refunds a charge it billed in error in full. An error is a bug, a duplicate charge or a wrong figure.
 
-**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either, with one exception. When you close your account, Support can refund the credits you bought and did not use, to the card that paid. Credits we gave you are not refunded.
+**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either, with one exception. When you close your account, Support can refund the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. Credits we gave you at no charge are not refunded.
 
 **How long you have.** Ask within 30 days of the invoice date.
 
@@ -234,7 +234,7 @@ The Usage page shows counts, never money.
 
 ### How a refund reaches you
 
-An approved refund goes back to the card that paid the invoice, or WebNesting can add it to your credit balance as prepaid credits. Your bank can take a few days to show a card refund. The earlier invoice does not change: its summary shows the amount under **Refunded**, and a refund can never be more than the invoice came to.
+An approved refund goes back to the card that paid the invoice, or WebNesting can add it to your credit balance as prepaid credits. If you close your account before you use those credits, Support refunds what is left to the card that paid that invoice. Your bank can take a few days to show a card refund. The earlier invoice does not change: its summary shows the amount under **Refunded**, and a refund can never be more than the invoice came to.
 
 - **A plan invoice refunded in full** ends those plans on the next 1st. You keep them until then. A live website whose plan ends goes offline on that 1st. To keep it live, pick a plan for it again before then.
 - **A credit purchase refunded** takes back the credits you have not spent first.

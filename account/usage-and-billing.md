@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-17 3:48pm
+**Last verified:** 2026-12-18 11:41am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -43,7 +43,7 @@ A new site has no plan, and its plan costs $0 while you build. It has unlimited 
 
 Pick a plan when the site is ready. **Go Live** on the Sites page lists Starter, Growth, Pro and Business. It shows the exact price first: the amount you pay now for the rest of this month, then the monthly price on the 1st. With no card saved yet, the window says so instead and has **Open Billing**, where you add one. Choose **Next**, tick two boxes to agree, then choose **Subscribe With Obligation to Pay** to charge your card. Then WebNesting sets up the site on its `webnesting.site` address. If your bank asks you to confirm the payment, the site goes live as soon as the payment goes through. A member who cannot manage billing sees "Ask a workspace owner to put this site live." After an owner approves, the window says so, and **Go Live** puts the site live and charges the card on file.
 
-**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary.
+**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. A plan you paid for a year ahead stays live to the end of that paid year instead, with no more billing. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary.
 
 Within 14 days after the first charge at a new, higher price, **Take Offline** works differently. The site goes offline at once, and its plan and module slots end. We refund the unused part of the period you paid for, counted from the moment you confirm. The window shows the amount before you confirm. See [Cancel a plan](#cancel-a-plan).
 
@@ -199,20 +199,22 @@ Some plans have no **Cancel Plan** button. A website plan ends when you take the
 
 **Cancel Everything** on the **Billing** page ends every paid plan, every live website and every free trial in one step. Any member with billing rights can use it.
 
-1. Open **Billing**. Under **Your Plans**, select **Cancel Everything**.
-2. Read the window. It lists each plan, website and trial with the day it ends, then says what happens to your money, your credits and your data. Select **Continue**. Select **Keep Everything** to change nothing.
+1. Open **Billing**. Under **Your Plans**, select **Cancel Everything**. The button shows when at least one plan, website or trial can end.
+2. Read the window. It lists each plan, website and trial with the day it ends, then says what happens to your money, your credits and your data. Select **Continue**. Select **Keep Everything** to change nothing. If the list does not load, select **Try Again**.
 3. Select **Cancel Everything** to confirm. Nothing ends before this step. Select **Go Back** to return to the list.
 4. Read the result. It names each item that ended and says whether auto top-up is off. Select **Done**.
 
 - **When each item ends:** A paid plan works until the end of the month you paid for. A website goes offline on that day and keeps everything. A trial ends with no charge. Each item shows its own day.
-- **Money:** We do not refund part of a month, and no bill comes after this. With a contract, the contract decides your last bill, and the window says so.
+- **A website already offline:** If its website plan still renews, the list names it too. Only its plan ends. The website stays offline and keeps everything.
+- **Something changed since you opened the window:** If a plan, website or trial changed in the meantime (for example, in another tab), nothing ends. The window loads the list again and says so. Read it and confirm again.
+- **Money:** We do not refund part of a month, and no bill comes after this. With a contract, the contract decides your last bill, and the window says so. If an item stays as it is, the window names that item and how to end it in place of "No bill comes after this".
 - **After a price rise:** A plan within 14 days after the first charge at a new, higher price ends at once. Its line in the window names the refund and the last day you can get it. See [Cancel a plan](#cancel-a-plan).
 - **A plan with a failed payment:** It ends at once, and you owe nothing for that unpaid month.
 - **Auto top-up:** It turns off, so we do not charge your card for credits again. Your credit balance stays on your account and never expires.
 - **Your data:** Each product's data stays saved for 30 days after it turns off. Then we delete it.
-- **Germany:** The window asks for the type of cancellation, as **Cancel Plan** does. Choose **Ordinary**, or give an important reason, which Support reads and answers within 2 working days. Each item ends no later than the day shown with it.
+- **Germany:** The window asks for the type of cancellation, as **Cancel Plan** does. Choose **Ordinary**, or give an important reason, which Support reads and answers within one business day. Each item ends no later than the day shown with it.
 - **An item that cannot end here:** Some plans, such as an Enterprise plan, show "Stays as it is". To end one, choose **Talk to a person** in the ⋮ menu.
-- **Something could not be cancelled:** The result names that item and the reason, and its title says that only some items were cancelled. Open **Cancel Everything** again to try the rest.
+- **Something could not be cancelled:** The result names that item and the reason, and its title says that only some items were cancelled. If no item could be cancelled, the result says so. Open **Cancel Everything** again to try the rest.
 - **Payments on hold:** While a payment dispute holds your workspace, the window shows the reason and cancels nothing.
 
 ### Withdraw in the first 14 days (EU and UK)
@@ -289,7 +291,7 @@ Credits pay for use past what your plans include. Your workspace has one credit 
 - **Buying:** Open the **Billing** page and use **Buy Credits**. Pick $10, $25, $50 or $100, or select **Other Amount** and enter any amount from $5 to $5,000. We charge your saved card at once and add the credits right away. With no saved card, the page shows **Add a Card** instead.
 - **Auto Top-Up:** Turn it on and choose an amount. When your balance runs out, we charge your saved card that amount. We charge at most once an hour. If the card is declined, auto top-up turns off and we email you.
 - **Credits never expire.** Your plan's included amount starts over each month, but your credits carry over.
-- **Credits are not refunded while your account is open.** When you close your account, Support can refund the credits you bought and did not use, to the card that paid. Credits we gave you are not refunded. See [Closing your workspace or account](account-closing-your-account.md).
+- **Credits are not refunded while your account is open.** When you close your account, Support can refund the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. What you did not use of it goes back to the card that paid that invoice. Credits we gave you at no charge are not refunded. See [Closing your workspace or account](account-closing-your-account.md).
 
 ![The Credits section of the Billing page with the Buy Credits amounts and the Auto Top-Up settings](../images/account/usage-and-billing-credits-and-auto-top-up.png)
 
@@ -379,6 +381,8 @@ An unpaid renewal invoice is cancelled on the next 1st. After that, open **Setti
 ## Enterprise
 
 Large teams can have a contract with their own terms. Enterprise is not a plan you pick on the Billing page: contact us. An Enterprise contract names a size for each product, and usage past that size is billed after the month on the contract's terms, at the credit prices. An Enterprise workspace does not use credits. It gets the first 10 GB of website bandwidth each month free. Its **Cost Calculator** tab prices each unit you use, not plans. A workspace on plans gets neither.
+
+An Enterprise contract also names a spending line for each month. We email you the first time your charges reach 80% of that line, and again if they pass it. **Billing** shows the same news in a notice above the tabs, so a bill never surprises you. Nothing is stopped at either point. Open **Usage** to see which item adds the most.
 
 ---
 

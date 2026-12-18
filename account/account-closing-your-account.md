@@ -1,6 +1,6 @@
 # Closing your workspace or account
 
-**Last verified:** 2026-12-17 3:42pm
+**Last verified:** 2026-12-18 11:40am
 
 This guide shows how to save what you want to keep, and how to ask Support to close a workspace or your account.
 
@@ -47,7 +47,7 @@ Closing removes your sites, pages, files and contact data. Do these first.
 - **A person you erase.** **Erase for Good** on a contact deletes their contact record at once. The form entries linked to their contact, and the files sent with them, usually go a few minutes later. Their Helpdesk tickets and some other records stay. See [Requesting a copy of your data](requesting-your-data.md#if-they-ask-you-to-remove-them) for the full list.
 - **Backups.** WebNesting keeps backups of its databases, and the files you delete, for 30 days. A deletion reaches them when that time passes. If WebNesting restores a backup before then, it erases each person you erased again.
 - **Your final invoice.** Support confirms your closing date in writing. We do not refund the month in progress. An invoice we sent before the closing date stays due, unless a cancel voided it. No new bill comes for a prepaid plan. A contract plan bills its use up to the closing date. See [Billing and usage](../dashboard/billing-and-usage.md#refund-policy).
-- **Your credits.** Support can refund the credits you bought and did not use, to the card that paid. Your newest purchase is refunded first. If the card does not take the refund, the credits stay on your account and Support contacts you to send the money another way. Credits we gave you are not refunded. Mention the credits when you ask Support to close your account.
+- **Your credits.** Support can refund the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. What you did not use of it goes back to the card that paid the invoice it came from. Product credit that an open invoice still uses waits until that invoice is final. The newest are refunded first. If the card does not take the refund, or that invoice was not paid by card, the credits stay on your account and Support contacts you to send the money another way. If a payment is in a dispute with your bank, the credits it bought wait until the dispute ends. If the bank gave you back that payment, nothing more is refunded for it; if it gave back only part, Support sends you the rest another way. Credits we gave you at no charge are not refunded. Mention the credits when you ask Support to close your account.
 
 ---
 
