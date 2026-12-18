@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-16 4:02pm
+**Last verified:** 2026-12-17 9:25pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -139,7 +139,7 @@ There is an important difference between saving and publishing:
 
 - When you click **Save draft**, your changes are stored safely but are **not visible to your website visitors**.
 - Think of it as saving a draft. You can come back later, make more changes, and save again as many times as you like.
-- The Builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand.
+- The Builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand. If you go to another page before that save, the Builder saves first.
 - Drafts belong to the site, not to you personally -- teammates with builder access see the same draft, and can edit the same page alongside you.
 
 ### Publishing (Live)
