@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-16 6:08pm
+**Last verified:** 2026-12-17 10:17pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -215,6 +215,18 @@ The file holds your site name and description, then one line for each page with 
 Visitors see "not found" at that address while the setting is off, while **Hide site from search engines** is on, and while a Coming soon page replaces your site.
 
 > **Tip:** Open `example.com/llms.txt` in your browser to see what AI assistants read.
+
+### Site Checks
+
+WebNesting checks your pages for common problems, such as a picture with no description or a link to a page that is gone. The **Site checks** choice sets how strict those checks are.
+
+1. On the **SEO Defaults** page, find **Site checks**.
+2. Click **Off**, **Standard** or **Strict**. Each card says what it does.
+3. Save your changes.
+
+A site starts at **Standard**. Your drafts always save, whichever you choose.
+
+Only the site owner or a site admin can change this choice. Other people see it read-only, with the line "Only the site owner or a site admin can change the Site checks level." An AI assistant or an API key cannot change it either. The activity log records each change, with the old and the new choice.
 
 ### Keywords
 

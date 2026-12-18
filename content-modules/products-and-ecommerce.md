@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-17 10:44pm
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse and buy -- all from the same dashboard you use to manage the rest of your site.
 
@@ -127,12 +127,17 @@ You can view and manage your orders from your dashboard, and add an order yourse
 
 Click on any order in the list to see its full details:
 
-- **Title** -- A reference name or number for the order.
-- **Email** -- The customer's email address.
-- **Subtotal**, **Tax** and **Total** -- The amounts for the order.
-- **Currency** -- The currency of the amounts.
-- **Status** -- The current state of the order (see below).
-- **Payment Status** -- Whether the order is **Unpaid**, **Pending**, **Paid**, **Failed** or **Refunded**.
+- **Title**: a reference name or number for the order.
+- **Email**: the customer's email address.
+- **Subtotal**, **Tax** and **Total**: the amounts for the order.
+- **Currency**: the currency of the amounts.
+- **Status**: the current state of the order (see below).
+- **Payment Status**: whether the order is **Unpaid**, **Pending**, **Paid**, **Failed**, **Partly refunded** or **Refunded**.
+- **Refunded**: how much of the payment went back to the customer.
+
+The orders list shows each order's Total, Payment Status and Refunded amount.
+
+Once online checkout is available (see "Taking Payments" below), Stripe changes the Payment Status by itself. The order reads **Paid** when the money arrives, which for a bank transfer can be a few days later. If you refund part of the payment in Stripe, the order reads **Partly refunded** and the **Refunded** field shows the amount. It reads **Refunded** after you refund the whole payment.
 
 ### Order Status Tracking
 

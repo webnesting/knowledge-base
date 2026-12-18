@@ -1,6 +1,6 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-09 12:53pm
+**Last verified:** 2026-12-17 9:49pm
 
 The Website Builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
@@ -237,9 +237,9 @@ Each page has its own SEO settings that help search engines understand and displ
 ### Available SEO Fields
 
 - **Show on search engines**: Choose **Yes** to let search engines find and list this page, or **No** to hide it. A new page starts on **Yes**. A hidden page, or a page with a password, stays out of your sitemap and asks search engines not to list it. Visitors can still open it with its link.
-- **SEO Title**: The title in search results and browser tabs. Leave it empty to use the **Title** from your site's SEO defaults, which can include the page's own title.
+- **SEO Title**: The title in search results and browser tabs. Leave it empty and the page uses its own title followed by your site name, such as "Our Menu | Acme Bakery". The home page, and a page titled like your site, use the **Title** from your site's SEO defaults. The empty box shows the title the page will use.
 - **SEO Author**: The name search engines read as this page's author, such as the writer of an article. Most pages leave it empty.
-- **SEO Description**: A short summary of the page that appears below the title in search results. Keep it under 160 characters for best results. Leave it empty to use the **Description** from your site's SEO defaults. A new site's homepage starts empty.
+- **SEO Description**: A short summary of the page that appears below the title in search results. Keep it under 160 characters for best results. Leave it empty and the page uses the first paragraph of its text, cut to about 155 characters at a whole word. A page with no paragraph uses the **Description** from your site's SEO defaults. The empty box shows the description the page will use.
 - **SEO Keywords**: Comma-separated words about the page. Google and Bing ignore them today, so most pages leave this blank.
 - **Share Image**: The picture shown when someone shares this page on social media. Leave it empty and links use the image from your site's SEO defaults. If you have no default image either, a shared link shows text only.
 - **Search result link (canonical)**: Leave it empty for most pages. When this page repeats another page, add that page's full address and search engines list that page instead. See [Setting a canonical link](seo-best-practices.md#setting-a-canonical-link).

@@ -1,6 +1,6 @@
 # Accessibility guide
 
-**Last verified:** 2026-12-08 4:28pm
+**Last verified:** 2026-12-17 10:25pm
 
 Accessibility means making sure everyone can use your website, regardless of how they browse the web. Some visitors use screen readers, some navigate with a keyboard instead of a mouse, and some have difficulty seeing certain colors. This guide explains what accessibility is, why it matters, and how you can make your WebNesting site welcoming to all visitors.
 
@@ -47,9 +47,11 @@ Alt text (short for "alternative text") is a written description of an image. It
 
 1. Open your page in the Website Builder.
 2. Click on the image you want to describe.
-3. Find the **Alt** field in the image settings panel.
+3. Find the box under **Picture description** in the image settings panel. It is where the cursor lands when you choose a picture.
 4. Type a clear, brief description of what the image shows.
 5. Save your changes.
+
+A Gallery, a Lightbox gallery, a Logo strip and a Slideshow work the same way. Their **Picture description** section (**Logo description** for a Logo strip) has one box for each picture. When you choose a picture, the cursor moves into its box.
 
 For a detailed walkthrough of image settings, see **[Editing content](editing-content.md)**: the Working with Images section.
 
@@ -77,6 +79,8 @@ In the File Manager, choose **Missing Alt Text** in the file type list. It shows
 ### Decorative Images
 
 Some images are purely decorative -- they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in the File Manager, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
+
+To mark a picture decorative on one page only, select it in the Website Builder and switch on **This image is decorative** under **Picture description**. The picture keeps its alt text in the File Manager and other pages still use it.
 
 If the picture already has alt text, the File Manager keeps it but does not use it while the box is ticked. If you type new alt text for a decorative picture, the File Manager unticks the box for you.
 

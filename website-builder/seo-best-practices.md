@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-08 4:28pm
+**Last verified:** 2026-12-17 10:17pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -15,7 +15,7 @@ The builder has a built-in **Site Audit** panel that checks the page you are wor
 3. Select **Quick scan**. It tests the page as it is in the builder, including changes you have not saved.
 4. Read the four scores, then open a category to see its findings. Each finding points at the element it is about, so you can jump straight to the problem and fix it.
 
-The **SEO** check also looks for the page's search result link (canonical) and its search data (JSON-LD). A page with no share picture gets a note that does not lower its score, because shared links to it show text only.
+The **SEO** check also looks for the page's search result link (canonical) and its search data (JSON-LD). A page with no share picture gets a note that does not lower its score, because shared links to it show text only. It also checks the page's main heading: a page with no **Heading 1** gets a Problem, and a page with more than one gets a Note that points to the second.
 
 ![The Site Audit panel beside the page, with the Quick scan button ringed](../images/website-builder/seo-audit-panel.png)
 

@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-12-16 10:10pm
+**Last verified:** 2026-12-17 11:00pm
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -203,6 +203,9 @@ Every change to how you sign in asks for your password first:
 - turning 2FA or one method off
 - changing which method sign-in asks for first
 - making new recovery codes
+- making an API token, on the workspace's **API Access** page
+
+An API token works as you until it expires or you revoke it, and a new password does not stop it. That is why making one asks for your password.
 
 If someone uses a computer you left signed in, they still cannot change how you sign in.
 
@@ -225,12 +228,13 @@ WebNesting emails you when:
 - you get new recovery codes
 - somebody enters many wrong passwords for your account within an hour. You get this email once a day at most.
 - somebody enters your right password and then too many wrong sign-in codes
+- an API token is made for your account. If you did not make it, revoke it on the workspace's **API Access** page.
 
 If it was not you, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. It also cancels a new address that is still waiting, and a sign-in that is waiting for a code.
 
 If the email says your address has already changed, write to the support address in that email. A reset cannot help there, because the link would go to the new address. The next section says what happens then.
 
-Wrong passwords never lock your account, so a stranger cannot keep you out that way. After 30 sign-in codes in an hour, WebNesting takes no more codes for your account until the hour is over. If somebody else used them up, reset your password and you can sign in at once.
+Wrong passwords never lock your account on a browser you signed in on before, so a stranger cannot keep you out that way. After 30 wrong passwords in an hour, a browser that has never signed in to your account waits until the hour is over. After 30 sign-in codes in an hour, WebNesting takes no more codes for your account until the hour is over. If somebody else used them up, reset your password and you can sign in at once.
 
 ### If You Are Locked Out, or Somebody Took Your Account
 
@@ -343,6 +347,8 @@ The sign-in page opens. Sign in with your new password.
 A reset signs you out on every device and disconnects every AI tool. If you think someone got into your account, this is the one thing to do first. If the sign-in page says that an AI tool is still connected, sign in and disconnect it in **Connected Apps**.
 
 > **Tip:** The reset link is sent to the email on file for your account. If you don't see it within a few minutes, check your spam or junk folder. If you still can't find it, make sure you are entering the same email address you used to create your account.
+
+One account gets at most 5 reset emails an hour, so nobody can fill your inbox with them. If you see **"Too many reset requests for this address"**, wait the minutes it names, then try again. A browser you signed in on before has its own 5, so it is the quickest place to ask from.
 
 ---
 

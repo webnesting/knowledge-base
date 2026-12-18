@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-17 2:23pm
+**Last verified:** 2026-12-17 10:09pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
 
@@ -66,6 +66,10 @@ The **Block** dropdown lets you change the type of text block. Options include:
 - **Fit to width** -- Text on one line that fills the width of its column, on a phone and on a wide screen. Use it for an email address or a name that must never wrap. The text size follows the words you type and the width of the column. A very short word, such as "Hi", becomes very large, so your theme may set a limit. A link inside the text still works.
 - **Heading 1** through **Heading 4** -- Different heading levels, from the largest (Heading 1) to the smallest (Heading 4). Use headings to create titles and section headers on your page.
 - **Stat number** -- A big figure in a row of facts, such as "9 people" or "Since 2016". It sits between Heading 2 and Heading 3 in the menu, and its size sits between them too, in every theme. It is not a heading, so it does not change your page's heading order. Put a **Paragraph (muted)** line under it for the words that explain the number.
+
+#### Looks like (Heading size)
+
+Next to the Block menu, **Looks like** sets how big a heading or paragraph looks, with no change to its level. Pick **Heading 1** through **Heading 6** for that size, **Paragraph** for the larger intro text, or **Same as its level** to remove it. For example, a Heading 2 that looks like a Heading 4 is still a Heading 2 for search engines and screen readers. A change in the Block menu keeps the look you chose.
 
 To change a block type:
 
@@ -221,7 +225,7 @@ You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
 ### Adding Alt Text
 
-When you select an image, you will see a settings panel with an **Alt** field. Alt text is a short description of your image.
+When you select an image, the settings panel has a **Picture description** section. Alt text is a short description of your image. Choose a picture and the cursor moves into the box, so you can type the description straight away.
 
 Why it matters:
 
@@ -231,8 +235,10 @@ Why it matters:
 To add alt text:
 
 1. Click on the image to select it.
-2. Find the **Alt** field in the settings.
+2. Find the box under **Picture description** in the settings.
 3. Type a brief, descriptive phrase (for example: "Team photo at annual company picnic").
+
+If the picture only decorates the page, switch on **This image is decorative** instead. Screen readers then skip that picture on this page.
 
 > **Tip:** Write alt text that describes what the image shows, not just what it is. "A smiling woman holding a coffee cup in a cafe" is better than "photo1.jpg".
 
