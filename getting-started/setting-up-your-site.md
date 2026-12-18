@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-16 11:13am
+**Last verified:** 2026-12-18 10:19am
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -32,6 +32,7 @@ You can create a site from two places. Both ask the same questions:
 Under **How do you want to start?**, pick one of these:
 
 - **Start from a theme** -- pick a look, with or without example pages. This is the quickest way to a site that looks finished.
+- **Answer a few questions**: answer five short questions about your business: its kind, the site name, your logo, the pages you want, and a look. Each screen has **Back** and **Skip**. The last screen shows up to four looks, each drawn with your name and logo. A look uses your logo's colors when they read well on it. When they do not, the look keeps its own colors and says so. Right now the site is made on the Default look, and your answers are not saved yet.
 - **Bring over an existing page** -- bring in a page you built somewhere else. This one says **Coming soon** and can't be picked yet.
 - **Build it with your AI** -- connect your own AI assistant (such as Claude or ChatGPT), and it builds the pages with you. WebNesting shows the steps to connect it and a starter prompt with your site's name. Click **Copy Prompt** and paste it into your assistant once it is connected. Your site starts on the Default look.
 
@@ -50,6 +51,38 @@ The list comes in this order:
 3. **Themes with just a look**: colors and fonts only. Your site starts with one empty home page.
 
 ![The Pick a look list with Kiln selected, next to the Business and Personal starter pages](../images/getting-started/setting-up-your-site-pick-a-look.png)
+
+### When a starter turns something on
+
+Some starters need a module or a product. Writer needs Article. Events and Musician need Event. Help center needs the Knowledge Base. When you pick one, a note lists what it turns on and what that adds to your monthly estimate. It reads, for example, "Your monthly estimate goes up by about $15 a month. Nothing is charged while you build."
+
+- A module that takes a slot needs a site plan with room for it. The note names the smallest plan that fits. You pay for the plan when you go live.
+- A module that takes no slot, such as the Knowledge Base, is included.
+- A product with a free trial shows the days of the trial and the price after it.
+- A product you already have adds nothing.
+
+Pick another start if you would rather not have it. Nothing turns on until you create the site, and nothing is charged while you build.
+
+### Example sites for ten kinds of business
+
+If you chose **Answer a few questions** and picked Restaurant or cafe, Photographer, Agency or studio, Software or app, Nonprofit or charity, Blog or news, Podcast, Real estate, CV or resume, or Legal or accounting, the first look has a full example site. Choose **Start from this example site** and you get these pages:
+
+- **Restaurant or cafe**: Menu, About, Hours and location, Gallery and Contact.
+- **Photographer**: Gallery, Pricing, About and Contact.
+- **Agency or studio**: Services, Our work, Team, About and Contact.
+- **Software or app**: Features, Pricing, FAQ and Contact.
+- **Nonprofit or charity**: Our mission, Programs, Get involved, Donate, About and Contact. The Donate page lists ways to give and example gift amounts. It makes no tax claim, so add your own tax status and payment details.
+- **Blog or news**: Articles, About, Subscribe and Contact, with four sample articles. The Article module turns on with the site, and the Subscribe page holds an email sign-up that you connect to your own list.
+- **Podcast**: Episodes, About, Subscribe and Contact. The Episodes page uses the Podcast episodes block, which also makes your RSS feed. The five sample episodes play a short sample sound. Replace each one with your own recording, and add a square cover picture, before you submit the feed to a podcast app.
+- **Real estate**: Listings, Sell with us, About and Contact. The homes sit in one list, a collection called Home listings, with a price, size, status and photo for each. Change a home there and the Home and Listings pages follow. A home with the status "Sold" moves to the sold section. A home has no page of its own, so each card links to your Contact page.
+- **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
+- **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no licence or title, so add your own credentials and the notices your profession requires.
+
+The names, prices and photos are examples. Replace them with your own. The pages you uncheck on the pages screen are left out.
+
+### Products your kind of site suggests
+
+If you chose **Answer a few questions**, the last question lists products that fit your kind of business, such as Marketing. Each shows its price and starts off. Switch on the ones you want. Nothing turns on or charges yet. When your site is ready, the **See the price and turn it on** button opens the page that shows the price and asks for your yes.
 
 Click the look you like. If it is a theme with an example site, choose one:
 
