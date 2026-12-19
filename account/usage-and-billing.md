@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-19 12:50am
+**Last verified:** 2026-12-19 3:10am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -102,6 +102,8 @@ Marketing automation webhooks need Marketing automations to be on. Tasks timelin
 When a different plan would cost less for the features you picked, the calculator says so, in a line such as "Move to Growth and save" with the amount. Select the **Move to** button and everything you picked stays.
 
 The total on the right is the amount your card is charged each month. If your workspace has a special, held or free price, the total shows that price and the change from today, and the rows show no list prices. When we cannot work out your price yet, the total reads **Estimated Monthly Price** (on a phone, the bar at the bottom reads **Estimated per month**) and says your special or held prices apply at checkout, where you see the exact amount before you pay.
+
+A plan or add-on you cancelled stays on until the day it ends. The calculator lists it at its full price, with an "Ends on" line under it that names the day and takes the price back off. Its switch shows the same day. So the total is what your next renewal charges, on **Settings** > **Products** and on the **Cost Calculator** tab alike. A cancelled plan does not count toward the multi-product discount. Choosing another plan for that product, or another number of inboxes or extra slots, calls the cancel off, and the total adds the price back.
 
 A member who cannot manage billing sees the same screens. The change then goes to a workspace owner to approve. Nothing is charged until an owner does. The request names each plan that ends, the day it ends, and the refund you get back. An approval buys the change once. If someone asks for the same change later, an owner approves it again. If today's charge went up after the member sent the request, the approval stops and we charge nothing.
 
