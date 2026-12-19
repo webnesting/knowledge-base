@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-18 8:30am
+**Last verified:** 2026-12-18 8:55pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -26,7 +26,13 @@ Using your own domain makes your site look more professional, builds trust with 
 
 - **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". Once the site has a live domain, the button reads **Manage Domain**. Members who can only browse the site do not see it. The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Plan** button instead.
 
-- Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. When your site already has a main address, Add Domain asks no pick for any domain, and visitors who type the new domain go to your main address. A site on the Free plan needs a plan first.
+![The Domains screen of a site with no domain yet, with the Add Domain button](../images/getting-started/connect-domain-domains-screen.png)
+
+- Add a domain. On the **Domains** screen, select **Add Domain** and type your domain. The box asks **What's your domain?**.
+
+![The Add Domain box with the question What's your domain?](../images/getting-started/connect-domain-add-domain.png)
+
+- Pick the address visitors see. For a root domain such as `example.com`, pick the address visitors see: `www.example.com` (recommended) or `example.com`. This pick is the same setting as **Should your address start with "www."?** in **Site Configuration**, so changing either one changes both. A subdomain such as `shop.example.com` needs no pick. When your site already has a main address, Add Domain asks no pick for any domain, and visitors who type the new domain go to your main address. A site on the Free plan needs a plan first.
 - Moving a site that is already live? Open **Is this domain already showing a live site? Start here** at the top of the card and add that record first. Your visitors then never see a security warning.
 - Add the records. A card numbers the DNS records, with the Type, Name and Value of each and a **Copy** button beside the name and the value. It links to a step-by-step guide for your DNS provider.
 - Check your progress. After you add the records, select **Check Now**. While we get your security certificate, there is nothing to do, and you can leave the page. The card changes from waiting for your DNS change, to getting your security certificate, to live. It updates without a reload and says what is wrong when something is, such as a security rule at your DNS provider that blocks the certificate.
@@ -60,6 +66,27 @@ The steps at the registrar are in [Connect a domain from another registrar](conn
 - **Your secure address turns on by itself.** WebNesting issues a security certificate once your domain points to your site, so the address starts with `https://` and visitors see a padlock. There is nothing to set up. Certificates usually finish in a few minutes after your domain points to WebNesting, and can take up to an hour. If your browser shows a security warning in that time, wait a few minutes and try again.
 
 ---
+
+## What the status on the Domains screen means
+
+Each address in your list shows a status. The card under it says what to do.
+
+| Status | What it means | What to do |
+|--------|---------------|------------|
+| Waiting for your DNS change | We cannot see your records yet. | Add the records from the card at your DNS provider. We keep checking. |
+| Getting your security certificate | Your records are right. | Nothing. This takes 5 to 30 minutes. You can leave the page. |
+| Ready, goes live when you publish | Your records are right. | Publish your site. |
+| Live | Visitors reach your site at this address. | Nothing. |
+| Needs your attention | A check failed. The card names the reason. | Fix the record the card names, then select **Check Now**. |
+| Paused, needs a paid plan | The site has no paid plan. | Select **Choose a Plan**. |
+| Being removed | The address is leaving the list. | Wait a few minutes. |
+
+The reasons under **Needs your attention** are in plain words on the card. These are the common ones:
+
+- "We cannot see the ownership record at your DNS provider yet." The TXT record is missing or has a typo. Copy it again from the card.
+- "This address does not point to your site yet." The address record is missing. Add it.
+- "This address still points to another service." An old record is still there. Change it to the value on the card.
+- "A security rule at your DNS provider blocks our certificate." Add the CAA record the card shows. Keep the CAA records you already have.
 
 ## If your domain is not working
 

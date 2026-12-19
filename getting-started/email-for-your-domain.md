@@ -1,6 +1,6 @@
 # Set up email on your own domain
 
-**Last verified:** 2026-12-18 8:30am
+**Last verified:** 2026-12-18 8:55pm
 
 This guide helps you choose how your Helpdesk and Marketing email work with your own domain, for example `support@example.com`. It lists the steps in order and says what to do when setup does not finish.
 
@@ -30,12 +30,26 @@ You can combine these. A common setup uses a subdomain for support mail and a ve
 
 1. Open your workspace, then **Settings** > **Email**.
 2. Select **+ Add Inbox**. The first time, the button reads **+ Add My First Inbox**.
-3. Pick **Helpdesk** for support mail. Pick **Marketing** for an address that only sends campaigns. A Marketing sender can share your domain with a Helpdesk inbox, and each one gets its own address.
-4. Type the address customers write to.
-5. Pick how mail arrives, using the table above, and save.
-6. If the screen shows DNS records, add them at your DNS provider. Copy each **Name** and **Value** from the list. Never type them from memory.
-7. Select **Verify Now**. Most records show in 5 to 30 minutes.
-8. Use **Send Test** on the inbox. Then write to the address from another email account and check that a ticket appears.
+
+![The Email settings page the first time, with the Add My First Inbox button and three quick paths](../images/getting-started/email-for-your-domain-first-run.png)
+
+3. Under **What is this inbox for?**, pick **Helpdesk** for support mail. Pick **Marketing** for an address that only sends campaigns.
+4. Type a **Display name**. Customers see it as the sender's name, for example "Acme Support".
+5. Type the **Email address customers see**.
+
+![The Add an inbox form with Helpdesk picked, a display name and an address](../images/getting-started/email-for-your-domain-add-inbox.png)
+
+6. Under **Where does mail arrive?**, pick one choice from the table above: **Gmail**, **WebNesting-hosted**, **Your own subdomain** or **IMAP / SMTP (advanced)**.
+7. Under **How are replies sent?**, keep **Same as incoming**. Select **Change anyway** to pick **Verified custom domain** or **WebNesting shared sender**.
+
+![The mail choices, with Your own subdomain picked and its note about the MX record](../images/getting-started/email-for-your-domain-where-mail-arrives.png)
+
+8. Select **Save Inbox**. A Marketing sender shows **Save Sender** instead.
+9. If the screen shows **DNS records**, add them at your DNS provider. Copy each **Name** and **Value** from the list. Never type them from memory.
+10. Select **Verify Now**. Most records show in 5 to 30 minutes. A banner counts the records "not yet published" until all are found.
+11. Select **Send Test** on the inbox row. Then write to the address from another email account and check that a ticket appears.
+
+A Marketing sender can share your domain with a Helpdesk inbox. Each one gets its own address.
 
 [Helpdesk: Connecting your email](../dashboard/helpdesk.md#connecting-your-email) gives the detail of each option.
 
