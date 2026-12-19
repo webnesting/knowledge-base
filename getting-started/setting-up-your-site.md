@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-18 7:17pm
+**Last verified:** 2026-12-18 8:03pm
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -32,7 +32,7 @@ You can create a site from two places. Both ask the same questions:
 Under **How do you want to start?**, pick one of these:
 
 - **Start from a theme** -- pick a look, with or without example pages. This is the quickest way to a site that looks finished.
-- **Answer a few questions**: answer five short questions about your business: its kind, the site name, your logo, the pages you want, and a look. Each screen has **Back** and **Skip**. The last screen shows up to four looks, each drawn with your name and logo. A look uses your logo's colors when they read well on it. When they do not, the look keeps its own colors and says so. Right now the site is made on the Default look, and your answers are not saved yet.
+- **Answer a few questions**: answer five short questions about your business: its kind, the site name, your logo, the pages you want, and a look. On the logo screen, click **Upload Your Logo**, or **Make One** to design a logo from your business name. Each screen has **Back** and **Skip**. The last screen shows up to four looks, each drawn with your name and logo. A look uses your logo's colors when they read well on it. When they do not, the look keeps its own colors and says so. Right now the site is made on the Default look, and your answers are not saved yet.
 - **Bring over an existing page** -- bring in a page you built somewhere else. This one says **Coming soon** and can't be picked yet.
 - **Build it with your AI** -- connect your own AI assistant (such as Claude or ChatGPT), and it builds the pages with you. WebNesting shows the steps to connect it and a starter prompt with your site's name. Click **Copy Prompt** and paste it into your assistant once it is connected. Your site starts on the Default look.
 
