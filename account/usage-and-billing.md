@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-18 11:41am
+**Last verified:** 2026-12-18 9:04pm
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -251,7 +251,7 @@ For example, a Starter site ($15) and Marketing Pro ($99) are $114 at full price
 
 ### Save 5% with a "Powered by WebNesting" link
 
-A site on a paid plan can show a small "Powered by WebNesting" link at the bottom of its footer. In return, that site's plan costs 5% less. This 5% adds to the multi-product discount, so one site plan can be up to 25% off.
+A site on a paid plan can show a small "Powered by WebNesting" link at the bottom of its footer. In return, that site's plan costs 5% less. This 5% comes on top of the multi-product discount (at most 10%), so one site plan can cost about 15% less in all.
 
 - **Turn it on** with the checkbox in the site's section, on its **Modules** page or in **Settings** > **Products**, or in the **Go Live** window. It is off until you choose it.
 - **The link shows at once.** Your 5% starts with your next bill. When you turn it on in **Go Live**, the 5% starts with your first bill.

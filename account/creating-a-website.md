@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-16 11:13am
+**Last verified:** 2026-12-18 9:04pm
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -110,4 +110,4 @@ To create another site, select **+ New Site** on the **Sites** page and follow t
 
 ## Deleting a Site
 
-You can't delete a site yourself yet. To remove one, email Support at support@webnesting.com and name the site. See [Managing your websites](managing-your-websites.md#deleting-a-website).
+You can delete a website that is not live and has no plan, from the **Cost Calculator** tab of **Plans & Billing**. See [Managing your websites](managing-your-websites.md#deleting-a-website).

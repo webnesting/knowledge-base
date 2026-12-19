@@ -1,6 +1,6 @@
 # Managing your websites
 
-**Last verified:** 2026-12-18 11:41am
+**Last verified:** 2026-12-18 9:04pm
 
 The **Sites** page inside a workspace is where you manage all your sites. This guide covers everything you need to know about viewing, opening, editing, and deleting your websites.
 
@@ -67,7 +67,14 @@ Open the site with **Manage Site**, then open **Settings** > **Site Settings**. 
 
 ## Deleting a Website
 
-You can't delete a site yourself yet: the **Sites** page has no delete button. To remove a site, email Support at support@webnesting.com. Name the site and the workspace it is in.
+You can delete a website that is not live and has no plan or add-on. You need permission to manage websites.
+
+1. Open **Settings** > **Plans & Billing**, then the **Cost Calculator** tab.
+2. Open the website's section, **Website - (its name)**.
+3. Select **Delete Website**.
+4. Type the website's name, then select **Delete Website**.
+
+A live website has no **Delete Website** button: take it offline first. A website with a plan or add-on: cancel the plan first. The **Sites** page has no delete button.
 
 **Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in your Media library, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Settings** > **Modules**.
 
