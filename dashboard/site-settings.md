@@ -533,7 +533,7 @@ The header and the footer each choose whether they show the picture, your site's
 3. Click to choose an image from your File Manager, or upload a new one.
 4. Save your changes.
 
-No logo yet? Click **Make a logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use this logo** to save it to your File Manager and set it as your Logo. It also sets your **Favicon** to match.
+No logo yet? Click **Make a Logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use this logo** to save it to your File Manager and set it as your Logo. It also sets your **Favicon** to match.
 
 The icons come from Lucide and the fonts from Google Fonts. Both are free for anyone, for any use, including in a logo. You own the logo you make, but not the icon or the font in it. Before you register it as a trademark, ask a trademark adviser.
 
