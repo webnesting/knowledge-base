@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-12-17 2:35pm
+**Last verified:** 2026-12-19 12:50am
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -156,7 +156,7 @@ If you no longer need a product with a paid plan:
 1. Go to **Settings** > **Products** in your workspace.
 2. Select the product's row to open it.
 3. Pick **No plan**.
-4. Select **Review and Turn On**. The window shows the last day you paid for and the 1st, when the plan stops billing and the product turns off.
+4. Select **Review Changes**. The window shows the last day you paid for and the 1st, when the plan stops billing and the product turns off. A yearly plan keeps the year you paid for, and the window names the day that year ends.
 
 A product that is on with no paid plan (such as Tasks Free or Internal Docs) has a **Turn off** button in its row:
 
@@ -164,7 +164,7 @@ A product that is on with no paid plan (such as Tasks Free or Internal Docs) has
 2. A confirmation window states what happens up front: the plan ends, you have paid for it until the date it names, and its data is **permanently deleted 30 days after it turns off** unless you turn it back on before then. Below that it lists how many of your tickets, campaigns or projects are kept.
 3. Confirm. **Keep it on** cancels and leaves everything as it was.
 
-When a product is set to turn off, its row shows a banner naming the date, with a **Keep it on** button to cancel it any time before then. The row has no **Turn off** button until then, because the turn-off is already set.
+When a product is set to turn off, its row shows a banner naming the date, with a **Keep it on** button to cancel it any time before then. The row has no **Turn off** button until then, because the turn-off is already set. If you end a paid plan that runs past that date, the turn-off moves to the day the plan ends, so you keep what you paid for. The message names the new date.
 
 A site add-on works differently, turning one off always takes effect right away (see [Modules and features](modules-and-features.md#how-to-disable-a-module)).
 

@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-12-18 9:09am
+**Last verified:** 2026-12-19 12:09am
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -48,7 +48,7 @@ Setting up a new table is straightforward. You will give it a name and some basi
    - **Display Name**: a friendly name for your table. This is what you will see in menus and lists. For example, "Team Members" or "Client Projects."
    - **Description** -- A short note about what this table is for. This is optional but helpful if you have many tables.
    - **Parent table** -- Use this when entries belong under another table -- for example, "Chapters" under "Books", or "Team Members" under "Departments". For most tables, leave this set to "None." If you pick one and change your mind, click the small **x** on the field to clear it.
-   - **Advanced → Internal name** -- You can leave this alone. It is generated from the display name and used behind the scenes (in code and the API). It can only contain letters and numbers, and it can't be changed after the table is created.
+   - **Advanced → Internal name**: you can leave this alone. It is generated from the display name and used behind the scenes (in code and the API). It can only contain letters and numbers, and it can't be changed after the table is created. Renaming a table changes only its display name, so the old internal name stays in use. If a new table would get that same name, WebNesting says which table uses it. Pick a different name for the new table.
 4. Click **Create Table**.
 
 ![The Create Table form with the Display Name field circled in orange, and the Description, Parent table and Advanced options below](../images/dashboard/database-management-create-table.png)
@@ -247,13 +247,19 @@ Tables that are part of built-in modules cannot be deleted.
 ### Bringing a deleted table back
 
 1. Go to **Settings → Database Tables** in your site menu.
-2. Open the filters. Under **Show**, choose **Trash**.
-3. Find the table and click **Restore**.
-4. The table returns with its columns and permissions, and a message says "Table restored".
+2. Open the filters. Under **Show**, choose **Trash**. The page title changes to **Database Tables — Trash**, and the **+ Create Table** button does not show there. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Database Tables — Trash" is the page title exactly as the app shows it -->
+3. Find the table, open its **⋮** menu, and choose **Restore**.
+4. The table returns with the columns that were deleted with it. Each role and member gets back the access they had. A message says "Table restored".
 
-To remove a table for good, open its **⋮** menu in the trash and choose **Delete Permanently**. You confirm first. The table and its columns are gone, and you cannot undo it.
+A column you deleted on its own, before you deleted the table, stays deleted.
 
-The trash lists only tables you may delete, so built-in tables never show there. If a micro site now uses the table's address, **Restore** tells you and the table stays in the trash. Change the micro site, then restore the table.
+To remove a table for good, open its **⋮** menu in the trash and choose **Permanently Delete**. You confirm with **Delete Forever**. The table, its columns and every record in it are gone, and you cannot undo it. If the table has sub-tables, delete those first.
+
+A table stays in the trash for 30 days. After that, WebNesting deletes it for good, with its columns and records. Each table in the trash shows the date, for example "Deleted for good on 18 Jan 2027". Restore the table before that date to keep it.
+
+A table in the trash keeps its name. To use the name again, restore the table or delete it permanently.
+
+The trash lists only tables you may delete, so built-in tables never show there. If you cannot delete tables, you see no **Trash** and no delete action. If a micro site now uses the table's address, or a module now uses its name, **Restore** tells you and the table stays in the trash. Change the micro site, then restore the table.
 
 ---
 

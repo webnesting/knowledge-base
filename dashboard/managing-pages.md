@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-18 8:34am
+**Last verified:** 2026-12-18 10:39pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -324,7 +324,7 @@ Their web address is fixed as well. When you open one of these pages, the **Page
 
 Accidentally deleted a page? You may be able to bring it back.
 
-1. In the **Pages** list, click **Filters** and set **Status** to **Trashed**. The page title changes to **Page — Trash**.
+1. In the **Pages** list, click **Filters** and set **Status** to **Trashed**. The page title changes to **Pages — Trash**. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Pages — Trash" is the page title exactly as the app shows it -->
 2. Find the page you want to restore.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The page returns to your page list.
@@ -333,7 +333,9 @@ A child page keeps its web address while its parent is in the Trash. For example
 
 To remove a page from the Trash for good, choose **Permanently Delete** in the same menu instead. This cannot be undone.
 
-> **Tip:** Deleted pages are kept, not purged on a timer, so you can restore one long after you removed it. If you are unsure about deleting a page, consider switching it to draft status instead -- that hides it from visitors while keeping it in your normal page list.
+A page stays in the Trash for 30 days. After that, WebNesting deletes it for good. Each page in the Trash shows the date, for example "Deleted for good on 18 Jan 2027". Restore the page before that date to keep it. Articles, events and every other kind of entry in a Trash follow the same 30 days.
+
+> **Tip:** If you are unsure about deleting a page, switch it to draft status instead. Visitors no longer see it, and it stays in your normal page list with no end date.
 
 ---
 

@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-17 2:35pm
+**Last verified:** 2026-12-18 9:35pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -167,7 +167,7 @@ The file holds only the tasks and helpdesk tickets you can open. Your role decid
 2. At the bottom of the right side, click **Delete Contact**.
 3. Confirm the deletion.
 
-Deleted contacts are moved to the trash and can be restored if needed. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
+WebNesting moves a deleted contact to the trash. You can restore it there for 30 days. After 30 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
 
 ### Erasing a Contact for Good
 
@@ -187,7 +187,7 @@ Some data stays after the erase:
 - A file that another form entry or a ticket reply also uses stays there.
 - Form entries sent with the same email address but not linked to the contact stay.
 - Tasks about the person stay. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
-- The workspace activity log can still show their email address. To remove those entries, email Support.
+- Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them.
 - Copies outside WebNesting stay, such as a CSV you exported or data an integration sent to another service.
 
 [If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.

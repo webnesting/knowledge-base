@@ -77,6 +77,9 @@ The AI is signed in as **your** WebNesting account, so:
   - If your AI stops for 10 minutes without finishing a page, the top bar shows "An AI left 2 open issues on this page" with **Keep as is**. The line goes when the issues are fixed or you choose Keep as is. If the AI comes back and finishes, the checks decide again.
   - The question shows only to the person the AI works for. Your teammates do not see it.
 - Publish a page, layout, synced section or email, after it tells you what goes live and where it shows. Publishing a page also publishes your site's styles, as the **Publish** button does, and takes any elements the AI removed off your live page.
+  - At **Standard**, your AI cannot publish a page that has serious site-check issues until you say so. You see "Publish Home with 2 serious issues?" with **Publish anyway** and **Fix first**. Your AI app asks you if it can. If it cannot, WebNesting asks in the bell and in the top bar of that page in the Builder.
+  - **Publish anyway** lets your AI publish that page once, within 10 minutes. If your AI changes the page after you answer, you are asked again. **Fix first** publishes nothing and sends your AI back to fix the issues.
+  - At **Strict**, your AI cannot publish a page with serious issues and no one is asked. To publish a layout, synced section or email, press **Publish** in the Builder yourself.
 - Read your site's theme, make a custom theme from it with your own colors, and switch your site to a theme, after it tells you that the whole site's look changes and you say yes.
 - Do what the buttons on those pages do: add a contact to a list, assign or close a ticket, add an internal note, mark a task done, start a timer, copy a campaign, and more.
 - Send a campaign's test email — always to your own email address, never to anyone else.

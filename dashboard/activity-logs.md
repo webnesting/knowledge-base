@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-04 12:22pm
+**Last verified:** 2026-12-18 9:35pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -187,8 +187,10 @@ Even if you manage your site alone, the activity log gives you a clear history o
 
 ## How Long Logs Are Kept
 
-WebNesting keeps your site activity logs for the lifetime of your site. You do not need to worry about logs being deleted or expiring.
+WebNesting keeps each workspace and site activity log entry for 1 year, then deletes it.
 
-One kind of entry is removed after a set time: entries about API access tokens in the workspace activity log. They are kept for 30 days, or 365 days on the Growth and Pro API plans.
+Entries about API access tokens in the workspace activity log go sooner: after 30 days, or 365 days on the Growth and Pro API plans.
+
+When you erase a contact with **Erase for Good**, their entries stay, but WebNesting replaces their email address with **[erased]** in them.
 
 > **Tip:** Make it a habit to glance at your activity log when you log in. It takes just a few seconds and helps you stay on top of what is happening on your site, especially if you have team members making changes.

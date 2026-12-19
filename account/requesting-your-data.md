@@ -1,6 +1,6 @@
 # Requesting a copy of your data
 
-**Last verified:** 2026-12-17 2:35pm
+**Last verified:** 2026-12-19 12:20am
 
 This guide shows how to get a copy of your data, either yourself or by asking Support. It also covers a person on your contact list who asks you for their data.
 
@@ -63,17 +63,17 @@ WebNesting deletes the person's contact record, website login, lists, tags, mark
 
 Some data stays. Check this list before you tell the person their data is gone:
 
-- **Helpdesk tickets.** The tickets no longer link to the contact, but their messages still show the person's name, email address and words. Keep them only if you have a reason the law accepts, for example a legal claim. To delete them for good, email Support and name the tickets.
+- **Helpdesk tickets.** The tickets no longer link to the contact, but their messages still show the person's name, email address and words. Keep them only if you have a reason the law accepts, for example a legal claim. To delete them for good, email Support and name the tickets. If you merged one of their tickets into another, the messages they sent after the merge are on the ticket you merged it into. Name that ticket too if those messages must go.
 - **Files that something else uses.** A file that another form entry or a ticket reply also uses stays there.
 - **Form entries not linked to the contact.** An entry sent with the same email address but not linked to the contact stays. Find those entries on each site and delete them for good.
 - **Tasks and custom tables.** Tasks about the person stay, and their text can still name them. A custom table entry that named them as its Owner Contact shows **Deleted contact**. Edit or delete what still names them.
-- **The workspace activity log.** Entries about this contact can still show their email address. To remove them, email Support.
+- **The activity log.** Entries about this contact stay, but WebNesting replaces their email address with **[erased]** in them. WebNesting deletes each entry after 1 year.
 - **Copies outside WebNesting.** The erase does not reach a CSV you exported, a file you downloaded, or data an integration or automation sent to another service. Delete those copies yourself.
 - **Backups.** WebNesting keeps database backups and deleted files for 30 days, then deletes them. If WebNesting restores a backup in that time, it erases the person again.
 
 Nothing stops a later import or form from adding the person again. If they asked you to stop contacting them, do not add their address back.
 
-**Delete Contact** is a different action. It moves the contact to the trash, and you can restore it from there. Do not use it for a person who asks to be removed.
+**Delete Contact** is a different action. It moves the contact to the trash, and you can restore it from there for 30 days. After that, WebNesting erases it for good. Do not use it for a person who asks to be removed.
 
 ---
 

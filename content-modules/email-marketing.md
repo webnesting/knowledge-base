@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-17 2:04pm
+**Last verified:** 2026-12-18 9:35pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -108,7 +108,7 @@ More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them)
 2. Tick the box on its row, then click **Delete** in the bar that appears. You can tick several contacts to remove them together.
 3. Confirm the deletion.
 
-Deleted contacts are moved to the trash and can be restored if needed. When a person asks you to remove their data, open the contact and use **Erase for Good** instead. See [Erasing a Contact for Good](../dashboard/contacts-management.md#erasing-a-contact-for-good).
+WebNesting moves a deleted contact to the trash. You can restore it there for 30 days. After that, WebNesting erases it for good. When a person asks you to remove their data, open the contact and use **Erase for Good** instead. See [Erasing a Contact for Good](../dashboard/contacts-management.md#erasing-a-contact-for-good).
 
 ---
 

@@ -1,0 +1,76 @@
+# Create your site in a few minutes
+
+**Last verified:** 2026-12-18 8:46pm
+
+When you pick **Answer a few questions**, WebNesting asks about your business and builds the site from your answers. The site gets a look, a logo, colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
+
+---
+
+## Before You Start
+
+1. Select **Sites** in the left icon rail, then **+ New Site**.
+2. In **Site Name**, type a name. Check **Site address** and **Site language**.
+3. Under **How do you want to start?**, select **Answer a few questions**.
+
+A logo file helps but you do not need one. You can make a logo in the steps below.
+
+---
+
+## Answer the Questions
+
+The top of each screen says which question you are on, such as "Question 3 of 6". Every question has **Skip**, and **Back** returns to the one before. The count can change by one after you pick a kind of site. The last question only shows for kinds of site that have suggestions.
+
+1. **What kind of site is it?** Pick the card that fits, such as a restaurant, a photographer or a blog. Pick **Something else** if none fits. WebNesting then uses a plain starting point.
+2. **What is your business called?** The name appears in your header and in the preview.
+3. **Do you have a logo?** Select **Upload Your Logo** and choose a PNG, JPG, WebP or SVG file. Or select **Make One** (see the next section). WebNesting picks colors that match your logo.
+4. **Which pages do you need?** WebNesting ticks the pages that fit your kind of site. Untick any you do not want. Your home page is always there.
+5. **Which look do you like?** You see up to four looks, each drawn with your name and logo. A look says "Uses the colors of your logo" when your logo reads well on it. Otherwise it says it keeps its own colors. Select a card to pick that look.
+6. **Want to add anything?** This lists products that fit your kind of site, with their monthly price. Each one is off. Nothing is added or charged until your site is ready and you say yes to its price.
+
+The last screen says "That is all. Create your site when you are ready."
+
+---
+
+## Make a Logo
+
+**Make One** opens a window called **Make a logo**. You see your logo change as you work.
+
+1. Check **Business name**. It starts with the name you typed.
+2. Pick a **Font**. Turn on **Bold** if you want it.
+3. Pick an icon under **Icon (optional)**, or choose **No icon**. Type a word to search the icons.
+4. Pick a color set under **Colors**, then change the **Name** and **Tab icon** colors if you like.
+5. Select **Use this logo**.
+
+WebNesting saves the logo and a small tab icon (the favicon) to your media library. Icons and fonts in the logo maker are free for anyone to use, so other logos may use them too. Before you register your logo as a trademark, ask a trademark adviser.
+
+---
+
+## Create Your Site
+
+Select **Create Site**. A progress list shows each step, ending with **Applying your look**. It takes about a minute.
+
+When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**, **Fonts**, **Header** and **Color mode**, and a preview you can view as a computer or a phone. Change what you like, then select **Done**. Select **Skip for Now** to leave it as it is.
+
+---
+
+## What You Get
+
+- The header shows the same name, logo, colors and menu you saw in the preview.
+- Your logo's tab icon shows on the browser tab.
+- The pages you kept are ready to edit.
+- Products you did not turn on stay off.
+
+---
+
+## Change Your Mind Later
+
+- Change the logo in **Site Settings**, under **Site Images**. See [Setting up your site](setting-up-your-site.md#after-setup-adding-your-logo-and-favicon).
+- Change colors and fonts any time in the builder.
+- Add or remove pages from **Pages**.
+
+---
+
+## Where to Go Next
+
+- [Setting up your site](setting-up-your-site.md) covers the other ways to start.
+- [Quick start guide](quick-start-guide.md) shows your first edits.

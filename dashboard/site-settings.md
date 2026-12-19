@@ -234,10 +234,10 @@ While the checks are on, WebNesting refuses two changes that would rewrite live 
 - Applying a starter template to a site you have already edited. To use a template on that site, set **Site checks** to **Off** first.
 
 - **Strict**: a page that fails a check stays a draft. The message names what to fix.
-- **Standard**: a serious issue stops the publish and names the issue.
+- **Standard**: a serious issue opens a warning that names it, and you may publish anyway.
 - **Off**: no publish warnings. Accessibility issues still show as a dot. For a design-only site. The page goes live with no check and no window.
 
-When you click **Publish** in the builder or on a page's form, a window lists the issues the checks found. At **Standard**, click **Publish Anyway** to publish with the issues, or **Not Now** to keep your changes as a draft. At **Strict**, the window lists what to fix before the page can go live, and it has only an **OK** button. Next to each issue, **Fix** takes you to the element in the builder. If the checks have not finished, the window says "Checks are still running. Try again in a few seconds." The builder saves your changes in every case. The same window opens when you publish or restore from the Pages list or publish many pages at once.
+When you click **Publish** in the builder or on a page's form, a window lists the issues the checks found. At **Standard**, click **Publish Anyway** to publish with the issues, or **Not Now** to keep your changes as a draft. At **Strict**, the window lists what to fix before the page can go live, and it has only an **OK** button. In the builder, **Fix** next to each issue takes you to the element. If the checks have not finished, the window says "Checks are still running. Try again in a few seconds." The builder saves your changes in every case. The same window, without **Fix** buttons, opens when you publish or restore from the Pages list or publish many pages at once.
 
 In the builder, a small dot in the top bar shows the result of your last save: green for no issues, amber for small ones, red for serious ones. Click it to open **Site Audit** and read them. At **Off**, only accessibility issues show as a dot.
 

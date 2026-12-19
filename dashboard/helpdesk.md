@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-18 8:30am
+**Last verified:** 2026-12-19 12:14am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -268,6 +268,35 @@ A few things to know:
 ### Ticket Files (Internal)
 
 The ticket sidebar has a **Files** section for attaching workspace files to the ticket itself — reference material, logs, screenshots for your team. These are internal only and are **never emailed** to the customer. Remove one anytime with the **×** next to it.
+
+### Link and Merge Tickets
+
+Link tickets that belong together. Merge a duplicate into the ticket it repeats.
+
+To link two tickets, open one, click **More Actions**, and choose **Link Ticket**. Find the other ticket and say how they are linked. A related ticket is about the same thing. A child ticket is part of this one, and a ticket can also sit under a parent. A ticket has at most one parent, and a child cannot have children. The **Related tickets** section lists every link. Click the unlink button on a row to remove it.
+
+To merge a duplicate, open it, click **More Actions**, and choose **Merge Into…**. Pick the ticket to keep. A preview shows the messages, files, watchers and child tickets that move. It also tells you how many other people will get your replies, and it warns you when the ticket to keep is closed. Click **Merge** to confirm.
+
+After a merge:
+
+- The duplicate closes, and its messages show on the ticket you kept.
+- A link to the old ticket opens the ticket you kept, with a "Merged from #N" note.
+- Your replies on the kept ticket also go to the person who wrote the duplicate.
+- A new email on the old thread lands on the kept ticket.
+- Drafts and replies that were not sent stay on the old ticket.
+- Merging sends no email.
+- The old ticket takes no replies, status changes or close. Reply on the ticket you kept.
+- A merge waits while a reply on the duplicate is still sending. Try again in a minute.
+
+If you delete the ticket you kept, the merged tickets come back, and so do the tasks linked to them.
+
+To act on many tickets at once, tick them in the list and choose **Merge** or **Make Children Of…** in the bar that appears. Pick the target ticket. The tickets run one at a time and the dialog shows a result for each. A refused ticket stays ticked so you can see why.
+
+On a parent ticket, a public reply shows the box **Also send to the N reporters of its children**. It starts ticked when a feature grouped the tickets, for example site check reports, and unticked when you linked them yourself. Each reporter gets the reply on their own ticket. An address gets one mail, even when it has several tickets or is already on the ticket or its CC list. A ticket you may not open gets no mail. A reply can go to 25 child reporters at most. If a reply would reach more, nothing is sent and you see a message: untick the box, or reply on the child tickets. The people who wrote in before a merge always get your reply, however many there are. If a copy does not leave, you see how many. Send the reply again from that ticket.
+
+If you link two tickets a second time, or unlink tickets that are not linked, you see no error. The result is what you asked for.
+
+When a parent has open children, the box **Close the N child tickets too** appears under **Status**. Tick it before you close the parent.
 
 ### Linked Tasks
 
