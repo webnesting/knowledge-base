@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-18 10:19am
+**Last verified:** 2026-12-18 7:17pm
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -47,7 +47,7 @@ If you picked a theme on WebNesting.com before you signed up or signed in, that 
 The list comes in this order:
 
 1. **Themes with an example site**: a full look plus example pages and sample text.
-2. **Starter pages**: **Brand**, **Business**, **Events**, **Help center**, **Personal**, **Portfolio** and **Writer**. Each brings a set of pages, like About and Contact, on the Default look. **Brand** is for a company that makes a product and sells it through shops: it brings pages for the products, recipes and stories, questions, and shops that want to stock it. **Events** also brings sample events, each with its own page, and a page that tells visitors how to book tickets. **Help center** turns on the Knowledge Base and brings three help topics with four sample articles each, and a Contact support page. **Writer** is for one writer's blog: essays, a list of every essay and an About page.
+2. **Starter pages**: **Brand**, **Business**, **Events**, **Help center**, **Personal**, **Portfolio** and **Writer**. Each brings a set of pages, like About and Contact, on the Default look. **Brand** is for a company that makes a product and sells it through shops: it brings pages for the products, recipes and stories, questions, and shops that want to stock it. **Events** also brings sample events, each with its own page, and a page that tells visitors how to book tickets. **Help center** turns on the Knowledge Base and brings three help topics with four sample articles each, and a Contact support page. **Writer** is for one writer's blog: essays, a list of every essay and an About page. If you use **Answer a few questions**, every kind of business except "Something else" starts with a full example site: an online course, an online shop, a festival or event, a coach, a fitness studio, a salon, a job board and a community each get their own pages and their own look. Sample cards for people show pictures with no faces. Replace them with your own photos.
 3. **Themes with just a look**: colors and fonts only. Your site starts with one empty home page.
 
 ![The Pick a look list with Kiln selected, next to the Business and Personal starter pages](../images/getting-started/setting-up-your-site-pick-a-look.png)
@@ -65,7 +65,7 @@ Pick another start if you would rather not have it. Nothing turns on until you c
 
 ### Example sites for ten kinds of business
 
-If you chose **Answer a few questions** and picked Restaurant or cafe, Photographer, Agency or studio, Software or app, Nonprofit or charity, Blog or news, Podcast, Real estate, CV or resume, or Legal or accounting, the first look has a full example site. Choose **Start from this example site** and you get these pages:
+If you chose **Answer a few questions** and picked Restaurant or cafe, Photographer, Agency or studio, Software or app, or any other kind except "Something else", the first look has a full example site. Choose **Start from this example site** and you get these pages:
 
 - **Restaurant or cafe**: Menu, About, Hours and location, Gallery and Contact.
 - **Photographer**: Gallery, Pricing, About and Contact.
@@ -78,7 +78,11 @@ If you chose **Answer a few questions** and picked Restaurant or cafe, Photograp
 - **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
 - **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no licence or title, so add your own credentials and the notices your profession requires.
 
+- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** each start with their own example pages, such as Courses, Shop, Schedule, Services, Classes, Services and prices, Jobs or Discussions. Buttons that say Book, Buy or Apply lead to your Contact page, because the site has no cart or booking system.
+
 The names, prices and photos are examples. Replace them with your own. The pages you uncheck on the pages screen are left out.
+
+The sample photos come from Unsplash. You may keep them, and **Make it yours** says so. The example people have no photo of a face. Replace any photo that should show your own work, team or place. Open a photo in **Media** and click **(Unsplash License)** next to the credit to read the license.
 
 ### Products your kind of site suggests
 

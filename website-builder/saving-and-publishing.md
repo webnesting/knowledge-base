@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-12-18 9:34am
+**Last verified:** 2026-12-18 6:42pm
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -60,6 +60,8 @@ When you are happy with your changes and ready for visitors to see them, it is t
 4. If the site checks find serious issues, a window lists them. Select **Fix** to go to an issue, **Publish Anyway** to publish with them, or **Not Now** to keep your changes as a draft.
 
 A small dot beside the toolbar shows how your last save went: green, amber or red. Select it to read the issues. At the **Strict** level the window has an **OK** button only, and you fix the issues before you publish. If it says "Checks are still running. Try again in a few seconds.", wait and select **Publish** again. The builder saves your changes in every case. [Site settings](../dashboard/site-settings.md) explains the levels.
+
+Site checks find common problems. Passing them does not mean your site meets accessibility law. At Off, accessibility issues still show as a dot, because in many places the law asks site owners to make their sites accessible.
 
 After you publish, WebNesting measures how fast the page loads on a phone. It runs in the background, so your publish takes no longer and is never held up. Open **Site Audit** and find **Speed after your last publish** to see the scores. The dot beside the toolbar turns amber when a score is under 90 and nothing more serious is open. When the panel says "Speed not checked", it gives the reason, such as when you can run a check again. The **Full report** button measures the page whenever you ask.
 

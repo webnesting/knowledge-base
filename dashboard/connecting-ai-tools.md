@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-18 9:54am
+**Last verified:** 2026-12-18 6:37pm
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -74,6 +74,7 @@ The AI is signed in as **your** WebNesting account, so:
   - **Strict**, with a serious issue open: it cannot finish. It fixes the issues first, even on a draft.
   - Any other issue: the AI asks you, and only you can answer. You see "Fix these 2 issues on Home before saving?" with **Fix** and **Keep as is**. Fix sends the AI back to fix them. Keep as is finishes its work, and the Activity Log records that you kept the issues.
   - Your AI app asks the question if it can. If it cannot, or you close its question, WebNesting asks you in two places. A notification comes to your bell, and to your phone or computer when you are away. The Builder's top bar on that page shows "An AI asks: fix these 2 issues before saving?" with **Keep as is** and **Fix**. On a phone it is in the **More** menu.
+  - If your AI stops for 10 minutes without finishing a page, the top bar shows "An AI left 2 open issues on this page" with **Keep as is**. The line goes when the issues are fixed or you choose Keep as is. If the AI comes back and finishes, the checks decide again.
   - The question shows only to the person the AI works for. Your teammates do not see it.
 - Publish a page, layout, synced section or email, after it tells you what goes live and where it shows. Publishing a page also publishes your site's styles, as the **Publish** button does, and takes any elements the AI removed off your live page.
 - Read your site's theme, make a custom theme from it with your own colors, and switch your site to a theme, after it tells you that the whole site's look changes and you say yes.
