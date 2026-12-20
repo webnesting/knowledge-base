@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-18 10:39pm
+**Last verified:** 2026-12-20 1:31pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -20,9 +20,9 @@ When you log in to your WebNesting dashboard, you can see all of your pages in o
 
 Each page in the list shows:
 
-- **Page** -- The name of the page. Click it to open the page settings.
-- **Updated** -- When the page was last changed.
-- **Status** -- **Draft** or **Published**.
+- **Page**: the name of the page. Click it to open the page settings. Your home page has a **Home page** tag beside its name. A micro site's home page has the same tag when that micro site is picked.
+- **Updated**: when the page was last changed.
+- **Status**: **Draft** or **Published**.
 
 Each row also has a ⋮ menu with **Edit**, **Duplicate**, **Publish** or **Unpublish**, and **Delete**. The gear at the end of the header row lets you choose which columns show. When your site has more than one language, a **Language** switch appears above the page title. See [Publishing Your Site in More Than One Language](#publishing-your-site-in-more-than-one-language).
 
