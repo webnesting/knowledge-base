@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-17 3:42pm
+**Last verified:** 2026-12-19 9:20pm
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -52,7 +52,7 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 ### In the middle
 
-- **Search** -- Searches across your workspace: pages, content records, tickets, tasks, contacts, and more. Use the arrow keys to pick a result and press Enter to open it. Press Escape to close the list, and press it again to clear the box.
+- **Search**: searches across your workspace: pages, content records, tickets, tasks, contacts, and more. Matches for the kind of item you are viewing come first, under **In this section**. Use the arrow keys to pick a result and press Enter to open it. Press Escape to close the list, and press it again to clear the box. Press Cmd+K (Ctrl+K on Windows) to jump to the box from anywhere. The **Actions** group sits at the top of the list. Type the name of a page, such as "tickets", to go there. Pick **Switch to dark mode** to change the look, or **Show keyboard shortcuts** to see the list. It also finds your custom domains, redirects, workspace settings, members, plan and invoices, themes, the component library, connected apps and analytics reports. It shows only the places your role can open, and connected apps shows only the ones you connected.
 
 ### On the right
 
