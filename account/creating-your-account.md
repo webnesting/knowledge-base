@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-16 7:50pm
+**Last verified:** 2026-12-20 6:54am
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -37,6 +37,8 @@ Welcome to WebNesting! Getting started takes just a few minutes. This guide walk
 > - "We could not finish the security check just now": wait a minute, then select **Create Account** again.
 > - "This browser cannot run the security check": update your browser or use another one.
 
+> **Sign up with Google or Microsoft:** select **Continue with Google** or **Continue with Microsoft** at the top of the form, and sign in there. You come back to **Finish Creating Your Account**, with your name and email address filled in. Check your name, agree to the terms and select **Create Account**. This account needs no password and no verification email. It works only when Google or Microsoft confirmed your email address. If it did not, sign up with your email address and a password, then link the provider on your **Profile** page. To add a password later, select **Forgot password?** on the sign-in page. See [Signing in with Google or Microsoft](../dashboard/account-security.md#signing-in-with-google-or-microsoft).
+
 > **Note:** If the email address you entered is already registered, you will see a message letting you know an account already exists. You can sign in instead or use a different email.
 
 That's it! You're now logged in and taken to your account portal.
@@ -58,6 +60,18 @@ Before you can create a website, you need to verify your email address. This con
 1. Check your email inbox for a message from WebNesting.
 2. Open the email and click the **verification link** inside it.
 3. You'll be taken back to WebNesting, and your email is now verified.
+
+### Opening the link in another browser or device
+
+The link verifies with one click only in the browser you signed up in, while you are still signed in there. In any other browser or device, the page shows **Set a password to finish**:
+
+1. Type a new password, then type it again.
+2. Select **Set Password and Verify**.
+3. Sign in with your email address and the new password.
+
+**Why:** somebody else could sign up with your address and a password they know. The new password ends the old one. It also signs out every device and removes every other way to sign in, such as passkeys, linked Google or Microsoft accounts and two-step sign-in. So only you can sign in after you verify.
+
+An emailed sign-in link also verifies your address, and so does **Link Account** in a "Link your Google account" email. Outside the browser you signed up in, each one also ends the old password and every other way to sign in. To choose a new password, select **Forgot password?** on the sign-in page.
 
 ### Didn't receive the email?
 

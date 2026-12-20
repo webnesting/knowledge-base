@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-12-17 11:00pm
+**Last verified:** 2026-12-20 6:54am
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -19,6 +19,121 @@ You will be taken to your dashboard after signing in.
 > **Tip:** If you check "Keep me signed in," you won't need to enter your password every time you visit. Only use this on devices you trust.
 
 When you sign in, webnesting.com and the WebNesting help site also know you are signed in on that browser. On the way to your dashboard, your browser passes through each of them for a moment. When you sign out of the app, or you sign a device out from the list below, those sites forget you on that device.
+
+---
+
+## Signing In with an Email Link
+
+You can sign in without your password. WebNesting emails you a link instead.
+
+1. On the sign-in page, select **Email Me a Sign-In Link**.
+2. Enter your address in **Email**.
+3. Select **Email Me a Sign-In Link**.
+4. Open the email **Your link to sign in to WebNesting**, and select **Sign In**.
+5. Check that the page names your email address.
+6. Select **Sign In**. To stop, select **Cancel**.
+
+Nobody is signed in until you select **Sign In** on that page. If your account has 2FA turned on, WebNesting still asks for your code.
+
+Good to know:
+
+- The link works once, for 15 minutes.
+- Only your newest link works. Asking again ends the older one.
+- A new password or a new email address ends every link you have.
+- The page always says a link is on its way, so it never tells anyone which addresses have an account. If no email comes, check the address and your spam folder.
+- If you ask too many times, the page tells you how long to wait.
+
+---
+
+## Signing In with a Passkey
+
+A passkey lets you sign in with your fingerprint, your face or your device PIN. Your phone or computer keeps it, so nobody can guess it, and a fake website cannot trick you into giving it away. Your password still works.
+
+### Add a passkey
+
+Add one on each phone or computer you sign in with.
+
+1. Select your avatar, then **Manage Account**, then the **Security** card.
+2. Under **Passkeys**, select **+ Add a Passkey**.
+3. Enter your password, then select **Continue**.
+4. Follow your device's prompt. It asks for your fingerprint, your face or your PIN.
+
+The passkey shows in the list, named after the browser and system you made it on, like "Chrome on macOS". We email you each time a passkey is added.
+
+If you close your device's prompt, nothing changes. Select **Try Again** to open it again without your password.
+
+### Sign in with it
+
+1. On the sign-in page, select **Sign In with a Passkey**.
+2. Pick your account in your device's prompt, then use your fingerprint, face or PIN.
+
+You do not type your email address. If your account has 2FA turned on, WebNesting does not ask for your code, because the passkey already checked both your device and you.
+
+### Rename or remove a passkey
+
+1. Under **Passkeys**, open the row's actions menu.
+2. Select **Rename** to give it a name you know, like "Work laptop", then select **Save**.
+3. Or select **Remove**, enter your password, and select **Remove Passkey**.
+
+A removed passkey no longer signs you in, even if your device still offers it. We email you each time a passkey is removed. If you see one you don't know, remove it and change your password.
+
+Good to know:
+
+- An account can have up to 20 passkeys.
+- The **Last used** column shows when each passkey last signed you in.
+- If the sign-in page has no passkey button, your browser cannot use passkeys. Use a current version of Chrome, Safari, Edge or Firefox.
+- If WebNesting says a passkey may have been copied, sign in with your password, then check your passkeys under **Security**.
+
+---
+
+## Signing In with Google or Microsoft
+
+You can sign in with your Google or Microsoft account instead of your password. Your password still works.
+
+### Sign in
+
+1. On the sign-in page, select **Continue with Google** or **Continue with Microsoft**.
+2. Sign in to Google or Microsoft, and allow WebNesting to see your name and email address.
+3. You come back to WebNesting, signed in.
+
+If you check **Keep me signed in** first, it works the same as with a password. If your account has 2FA turned on, WebNesting still asks for your code.
+
+### The first time, with an account you already have
+
+WebNesting never links an account on its own. If Google or Microsoft gives the email address of an account you already have:
+
+1. The sign-in page says "An account already uses this email address. We emailed it a link."
+2. Open the email **Link your Google account to WebNesting?** (or Microsoft).
+3. Select **Review the Link**.
+4. Read the page, then select **Link Account**. To link nothing, select **Cancel**.
+5. Select **Continue with Google** or **Continue with Microsoft** again. You now go straight in.
+
+The button in the email works once, for 60 minutes. It also stops working when your password changes. WebNesting sends at most 5 of these emails an hour.
+
+If you have not verified your email address yet, **Link Account** verifies it. Outside the browser you signed up in, it also ends the old password and every other way to sign in, as [verifying in another browser](../account/creating-your-account.md#opening-the-link-in-another-browser-or-device) does. To choose a new password, select **Forgot password?** on the sign-in page.
+
+Sometimes Google or Microsoft has not confirmed the email address. Then WebNesting sends no email. Sign in with your password, then link the account on your **Profile** page.
+
+With no WebNesting account yet, an address the provider did not confirm starts no account. Sign up with your email address and a password. Then link the provider on your **Profile** page.
+
+### Link or unlink on your Profile page
+
+1. Open your account portal and select the **Profile** card.
+2. Find **Sign In with Google, Microsoft, GitHub or LinkedIn**. It shows each provider and the account that is linked, or **Not linked**.
+3. Select **Link** or **Unlink**.
+4. Enter your password, then confirm.
+5. For **Link**, sign in to Google or Microsoft. You come back to your **Profile** page.
+
+Here the Google or Microsoft account can use any email address. WebNesting emails you each time an account is linked or unlinked, and the email names the provider. Confirm your own email address first: an account that waits for its verification email cannot link a provider.
+
+One Google or Microsoft account can sign in to one WebNesting account only.
+
+### If it does not work
+
+- "That sign-in took too long or was already used": select the button again.
+- "You stopped at Google, so you are not signed in": you selected **Cancel** at Google or Microsoft. Try again if you want to sign in.
+- "Sign-in with Google is not available right now": use your email and password.
+- "This Google account already signs in to another account": unlink it from the other account first.
 
 ---
 
@@ -204,6 +319,7 @@ Every change to how you sign in asks for your password first:
 - changing which method sign-in asks for first
 - making new recovery codes
 - making an API token, on the workspace's **API Access** page
+- linking or unlinking Google or Microsoft, on your **Profile** page
 
 An API token works as you until it expires or you revoke it, and a new password does not stop it. That is why making one asks for your password.
 
@@ -229,6 +345,7 @@ WebNesting emails you when:
 - somebody enters many wrong passwords for your account within an hour. You get this email once a day at most.
 - somebody enters your right password and then too many wrong sign-in codes
 - an API token is made for your account. If you did not make it, revoke it on the workspace's **API Access** page.
+- a Google or Microsoft account is linked to your account, or unlinked. If you did not link it, unlink it on your **Profile** page.
 
 If it was not you, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. It also cancels a new address that is still waiting, and a sign-in that is waiting for a code.
 
@@ -265,12 +382,13 @@ If only an authenticator app protects your account, one of the two must be the D
 
 - Your old password stops working, and two-factor authentication goes off.
 - Every device is signed out, and every AI tool is disconnected. The API tokens you made stop working.
+- Your passkeys are removed. Google or Microsoft no longer signs you in.
 - You get an email with a link to choose a new password. It works once, for 60 minutes.
 - If your account moves to another address, the old address gets an email about it.
 
 Your websites, your workspaces and your plans stay as they are.
 
-**After you sign in:** turn two-factor authentication on again and save the new recovery codes. Then look at the members, the pending invitations and the domains of each workspace, and remove what you do not know.
+**After you sign in:** turn two-factor authentication on again and save the new recovery codes. Add your passkeys and link Google or Microsoft again, if you use them. Then look at the members, the pending invitations and the domains of each workspace, and remove what you do not know.
 
 > **Tip:** Keep your recovery codes in a password manager or on paper. With one of them you get in without waiting for Support.
 

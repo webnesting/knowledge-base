@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-12-19 12:50am
+**Last verified:** 2026-12-20 5:16am
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -67,6 +67,9 @@ Programmatic REST API access to your workspace for developers. When you enable A
 - **API tokens** -- Create scoped access tokens so external software, scripts, and integrations can read and update your content
 - **Usage controls** -- Your API plan sets your requests and data each month. The Pro plan has a higher rate limit, and the Growth and Pro plans keep your audit log for 365 days
 - **API reference** -- The **API reference (OpenAPI)** button on the API Access page opens a description of every request a token can make, in the standard OpenAPI format that coding tools and AI assistants can read
+
+- **Tickets, tasks, campaigns and settings**: A token can list and read Helpdesk tickets, reply to one, and change its status. It can list, read, create, update and complete tasks. It can read your contact lists and email campaigns, plus each campaign's send state and results report. It can also read and change the workspace name, description, time zone and picture, and the Helpdesk email notification switches. A token acts as the person who made it, so it can do only what that person's role allows. Each area needs its product turned on.
+- **Billing**: Tick **Billing** when you make a token to let it read your plan, invoices and saved cards. It can also change the billing contact and the default card, and make a link to a Stripe page where a person adds a card. The card number goes to Stripe on that page, so the token never sees it. You can give a token billing only if it covers the whole workspace and your role lets you see billing. Each billing change the token makes shows in the activity log with the token's name.
 
 > **Connecting an AI assistant (Claude, Cursor, or another MCP tool) is free and does not require API Access.** That is a separate, no-cost feature -- see [Connecting AI Tools](connecting-ai-tools.md).
 
@@ -143,7 +146,7 @@ Free, Starter, Growth or Pro, by the open tasks you have. **Free** costs $0, nee
 
 ### API Access
 
-An API plan sets your requests and data each month. Any workspace with a paid plan can make 5,000 API requests a month with no API plan. The Growth and Pro plans keep your audit log longer, and Pro has a higher rate limit.
+An API plan sets your requests and data each month. Any workspace with a paid plan can make 5,000 API requests a month with no API plan. The Growth and Pro plans keep your audit log longer, and Pro has a higher rate limit. Each token can make 60 requests a minute, and all tokens in the workspace together can make 300. Pro raises these to 1,000 and 5,000. A request over the limit gets a 429 answer that says how many seconds to wait. That request does not count toward your monthly requests.
 
 API calls stop when your API data goes past your plan and your credits cannot pay for the extra. Each call then gets a "usage limit" message. Buy credits or move to a bigger API plan, and the calls work again at once. On the 1st, the month starts over and the calls work again too.
 
@@ -182,7 +185,7 @@ Once a product is off, its row shows a banner with:
 >
 > Form entries belong to a site's **Forms** module, so this clock does not delete them. Their files go when you select **Delete records** on that module (see [Modules and features](modules-and-features.md#how-to-disable-a-module)).
 >
-> WebNesting keeps database backups and deleted files for 30 days more, then deletes them.
+> WebNesting keeps database backups for 30 days more and backups of deleted files for up to 60 days more, then deletes them.
 
 > **Storage:** files the product stored (for example ticket attachments) still count toward your workspace storage until WebNesting deletes them.
 

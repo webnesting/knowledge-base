@@ -1,10 +1,10 @@
 # Closing your workspace or account
 
-**Last verified:** 2026-12-18 9:48pm
+**Last verified:** 2026-12-20 4:27am
 
-This guide shows how to save what you want to keep, and how to ask Support to close a workspace or your account.
+This guide shows how to save what you want to keep, how to delete your account yourself, and how to ask Support to close a workspace.
 
-You cannot close a workspace or an account yourself yet. **Settings** > **General** says so under **Danger Zone**: to delete or transfer a workspace, contact Support.
+You can delete your whole account yourself on **Your Data**. To close one workspace and keep your account, contact Support. **Settings** > **General** says so under **Danger Zone**.
 
 ![The Danger Zone section on the General settings page](../images/account/account-closing-danger-zone.png)
 
@@ -31,7 +31,40 @@ Closing removes your sites, pages, files and contact data. Do these first.
 
 ---
 
-## Ask Support to close it
+## Delete your account yourself
+
+This deletes your account and every workspace you own. It also removes you from the workspaces other people own. Their owners keep their work.
+
+1. Download a copy of your data first. See [Requesting a copy of your data](requesting-your-data.md).
+2. Open your account portal and select **Your Data**.
+3. Under **Delete Your Account**, read what we delete and what we keep. The page also shows your deletion date.
+4. Select **Delete My Account**.
+5. Type the email address of your account, then select **Continue**.
+6. Enter your password, then select **Delete My Account**.
+
+![The Delete Your Account section on the Your Data page](../images/account/account-closing-delete-your-account.png)
+
+### What happens next
+
+1. WebNesting emails you the deletion date. It is 14 days from the day you ask, or the day after a paid plan ends if that is later.
+2. Your workspaces keep working until that date. Their plans stop renewing, so no new bill comes.
+3. To change your mind, open **Your Data** and select **Cancel the Deletion**. You can cancel until the deletion starts. Plans that stopped renewing stay off until you turn them on again.
+4. On the deletion date, WebNesting deletes your account, the workspaces you own and its own customer record of you.
+5. WebNesting emails you when the deletion is done.
+
+WebNesting keeps some records after the deletion. Invoices and payments stay for 7 years, because tax law requires them. They do not hold your name, email, billing address or card. Proof of the terms you agreed to stays for 3 years. A record that you asked for the deletion stays for 2 years, with dates only. Your Support tickets and their messages stay for 2 years after each one closes, so we can answer later questions about them.
+
+### If the button is off
+
+The page says why. The most common reasons:
+
+- **A workspace you own has other members.** Remove them first. See [Removing team members](../dashboard/team-and-permissions.md#removing-team-members). To give the workspace to one of them instead, select **Contact Support**.
+- **A plan does not end by the deletion date.** Select **Contact Support** to end the plan first.
+- **Your email address is not confirmed.** Confirm it first. WebNesting sends each step of the deletion to that address.
+
+---
+
+## Ask Support to close a workspace
 
 1. Email Support at support@webnesting.com from the email address on your account.
 2. Say whether you want to close one workspace or your whole account.
@@ -58,7 +91,7 @@ WebNesting keeps a copy of your invoices and payments, because tax law requires 
 - **A product you turn off.** Its data is permanently deleted 30 days after it turns off, unless you turn it back on. **Delete now** deletes it at once.
 - **A product's files and emails.** After a product's data is deleted, WebNesting deletes the files its records held, usually within a few minutes. For Helpdesk, that includes the saved copy of each email it received. A file that something else still uses stays. Pictures in your **Files** library stay until you delete them there. See [Workspace products](../dashboard/workspace-products.md#disabling-a-product).
 - **A person you erase.** **Erase for Good** on a contact deletes their contact record at once. The form entries linked to their contact, and the files sent with them, usually go a few minutes later. Their Helpdesk tickets and some other records stay. See [Requesting a copy of your data](requesting-your-data.md#if-they-ask-you-to-remove-them) for the full list.
-- **Backups.** WebNesting keeps backups of its databases, and the files you delete, for 30 days. A deletion reaches them when that time passes. If WebNesting restores a backup before then, it erases each person you erased again.
+- **Backups.** WebNesting keeps backups of its databases for 30 days, and the files you delete for up to 60 days. A deletion reaches them when that time passes. If WebNesting restores a backup before then, it erases each person you erased again.
 - **Your final invoice.** Support confirms your closing date in writing. We do not refund the month in progress. An invoice we sent before the closing date stays due, unless a cancel voided it. No new bill comes for a prepaid plan. A contract plan bills its use up to the closing date. See [Billing and usage](../dashboard/billing-and-usage.md#refund-policy).
 - **Your credits.** Support can refund the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. What you did not use of it goes back to the card that paid the invoice it came from. Product credit that an open invoice still uses waits until that invoice is final. The newest are refunded first. If the card does not take the refund, or that invoice was not paid by card, the credits stay on your account and Support contacts you to send the money another way. If a payment is in a dispute with your bank, the credits it bought wait until the dispute ends. If the bank gave you back that payment, nothing more is refunded for it; if it gave back only part, Support sends you the rest another way. Credits we gave you at no charge are not refunded. Mention the credits when you ask Support to close your account.
 

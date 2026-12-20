@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-17 10:43am
+**Last verified:** 2026-12-20 12:36am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -195,8 +195,12 @@ What you get when you enable it:
 - Submission tracking with filtering and status management. On a form's **Submissions** tab, click **Export CSV** to download the answers (newest first, with the labels your visitors saw) for Excel or Google Sheets
 - Email notifications when forms are submitted, and an automatic reply to the person who filled in the form (up to 100 automatic replies a day per site; over that, the submission is still saved and you still get your own email)
 - Built-in form templates to get started quickly
+- **Rich Text** questions, where the visitor can bold text and make lists, and **Cropped Picture** questions, where the visitor crops their picture to the square, wide or tall shape you chose
+- A **Repeating Group** question, which asks the same small set of questions for each guest or item. Visitors click **Add another** to add a row, and can remove a row or move it up or down. You name the questions and set the fewest and most rows. The Submissions tab and the CSV file list each row as "1. Guest name: Ada; Meal: Fish".
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
 - An **Analytics** page for each form (the **Analytics** button on the form's **Submissions** tab) that shows which sources and campaigns bring you signups, such as "facebook · social" ([how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
+
+A form that still gets junk can ask for a bot check. Open the form, go to Settings and set Bot check to Cloudflare Turnstile. Visitors then see a small box above the Send button, and most pass it with no click. If the check fails, or a blocker hides the box, the visitor reads a short message and the form is not sent. The first time a visitor uses that form, their browser loads a script from Cloudflare. The default, Standard (hidden checks only), loads nothing from outside your site.
 
 **How much one message can hold**
 
@@ -221,6 +225,18 @@ The form tells the visitor before it sends when something is too long or too lar
 3. Click **Turn Back On**.
 
 **Rules you set on a field.** Every rule you set on a field, such as the choices, a minimum or maximum, a pattern or a time, is checked when the visitor sends the form. A visitor who sends a wrong answer sees the problem next to that field, in the language of the form. A rule that cannot be read is skipped, so it never breaks the form. When you save a field with a rule that cannot be read, the editor tells you why.
+
+**Ask for dates, ratings in a grid, or a phone number with its country.** Open the form, click **+ New** in its **Fields** section, and pick one of these in **Field Type**:
+
+| Field Type | What the visitor sees | What you get in the submission |
+|---|---|---|
+| **Date Range** | A **Start date** and an **End date**. The end cannot be before the start. | Both dates, such as `2027-03-04 2027-03-08` |
+| **Matrix Grid** | A short question on each row, with the same answers to pick from on every row | Each row with its answer, such as `Room: Good, Staff: Fair` |
+| **Phone with Country** | A list of countries with their codes, such as **United Kingdom (+44)**, and a box for the number | The full number with its country code, such as `+44 20 7946 0958` |
+
+For a **Matrix Grid**, type each question under **Rows** and each answer under **Columns**. A grid needs at least one row and two columns. When the field is required, the visitor must answer every row.
+
+For a **Phone with Country** field, type a two-letter country code in **Default Value**, such as `GB` or `US`, to choose the country the list starts on. Visitors type the number the way they dial it at home, and we add the country code. A number we cannot dial is refused, and the visitor sees why next to the field.
 
 **Versions of a form (A/B test).** The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
 
@@ -257,7 +273,7 @@ Common use cases:
 - Syncing product data between your online store and a point-of-sale system
 - Automatically creating articles or events from an external content workflow
 
-Any workspace with a paid plan can make 5,000 API requests a month with no API plan. Starter includes 25,000 requests and 3 GB of data a month, Growth 110,000 requests and 11 GB, and Pro 340,000 requests and 34 GB. Growth and Pro keep your audit log longer, and Pro has a higher rate limit. Past the included amount, prepaid credits pay for more. Active API tokens are unlimited.
+Any workspace with a paid plan can make 5,000 API requests a month with no API plan. Starter includes 25,000 requests and 3 GB of data a month, Growth 110,000 requests and 11 GB, and Pro 340,000 requests and 34 GB. Growth and Pro keep your audit log longer, and Pro has a higher rate limit. Each token can make 60 requests a minute and the whole workspace 300, or 1,000 and 5,000 on Pro. Past the included amount, prepaid credits pay for more. Active API tokens are unlimited.
 
 > **Tip:** Connecting an AI assistant (Claude, ChatGPT, Cursor, and similar) is a **separate, free** feature, it does not need this product and is not metered. See [Connecting an AI tool](connecting-ai-tools.md).
 

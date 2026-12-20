@@ -1,8 +1,8 @@
 # Requesting a copy of your data
 
-**Last verified:** 2026-12-19 12:20am
+**Last verified:** 2026-12-20 4:27am
 
-This guide shows how to get a copy of your data, either yourself or by asking Support. It also covers a person on your contact list who asks you for their data.
+This guide shows how to get a copy of your data. You can download it yourself or ask Support. It also covers a person on your contact list who asks you for their data.
 
 ---
 
@@ -23,9 +23,47 @@ You can download most of what your workspace holds without asking anyone.
 
 ---
 
+## Get a copy of your account data
+
+Your account data is what WebNesting holds about you as a person. You can download it yourself at any time.
+
+1. Open your account portal and select **Your Data**.
+2. Select **Download My Data**.
+3. Type your password, then select **Make My Copy**.
+
+WebNesting makes the copy, most often within a few minutes. Then it emails the address on your account. Select the button in the email. It opens **Your Data** and your download starts. Sign in with the same account first.
+
+The copy is a zip file. It holds:
+
+- Your profile and how you sign in.
+- The devices you signed in on, and each try to sign in to your account.
+- Each workspace you own or belong to. For a workspace you own, it also holds the invoices and billing details.
+- The terms you agreed to before a free trial, an early start or a withdrawal.
+- The AI tools and access keys you connected.
+- What our team holds about you as a customer: your contact details, your email choices, the notes our team wrote about you, and your Support tickets with each message.
+- Your settings, your dashboards, the copies of your data you asked for, and any request to delete your account.
+
+Each file in the zip uses JSON, a format that other services and tools can read. The file `README.txt` explains each file, how WebNesting uses your data, how long it keeps it and your rights.
+
+Some things are not in the copy:
+
+- **Your password and sign-in codes.** These are never in a copy.
+- **Your workspace content.** Pages, files, contacts and form entries have their own exports. See [Copy data yourself](#copy-data-yourself).
+- **Our team's names and internal notes.** The copy shows each note our team wrote about you, without the name of the person who wrote it. Notes our team writes to each other inside a Support ticket are not in it.
+
+Some limits apply:
+
+- Your email address must be confirmed. WebNesting sends a copy only to a confirmed address.
+- You can ask for one copy a day.
+- The download works for 7 days. After that, ask for a new copy.
+
+The **Your Copies** list on the same page shows each copy you asked for, and whether it is ready.
+
+---
+
 ## Ask Support for a copy of your data
 
-Ask Support if you want everything WebNesting holds about you.
+Ask Support if you need something the copy does not hold, or you cannot sign in.
 
 1. Email Support at support@webnesting.com from the email address on your account.
 2. Say that you are asking for a copy of your data.
@@ -69,7 +107,7 @@ Some data stays. Check this list before you tell the person their data is gone:
 - **Tasks and custom tables.** Tasks about the person stay, and their text can still name them. A custom table entry that named them as its Owner Contact shows **Deleted contact**. Edit or delete what still names them.
 - **The activity log.** Entries about this contact stay, but WebNesting replaces their email address with **[erased]** in them. WebNesting deletes each entry after 1 year.
 - **Copies outside WebNesting.** The erase does not reach a CSV you exported, a file you downloaded, or data an integration or automation sent to another service. Delete those copies yourself.
-- **Backups.** WebNesting keeps database backups and deleted files for 30 days, then deletes them. If WebNesting restores a backup in that time, it erases the person again.
+- **Backups.** WebNesting keeps database backups for 30 days and deleted files for up to 60 days, then deletes them. If WebNesting restores a backup in that time, it erases the person again.
 
 Nothing stops a later import or form from adding the person again. If they asked you to stop contacting them, do not add their address back.
 
@@ -79,6 +117,9 @@ Nothing stops a later import or form from adding the person again. If they asked
 
 ## If something goes wrong
 
+- **The email link says the copy is for a different account.** Sign out, then sign in to the account that asked for the copy.
+- **The email link says the copy has expired.** The download works for 7 days. Select **Download My Data** to ask for a new copy.
+- **Download My Data is grayed out.** Confirm your email address first. If the page says you can ask for the next copy later, wait until the time it shows.
 - **The contact is not there.** Search by the email address they used. Check **Filters** to be sure no filter hides them.
 - **You cannot see the button.** You need permission to read contacts. **Delete Contact** and **Erase for Good** also need permission to delete contacts. Ask your workspace owner.
 - **The Contacts page says an erase stopped.** WebNesting could not reach one of your sites, so some form entries or files are still there. Select **Try Again** on that note. If it stops again, email Support. Do not tell the person the erase is done until the note is gone.

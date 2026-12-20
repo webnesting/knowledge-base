@@ -1,6 +1,6 @@
 # Marketing automations
 
-**Last verified:** 2026-12-16 9:44pm
+**Last verified:** 2026-12-20 4:53am
 
 Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -76,7 +76,13 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Ticket Rated**: runs when a customer rates a helpdesk ticket, or your team records a rating when closing one. Available when the Helpdesk product is enabled. The **Rating** choice picks which ratings start it: any rating, 1 or 2 stars, 3 stars, or 4 or 5 stars. Use it to reach out after a low rating or to ask a happy customer for a review.
 
+- **Order Paid**: runs when a customer pays for a store order. Use it for a thank-you email, then a review request a week later. It starts only for people who are already contacts, and the email still waits for their consent.
+
+- **Cart Abandoned**: runs when a customer starts a store checkout and leaves without paying. Use it to send a reminder with a link back to your store. If the person pays later, the reminder stops. Your Stripe webhook must send the `checkout.session.expired` event for this trigger to work. Add the event in your Stripe dashboard, on the webhook for your site.
+
 - **Task Completed** -- Runs when a linked task is completed. Available when the Tasks product is enabled in your workspace. Use it to notify stakeholders or trigger next steps when a piece of work is finished.
+
+> **Ready-made store automations:** Turn on the Store in one of your sites first. The store triggers and these automations need it. Then, on the **Automations** page, click **Add Store Automations**. WebNesting adds two drafts, **Abandoned Cart Recovery** and **Post-Purchase Thank You**, with their emails. Read them, change the wording, and activate them when you are ready. In a store email, put `{{ trigger.store_url }}` in a paragraph to insert a link to your store.
 
 > **Tip:** Start with a simple trigger like "Contact Created" or "Added to List" for your first automation. You can always create more automations with different triggers later.
 

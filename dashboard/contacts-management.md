@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-18 9:35pm
+**Last verified:** 2026-12-20 1:27am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -192,7 +192,7 @@ Some data stays after the erase:
 
 [If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.
 
-If WebNesting cannot reach one of your sites, the note says the erase stopped, and some form entries or files are still there. Click **Try Again** on the note. If it stops again, email Support.
+If WebNesting cannot reach one of your sites, the note says the erase stopped, and some form entries or files are still there. Click **Try Again** on the note, or wait: WebNesting tries again each night. If it stops again, email Support.
 
 ---
 
@@ -388,10 +388,37 @@ Filters let you narrow down your contact list by specific criteria:
 - **Tag** -- Show only contacts with a specific tag applied.
 - **Company** -- Show only contacts associated with a specific company.
 - **Date** -- Filter by when the contact was created or last updated.
+- **Stage**: show only contacts at one or more stages: Subscriber, Lead, Qualified or Customer.
+- **Lead Score**: show only contacts with at least a chosen score.
+
+The list also has **Stage** and **Lead Score** columns. Click a column title to sort by it.
 
 You can combine multiple filters to get exactly the view you need. For example, you might filter for "Active contacts tagged as VIP who are on the Newsletter list."
 
 > **Tip:** If you find yourself applying the same filters regularly, consider creating a segment that captures those criteria. Segments save your filtering rules and update automatically.
+
+---
+
+## Lead Scores and Stages
+
+Every contact has a lead score. The score goes up when the person engages with you, so it shows who is most interested.
+
+Each contact also has a stage: **Subscriber**, **Lead**, **Qualified** or **Customer**. A new contact is a Subscriber. The stage moves forward as the score grows, and it never moves back on its own.
+
+To set the points:
+
+1. Go to **Contacts** and open **Settings**.
+2. Find **Lead Scoring**.
+3. Enter the points for **Opens an Email**, **Clicks a Link** and **Fills in a Form**. A rule with 0 points is off.
+4. Enter the score at which a Subscriber **Becomes a Lead** and the score at which a Lead **Becomes Qualified**.
+5. Choose whether **A Paid Order Makes a Contact a Customer**.
+6. Click **Save Scoring Rules**.
+
+New rules apply from the next open, click or form entry. Old scores stay as they are. Each email's first open and first click count once, and each form entry counts once.
+
+A paid store order moves a contact to **Customer** only when that email address is already a contact. An order never adds someone to your contacts.
+
+**Stage** and **Lead Score** are also fields you can use when you build a segment.
 
 ---
 

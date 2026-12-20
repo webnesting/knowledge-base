@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-17 10:17pm
+**Last verified:** 2026-12-19 12:15pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -237,12 +237,12 @@ The page then stays out of your sitemap and asks search engines not to list it. 
 
 ## Google can show your address and hours directly in search results
 
-Your home page can tell Google your business name, logo, phone number, email and address. Google may then show these details beside your result, so people can reach you without opening your site.
+Your home page can tell Google your business name, logo, phone number, email, address and opening hours. Google may then show these details beside your result, so people can reach you without opening your site.
 
 1. Go to **Site Settings** and select **SEO Defaults**.
 2. Find the **Your business in search results** section.
 3. Choose your **Kind of business**, such as **Restaurant, cafe or bar** or **Hair or beauty salon**.
-4. Fill in your **Phone number**, **Email address** and address.
+4. Fill in your **Phone number**, **Email address**, address and **Opening hours**.
 5. Save your changes.
 
 The **Show my business details in Google search** switch is on by default. Turn it off to share none of these details. Google decides whether and when to show them. **[Site settings](../dashboard/site-settings.md)** lists every field.

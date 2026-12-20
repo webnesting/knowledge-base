@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-17 10:44pm
+**Last verified:** 2026-12-19 8:31pm
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse and buy -- all from the same dashboard you use to manage the rest of your site.
 
@@ -220,6 +220,13 @@ A Product Detail component shows all the information for a single product. This 
 6. Save your page.
 
 > **Tip:** Your product list and product detail pages work together. The list gives customers an overview of what you sell, and each product links to its own detail page with the full information.
+
+### How Google sees a product page
+
+Each product's own page tells Google the product's name, description, photos, SKU and price in US dollars. It also says whether the product is in stock. Google may then show the price and stock under your page in search results. Google decides whether and when to show them.
+
+- **Inventory** left empty counts as in stock.
+- **Inventory** at 0 shows as out of stock. When a sale takes the last one, the page says so on its next load.
 
 ---
 

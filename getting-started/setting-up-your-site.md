@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-19 10:28am
+**Last verified:** 2026-12-19 12:55pm
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -104,6 +104,8 @@ Select **Create Site** (or **Create Website** in the pop-up). A progress list sh
 ![The progress list while WebNesting creates the site, one line for each step](../images/getting-started/setting-up-your-site-progress.png)
 
 When every step is done, the list says **Complete!** and your site is ready to open. Select **Go to Sites** to return to your list, then select **Manage Site** on the site's card.
+
+If setup takes longer than expected, the list says so and we tell our support team. Select **Contact Support** to open **Talk to a person**. Your message already holds the site's reference.
 
 ---
 

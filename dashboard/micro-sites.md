@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-17 3:37pm
+**Last verified:** 2026-12-20 1:58am
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -59,7 +59,7 @@ The page shows at the micro site's address, for example `/business/about`, with 
 
 Search engines get the main site's address as the original. Select **Edit Main Site Page** in the row menu to change the page. It opens the main site page. Select **Remove from This Micro Site** to stop showing the page there. The main page stays.
 
-You cannot add a page when the micro site already has a page at the same address.
+You cannot add a page when the micro site already has a page at the same address. The page's address in the micro site can be at most 255 characters long. This limit also applies when you later rename the main site page.
 
 When you rename or move the main site page, its micro site address changes with it. This also happens while the Microsites feature is off. A micro site in the trash gets the new addresses when you restore it, unless another page took an address in the meantime.
 

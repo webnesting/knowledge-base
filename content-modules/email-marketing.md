@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-18 9:35pm
+**Last verified:** 2026-12-19 9:56pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -248,6 +248,20 @@ Both the campaign editor and the template editor use the same visual builder you
 4. Save your work.
 
 ![The Campaigns list showing Draft, Scheduled and Sent campaigns](../images/content-modules/email-marketing-campaigns-list.png)
+
+### Emails in dark mode
+
+Many people read email with their phone or email app in dark mode. A reader in dark mode sees your email with a dark background and light text. A reader in light mode sees it as you designed it. The button label stays readable in both.
+
+A color you pick yourself for a block stays as you picked it. Only the standard colors change.
+
+A logo with dark lettering can disappear on a dark background. To avoid this, add a second logo:
+
+1. Select the **Header** block in the email.
+2. In its settings, find **Logo for dark mode**.
+3. Choose a logo with light lettering.
+
+Readers in dark mode see this logo, and everyone else sees your normal logo. The email builder canvas always shows the normal logo. Some email apps, such as older versions of Outlook, ignore dark mode and show the normal email.
 
 ### Choosing who a campaign goes to
 

@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-16 7:22pm
+**Last verified:** 2026-12-19 11:52am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -22,7 +22,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 1. Go to **Settings → Members & Permissions**.
 2. Click **+ Invite Member**.
-3. Enter the person's email address.
+3. Enter the person's email address. If you leave the box with a typo, such as a missing @, a note appears under it and goes away once the address is right.
 4. Optionally, pick one or more roles. Each role card explains what it lets the person do, and you can change roles later from their member page.
 5. Optionally, add a personal message -- it goes out in the invitation email, in your words.
 6. Click **Send Invitation**.

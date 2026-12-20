@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-16 11:06pm
+**Last verified:** 2026-12-19 1:01pm
 
 The File Manager is where every file in your workspace lives — images, videos, documents, helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -215,6 +215,8 @@ A 3D model shows a cube icon in Files. If your 3D program saves a `.gltf` file w
 ### Files that are not accepted
 
 Files that can run on a web page or on a computer cannot be uploaded to your Files, whatever their name says. These are web pages and scripts (`.html`, `.js`, `.php`, `.xml`), programs (`.exe`, `.sh`), and a file whose content is one of these under a picture's name. A `.glb` file that is not a real 3D model is refused too. WebNesting stops the upload and says "Unsupported file type." If one such file is in a batch, none of the batch uploads. A file in your site's `media` folder that has one of these types is skipped when the site updates.
+
+A feed or map file (`.rss`, `.atom`, `.kml`, `.gpx`) that Files accepts opens as plain text, so nothing in it can run.
 
 > **Tip:** When in doubt, JPEG and PNG are the safest choices for images. Use JPEG for photographs and PNG for graphics with transparent backgrounds.
 

@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-19 3:10am
+**Last verified:** 2026-12-20 4:27am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -365,11 +365,11 @@ Each month is billed once. If a later check finds the month was counted a little
 
 ## If a Renewal Payment Fails
 
-If your card does not pay on the 1st, **everything keeps working for 7 days.** We try the card again on days 1, 3, 5 and 7, and email you each time. You can also pay the invoice yourself at any time with **Pay Now**.
+If your card does not pay on the 1st, **everything keeps working for 7 days.** We try the card again on days 1, 3, 5 and 7, and email you each time. If the card first fails later in the month, you still get at least 3 days. While your workspace is turned off, we do not charge the card, and your plans stay on until the end of that month. When you turn it back on, we try the card once more. Each email names the last day everything works. You can also pay the invoice yourself at any time with **Pay Now**.
 
 **Pay that invoice before you add to the plan.** Until it is paid, you cannot move that plan up or buy add-ons or extra module slots for it. The Cost Calculator tells you the plan has a payment due and shows **Pay Now**. Your picks stay while you pay, and the price then appears. You can still move to a smaller plan or cancel.
 
-If the invoice is still unpaid after day 7, your paid plans go on hold. **Nothing is deleted.**
+If the invoice is still unpaid after that day, your paid plans go on hold. **Nothing is deleted.**
 
 - Your site shows a "not available" page to visitors until the plan is paid. This holds for its `webnesting.site` address and for a custom domain. You can still open and edit the site in your dashboard.
 - Marketing, Helpdesk and API turn off, as when you turn a product off yourself. Their data stays saved. Tasks moves to its Free plan and stays on.
@@ -489,6 +489,8 @@ If you have more than one unpaid invoice, the banner shows the total and the but
 An invoice takes one payment at a time. If you have the payment window open in two tabs, only one of them can pay the invoice. If your bank is still processing a payment for the invoice, the window says so and starts no new payment. The invoice shows as paid when your bank confirms it. If the window says that we could not check your earlier payment, or that it is still open, try again in a minute.
 
 If we cannot reach the card processor when you change plans, go live or buy credits, select the same button again in the same window. It finishes the same purchase, so we never charge your card twice.
+
+If you close the window before an answer comes back, a message says your site may already be going live, or your change may already be made. Check your sites or your plans before you try again. The page loads them again for you. When you buy credits and no answer comes back, a message says the credits may already be added, and the page shows your balance again. Check it before you try again.
 
 To save a card without paying, open the **Payment Methods** tab and select **Add Payment Method**. Choose the country where you live or are billed in the card form. We need it for tax and for how a free trial ends. If the card has no country, we do not save it, and the form asks you to add it again with the country.
 

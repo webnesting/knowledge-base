@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-18 8:30am
+**Last verified:** 2026-12-19 12:48pm
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -27,6 +27,8 @@ When you first create your account, WebNesting sends a verification email. If yo
 4. Try logging in again.
 
 > **Tip:** If the verification email has expired or you cannot find it, sign in and select **Resend Verification Email** on your account portal to get a fresh one.
+
+Sign-up refuses throwaway addresses, such as those from Mailinator or Guerrilla Mail. If the form says it cannot use your address, sign up with one you keep.
 
 ### Two-Factor Authentication Issues
 

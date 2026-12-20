@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-19 12:14am
+**Last verified:** 2026-12-20 4:27am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -157,6 +157,10 @@ Tags make it easy to filter your inbox and spot patterns. If you notice many tic
 
 If you want to follow a ticket without being assigned to it, you can add yourself as a watcher with the **Watch** button on the ticket. It then reads **Watching**, and the ticket is listed under **Watching** in the Helpdesk menu. Watchers receive updates when the ticket changes -- new comments, status changes, or reassignments -- so they can stay informed without being responsible for resolving the ticket.
 
+### Seeing who else has a ticket open
+
+When a teammate has the same ticket open, their picture shows at the top of the ticket, next to the **Watch** button. A green dot means they are there now. Point at the picture to read their name. If more than three people have it open, the rest show as a number with a plus sign. If nobody else has it open, nothing shows, and you never see yourself, even with the ticket open in two tabs. This helps two people avoid sending the customer two replies.
+
 > **Tip:** Use watchers when a manager wants to keep an eye on a high-priority ticket, or when a team member from another department has related context.
 
 ### Checking Who Sent an Email
@@ -236,9 +240,9 @@ A reply never leaves without a file you attached to it. When we cannot send one 
 
 ### When a Customer's Reply Opens a New Ticket
 
-An email to a ticket's reply address joins that ticket when it comes from the customer, from a person copied on the ticket, from someone who wrote on the ticket, or from a member of your workspace. Any other email to that address opens a new ticket, so a stranger never reads along on your customer's ticket. We keep the text and the files of the email in every case. A line in the new ticket's activity says why:
+An email to a ticket's reply address joins that ticket when it comes from the customer, from a person copied on the ticket, from someone who wrote on the ticket, or from a member of your workspace. Any other email to that address opens a new ticket, so a stranger never reads along on your customer's ticket. The same rule applies to an email that comes to your Helpdesk address or a connected mailbox and answers one of the ticket's emails. We keep the text and the files of the email in every case. A line in the new ticket's activity says why:
 
-- The sender is not on the ticket, for example because the customer answered from a second address. The line names the first ticket. Later emails from that address stay in the new ticket.
+- The sender is not on the ticket, for example because the customer answered from a second address, or someone answered an email that was passed on to them. The line names the first ticket. Later emails from that address stay in the new ticket.
 - The ticket is not here any more, because someone deleted it or the Helpdesk data was deleted. The line names the old ticket number. Ticket numbers go on after a deletion, so an old reply never reaches a new customer's ticket.
 - The reply address was damaged on the way, so we cannot tell which ticket it answers.
 
@@ -292,7 +296,7 @@ If you delete the ticket you kept, the merged tickets come back, and so do the t
 
 To act on many tickets at once, tick them in the list and choose **Merge** or **Make Children Of…** in the bar that appears. Pick the target ticket. The tickets run one at a time and the dialog shows a result for each. A refused ticket stays ticked so you can see why.
 
-On a parent ticket, a public reply shows the box **Also send to the N reporters of its children**. It starts ticked when a feature grouped the tickets, for example site check reports, and unticked when you linked them yourself. Each reporter gets the reply on their own ticket. An address gets one mail, even when it has several tickets or is already on the ticket or its CC list. A ticket you may not open gets no mail. A reply can go to 25 child reporters at most. If a reply would reach more, nothing is sent and you see a message: untick the box, or reply on the child tickets. The people who wrote in before a merge always get your reply, however many there are. If a copy does not leave, you see how many. Send the reply again from that ticket.
+On a parent ticket, a public reply shows the box **Also send to the N reporters of its child tickets**. It starts ticked when a feature grouped the tickets, for example site check reports, and unticked when you linked them yourself. Each reporter gets the reply on their own ticket. An address gets one mail, even when it has several tickets or is already on the ticket or its CC list. A ticket you may not open gets no mail. A reply can go to 25 child reporters at most. If a reply would reach more, nothing is sent and you see a message: untick the box, or reply on the child tickets. The people who wrote in before a merge always get your reply, however many there are. If a copy does not leave, you see how many. Send the reply again from that ticket.
 
 If you link two tickets a second time, or unlink tickets that are not linked, you see no error. The result is what you asked for.
 
@@ -588,6 +592,8 @@ For Zoho, FastMail, ProtonMail (via Bridge), your own SMTP server, or any provid
 We check the inbox for new mail every minute. After an interruption we read on from the last email we saved, so mail that arrived in between still becomes tickets.
 
 When we cannot reach your mail server or sign in to it for an hour, **Settings → Email** shows a message with the inbox's name and the time the trouble began. Your new mail waits on your server until we can read it again. Click **Check Settings** to correct the server, the user name or the password. The server needs a public address: we do not connect to an address on a private network.
+
+We read an email up to 64 MB. A larger email does not become a ticket. We try it again for 7 days, then stop, and the email stays in your inbox. An import counts it as **not read**. Most mail services refuse mail that large.
 
 ### Multiple inboxes (`support@`, `billing@`, `careers@`)
 

@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-04 12:04pm
+**Last verified:** 2026-12-19 10:45pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -117,6 +117,14 @@ This view is great for:
 - Planning schedules and spotting conflicts
 - Seeing the overall project timeline from start to finish
 
+#### Capacity above the Timeline
+
+Above the timeline, the **Capacity** section shows each person's load week by week. A week's bar adds the hours the person logged to the hours still planned in that week. Planned hours come from the estimate of each open task assigned to them, minus the time already logged on it. WebNesting spreads that estimate over the working days up to the due date.
+
+To set a limit, type a number in **Weekly hours** next to the person's name. A week over that number shows **Over by** and the extra hours. Empty the field to remove the limit. Without a limit, the bar shows hours only.
+
+A task with no estimate or no due date has no place on a week. The section says how many such tasks each person has. You see only the tasks you may open. On a project's own Timeline, the section lists the people who have open tasks in that project.
+
 ### Calendar View
 
 The Calendar view shows your tasks on a monthly or weekly calendar based on their due dates. Tasks appear on the date they are due, giving you a clear picture of upcoming deadlines.
@@ -208,6 +216,12 @@ When a task is about a customer or another person in your Contacts, link them. O
 
 The **Contact** field shows only to teammates who can see Contacts.
 
+### Linking a Task to a GitHub Issue
+
+When a task tracks work in GitHub, link the issue. Open the task, find **GitHub Issue** in the details sidebar, paste the issue address (for example `https://github.com/your-team/your-project/issues/12`) and click **Link Issue**. The task then shows the issue address and whether the issue is **Open** or **Closed**.
+
+If the issue is private or WebNesting cannot find it, the task shows **Private or Not Found**. To show the state of a private issue, connect GitHub for that account in **Integrations**. Click **Unlink Issue** to remove the link. A pull request address shows **Private or Not Found** too.
+
 ### Moving a Task to a Project
 
 To move a task into a different project, open it and pick a project in the **Project** field in the details sidebar. The task's status switches to the new project's default status, and any team it inherited from its old project updates to match the new one.
@@ -228,6 +242,10 @@ You can set an estimated number of hours for a task to help with planning. This 
 ### Completing and Reopening Tasks
 
 When a task is finished, change its status to one that counts as Done to mark it as complete. If you need to revisit a completed task, you can reopen it by changing its status back to one that counts as Open, such as To Do or In Progress.
+
+### Seeing who else has a task open
+
+When a teammate has the same task open, their picture shows at the top of the task, next to the **Watch** button. A green dot means they are there now. Point at the picture to read their name. If more than three people have it open, the rest show as a number with a plus sign. If nobody else has it open, nothing shows, and you never see yourself. This helps two people avoid changing the same task at the same moment.
 
 ### Deleting a Task
 
@@ -407,6 +425,20 @@ To clone a project:
 2. Open the **⋮** menu in the corner of the project's card and choose **Clone**.
 3. Give the new project a name.
 4. Click **Clone**.
+
+## Portfolios
+
+A portfolio groups projects and adds up their tasks, so you can see a whole program of work on one page.
+
+1. Click **Tasks** in your workspace sidebar, then **All Projects**, then **Portfolios**.
+2. Click **+ New Portfolio**, enter a name, and click **Create**.
+3. Open the portfolio and use **Add a project** to put projects in it. To take one out, open its menu in the project list and choose **Remove from Portfolio**.
+
+You can also pick a **Portfolio** on the General tab of a project's settings.
+
+Each portfolio card and page shows the **Open**, **Overdue** and **Done** task counts for all its projects. A task is overdue when it is open and its due date has passed. Archived projects are left out. The counts include only tasks you may open.
+
+Deleting a portfolio does not delete its projects. They stay in **All Projects**.
 
 ---
 

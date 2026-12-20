@@ -1,6 +1,6 @@
 # URL redirects
 
-**Last verified:** 2026-12-17 1:52pm
+**Last verified:** 2026-12-20 1:53am
 
 Sometimes you need to change a page's web address, or you want to point an old address to a new one. Redirects make sure that anyone who visits the old address is automatically sent to the right place -- no dead ends, no error pages.
 
@@ -54,7 +54,7 @@ This is the address you want to redirect away from -- the old or incorrect URL.
 
 1. In the **Input Path** field, enter the path of the old page. You only need the part after your domain name. For example, if the full address was `example.com/old-page`, just enter `/old-page`.
 
-> **Tip:** Always start the input path with a forward slash (`/`). For example: `/about-us`, `/services/consulting`, `/blog/old-post-title`.
+> **Tip:** Always start the input path with a forward slash (`/`). For example: `/about-us`, `/services/consulting`, `/blog/old-post-title`. A path can be at most 255 characters long.
 
 To cover a whole section at once, tick **Also match every address under this path**. For example, `/support` then also covers `/support/articles/1`, but not `/supportive`. Every address it covers goes to the same destination.
 
@@ -68,7 +68,7 @@ This is where visitors will be sent when they visit the old address.
 
 1. Open the **Output** menu. You can pick:
    - **A page on your site:** Choose it from the list -- your Homepage and every other page appears there by name.
-   - **An external website:** Choose **External URL**, then enter the full web address, like `https://www.example.com/page`.
+   - **An external website:** Choose **External URL**, then enter the full web address, like `https://www.example.com/page`. The address must start with `https://` or `http://`, and it can be at most 255 characters long. WebNesting refuses an address such as `example.com/page` and tells you why.
    - **An address on this site:** Choose **An address on this site**, then type the path, like `/fr/menu`. Use it to send visitors to a page in one language, or to an address that is not a page. The path starts with `/` and keeps its own language prefix. This target needs a 301 or 302 redirect. WebNesting refuses a target that would loop back to the old address and asks you to choose another.
 
 ### Choosing the Redirect Type

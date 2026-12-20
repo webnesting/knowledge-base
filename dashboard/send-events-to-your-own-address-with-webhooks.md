@@ -1,0 +1,84 @@
+# Send events to your own address with webhooks
+
+**Last verified:** 2026-12-20 4:27am
+
+A webhook sends a message to a web address you own each time something happens in your workspace. Use it to tell your own system about a new contact, a paid invoice or a published page. The message is signed, so your system can check that it came from WebNesting.
+
+## Before you start
+
+- You need the **API Access** permission. The same permission opens **Settings**, **API Access**.
+- You need an address that starts with `https://` or `http://` and that the internet can reach. Use `https://` when you can: `http://` sends the data unprotected. Your developer or your tool's help page can give you one.
+- You can have up to 25 webhooks in one workspace.
+
+## Add a webhook
+
+1. Open **Settings** and select **Webhooks**.
+2. Select **Add Webhook**.
+3. Type a **Name**. Everyone in the workspace who can see webhooks sees it.
+4. Paste the **Address**.
+5. Tick each event you want to send. Pick at least one.
+6. Select **Add Webhook**.
+7. Copy the signing secret. Store it in a password manager.
+8. Select **I Have Saved My Secret**.
+
+The secret appears once. Your system uses it to check the signature on each message. If you close the window before you copy it, make a new secret.
+
+These are the events you can send:
+
+| Event | When it is sent |
+|---|---|
+| A member joined the workspace | A person accepts an invitation. |
+| A site was created | A new site is made. |
+| A contact was created | A new contact is added by any route. |
+| A helpdesk ticket was created | A new ticket is opened. |
+| An invoice was paid | An invoice is marked paid. |
+| A campaign was sent | A campaign finishes sending. |
+| A page was published | A page goes live. |
+| A page was unpublished | A page goes offline. |
+
+## Check that your address works
+
+1. Find the webhook in the list.
+2. Select **Send Test**.
+
+A message appears with what your address answered. A test shows `"test": true` in its body. A test does not appear in the Deliveries list.
+
+## Change, pause or delete a webhook
+
+Open the menu on the webhook's row.
+
+- **Edit** changes the name, the address or the events.
+- **Turn Off** pauses it. Events that happen during the pause are not sent later. **Turn On** starts it again.
+- **Make a New Secret** replaces the secret. The old secret stops working at once, so give the new one to your system straight away.
+- **Delete** removes the webhook and its delivery log.
+
+## See what was sent
+
+Select the **Deliveries** tab. Each row shows the time, the event, the webhook, the status and the answer from your address.
+
+| Status | What it means |
+|---|---|
+| Delivered | Your address answered with a success code. |
+| Trying again | Your address did not answer well. We try again a few times, with longer waits between tries. |
+| Failed | We stopped. Your address refused the message, or all tries ran out. |
+| Blocked | We could not send to that address. It may not exist, or it may not be open to the internet. |
+
+Use the **Status**, **Webhook** and **Event** filters to narrow the list. Select a row to see its details: the tries, the answer, what went wrong, and the request we sent.
+
+The details hide secrets and personal data. Names, emails and phone numbers show as masked text. Your address received the full message.
+
+We keep deliveries for 30 days.
+
+## Send a delivery again
+
+1. Open the delivery.
+2. Select **Resend**.
+
+We send the same message to the webhook's current address. This works even when the webhook is off. Your system receives the same delivery ID, so it can ignore a repeat.
+
+## If something goes wrong
+
+- **The test says the address could not be found.** Check the address for typos. It must start with `https://` or `http://`.
+- **Every delivery shows Blocked.** The address points to a place WebNesting does not send to, such as a private network. Use a public address.
+- **Your system rejects the message.** Check that it uses the current secret. A new secret replaces the old one at once.
+- **You lost the secret.** Open the row menu and select **Make a New Secret**.

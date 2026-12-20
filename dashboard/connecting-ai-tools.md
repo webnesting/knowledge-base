@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-18 6:37pm
+**Last verified:** 2026-12-20 4:37am
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -139,6 +139,25 @@ Some older AI apps can only connect to tools running on your own computer (a "st
 
 ---
 
+## Connecting the WebNesting CLI with a Code
+
+The WebNesting CLI (a program you run in a terminal) signs in with a code instead of a browser window.
+
+> **Warning:** Approve only a code from a program you started yourself. Someone who sends you a code can get access to your account.
+
+1. Start the sign-in in the CLI. It shows an 8-letter code and a web address.
+2. Open the address in your browser, and sign in to WebNesting if asked.
+3. Type the code in **Code**, then select **Continue**. Capitals, spaces and the dash do not matter.
+4. Check the program name and the country the request came from.
+5. Choose the workspaces the CLI may use.
+6. Select **Approve**. To connect nothing, select **Deny**.
+
+The CLI connects within a few seconds. A code works once, for 10 minutes. If the page says the code does not work, start the sign-in again in the CLI to get a new code.
+
+WebNesting emails you after each approval, as for any AI tool. The CLI shows in **Connected Apps**, and you disconnect it there. If the CLI never uses a code you approved, that connection ends on its own after the code runs out.
+
+---
+
 ## Disconnecting
 
 Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. Nobody else in your workspace sees your list, and you don't see theirs.
@@ -148,7 +167,7 @@ Your account has a **Connected Apps** page with every AI tool you connected. It 
 3. Open the menu at the end of the app's row and choose **Disconnect**.
 4. Select **Disconnect** again to confirm.
 
-The app stops working on its next request. Your other connections and your own sign-in stay as they are. If you have two or more apps, **Disconnect All** cuts them all at once.
+The Activity Log of each workspace the app could reach records the end of the connection, for example: Disconnected the app "Claude". The app stops working on its next request. Your other connections and your own sign-in stay as they are. If you have two or more apps, **Disconnect All** cuts them all at once.
 
 ![The Connected Apps page with two AI tools, the workspaces each can reach and when each was last used](../images/dashboard/connecting-ai-tools-connected-apps.png)
 

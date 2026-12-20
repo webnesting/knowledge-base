@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-18 9:35pm
+**Last verified:** 2026-12-19 12:04pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -89,7 +89,8 @@ If you manage multiple websites through a workspace, you have access to a worksp
 
 The workspace activity log captures everything that happens at the workspace level, including:
 
-- **Workspace settings** — Changes to workspace configuration
+- **Workspace settings**: each change to the workspace name, description, picture or time zone has its own entry with the old and the new value, for example: Changed the workspace name from "Harbor Studio" to "Harbor Studio Ltd". The log never shows a password or other secret
+- **Connected AI apps**: when someone allows an AI app to act in the workspace, and when that connection ends. Anyone who can see **API Access** sees these entries
 - **Site management** — Creating new sites
 - **Team changes** — Inviting members, removing members, updating member details
 - **Invitation activity** — Revoking pending invitations

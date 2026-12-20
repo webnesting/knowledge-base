@@ -60,7 +60,15 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 - The pages you kept are ready to edit.
 - Products you did not turn on stay off.
 
-Until you publish, your site's **Dashboard** opens with three steps: **Edit your home page**, **Preview your site** and **Choose colors and fonts**. Select **Hide This** to remove them. They also disappear when the site goes live.
+Until you publish, your site's **Dashboard** opens with three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. Select **Hide This** to remove them. They disappear when the site goes live.
+
+After the site goes live, the Dashboard shows up to three next steps in their place:
+
+- **Connect Your Domain** opens **Domains**. It shows until the site has its own web address.
+- **Invite a Teammate** opens the workspace **Permissions** page. It shows while you are the only member and no invitation is waiting.
+- **Choose a Look** opens **Appearance**, then **Theme**. It shows until you pick a look.
+
+A step leaves the card when you finish it. Select **Not Now** to hide a step for good. It stays hidden for you on that site only. You only see a step if you may open the screen it leads to.
 
 ---
 

@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-18 10:12pm
+**Last verified:** 2026-12-20 4:16am
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -18,6 +18,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Closing your workspace or account](account/account-closing-your-account.md) | Save what you need, then ask Support to close a workspace or your account |
 | [Moving a site to someone else](account/moving-a-site-to-someone-else.md) | Add a team member or ask Support to transfer a workspace |
 | [Requesting a copy of your data](account/requesting-your-data.md) | Download your data yourself or ask Support for a copy |
+| [Reporting abuse, and reports about your content](account/reports-about-content.md) | Report content that breaks the rules, and read a decision email about your content |
 
 ## Getting started
 
@@ -58,6 +59,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Activity logs](dashboard/activity-logs.md) | View a history of changes made to your site |
 | [Workspace products](dashboard/workspace-products.md) | Enable and manage workspace products (Marketing, Helpdesk, Tasks, Internal Docs, API Access) |
 | [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub — one page for all your connected apps |
+| [Send events with webhooks](dashboard/send-events-to-your-own-address-with-webhooks.md) | Send a signed message to your own address when a contact, invoice or page changes |
 | [Connecting an AI tool](dashboard/connecting-ai-tools.md) | Connect Claude, ChatGPT, Cursor, or another AI assistant to your workspace |
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
@@ -88,6 +90,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Animations and interactions](website-builder/animations-and-interactions.md) | Entrance effects, scroll effects, and other motion for your blocks |
 | [Place things freely](website-builder/place-things-freely.md) | Put an element or a whole section exactly where you want it, and edit grids by hand |
 | [Site checks](website-builder/site-checks.md) | See problems on a page each time you save, and choose how strictly they hold back a publish |
+| [Get found by AI search](website-builder/get-found-by-ai-search.md) | Publish a list of your pages for AI assistants, block crawlers and connect Google Search Console |
 | [Telling us what the builder can't do](website-builder/telling-us-what-the-builder-cannot-do.md) | Report custom code you or your AI added, so we can build it in |
 
 ## Content modules

@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-18 8:03pm
+**Last verified:** 2026-12-20 4:15am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -216,6 +216,32 @@ Visitors see "not found" at that address while the setting is off, while **Hide 
 
 > **Tip:** Open `example.com/llms.txt` in your browser to see what AI assistants read.
 
+### Choosing Which AI Crawlers May Read Your Site
+
+AI companies run robots, called crawlers, that read public websites to train their AI. All five crawlers below are allowed until you block them.
+
+1. On the **SEO Defaults** page, find the five "Block" switches under **AI search**.
+2. Turn on the switch for each crawler you want to keep out. Block OpenAI (ChatGPT) stops GPTBot. Block Anthropic (Claude) stops ClaudeBot. Block Perplexity stops PerplexityBot. Block Common Crawl stops CCBot, whose public archive many AI companies use.
+3. Block Google's AI products (Gemini and Vertex AI) stops Google-Extended. This does not change how your site appears in Google Search.
+4. Save your changes.
+
+Your site's `robots.txt` file then asks each blocked crawler to stay away from the whole site. A crawler follows this file by choice, so the file works as a request. While **Hide site from search engines** is on, every crawler is kept out and these switches have no effect.
+
+### Connecting Google Search Console
+
+Google Search Console tells Google your site exists and sends it your sitemap. It also shows you the searches that find your site.
+
+1. On the **SEO Defaults** page, find **Connect Google**.
+2. Next to **Google Search Console**, press **Connect Google Search Console**.
+3. Sign in to Google in the window that opens, and allow access.
+4. Wait for the window to close. The badge changes from **Connecting** to **Connected**.
+
+Once connected, the group shows who verified the site and when. It also shows how many pages are in your sitemap and how many Google has indexed, then a table of the top searches of the last 28 days. Each search has its clicks, the times it was shown and its average position. A new site has no searches yet.
+
+If the badge says **Needs attention**, Google could not check your site, and the message says why. A site that is not published yet is a common cause. Publish it, then press **Check Again** to ask Google for fresh numbers. **Turn Off** disconnects your site after you confirm. Your pages stay in Google's results.
+
+**Google Business Profile** sits below it. It will fill in your business name, address, phone and opening hours from your Google listing. It shows **Coming soon** and has no button until Google approves WebNesting. Until then, type these details under **Your business in search results**.
+
 ### Site Checks
 
 WebNesting checks your pages for common problems, such as a picture with no description or a link to a page that is gone. The **Site checks** choice sets how strict those checks are.
@@ -290,7 +316,7 @@ A visitor who has not chosen yet sees the banner at the bottom of the page. It s
 - A visitor in one of the places asked first gets a question. Tracking stays off until they say yes, with **Accept all** or in **Manage preferences**. The same applies when WebNesting cannot tell the visitor's country, when the visitor's browser sends the Global Privacy Control signal, or when the browser blocks the storage that remembers their choice.
 - A visitor anywhere else gets a notice. Analytics and Marketing run, and the visitor can click **Reject non-essential** to stop them.
 - **Manage preferences** opens one switch for Analytics and one for Marketing, each with a sentence about what it does. Necessary cookies stay on because the site needs them.
-- The banner stays away on later visits. It comes back after you click **Ask everyone again**, or after the visitor clears their browser data. When you ask again, whatever a visitor turned off before stays off until they choose.
+- The banner stays away on later visits. It comes back a year after the visitor chose, after you click **Ask everyone again**, or after the visitor clears their browser data. When the banner comes back, whatever a visitor turned off before stays off until they choose.
 - Every page has a **Cookie settings** link in the footer. It opens the choices so a visitor can change their mind. A page with no footer gets a small **Cookie settings** button in the bottom corner.
 - A visitor using the keyboard stays inside the choices until they close them. The **Escape** key closes them.
 
@@ -307,11 +333,11 @@ A site with no ad tag shows only the **Cookie settings** link.
 
 After you change what your site does with cookies, click **Ask everyone again** and confirm. Everyone who already chose sees the banner on their next visit.
 
-If you use Google Analytics or Tag Manager, your cookie banner decides when that tracking starts. [Google Settings](#google-settings) links to this page.
+If you use Google Analytics or Tag Manager, your cookie banner decides when that tracking starts. [Google Settings](#google-settings) links to this page. The first time you save a Google Analytics ID or a Tag Manager container, WebNesting turns the banner on and tells you. Adding your first ad tag does the same. If you turn the banner off later, it stays off. A site that had a Google Analytics ID or a Tag Manager container before you ever set up the banner also has the banner on, for visitors in the EU and UK.
 
 ### What waits for the visitor's choice
 
-With the banner on, WebNesting's built-in analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Google Analytics on its own starts at once, but saves no cookie until the visitor agrees. Maps, 3D scenes, booking forms, social posts, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
+With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
 Your own pasted code can wait too. Change its opening tag to `<script type="text/plain" data-consent-category="marketing">`. Use `analytics` for visitor counting. The code starts after the visitor agrees. With the banner off, everything loads at once.
 
@@ -617,6 +643,24 @@ Most modern sites use the non-www version. Choose whichever you prefer and stick
 If you choose **With "www."** or **Without "www."**, WebNesting automatically redirects visitors who type the other form, so no one lands on the wrong one.
 
 If your own domain is connected, this choice also sets its main address on the **Domains** screen. Picking the main address on the **Domains** screen changes this choice too. If the version you pick is still being set up, WebNesting does not save the change and tells you which address to wait for.
+
+### Make your site installable
+
+Visitors can add your site to their phone's home screen or their computer, then open it like an app, with your icon and your name.
+
+1. Go to **Site Settings**, open **Your site**, and click **Site Configuration**.
+2. Under **App install**, turn on **Make this site installable**.
+3. Click **Save Changes**.
+
+Next to the switch, a preview shows the install prompt a visitor sees and the screen your site opens with on a phone. It uses your site name, your favicon and your theme colors. When you type a new site name, the preview changes as you type.
+
+Phones need a square favicon to use it as the app icon. Until yours is square and large enough, phones show the WebNesting icon, and a note under the preview says so. A square image of 512 x 512 pixels works best (see [Setting Your Favicon](#setting-your-favicon)).
+
+If a visitor who installed your site loses their connection, they see a short page in your colors with your site name and a **Try again** button, instead of the browser's error. Your pages always come fresh from your site, so a visitor never sees an old version of a page after you publish.
+
+To stop, turn the switch off and save. Your site stops offering the install. The next time a visitor opens it, their browser removes what it kept for the offline page.
+
+The switch covers the whole site. A micro site uses the main site's choice.
 
 ### Site Messages and HTML Blocks
 

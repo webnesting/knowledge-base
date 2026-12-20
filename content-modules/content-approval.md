@@ -1,0 +1,73 @@
+# Approve content before it goes live
+
+**Last verified:** 2026-12-20 4:12am
+
+Turn on content approval when a site admin should read each change before visitors see it. Team members write and save drafts as usual. A site admin then approves the draft or asks for changes, and only an approved draft can be published.
+
+It covers records in your content modules: blog posts, events, products, FAQs, testimonials and your own data tables. Pages are published in the website builder, and this setting does not change them.
+
+## Who does what
+
+| Person | What they can do while approval is on |
+|---|---|
+| A team member who edits content | Save drafts, request a review, and publish a draft after a site admin approves it. |
+| A site admin (the site owner, the workspace owner, or a member with the Admin role for this site) | Approve or reject a draft in review, and publish any record at any time. |
+
+## Turn content approval on
+
+1. In the site menu, open **Site Settings** and click **Site Configuration**.
+2. Scroll to the **Publishing** section.
+3. Pick **Admins approve first**.
+4. Click **Save Changes**.
+
+Only a site admin can change this setting. An AI working on your site cannot change it.
+
+Turning approval on or off clears every review that is waiting. Anything in review goes back to a draft, so tell your team before you switch.
+
+## Ask for a review
+
+1. Open the record and write your changes.
+2. Click **Request Review** in the bar at the top of the editor. Your unsaved changes are saved first.
+
+Each site admin gets an email and a message in the bell. The bar now says **In Review**. You can keep editing, and the admin reads your newest draft.
+
+If you click **Publish** or **Save & Publish** before an admin approves, your draft is saved and nothing goes live. A message tells you to request a review.
+
+## Approve or reject a draft
+
+The email and the bell message open the record. You can also open it from the list, where its status shows **In Review**.
+
+1. Read the draft in the editor.
+2. Click **Approve**, or click **Reject**.
+3. If you reject, write a note that says what to change, then click **Reject** again in the window that opens. The note is optional.
+
+The person who asked gets an email and a bell message with your answer and your note. After you approve, they can publish the record. You can also publish it yourself.
+
+## What the status means
+
+The list shows a status next to each record that is not a plain draft. The editor shows the same status in its bar.
+
+| Status | What it means | What to do next |
+|---|---|---|
+| **In Review** | A site admin has not read it yet. | Wait, or keep improving the draft. |
+| **Approved** | A site admin approved this exact draft. | Publish it. |
+| **Changes Requested** | A site admin asked for changes. Their note shows in the editor. | Change the draft, then click **Request Review** again. |
+
+An approval covers the draft the admin read. If the author changes the draft while the admin reads it, **Approve** does not approve it. A message asks the admin to reload the page and read the newest draft. If someone changes an approved draft, it needs a new review before it can go live. Saving without changes keeps the approval.
+
+After a record is published, its next change starts again as a draft.
+
+## Common questions
+
+| Question | Answer |
+|---|---|
+| I do not see the approval bar. | Content approval is off for this site, or you are a site admin and the record is a plain draft. A site admin sees the bar once someone requests a review. |
+| Can a site admin skip the review? | Yes. A site admin can publish any record at any time. |
+| Does it stop unpublishing or deleting? | No. Those never put new content live, so they need no review. |
+| Who gets the review emails? | Every site admin except the person who asked. |
+
+## Related
+
+- [Site settings](../dashboard/site-settings.md)
+- [Site checks](../website-builder/site-checks.md)
+- [FAQs](faqs.md)
