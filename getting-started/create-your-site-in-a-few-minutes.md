@@ -1,6 +1,6 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-18 8:46pm
+**Last verified:** 2026-12-19 8:19pm
 
 When you pick **Answer a few questions**, WebNesting asks about your business and builds the site from your answers. The site gets a look, a logo, colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
@@ -59,6 +59,8 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 - Your logo's tab icon shows on the browser tab.
 - The pages you kept are ready to edit.
 - Products you did not turn on stay off.
+
+Until you publish, your site's **Dashboard** opens with three steps: **Edit your home page**, **Preview your site** and **Choose colors and fonts**. Select **Hide This** to remove them. They also disappear when the site goes live.
 
 ---
 
