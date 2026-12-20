@@ -1,6 +1,6 @@
 # Accessibility guide
 
-**Last verified:** 2026-12-17 10:25pm
+**Last verified:** 2026-12-19 8:21pm
 
 Accessibility means making sure everyone can use your website, regardless of how they browse the web. Some visitors use screen readers, some navigate with a keyboard instead of a mouse, and some have difficulty seeing certain colors. This guide explains what accessibility is, why it matters, and how you can make your WebNesting site welcoming to all visitors.
 
@@ -34,6 +34,10 @@ But accessibility does not only help people with disabilities. It makes your sit
 Following these guidelines helps your site meet the Web Content Accessibility Guidelines (WCAG), the international standard for web accessibility.
 
 There are also legal considerations. Many countries have laws requiring websites to be accessible, particularly for businesses and organizations that serve the public. Making your site accessible helps you meet these requirements.
+
+You are responsible for your own site's accessibility, because you choose its words, pictures, colors and links. The tools in this guide help you find and fix problems.
+
+Site Audit runs automatic checks, and automatic checks find only some problems. A score of 100 does not mean your site meets accessibility law. For a fuller check, try each page with only a keyboard and with a screen reader, or ask an accessibility specialist to test it.
 
 > **Tip:** Think of accessibility as good design. The same practices that help a screen reader user also make your site clearer and easier to use for all your visitors.
 
