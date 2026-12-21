@@ -243,11 +243,21 @@ Campaigns are the emails you send; templates are reusable starting points you ca
 Both the campaign editor and the template editor use the same visual builder you use to build web pages: drag-and-drop blocks, a styling panel, and a live canvas. What you design is what gets delivered, because each block's styles are applied directly to it.
 
 1. Open **Marketing → Campaigns** (or **Templates**) in your workspace sidebar.
-2. Create a new one, or open an existing one. A new one opens as soon as you create it.
+2. Click **+ New Email**, or open an existing campaign. A new email opens in the builder at once, with a starter layout in your brand: your logo, a headline, text, a button and the footer.
 3. Design the email on the canvas, dragging blocks from the **Add** panel and styling them in the **Styles** panel. The text toolbar in the email builder has no video or embed buttons, because email apps such as Gmail and Outlook remove videos and embedded frames. To point people to a video, add an image that links to it.
 4. Save your work.
 
 ![The Campaigns list showing Draft, Scheduled and Sent campaigns](../images/content-modules/email-marketing-campaigns-list.png)
+
+### The campaign page
+
+A draft campaign is one page, from top to bottom:
+
+- **Looks like** -- the site whose colors, fonts and logo the email uses. WebNesting picks the sending site first, then your only site, then the site you used last. Pick another site to change it.
+- **Subject** and **Preview Text** -- each saves when you leave the box or press Enter. Until you give the campaign a name, its name follows the subject.
+- **The email** -- open in the builder. Click **Back to Preview** to see it as readers will, pick a template, or save it as a template.
+- **Send** -- the recipients, the sender, a test send, and **Schedule for Later** and **Send Now**.
+- **More options** -- the campaign's name, the A/B test switch and its settings, and any custom fields.
 
 ### Emails in dark mode
 
@@ -265,12 +275,10 @@ Readers in dark mode see this logo, and everyone else sees your normal logo. The
 
 ### Choosing who a campaign goes to
 
-Every campaign has a **Send to** setting on its **Details** tab, at the bottom of the **Campaign Details** panel, with two kinds of audience:
+Every campaign has a **Send to** setting under **Sender**, below the email, with two kinds of audience:
 
 - **Whole workspace** -- reaches contacts whose Email Status is **Subscribed** (you can set that on each contact's page, under **Email marketing**). This is the default.
 - **A single site** -- reaches only the people who opted in to email **on that site** (for example, by ticking the email opt-in box when they signed up there). The campaign also sends from that site's own domain, so it looks like it comes from the brand they know.
-
-![The Details tab of a draft campaign with the Setup Checklist: Recipients, Subject and design, and Sender](../images/content-modules/email-marketing-campaign-details.png)
 
 Someone who unsubscribes stops getting email either way -- unsubscribing always applies everywhere, no matter which site they originally opted in on.
 
@@ -280,24 +288,22 @@ Someone who unsubscribes stops getting email either way -- unsubscribing always 
 
 ### Sending a campaign
 
-![The Send tab with Test Send and the Schedule for Later and Send Now buttons](../images/content-modules/email-marketing-campaign-send-tab.png)
+A campaign needs these things before it can go out. Under **Send Campaign**, below the email, **Before you can send** lists what is still missing:
 
-A campaign needs these things before it can go out. The **Setup Checklist** on the **Details** tab shows the first three:
-
-1. **Recipients**: tick at least one list on the **Details** tab. Each list saves as soon as you tick it.
-2. **Subject and design**: on the **Email Content** tab, type a subject and press Enter, then build the email with **Edit Email Design**. If you have saved templates, you can pick one under **Email Design** instead. A template with no design yet shows **No design yet**; design it on **Email Templates** first, or pick another. The email arrives the way the builder shows it: a white 600-pixel column on a light grey background.
-3. **Sender**: your subscribers must see who the email is from. Type a **From Name** on the **Details** tab, or leave it empty to use the **Company Name** from **Marketing > Settings > Email Footer**.
+1. **Recipients**: tick at least one list under **Recipients**. Each list saves as soon as you tick it.
+2. **Subject and design**: type a subject above the email and press Enter, then build the email in the builder. If you have saved templates, click **Back to Preview** and pick one under **Start from a Template** instead. A template with no design yet shows **No design yet**; design it on **Email Templates** first, or pick another. The email arrives the way the builder shows it: a white 600-pixel column on a light grey background.
+3. **Sender**: your subscribers must see who the email is from. Type a **From Name** under **Sender**, or leave it empty to use the **Company Name** from **Marketing > Settings > Email Footer**.
 4. **Postal address**: anti-spam law requires a postal address in every marketing email. Add your **Company Address** on the **Email Footer** tab of **Marketing > Settings**.
 
-Then open the **Send** tab and click **Send Now**. WebNesting asks you to confirm, and names the lists the campaign goes to. For an A/B test, it also says that each version goes to its share of the test group first, and after the wait the winning version goes to the people not in the test. On a list too small to split, everyone is in the test and no winner is sent. A sent campaign cannot be undone. **Schedule for Later** sends it at the date and time you pick. Pick both: until then **Schedule Campaign** is greyed out, and its tip says "Pick the date and time to send." WebNesting checks the campaign again at that time. If it is no longer ready (for example, its subject was cleared) or no one on its lists can get it, it does not go out. It goes back to a draft, and you get a notification that says why. Fix the lists or the contacts' **Email Status**, then send or schedule it again.
+Then click **Send Now** under the email. WebNesting asks you to confirm, and names the lists the campaign goes to. For an A/B test, it also says that each version goes to its share of the test group first, and after the wait the winning version goes to the people not in the test. On a list too small to split, everyone is in the test and no winner is sent. A sent campaign cannot be undone. **Schedule for Later** sends it at the date and time you pick. Pick both: until then **Schedule Campaign** is greyed out, and its tip says "Pick the date and time to send." WebNesting checks the campaign again at that time. If it is no longer ready (for example, its subject was cleared) or no one on its lists can get it, it does not go out. It goes back to a draft, and you get a notification that says why. Fix the lists or the contacts' **Email Status**, then send or schedule it again.
 
 If no one on the lists can get the campaign, **Send Now** says why: the lists are empty, or no one on them is **Subscribed** (for a single-site campaign, no one opted in on that site). Change a contact's Email Status on their page, then send again.
 
-If something is missing, **Send Now** stays greyed out, and the **Send** tab lists what to do first, for example "Design the email on the Email Content tab." A campaign with no design cannot be sent or scheduled. A missing sender name or address shows an **Open Marketing settings** link. A scheduled campaign that still has no sender name or address at its time does not go out. Your notification about it links to **Marketing > Settings**.
+If something is missing, **Send Now** stays greyed out, and the list above it says what to do first, for example "Add a subject above the email." A campaign with no design cannot be sent or scheduled. A missing sender name or address shows an **Open Marketing settings** link. A scheduled campaign that still has no sender name or address at its time does not go out. Your notification about it links to **Marketing > Settings**.
 
-In an A/B test campaign, click **+ Add Version** on the **Email Content** tab to add another version of the email. Each version needs its own subject and design. The versions share the test send evenly. To remove the version you are looking at, click **Delete Version** and confirm.
+In an A/B test campaign, click **+ Add Version** under the email to add another version of the email. Each version needs its own subject and design. The versions share the test send evenly. To remove the version you are looking at, click **Delete Version** and confirm.
 
-On the **Details** tab of an A/B test you set how the test runs, then click **Save**:
+To make a campaign an A/B test, open **More options** and turn on the A/B test switch. There you also set how the test runs, then click **Save**:
 
 - **Test group (% of the list)** -- the share of your list that gets a version first, from 10% to 100%. Each version goes to part of this group. Every version goes to at least one person, even on a small list. At 100%, everyone is in the test and no winner is sent later.
 - **Wait before picking (hours)** -- the hours between the test send and the winner going to the people not in the test, from 1 to 168.
@@ -315,7 +321,7 @@ You can send 20 test emails an hour. This counts every **Send Test** you click, 
 
 ### Seeing how a campaign did
 
-Open a campaign that has gone out and click its **Performance** tab. While the campaign is still sending, the tab updates by itself as the emails go out:
+Open a campaign that has gone out. It opens on its results, with the email and its details below them. While the campaign is still sending, the results update by themselves as the emails go out:
 
 - **Results** -- how many people it went to, and how many received, opened and clicked it.
 - **A/B test** (A/B test campaigns only) -- each version with how many people it went to and its open and click rates. While the test is running, a note says how many people got the test and how many are waiting for the winner, and the version currently ahead is marked **Leading**. No version is marked until someone opens (or clicks) one. Once its wait time has passed, the version with the best score (open rate or click rate, whichever you chose) automatically goes to everyone who hasn't received the campaign yet, and is marked **Winner**. Don't want to wait? Click **Send to Everyone Else** on the version you want and confirm -- it goes out right away and the test ends.
@@ -333,7 +339,7 @@ Sending pauses when, in the last 7 days and over at least 200 campaign emails:
 
 A small list with one bad address never pauses. A temporary bounce, such as a full mailbox, never counts.
 
-**What you see.** The campaign's **Send** tab shows **Paused to protect your sending reputation**. It says what happened, the numbers, and the date and time when sending can start again. **Send Now** is greyed out until then. A campaign that was scheduled or already sending stops, its status changes to **Paused**, and you get a notification. Automation emails wait on their step and continue by themselves when the pause ends. Your **Send Test** emails to yourself still go.
+**What you see.** The campaign page shows **Paused to protect your sending reputation**. It says what happened, the numbers, and the date and time when sending can start again. **Send Now** is greyed out until then. A campaign that was scheduled or already sending stops, its status changes to **Paused**, and you get a notification. Automation emails wait on their step and continue by themselves when the pause ends. Your **Send Test** emails to yourself still go.
 
 **How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. You can also click **Schedule for Later** now and pick a time after the pause ends.
 
@@ -472,11 +478,11 @@ Every campaign, A/B test and automation email also tells the reader's email app 
 Click **Settings** under the Marketing section. The page has four tabs:
 
 - **Senders**: the addresses your campaigns and automations are sent from. Click **+ Add Sender** to set one up. It's the same setup as **Workspace Settings > Email**, so a sender you add in either place shows up in both. See [Setting Up Your Sending Domain](#setting-up-your-sending-domain) below.
-- **Email Footer**: your **Company Name**, **Company Address** and an optional **Sender Name**. The **Sender Name** is the name your subscribers see in the From line; leave it empty to use the Company Name. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless it has a **From Name** of its own on its **Details** tab. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
+- **Email Footer**: your **Company Name**, **Company Address** and an optional **Sender Name**. The **Sender Name** is the name your subscribers see in the From line; leave it empty to use the Company Name. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless it has a **From Name** of its own under **Sender** on the campaign page. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
 - **Custom Fields**: **Campaign Fields** are extra details you can fill in on every campaign. **Per-Recipient Fields** are details recorded for each person a campaign goes to. Click **Add Field** to create one; fields save as soon as you create them.
 - **Signups & Sending**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again.
 
-  The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty for no limit. It's handy while a new sending domain builds its reputation, or to spread a big campaign over several days. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says on its **Performance** tab when it will pick up again. Click **Save Settings** when you're done.
+  The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty for no limit. It's handy while a new sending domain builds its reputation, or to spread a big campaign over several days. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
 
 ![The Signups & Sending tab with the confirm-by-email checkbox and the Daily Sending Limit](../images/content-modules/email-marketing-settings-signups.png)
 
@@ -511,7 +517,7 @@ Marketing's sending domain uses the same domain-verification flow as Helpdesk's 
 
 **Your From address always has to be one of these two things:** your WebNesting-hosted address, or a domain you've verified here. If you try to save a From address on any other domain — in Marketing Settings or on an individual campaign — you'll see "Use your workspace address or a domain you've verified in Email settings" and the save won't go through. This keeps anyone from sending campaigns that look like they came from a different company (including us).
 
-**Where replies go.** A campaign from your own domain is sent from a no-reply address, so a reply needs a **Reply-To** address. Type one in the **Reply-To** field on the campaign's **Details** tab. If you leave it blank, replies go to your Helpdesk inbox while Helpdesk is on. With Helpdesk off, they go to the workspace owner's email. Under the field, the **Details** tab says which address replies go to. A campaign that can no longer be edited, such as a sent one, shows it on the **Replies go to** line. Automation emails use the same address as a campaign with a blank **Reply-To**.
+**Where replies go.** A campaign from your own domain is sent from a no-reply address, so a reply needs a **Reply-To** address. Type one in the **Reply-To** field under **Sender** on the campaign page. If you leave it blank, replies go to your Helpdesk inbox while Helpdesk is on. With Helpdesk off, they go to the workspace owner's email. Under the field, the page says which address replies go to. A campaign that can no longer be edited, such as a sent one, shows it on the **Replies go to** line. Automation emails use the same address as a campaign with a blank **Reply-To**.
 
 > **Full walkthrough:** See the [Helpdesk email setup guide](../dashboard/helpdesk.md#connecting-your-email) for the complete decision matrix (Options 0-5) and detailed DNS step-by-step. The same domain verification works for both Marketing and Helpdesk.
 
