@@ -312,6 +312,8 @@ A template is a design you saved to use again. A new email starts blank, with th
 2. A window shows **Your templates** and the **Built-in templates**. Each one is drawn in the look of the site you chose under **Looks like**.
 3. Click the template you want.
 
+![The Start from a Template window with the saved templates drawn in the look of the chosen site](../images/content-modules/email-marketing-template-gallery.png)
+
 WebNesting copies the template into your email, and the email stays yours to edit. A later change to the template does not change your email, and your changes do not change the template. The email notes which template it started from. If the email already has a design, WebNesting asks **Replace this email?** before it replaces it. You cannot undo that.
 
 ### Saving an email as a template
