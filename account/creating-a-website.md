@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-18 9:04pm
+**Last verified:** 2026-12-21 4:10pm
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -78,6 +78,12 @@ Once you select **Create Site** (**Create Website** in the popup):
    ![The Make it yours screen with ready-made color sets beside a preview of the new home page](../images/getting-started/setting-up-your-site-make-it-yours-colors.png)
 
 4. The page then says **Complete!** and shows a **Go to Sites** button.
+
+### If your site could not be created
+
+If something goes wrong, the page says **Could not create the site. Try again.** Select **Try Again** to go on with the same name and look. If you already left the page, the site's card on the **Sites** page has the same button.
+
+You are not charged for a site that could not be created, and it does not count toward your sites. If it fails again, select **Contact Support** and include the reference shown on the page.
 
 ---
 
