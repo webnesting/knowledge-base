@@ -1,6 +1,6 @@
 # Getting help
 
-**Last verified:** 2026-12-17 3:46pm
+**Last verified:** 2026-12-21 10:36am
 
 This guide shows how to reach Support, when a person answers, and what to put in your message.
 
@@ -10,7 +10,7 @@ A real person sends the first answer to each new request within one business day
 
 ## Ways to reach us
 
-Each of these reaches the same Support team. The one-business-day promise applies to **Talk to a Person**, **Send Feedback** and the contact form. We answer email as fast as we can, but it is not part of the promise yet.
+Each of these reaches the same Support team, and the one-business-day promise applies to all four.
 
 - **Talk to a Person.** Select the **⋮** menu in the top bar, then **Talk to a Person…**. Write your message and select **Send**. It goes to Support with the workspace you have open, so you do not need to say which one.
 - **Send Feedback.** Select the **⋮** menu, then **Send Feedback…**. Use it when something is broken or you have an idea. Pick what the message is about before you send it.
