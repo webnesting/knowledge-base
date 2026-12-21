@@ -511,6 +511,8 @@ Marketing's sending domain uses the same domain-verification flow as Helpdesk's 
 
 **Your From address always has to be one of these two things:** your WebNesting-hosted address, or a domain you've verified here. If you try to save a From address on any other domain — in Marketing Settings or on an individual campaign — you'll see "Use your workspace address or a domain you've verified in Email settings" and the save won't go through. This keeps anyone from sending campaigns that look like they came from a different company (including us).
 
+**Where replies go.** A campaign from your own domain is sent from a no-reply address, so a reply needs a **Reply-To** address. Type one in the **Reply-To** field on the campaign's **Details** tab. If you leave it blank, replies go to your Helpdesk inbox while Helpdesk is on. With Helpdesk off, they go to the workspace owner's email. Under the field, the **Details** tab says which address replies go to. A campaign that can no longer be edited, such as a sent one, shows it on the **Replies go to** line. Automation emails use the same address as a campaign with a blank **Reply-To**.
+
 > **Full walkthrough:** See the [Helpdesk email setup guide](../dashboard/helpdesk.md#connecting-your-email) for the complete decision matrix (Options 0-5) and detailed DNS step-by-step. The same domain verification works for both Marketing and Helpdesk.
 
 ### Why Marketing doesn't support Gmail OAuth or IMAP
