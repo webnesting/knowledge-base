@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-11-30 7:02pm
+**Last verified:** 2026-12-21 12:50pm
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -484,6 +484,19 @@ Switching themes or changing your colors is safe. Here is what stays the same an
 In short, your content is not touched. Only the way it looks changes.
 
 > **Tip:** If you styled single components with the website builder's style controls, those styles still apply on top of the theme. The theme gives the base look, and your component styles sit on top.
+
+---
+
+## Your Theme and Your Emails
+
+If you use Marketing, your site's theme also styles your marketing emails. An email takes the colors, fonts, corner style, button style and logo of the site you pick under **Looks like** at the top of the email. The email then looks like your website.
+
+- A draft email follows the site's theme. When you change the theme, the draft changes with it.
+- An email you already sent keeps the look it was sent with. A later theme change never changes it.
+- Some email apps, such as Gmail on the web and Outlook on Windows, cannot show custom fonts. They show a standard font that is close to yours.
+- In dark mode, an email uses the dark colors of the theme for readers who use dark mode in their email app.
+
+To pick the site for an email, see [Emails look like your site](../content-modules/email-marketing.md#emails-look-like-your-site).
 
 ---
 

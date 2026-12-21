@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-20 1:27am
+**Last verified:** 2026-12-21 12:50pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -21,19 +21,25 @@ Contacts live at the workspace level, which means they are shared across all the
 You can create contacts one at a time directly from your workspace dashboard.
 
 1. Go to the **Contacts** section in your workspace sidebar.
-2. Click the **Create** button.
+2. Click **+ Add Contact**.
 3. Fill in the contact details:
    - **Email** (required) -- The contact's email address. This is the primary identifier for every contact, so each email address can only appear once.
    - **First Name** -- The contact's first name.
    - **Last Name** -- The contact's last name.
    - **Phone** -- A phone number.
    - **Company** -- The company this contact is associated with (if any).
-4. Set the contact's status:
+4. If you use Marketing, answer **Can this person get marketing email?** This answer is required:
+   - **Yes, they agreed** -- the contact is **Subscribed** and can get your workspace-wide campaigns.
+   - **Not yet** -- the contact is **Pending** and gets no marketing email until they agree to it.
+5. If you use Marketing and have lists, pick one in **Add to List** to put the contact on it right away. This is optional.
+6. Set the contact's status:
    - **Active** -- The contact is current and engaged.
    - **Inactive** -- The contact is no longer active but you want to keep their record.
-5. Save the contact.
+7. Save the contact.
 
-> **Tip:** You do not need to fill in every field. Only the email address is required. You can always come back and add more details later.
+> **Warning:** Choose **Yes, they agreed** only when the person asked to hear from you. Adding someone's address is not the same as them agreeing.
+
+> **Tip:** You do not need to fill in every field. Only the email address is required, plus the marketing email answer when you use Marketing. You can always come back and add more details later.
 
 ---
 
@@ -120,7 +126,7 @@ This section holds the settings that decide what you may send this person.
 - **Subscribed** -- the contact receives your workspace-wide marketing emails.
 - **Unsubscribed** -- the contact opted out of marketing emails, or marked one of your emails as spam.
 - **Bounced** -- the contact's email address is not deliverable.
-- **Pending** -- the contact has not opted in to workspace-wide email (this is the starting status).
+- **Pending** -- the contact has not opted in to workspace-wide email. A contact you add by hand with **Not yet**, and a contact from a form, start here. The contact's page says so, in the same words as the **Add Contact** window.
 
 Setting someone to **Subscribed** is what makes them reachable by workspace-wide campaigns, so only do it for people who have genuinely agreed to hear from you.
 
@@ -388,6 +394,7 @@ Filters let you narrow down your contact list by specific criteria:
 - **Tag** -- Show only contacts with a specific tag applied.
 - **Company** -- Show only contacts associated with a specific company.
 - **Date** -- Filter by when the contact was created or last updated.
+- **Email Marketing** (if you use Marketing) -- Show only **Subscribed**, **Pending** or **Unsubscribed** contacts.
 - **Stage**: show only contacts at one or more stages: Subscriber, Lead, Qualified or Customer.
 - **Lead Score**: show only contacts with at least a chosen score.
 
