@@ -365,6 +365,8 @@ Someone who unsubscribes stops getting email whichever audience you pick -- unsu
 
 Each row that is not done says what is missing, and links to the place where you fix it. **Send Now** stays off until every row is done. The reason shows right under the button, for example "Add a subject above the email."
 
+A new email starts with sample text. **Send Now** and **Schedule Email** stay off until you change the design. The reason says "This email still has the placeholder text it started with. Edit the design before you send it."
+
 ![The Ready to send summary with the To, From, Footer details and When rows](../images/content-modules/email-marketing-ready-to-send.png)
 
 ### Sending the email
