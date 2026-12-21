@@ -96,6 +96,8 @@ After choosing your trigger, you build out what happens by adding steps. Steps r
 
 ![The Workflow Builder with the Actions list on the left and the steps on the canvas](../images/dashboard/marketing-automation-workflow-builder.png)
 
+A line joins one step to the next. To join two steps yourself, drag from the dot under one step to the dot on top of the other. To remove a line, click it, then click **Remove Line** or press Delete.
+
 ### Send Email
 
 Sends an email to the contact using one of your saved email templates.
@@ -125,7 +127,7 @@ A Condition step checks the contact's own details. In the step's settings:
 2. Click **+ Add Condition**.
 3. Pick a contact field, a test, and a value. The tests are is, is not, contains, is more than, is less than, is empty and is not empty. The last two need no value.
 
-The step has two outputs, **Yes** and **No**. Connect the steps for each answer to its output. For example, you can send a reminder only to contacts whose **Company** is empty.
+The step has two outputs, **Yes** and **No**. Connect the steps for each answer to its output. The **Yes** line is green, and the **No** line is red and dashed. A step you add from **Yes** goes to the left, and one from **No** goes to the right. For example, you can send a reminder only to contacts whose **Company** is empty.
 
 A contact who matches the rules goes down **Yes**, and anyone else goes down **No**. If an output has nothing connected to it, the automation ends there for contacts with that answer. You cannot save a Condition step that has no rules, or a rule with no field or test.
 
