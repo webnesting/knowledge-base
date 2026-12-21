@@ -224,7 +224,7 @@ The Usage page shows counts, never money.
 
 **What is refunded.** WebNesting refunds a charge it billed in error in full. An error is a bug, a duplicate charge or a wrong figure.
 
-**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either, with one exception. When you close your account, Support can refund the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. Credits we gave you at no charge are not refunded.
+**What is not refunded.** A plan that was billed correctly is not refundable. Credits you bought are not refundable either, with one exception. When you close your account and ask before the closing date, Support refunds the credits you bought and did not use, to the card that paid. A refund you took as credits, or as credit for one product, counts as credits you bought. Credits we gave you at no charge are not refunded.
 
 **How long you have.** Ask within 30 days of the invoice date.
 

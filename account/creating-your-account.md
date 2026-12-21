@@ -8,6 +8,8 @@ Welcome to WebNesting! Getting started takes just a few minutes. This guide walk
 
 ## Signing Up
 
+> **New accounts are not open everywhere yet.** For now, you can't create an account from the European Union, Iceland, Liechtenstein, Norway or the United Kingdom. The sign-up page says so in place of the form. This also applies when a team invites you. If you already have an account, you can still sign in.
+
 1. Go to [webnesting.app](https://webnesting.app).
 2. On the sign-in page, select **Create an account** under the **Sign in** button. (Starting from [WebNesting.com](https://webnesting.com) works too. It sends you to the same place.)
 
