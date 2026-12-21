@@ -295,7 +295,7 @@ Until you give the email a name, its name follows the subject. Only your team se
 Every email takes its look from one of your sites. Under **Looks like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
-- If the site has no logo yet, the email shows the site name instead.
+- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
 - In the builder's **Styles** panel, **Brand colors** lists your site's colors so you can use them on any block.
