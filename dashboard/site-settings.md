@@ -179,7 +179,7 @@ Your business name is your **Site name** from Site Configuration. This informati
 
 If your site is not ready for the public yet (for example, if you are still building it), you can tell search engines not to list any of its pages.
 
-1. On the **SEO Defaults** page, find **Hide site from search engines**.
+1. On the **SEO Defaults** page, find **Search engine listing**.
 2. Click the **Hide my whole site** card. Because this affects every page, WebNesting asks you to confirm before it takes effect.
 3. Save your changes.
 
@@ -212,7 +212,7 @@ AI assistants such as ChatGPT, Claude and Gemini can read a short, plain list of
 
 The file holds your site name and description, then one line for each page with its title, its address and the description you wrote for search engines. Pages that belong to a collection, such as blog posts, sit under the collection's name. It lists the same pages as your sitemap, so a page you left out of the sitemap or locked behind a login is not listed. It follows your changes as you publish them.
 
-Visitors see "not found" at that address while the setting is off, while **Hide site from search engines** is on, and while a Coming soon page replaces your site.
+Visitors see "not found" at that address while the setting is off, while **Search engine listing** is set to **Hide my whole site**, and while a Coming soon page replaces your site.
 
 > **Tip:** Open `example.com/llms.txt` in your browser to see what AI assistants read.
 
@@ -225,7 +225,7 @@ AI companies run robots, called crawlers, that read public websites to train the
 3. Block Google's AI products (Gemini and Vertex AI) stops Google-Extended. This does not change how your site appears in Google Search.
 4. Save your changes.
 
-Your site's `robots.txt` file then asks each blocked crawler to stay away from the whole site. A crawler follows this file by choice, so the file works as a request. While **Hide site from search engines** is on, every crawler is kept out and these switches have no effect.
+Your site's `robots.txt` file then asks each blocked crawler to stay away from the whole site. A crawler follows this file by choice, so the file works as a request. While **Search engine listing** is set to **Hide my whole site**, every crawler is kept out and these switches have no effect.
 
 ### Connecting Google Search Console
 
@@ -277,9 +277,9 @@ The **Keywords** box, under **Advanced**, takes comma-separated words that descr
 
 ### Extra Code for Every Page's Head
 
-Services such as Google Search Console, Pinterest and Bing give you a verification tag to prove the site is yours. It goes in **Extra code for every page's `<head>`**.
+Services such as Google Search Console, Pinterest and Bing give you a verification tag to prove the site is yours. It goes in **Code for every page's `<head>`**.
 
-1. On the **SEO Defaults** page, under **Advanced**, find **Extra code for every page's `<head>`**.
+1. On the **SEO Defaults** page, under **Advanced**, find **Code for every page's `<head>`**.
 2. Paste the tag the service gave you, such as `<meta name="google-site-verification" content="…">`.
 3. Click **Save Changes**.
 
@@ -291,9 +291,9 @@ Only people with the **Custom Code** permission can change this field, because i
 
 ## Cookie Banner
 
-The **Cookie banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. The same goes for Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
+The **Cookie Banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. The same goes for Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
 
-1. Turn on **Show a cookie banner on this site**.
+1. Turn on **Show a cookie banner on this site**. It is off until you turn it on.
 2. Under **Who do you ask before using cookies?**, pick one:
    - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
@@ -322,7 +322,7 @@ A visitor who has not chosen yet sees the banner at the bottom of the page. It s
 
 ### Your privacy choices
 
-California law asks a site that shares visits with ad platforms for a **Your privacy choices** link. Once you add an ad tag on the **Ad tracking** page, your footer shows this link next to **Cookie settings**. It opens the choices with the keyboard focus on the **Marketing** switch.
+California law asks a site that shares visits with ad platforms for a **Your privacy choices** link. Once you add an ad tag on the **Ad Tracking** page, your footer shows this link next to **Cookie settings**. It opens the choices with the keyboard focus on the **Marketing** switch.
 
 - A visitor who turns Marketing off sees "Your opt-out is on." If your ad tags already started, the page reloads once to stop them. They stay off on later visits.
 - Some browsers send a Global Privacy Control signal. For those visitors, Marketing stays off with no click, even after **Accept all**, and the banner says why.
@@ -414,7 +414,7 @@ When your site has more than one language, pick a language in the **Language** s
 
 A verification tag at the bottom is refused when you publish, because services look for it at the top. Put it in **Top of every page**.
 
-Code in **SEO Defaults → Extra code for every page's `<head>`** (see [above](#extra-code-for-every-pages-head)) runs first, before the code at the top of every page.
+Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#code-for-every-pages-head)) runs first, before the code at the top of every page.
 
 > **Tip:** Showing a form? Use the **Form** block in the **Site modules** group of the Web Builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** block in the Web Builder.
 

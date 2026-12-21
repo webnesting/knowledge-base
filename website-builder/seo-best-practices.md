@@ -231,7 +231,7 @@ Some pages should stay out of search results, such as a thank-you page or a draf
 
 The page then stays out of your sitemap and asks search engines not to list it. Visitors can still open it if they have the link. A page with a password does the same. A new page starts on **Yes**.
 
-> **Tip:** This hides one page. To hide your whole site while you build it, use **Hide site from search engines** in **SEO Defaults**.
+> **Tip:** This hides one page. To hide your whole site while you build it, set **Search engine listing** to **Hide my whole site** in **SEO Defaults**.
 
 ---
 
@@ -253,7 +253,7 @@ The **Show my business details in Google search** switch is on by default. Turn 
 
 WebNesting automatically generates a sitemap for your site, which helps search engines discover all your pages. You do not need to create or submit one manually. The sitemap updates whenever you publish new pages or remove existing ones.
 
-While your site is in **Coming soon** mode, the sitemap lists only your home address. If you turn on **Hide site from search engines**, the sitemap is empty.
+While your site is in **Coming soon** mode, the sitemap lists only your home address. If you set **Search engine listing** to **Hide my whole site**, the sitemap is empty.
 
 You can also publish an `llms.txt` file, a plain list of the same pages for AI assistants. Turn on **Publish an llms.txt file** under **AI search** on the **SEO Defaults** page. [Site settings](../dashboard/site-settings.md) explains what it lists.
 
@@ -277,9 +277,9 @@ Once connected, you can learn things like:
 
 Google Search Console shows you how your site appears in Google search results. You can see which search terms bring people to your site, how often your pages appear in results, and whether Google has any trouble accessing your pages.
 
-You set up Search Console on Google's website. To prove the site is yours, Google gives you a verification tag. Paste it in **SEO Defaults**, under **Advanced**, in **Extra code for every page's `<head>`**, then click **Save Changes** (see [Site settings](../dashboard/site-settings.md#extra-code-for-every-pages-head)). Pinterest and Bing verification tags work the same way. Only people with the Custom Code permission can change this field.
+You set up Search Console on Google's website. To prove the site is yours, Google gives you a verification tag. Paste it in **SEO Defaults**, under **Advanced**, in **Code for every page's `<head>`**, then click **Save Changes** (see [Site settings](../dashboard/site-settings.md#code-for-every-pages-head)). Pinterest and Bing verification tags work the same way. Only people with the Custom Code permission can change this field.
 
-![The SEO Defaults page scrolled to Advanced, with the Extra code for every page's head box ringed](../images/website-builder/seo-defaults-advanced.png)
+![The SEO Defaults page scrolled to Advanced, with the Code for every page's head box ringed](../images/website-builder/seo-defaults-advanced.png)
 
 > **Tip:** Check your analytics at least once a month. Look for trends -- which pages are growing in traffic, and which ones might need a refresh.
 

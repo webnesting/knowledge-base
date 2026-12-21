@@ -9,7 +9,7 @@ AI assistants such as ChatGPT, Claude, Gemini and Perplexity answer questions by
 ## Before you start
 
 - Publish your site. Assistants and Google read only published pages.
-- Turn off **Hide site from search engines** on the **SEO Defaults** page. While it is on, every crawler stays out and the file below is not shown.
+- On the **SEO Defaults** page, set **Search engine listing** to **List my site**. While the site is hidden, every crawler stays out and the file below is not shown.
 - Give each page a title and a description for search engines. Assistants read them first.
 
 ---
@@ -44,7 +44,7 @@ WebNesting also adds page details for you. A product page shares its name and pr
 
 ## If something goes wrong
 
-- **The llms.txt address says "not found."** The switch is off, **Hide site from search engines** is on, or a Coming soon page still replaces your site.
+- **The llms.txt address says "not found."** The switch is off, **Search engine listing** is set to **Hide my whole site**, or a Coming soon page still replaces your site.
 - **A blocked crawler still visits.** A crawler follows `robots.txt` by choice. Blocking is a request.
 - **The badge says Needs attention.** Publish your site, then press **Check Again**.
 - **Business Profile says Coming soon.** Google has not approved WebNesting yet. Type your business details by hand under **Your business in search results**.

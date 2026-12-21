@@ -246,7 +246,7 @@ To list only part of your site, for example one small site inside your site:
 
 1. Select the Site Map component and open **Settings**.
 2. Next to **Pages to list**, choose **Pages under**.
-3. Choose the page in the **Page** list. The sitemap then lists that page beside the pages directly under it, the same way your home page sits beside your top-level pages.
+3. Choose the page in the **Page** list. The sitemap then lists that page beside the pages directly under it, the same way your home page sits beside your top-level pages. A small site's home page shows as **Home** until you give it a title of your own.
 
 If you choose **Pages under** and pick no page, the sitemap lists the whole site. Choose **Whole site** to go back to the full list.
 

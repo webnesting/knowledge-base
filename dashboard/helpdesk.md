@@ -358,6 +358,8 @@ Each SLA policy defines two types of time targets:
 - **Response time** -- How quickly your team should send the first reply to a new ticket. For example, you might set a goal of responding to all Urgent tickets within one hour.
 - **Resolution time** -- How quickly the ticket should be fully resolved. For example, Normal priority tickets might have a resolution target of 24 hours.
 
+The right side of a ticket shows the time that counts now. Until someone answers, it is **First Answer Due**. After the first answer, it is **Resolution Due**. A time that has passed is red.
+
 ### Setting Up SLA Policies
 
 1. Go to the **SLA Policies** tab in the Helpdesk settings.

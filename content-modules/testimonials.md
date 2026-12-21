@@ -16,8 +16,8 @@ The first time you open it, the list is empty. It says **No testimonials yet** a
 2. Click **Add testimonial**. Once you have testimonials, the button at the top of the list reads **+ New testimonial**.
 3. Type **What they said**, in the person's own words.
 4. Type the person's **Name**. Add their **Job title** and **Company** if you want them shown.
-5. Pick a **Rating** from 1 to 5 stars, or leave it on **No rating**.
-6. Click **Add Image** and pick a **Photo** from your media library. A small preview appears under the field. A square photo of the face works best, and it shows as a small circle.
+5. Click a star to set a **Rating** from 1 to 5, or leave the stars empty for no rating. **Clear** removes a rating.
+6. Click **Add Image** and pick a **Photo** from your media library. A small preview appears, with **Change Image** and **Remove** under it. A square photo of the face works best, and it shows as a small circle.
 7. Set the **Date they said it** if you want one. The hint under the field says it is for your records only, and your site does not show this date.
 8. Switch on **Show as featured** for your best testimonials. A Testimonials section can show only the featured ones.
 9. Click **Create & Publish** to show it on your site, or **Create** to keep it private for now.

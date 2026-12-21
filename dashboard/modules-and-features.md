@@ -200,6 +200,12 @@ What you get when you enable it:
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
 - An **Analytics** page for each form (the **Analytics** button on the form's **Submissions** tab) that shows which sources and campaigns bring you signups, such as "facebook · social" ([how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
 
+**Send people to a form with an answer already chosen.** Add the question's field name and the answer to the page address, such as `yoursite.com/contact?class=sunday-morning`. It works for questions with a list of choices. The visitor can still change the answer.
+
+**Refuse past dates.** On a Date or Date & Time question, add the rule **Earliest date: today**. Visitors then cannot pick a day that has passed.
+
+**Forms that open a helpdesk ticket.** The ticket's title is what the visitor wrote under Subject, or their name if the form has no Subject question. The form's name is a tag on the ticket, so you can still find every ticket from one form.
+
 A form that still gets junk can ask for a bot check. Open the form, go to Settings and set Bot check to Cloudflare Turnstile. Visitors then see a small box above the Send button, and most pass it with no click. If the check fails, or a blocker hides the box, the visitor reads a short message and the form is not sent. The first time a visitor uses that form, their browser loads a script from Cloudflare. The default, Standard (hidden checks only), loads nothing from outside your site.
 
 **How much one message can hold**

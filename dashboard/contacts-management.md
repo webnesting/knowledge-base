@@ -101,7 +101,7 @@ Below that, small boxes show the numbers that matter for this person, such as **
 
 ### Tabs
 
-- **Activity** -- everything that happened with this person, newest first: notes your team wrote, campaign emails they were sent, opened or clicked, bounces and spam reports, automations they entered, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
+- **Activity** -- everything that happened with this person, newest first: notes your team wrote, forms they sent on your sites, campaign emails they were sent, opened or clicked, bounces and spam reports, automations they entered, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
 - **Notes** -- notes your team keeps about this person. Write a note in the box and click **Add Note**. Type **@** to mention a teammate; they get a notification with a link to this contact. Only your team sees notes. You can edit or delete your own notes.
 - **Tickets** (if you use the Helpdesk) -- this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
 - **Tasks** (if you use Tasks) -- tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.

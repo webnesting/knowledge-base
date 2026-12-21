@@ -246,7 +246,7 @@ Each time a visitor sends one of your forms, your site tells your tracking code 
   4. Attach the trigger to your tag. If it is an ad platform's tag, also make it [wait for marketing consent](count-signups-any-ad-platform.md#way-1-google-tag-manager).
   5. Publish the container.
 
-  Each send also has `wn_event_id`, a random ID for that one signup. If you saved a server token on the **Ad tracking** page, your server reports the same signup with this ID. When your Tag Manager tag sends Meta, Reddit, Google Ads or TikTok the signup itself, put `wn_event_id` in the tag's event ID field so the platform counts the signup once. See [Track signups from your ads](track-signups-from-your-ads.md).
+  Each send also has `wn_event_id`, a random ID for that one signup. If you saved a server token on the **Ad Tracking** page, your server reports the same signup with this ID. When your Tag Manager tag sends Meta, Reddit, Google Ads or TikTok the signup itself, put `wn_event_id` in the tag's event ID field so the platform counts the signup once. See [Track signups from your ads](track-signups-from-your-ads.md).
 
 This also works when a form sends visitors to a thank-you page. A form with a follow-up question counts as two forms, so pick the one you want by its short name.
 

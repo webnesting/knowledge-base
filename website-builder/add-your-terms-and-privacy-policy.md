@@ -41,7 +41,7 @@ The page then links in the legal row at the bottom of your site. See [Site navig
 
 ## Point the cookie banner at your page
 
-The cookie banner links to `/privacy` unless you change it. If your privacy page has another address, open **Cookie banner** in **Site Settings**, click **Customize the banner**, and change the privacy page link. See [Site settings](../dashboard/site-settings.md#cookie-banner).
+The cookie banner links to `/privacy` unless you change it. If your privacy page has another address, open **Cookie Banner** in **Site Settings**, click **Customize the banner**, and change the privacy page link. See [Site settings](../dashboard/site-settings.md#cookie-banner).
 
 ## If something goes wrong
 
