@@ -1,6 +1,6 @@
 # Track signups from your ads
 
-**Last verified:** 2026-12-16 6:08pm
+**Last verified:** 2026-12-21 4:55pm
 
 Paste one ID per ad platform, and each platform learns which of its ad clicks became signups. The built-in page covers Meta, Reddit, Google Ads, TikTok, LinkedIn, Pinterest and Microsoft Advertising. For another platform, see [Count signups from any other ad platform](count-signups-any-ad-platform.md).
 
@@ -24,6 +24,8 @@ On a free site that is not live yet, the page says "Works once your site is live
 | Microsoft Advertising | UET tag ID (digits) | Microsoft Advertising, Tools, UET tag |
 
 Google Ads and LinkedIn count no signup until you fill in both of their values.
+
+Meta gets only the visit and the signup. WebNesting turns off Meta's own automatic events, such as button clicks, so your Meta reports do not show them.
 
 ## Send signups from your server too (optional)
 
