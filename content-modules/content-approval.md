@@ -31,7 +31,7 @@ Turning approval on or off clears every review that is waiting. Anything in revi
 
 Each site admin gets an email and a message in the bell. The bar now says **In Review**. You can keep editing, and the admin reads your newest draft.
 
-If you click **Publish** or **Save & Publish** before an admin approves, your draft is saved and nothing goes live. A message tells you to request a review.
+If you click **Publish** or **Publish changes** before an admin approves, your draft is saved and nothing goes live. A message tells you to request a review.
 
 ## Approve or reject a draft
 

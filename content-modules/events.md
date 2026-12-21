@@ -98,7 +98,7 @@ Like articles, events have a draft and published status.
 To publish:
 
 1. Open the event in the editor.
-2. Select **Save & Publish** at the bottom of the page.
+2. Select **Publish** at the bottom of the page.
 
 You can also choose **Publish** from the ⋮ menu on the event's row in the list. To take a published event offline, choose **Unpublish** from the ⋮ menu. **Save** keeps your changes as a draft.
 
@@ -192,7 +192,7 @@ You add categories on the event itself.
 1. Open the event in the editor.
 2. In **Categories**, pick each category the event belongs to.
 3. To add a category, type its name and select **Create "name"**.
-4. Select **Save & Publish**.
+4. Select **Publish**.
 
 The new category is saved with the event. Other events and every Event List can then pick it.
 
@@ -210,7 +210,7 @@ To rename or delete a category, select **View All Event Categories** under the e
 2. Find the event you want to update in the list.
 3. Click on the event to open it in the editor.
 4. Make your changes to any field -- title, description, showings, tickets, or image.
-5. Select **Save** to keep your changes as a draft, or **Save & Publish** to put them on your live website.
+5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
 
 ### Deleting an Event
 

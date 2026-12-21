@@ -149,7 +149,7 @@ Every new article starts as a draft, which means only you can see it. When you a
 To publish:
 
 1. Open the article in the editor.
-2. Select **Save & Publish** at the bottom of the page.
+2. Select **Publish** at the bottom of the page.
 
 You can also choose **Publish** from the ⋮ menu on the article's row in the list. The same menu has **Duplicate**, which makes a copy of the article.
 
@@ -169,7 +169,7 @@ Need to fix a typo or update your content? Editing is easy.
 2. Find the article you want to update in the list.
 3. Click on the article to open it in the editor.
 4. Make your changes to any field -- title, content, image, or type.
-5. Select **Save** to keep your changes as a draft, or **Save & Publish** to put them on your live website.
+5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
 
 The article list shows **Draft**, **Published** or **Unpublished Changes** for each article. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
 

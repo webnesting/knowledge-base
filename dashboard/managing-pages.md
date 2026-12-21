@@ -59,7 +59,7 @@ You can update any page's basic information at any time.
 2. Find the page you want to edit in the list.
 3. Click on the page name, or open the ⋮ menu on its row and choose **Edit**.
 4. Update the title, **Page URI**, layout, menu settings, search settings, or any other settings.
-5. Click **Save** to keep your changes as a draft, or **Save & Publish** to put them on your live site.
+5. Click **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live site.
 
 ![The page settings for the About page, with the Page URI field ringed](../images/dashboard/managing-pages-page-settings.png)
 
@@ -71,7 +71,7 @@ To edit the actual content of the page (text, images, sections), you will use th
 
 You can give a published page a new **Page URI**, or move it under another page, and its old address keeps working. WebNesting adds a permanent (301) redirect from the old address to the new one, so old links and search results still reach the page. Each page under it gets one too, in every language your site uses. A blog post or another item with its own page works the same way.
 
-On a published page, the **Page URI** field says "Changing this keeps the old address working." The redirect is added when you click **Save & Publish**. A plain **Save** keeps the change in the draft and moves no live address. After the publish, a note tells you the old address still works, and the new redirects appear on the [URL Redirects](url-redirects.md) page.
+On a published page, the **Page URI** field says "Changing this keeps the old address working." The redirect is added when you click **Publish**. A plain **Save draft** or **Save changes** keeps the change in the draft and moves no live address. After the publish, a note tells you the old address still works, and the new redirects appear on the [URL Redirects](url-redirects.md) page.
 
 A page cannot take an address that one of your redirects uses to send visitors somewhere else. The **Page URI** field then says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect on the URL Redirects page, or pick another address. A redirect that sends visitors to this same page is removed for you, so moving a page back to its old address works.
 
@@ -92,7 +92,7 @@ A page can hold code that should run on that page only, such as a booking widget
 
 ![The Custom Code window with a Top of this page and a Bottom of this page editor, History links, Preview with Code and Publish](../images/dashboard/managing-pages-custom-code-window.png)
 
-The code has no draft: **Publish** puts it on your live site at once. The window stays open and each place shows when it was published. The group's lines change to the new code. Publishing the code doesn't publish the page, and the page's **Save & Publish** doesn't publish the code.
+The code has no draft: **Publish** puts it on your live site at once. The window stays open and each place shows when it was published. The group's lines change to the new code. Publishing the code doesn't publish the page, and the page's **Publish** doesn't publish the code.
 
 If you close the window before you publish, it asks first. **Discard** puts the code back to what is live; **Keep Editing** goes back to the window.
 
@@ -118,7 +118,7 @@ Every page has a status that controls whether your visitors can see it.
 To publish a draft:
 
 1. In the site menu, open **Pages**, then select **Pages**.
-2. Open the ⋮ menu on the page's row and choose **Publish**. Or open the page and click **Save & Publish**.
+2. Open the ⋮ menu on the page's row and choose **Publish**. Or open the page and click **Publish**.
 
 To take a published page offline:
 
@@ -161,7 +161,7 @@ A group of pages can act like a small site inside your site, with its own header
 1. In the site menu, open **Pages**, then select **Pages**.
 2. Open the parent page of the group.
 3. Under **Page Settings**, set **Sub-Menu** to **Children**.
-4. Click **Save & Publish**.
+4. Click **Publish**.
 
 On that page, and on every page under it, your menus now show only that page's own pages. This covers the header menu, the second header menu, the footer menu and the second footer menu. Pages under it keep their dropdowns. Every other page on your site keeps your normal menus. Your legal links (such as Privacy and Terms) stay the same everywhere.
 

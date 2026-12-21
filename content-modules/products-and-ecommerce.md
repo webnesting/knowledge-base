@@ -84,7 +84,7 @@ A photo of your product. This is what customers see when browsing your store.
 2. Find the product you want to update in the list.
 3. Click on the product to open it in the editor.
 4. Make your changes -- update the price, description, images, or any other field.
-5. Select **Save** to keep your changes as a draft, or **Save & Publish** to put them on your live website.
+5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
 
 ### Organizing Products
 
@@ -103,7 +103,7 @@ Like other content in WebNesting, products can be saved as drafts or published.
 - **Draft** -- The product is saved in your dashboard but not visible to customers on your website.
 - **Published** -- The product is live on your site and customers can see it.
 
-Use drafts when you are still working on a product listing. When it is ready, open the product and select **Save & Publish**, or choose **Publish** from the ⋮ menu on its row in the list. **Unpublish** in the same menu takes it offline again.
+Use drafts when you are still working on a product listing. When it is ready, open the product and select **Publish**, or choose **Publish** from the ⋮ menu on its row in the list. **Unpublish** in the same menu takes it offline again.
 
 > **Tip:** Before publishing a product, double-check that the price is correct, the description is complete, and the images look good. First impressions matter when selling online.
 

@@ -43,7 +43,7 @@ A new site has no plan, and its plan costs $0 while you build. It has unlimited 
 
 Pick a plan when the site is ready. **Go Live** on the Sites page lists Starter, Growth, Pro and Business. It shows the exact price first: the amount you pay now for the rest of this month, then the monthly price on the 1st. With no card saved yet, the window says so instead and has **Open Billing**, where you add one. Choose **Next**, tick two boxes to agree, then choose **Subscribe With Obligation to Pay** to charge your card. Then WebNesting sets up the site on its `webnesting.site` address. If your bank asks you to confirm the payment, the site goes live as soon as the payment goes through. A member who cannot manage billing sees "Ask a workspace owner to put this site live." After an owner approves, the window says so, and **Go Live** puts the site live and charges the card on file.
 
-**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. A plan you paid for a year ahead stays live to the end of that paid year instead, with no more billing. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary.
+**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. A plan you paid for a year ahead stays live to the end of that paid year instead, with no more billing. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary. A site that is offline but still has its plan shows the plan's name, for example "Offline · Growth plan", instead of "Building free". **Go Live** puts it live again on that plan and charges nothing.
 
 Within 14 days after the first charge at a new, higher price, **Take Offline** works differently. The site goes offline at once, and its plan and module slots end. We refund the unused part of the period you paid for, counted from the moment you confirm. The window shows the amount before you confirm. See [Cancel a plan](#cancel-a-plan).
 
@@ -495,6 +495,8 @@ If you close the window before an answer comes back, a message says your site ma
 To save a card without paying, open the **Payment Methods** tab and select **Add Payment Method**. Choose the country where you live or are billed in the card form. We need it for tax and for how a free trial ends. If the card has no country, we do not save it, and the form asks you to add it again with the country.
 
 A card you saved in the past can have no country. **Payment Methods** then asks for it under that card. Choose the country and select **Save Country**. Until you do, you cannot buy a plan, add credits or start a trial with that card. The plans you have now keep running.
+
+To choose the card we charge, select **Make Default** on that card. A card with no **Make Default** button is the default already. If no card is the default, **Payment Methods** says so, and we cannot charge your bills automatically until you choose one.
 
 When you remove your default card, another saved card becomes the default. A card with a billing address where we do not sell yet stays saved, but it cannot be the default. If none of your saved cards can be the default, add a new one.
 
