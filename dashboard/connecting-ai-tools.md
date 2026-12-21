@@ -44,7 +44,7 @@ The AI is signed in as **your** WebNesting account, so:
 
 - **It can only do what you can do.** If you can't edit a site, neither can the AI. If your access changes later, the AI's access changes with it — instantly.
 - **It meets the same account and billing checks as you.** Your email address must be verified, as it must be for the dashboard. If a product's plan goes on hold for an unpaid invoice, the AI can still read that product but cannot change it, and it gives you the link to the **Billing** page.
-- **It only touches the workspaces you picked** when connecting. It can never reach a workspace you didn't select, and never one you're not a member of.
+- **It only touches the workspaces you picked** when connecting, or later on **Connected Apps**. It can never reach a workspace you didn't select, and never one you're not a member of. You can also limit it to some of a workspace's sites.
 - **Your changes are labelled.** Anything the AI does shows up in your **Activity Log** marked with the app that made it and its address, for example "via Claude (claude.ai)", right next to changes you made yourself in the browser.
 - **Teammates in the Builder see the AI work.** When the AI changes a page someone has open in the Builder, they see the change live, with a chip that names the AI. They can revert its last change or pause AI edits on that page. See [When an AI Tool Edits the Page](../website-builder/builder-overview.md#when-an-ai-tool-edits-the-page).
 
@@ -158,9 +158,27 @@ WebNesting emails you after each approval, as for any AI tool. The CLI shows in 
 
 ---
 
+## Changing which workspaces and sites an app can reach
+
+You can add or remove workspaces, and choose sites, without connecting the app again.
+
+1. Click your avatar in the top-right corner of any page and choose **Manage Account**.
+2. Select **Connected Apps**.
+3. Open the menu at the end of the app's row and choose **Change Access**.
+4. Tick each workspace the app may use. Keep at least one.
+5. For a workspace with sites, choose **All sites, including new ones** or **Only the sites I choose**.
+6. If you limit the sites, tick each site the app may work in.
+7. Select **Save**.
+
+The app uses its new access on its next request. On the Connected Apps page, a workspace with a site limit shows "(some sites)" after its name. The Activity Log of each workspace you changed records it, for example: Changed which sites of this workspace the app "Claude" can reach.
+
+With no site ticked, the app can still use the workspace's other tools, such as contacts, but no site. If the app makes a new site for you in a workspace with a site limit, that site is added to its sites. If the app does not show its site tools after a change, start a new chat in the app.
+
+---
+
 ## Disconnecting
 
-Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. Nobody else in your workspace sees your list, and you don't see theirs.
+Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. To give an app less access without ending it, use **Change Access** (see above). Nobody else in your workspace sees your list, and you don't see theirs.
 
 1. Click your avatar in the top-right corner of any page and choose **Manage Account**.
 2. Select **Connected Apps**.
