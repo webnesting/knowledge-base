@@ -405,6 +405,8 @@ You can send 20 test emails an hour. This counts every **Send Test** you click, 
 
 ### Seeing how a campaign did
 
+The **Campaigns** page shows each campaign's open and click rates, with the number of people under each. A dash means there is no rate to show yet.
+
 Open a campaign that has gone out. It opens on its results, with the email and its details below them. While the campaign is still sending, the results update by themselves as the emails go out:
 
 - **Results** -- how many people it went to, and how many received, opened and clicked it. The open and click rates are shares of the emails that were delivered, and the page says so.

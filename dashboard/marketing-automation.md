@@ -262,6 +262,10 @@ While people wait, the automation page shows a notice with how many, at which st
 
 Each email still checks consent and your sending limits when its step runs. A person who unsubscribed in the meantime gets nothing, and the notice does not count them.
 
+### Duplicating an Automation
+
+On the **Automations** page, open the menu on a row and click **Duplicate**. The copy has the same trigger and steps, with nobody in it. It is a draft, so it sends nothing until you turn it on.
+
 ### Editing an Automation
 
 You can edit an automation at any time -- add steps, remove steps, change the trigger, or update email templates. If the automation is active, consider pausing it first to avoid unexpected behavior while you make changes.

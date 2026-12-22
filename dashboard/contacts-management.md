@@ -246,6 +246,12 @@ New segments can't be created from the Lists page yet, so new lists are always m
    - **Description** -- An internal note to help you remember what this list is for.
 4. Click **Create List**.
 
+### Finding, Opening and Copying a List
+
+Type in **Search lists** to find a list by name. Click the number in the **Contacts** column to see exactly those people.
+
+To copy a list, open the menu on its row and click **Duplicate**. The copy has the same people, or the same rules for a segment. Nobody is emailed, no automation starts, and nobody's email status changes.
+
 > **Tip:** Lists and tags serve different purposes. Use **lists** to group contacts for a specific purpose, like sending an email campaign. Use **tags** for flexible labels that describe a characteristic, like "VIP" or "Attended Workshop." A contact can be on multiple lists and have multiple tags at the same time.
 
 ---
@@ -274,6 +280,10 @@ Tags are applied from the contact's page. Open a contact, click **Add tag...** i
 The **Lists** section works the same way: pick a list in **Add to a list...** to add the contact, and click the **×** on a list to take them off it. When there is no list left to add, the section says so and links to the **Lists** page. A list the contact unsubscribed from has no **×**. It stays so that campaigns to that list keep skipping them. Each tag shows how many contacts currently have it applied, so you can see at a glance how your audience breaks down.
 
 > **Tip:** Use tag colors strategically. For example, use red for urgent follow-ups, green for completed actions, and blue for informational labels. This makes scanning your contact list much faster.
+
+### Finding a Tag
+
+Type in **Search tags** to find a tag by name. Click the number in the **Contacts** column to see everyone who has that tag.
 
 ### Merging Tags
 
