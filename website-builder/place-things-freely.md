@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-09 12:47pm
+**Last verified:** 2026-12-22 1:37pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 
@@ -21,133 +21,195 @@ One drag, one resize or one button press is one **Undo** step.
 ## Move one element
 
 1. Select the element.
-2. Select **Free position** on its toolbar.
-3. Drag the element where you want it. Or press an arrow key to move it 1 pixel, and hold Shift to move it 10 pixels.
+2. Select **Free position** on its toolbar. The button gets a check mark, and the element stays where it was.
+3. Drag the element where you want it.
 
-When you select **Free position**, the element stays where it was and a note next to the toolbar, on the side away from the element, says "Placed where it was. Drag to move it." until your next change or until you select something else. The element then sits on top of the page, so the content below it moves up into the space it took. On other screen sizes, text that wraps onto another line can make the element sit a little differently; if boxes then overlap, a warning says so. One **Undo** puts everything back as it was.
+The element now sits on top of the page, so the content below it moves up into the space it took. To stop that, see [Keep the space it took](#keep-the-space-it-took).
 
-The element snaps to the edges and centers of nearby elements and to your ruler guides. Hold Alt while you drag to move without snapping.
+- **Move it a little.** Press an arrow key to move it 1 pixel. Hold Shift to move it 10 pixels.
+- **Move it without snapping.** The element snaps to the edges and centers of nearby elements and to your ruler guides. Hold Alt while you drag to turn that off.
+- **Put it back.** Select **Free position** again to return the element to its normal place.
+
+On other screen sizes, text can wrap onto another line and make the element sit a little differently. If boxes then overlap, a warning says so.
+
+### What you see while you drag
+
+- **Pink lines** show which elements yours lines up with. The solid, thicker line is the one it snaps to.
+- **Labels on the lines** give the distance to the nearest element or edge, such as "56 px gap".
+- **The label below the element** gives its position, such as "20% from the section's left · 140 px from its top".
+
+The other elements in the section fade, and the small round buttons hide until you let go.
 
 ### Keep the space it took
 
-To stop the content below from moving up, select **Keep its space** on the toolbar while the element is placed freely. The page then keeps an empty space of the element's size where the element was, on every screen size. The element itself stays where it is. Visitors do not see the space, and screen readers skip it. While you select the element, a dashed outline shows the space, and the **Layers** list names it "Placeholder for" and the element's name. Select **Keep its space** again to let the content move up. When you turn **Free position** off, or delete or cut the element, the space goes too.
+1. Select the element that is placed freely.
+2. Select **Keep its space** on the toolbar.
+
+The page keeps an empty space of the element's size, on every screen size, so the content below stays put. Visitors don't see the space, and screen readers skip it. While you select the element, a dashed outline shows the space.
+
+Select **Keep its space** again to let the content move up. The space also goes when you turn off **Free position**, or delete or cut the element.
 
 ### Resize it
 
-When you select an element that is placed freely, handles show on its edges. Text has a handle on each side. A picture or a box also has a handle on each corner.
+Select an element that is placed freely, then drag one of its handles. Text has a handle on each side. A picture or a box also has one on each corner.
 
-- Drag a left or right handle to change the width. The builder keeps the unit the width already has. A new width is a percentage of the section's width, or of the screen's for an element pinned to the screen.
-- Drag the top or bottom handle of text to give it a minimum height. Text always keeps the height its words need, so the words never spill out. Drag back to that height to take the minimum height away.
-- Drag the top or bottom handle of a picture or a box to set its height, in pixels unless it already has another unit.
-- Hold Shift while you drag a corner of a picture to keep its shape. Hold Alt to resize without snapping.
-- Double-click a handle to put that size back to the element's natural size.
+- **Width:** drag the left or right handle. The opposite edge stays where it is.
+- **Height of a picture or a box:** drag the top or bottom handle.
+- **Height of text:** drag the top or bottom handle to set a minimum height. Text always keeps the height its words need, so the words never spill out.
+- **Keep a picture's shape:** hold Shift while you drag a corner.
+- **Resize without snapping:** hold Alt.
+- **Back to the natural size:** double-click a handle.
+- **Cancel a drag:** press Escape.
 
-The edge you drag moves, and the edge across from it stays. An element pinned to the right keeps its right edge where it is when you drag its left handle. While you drag, a label below the element gives the size, such as "Width 30% of the section (294 px) · Height 80 px". Each resize is one **Undo** step and changes only this element. It applies at the screen size you edit. Press Escape during a drag to cancel it.
+A resize applies to this element only, at the screen size you edit.
 
 ### Choose the unit and the corner
 
-When you first select **Free position**, the builder measures the element from the section's top-left corner: from the left as a percentage of the section's width, and from the top in pixels. You can change both in **Styles**, under **Position**:
+At first, the builder measures the element from the section's top-left corner: from the left in percent, and from the top in pixels. To change that:
 
-1. Select **Unit** and pick px, %, rem, em, vw or vh. The element stays where it is, and its position is now in that unit.
-2. In the grid of nine anchor buttons above the offsets, pick a corner or an edge, such as **Bottom right corner**. The element is then measured from that corner.
+1. Open **Styles**, then **Position**.
+2. Select **Unit** and pick px, %, rem, em, vw or vh. The element stays where it is.
+3. In the grid of nine buttons above the offsets, pick a corner or an edge, such as **Bottom right corner**. The element is then measured from there.
 
-When you drag the element after that, the builder keeps your unit and your corner. A percentage from the top or the bottom counts from the section's height. An element pinned to both sides, such as with **Across the top**, keeps its width, and a drag moves both sides by the same amount. An element that is pinned to the screen follows the same rules, measured from the screen.
+The builder keeps your unit and your corner when you drag the element again. An element that is pinned to both sides, such as with **Across the top**, keeps its width when you drag it.
 
-While you drag, a dashed pink line joins the element to each element it lines up with, with a short mark at each end. A distance line never crosses another element. Every line stops a little before the edges of the element you drag, so no line runs across it. The line the element snaps to is solid and thicker. Labels on short lines give the distance to the nearest element or to the edge of the box the element sits in, such as "56 px gap". A distance shows only when both of its ends are on the screen. The lines stop at the top and bottom of the element's section. The labels sit a little off the line, clear of the page's text, and stay inside the canvas. A small label just below the element starts at the element's left edge on every screen size. It moves under the element's middle only when there is no room at the left edge. The label gives the element's position in that box in words, in the corner and units the element uses, such as "20% from the section's left · 140 px from its top" or "12.5% from the section's right · 40 px from its bottom". Near an edge the element snaps to it, and the label says "Aligned to the section's left edge". The label uses the same words at every screen size and takes two lines when one is too short, with each part of the position on a line of its own. The label uses your screen language. The element you drag stays in front of the page with a blue outline and a soft shadow, so you always see it. It is a little see-through, so you can also see the page under it. Every other element in its section fades, and so does an element pinned over the section. The small round buttons on the page hide while you drag, so they never cover the element.
+### Place it differently on another screen size
 
-The **Free position** button then looks pressed and has a check mark. Under **This element**, **Messages** says where your change shows, such as "**Free position** · Changes show on tablets and wider only". In **Styles › Position**, each other screen size gets one line that says what it shows, such as "On small and large phones: “Arranged for you”", with a button such as **Edit for small and large phones**. Pick another screen size to give the element another position there. Every tool on the toolbar is an icon; point at it to read its name. When the toolbar has less room, as on a phone, the tools you use less often move into the **⋯** menu at its end. If there is still not enough room, the element's name at the start of the toolbar is shortened with "…". The first word of that name always shows.
+1. Select the element.
+2. Open **Styles › Position**. Each other screen size has a line that says what it shows.
+3. Select the button on a line, such as **Edit for small and large phones**.
+4. Drag the element where you want it at that size.
 
-On a phone you can still pick a tablet, laptop or desktop size. The canvas then shows that size small, so the line in **Messages** that says where your change shows adds one sentence: "Turn your phone sideways for more room."
+You can also pick the size in **Editing for**, the screen size picker in the top bar.
 
-The canvas can be narrower than your screen, as on a small tablet or on a laptop with side panels open. It then shows the layout for its own width. The top bar says which layout, next to **Editing for**, such as "Showing: Tablets · 802 px". If opening a side panel makes the canvas show a smaller size's layout while a free element is selected, a note says so once, such as "Now showing the tablet layout (802 px). Your laptop position is unchanged." The note shows just under the element, or under its toolbar when the toolbar is below it. When the bar runs short of room, other controls move into **More** first, and this line keeps all its words. On a phone, or when the bar has no room left, the line shows just above the canvas. When the canvas shows a phone layout, the label at the top of the phone preview names it, such as "Large phones · 678 px". To edit another size, select the **Edit for** button on that size's line in **Styles › Position**. **Editing for** is the screen size picker in the top bar. It shows the size you edit in words, such as **Every screen size** or **Tablets and wider**.
-
-Select **Free position** again to put the element back in the normal flow.
+The canvas can be narrower than your screen, for example with side panels open. It then shows the layout for its own width, and the top bar says which one, such as "Showing: Tablets · 802 px". Your other positions don't change.
 
 ## Arrange a whole section
 
 1. Select a section or a container.
 2. Select the grid button (**Lay out on a grid**) on its toolbar.
 
-The section turns into a grid of cells, and the grid editor opens. While the section is laid out on a grid (Free layout), the toolbar names the selection **Section**, whether you started from a section or a container.
+The section turns into a grid of cells, and the grid editor opens. Everything in the section keeps its place, so nothing jumps.
 
-The children of the section keep the place they have, so nothing jumps. While you drag, faint blue cells show on the section, each with a thin blue edge that stops short of the page's words. The cells sit behind the child you drag, so its words stay clear. When the columns are less than 20 pixels wide on your screen, the cells show only in the rows where the child lands, and the other rows show faint column lines. A blue tint behind the content and an outline mark the cells where the child lands. The column numbers sit under the cells and the row numbers to their left, as in Edit grid. The column numbers keep off the page's words and buttons, and off the child you drag: when the numbers under the cells would cover it, they move to the section's top edge. A row number moves up or down its row to keep off the page's words. When the numbers do not all fit, you see the first and last of the marked cells and of the grid. Where columns or rows have no number, a small white mark sits between the numbers, **⋯** for columns and **⋮** for rows, so you can see that some are left out. On a grid with thin rows, each cell also covers the space up to the next row, so the cells are easy to see. A small label just below the child names the marked cells in those numbers, such as "Column 5 of 24 · row 3". When the child spans every column, it says so, such as "All 24 columns · row 3". Inside a group, it says "All 24 columns of this group". This label also uses your screen language. The child you drag has a blue outline and a soft shadow and is a little see-through, and every other element in the section fades.
+- **Move an item:** drag it. It lands in whole cells. A blue tint marks the cells, and a label names them, such as "Column 5 of 24 · row 3".
+- **Resize an item:** drag a handle on its edge or corner.
+- **Overlap two items:** let them share cells. Then select **Layer order** on the toolbar and choose **Bring forward**, **Send backward**, **Bring to front** or **Send to back**.
+- **Add an item:** a new element starts in the next free row at full width. Drag it where you want it.
+- **Remove a button:** open its settings and select **Delete button**. Its small × hides while the handles show.
 
-- To move a child, drag it. It lands in whole cells.
-- To resize a child, drag a handle on its edge or corner. On a tablet or phone the handles are larger, and on a touch screen larger again, so they are easy to drag with a finger. While the handles show, a button's small × hides. To remove the button, open its settings and select **Delete button**. A button's other small controls move aside from a handle, or hide when there is no room.
-- To overlap two children, let them share cells. Select **Layer order** on the toolbar, then **Bring forward** or **Send backward** (or **Bring to front** or **Send to back**) to choose which one sits in front. When no other child shares the cells, it says "Nothing overlaps this item". **Messages** starts with where the change shows, such as "Changes show on every screen size." **Styles › Position** has the same **Layer order**; when the child is already in front or at the back, its heading says so, such as "Layer order · In front".
-
-While the section uses free layout, the grid button shows a check and looks pressed, as **Free position** does when it is on. To go back to the normal flow, select the grid button (**Edit grid**) and then **Back to normal flow**. The columns and rows the section had before come back.
-
-An element you add to a free-layout section starts in the next free row at full width. Drag it where you want it.
+To go back to the normal flow, select the grid button (**Edit grid**), then **Back to normal flow**. The columns and rows the section had before come back.
 
 ### Search engines and screen readers
 
-Search engines and screen readers read your page in the order of its content. When you move a child, the builder puts the content in the order you see, from top to bottom. The first thing a visitor sees is never last in the content.
+Search engines and screen readers read your page in the order of its content. When you move an item, the builder puts the content in the order you see, from top to bottom. You don't have to do anything.
 
 ## Phones
 
-On a phone, a free-layout section stacks its children in one column for you. Preview a phone size and select the section or anything in it. A button then shows in the builder's top bar, next to **Editing for**. It names the arrangement the section uses now: **Arranged for you** or **Your arrangement**. With **Your arrangement** the button is filled with color, and with **Arranged for you** it has only an outline. On a wide screen the name shows in words. When the bar has less room, the button shows only its icon. On a tablet's bar with still no room, it moves into **More**. On a bar narrower than 480 pixels it always stays in the bar as its icon. A label at the top of the phone preview names the phone size, its width and its arrangement, such as "Small phones · 390 px: Your arrangement" or "Large phones · 678 px: Arranged for you". With no free-layout section selected, the label names the phone size and width alone, such as "Small phones · 390 px". The label stays on one line. When it is too long, the arrangement name ends in "…". Point at the label to read all of it. When a panel such as Site Audit is open over the top of the preview, the label moves beside the panel, or hides when the panel covers the whole preview. A panel open at the bottom of a phone screen leaves the label in place. When the label sits inside the top of the preview, it moves to a corner to keep clear of the page's words and of the item a warning is about. Point at the button to read the name and the screens it covers. Select it to see what each choice means. Only sections and elements that use free placement get this button. All other content keeps the normal phone layout.
+On a phone, the builder stacks a free-layout section in one column for you. This is called **Arranged for you**.
 
-To arrange a phone yourself, switch to a phone size and move a child. The button then says **Your arrangement**. In **Styles › Position**, the line for the phone size the canvas shows comes first. It has the button's icon. This line stays there after you go back to **Arranged for you**. To let the builder stack the children again, select **Arranged for you** in the button's menu, or **Use “Arranged for you”** in **Styles › Position**. In the button's menu, a note above **Arranged for you** says: "Using “Arranged for you” removes your phone changes to this section. You can undo it." After the reset, a message reads "Phones use “Arranged for you” again", with **Undo**. It shows at the bottom of the canvas until your next change. Select **Undo** to get your arrangement back.
+To arrange a phone yourself:
 
-An element with **Free position** returns to its place in the page on a phone, until you give it a phone position of its own. To do that, select a phone size and drag the element. While you edit any other size, the phone preview keeps it in its place in the page, and you cannot drag it freely there.
+1. Pick a phone size in **Editing for**.
+2. Drag an item in the section where you want it.
+
+The section now uses **Your arrangement** on phones. A button next to **Editing for** shows which of the two the section uses. Select it to see what each choice means.
+
+To let the builder stack the section again, select that button, then **Arranged for you**. This removes your phone changes to the section. Select **Undo** in the message to get them back.
+
+An element with **Free position** goes back to its normal place on a phone until you give it a phone position. To do that, pick a phone size and drag the element.
 
 ## Edit a grid by hand
 
 1. Select a grid.
 2. Select **Edit grid** on its toolbar.
+3. Change the grid on the **Grid** tab or the **Areas** tab.
+4. Select **Done**.
 
-The builder tints each cell. Each gap shows as a faint band in the color of the page's text. The tint and the band stop at the page's buttons and links, so each button keeps its own color. Point at a gap to see its size, such as "Column gap 33 px". The size also shows while you drag the gap. A named area has an outline and a small label with its name. The outline stops at the page's words and buttons, and the area's tint stops at its buttons and links, so no line runs through a button. The column numbers sit in a row under the grid, and the row numbers in a column to its left. When the column numbers would cover the page's words or buttons, they move up to the nearest clear spot on the grid. When no spot is clear under the grid, the numbers sit on a white strip, like a ruler. The strip covers whole lines of the page's words, so it never cuts a line in half. When the grid runs past the screen or under the panel, the numbers sit on the grid along its visible edge. When numbers along that edge would sit on the page's words or buttons, the whole row of numbers moves up to the top edge of the grid if it is clear there. If it is not, the row stays at the edge on a white strip that covers whole lines, so no number sits on a word or a button. The first and the last numbers always show. A row number moves up or down its row to keep off the words. When the numbers do not all fit, you see the first, the last and the one under your pointer. On a touch screen you see the one you last touched. Where columns or rows have no number, a small white mark sits between the numbers, **⋯** for columns and **⋮** for rows, also off the words. The size label of the selection hides while Edit grid is open. The spacing handles of the selection hide while Edit grid is open, so a drag on the grid always reaches its cells.
+Your changes apply at the screen size the canvas shows. The line under the panel's title names the screens they show on. Select the **i** button next to the title for help and a key to the marks on the page.
 
-Your changes apply at the screen size the canvas shows. The line under the panel's title names the screens they show on.
+### Change columns, rows and gaps
 
-On the **Grid** tab you add or remove columns and rows with **−** and **+**, or type how many you want. Set a gap in pixels with its **−** and **+** buttons, or type a number. Each gap's box shows "px" inside its right end on every screen size. You can also drag a gap on the page, or drag an item across cells to make it wider.
+On the **Grid** tab:
 
-A grid can take its gaps from your theme, and those gaps grow and shrink with the screen size. A line under the buttons then gives the size a gap has now, for example "The column gap is 28 px here. The theme scales it for each screen size." A gap you set in pixels keeps its size on every screen size. A gap that grows with the screen for another reason, such as a gap in a free layout that the section's width limits, says "It scales with the screen width." A grid that adds rows as its items need them says so too, for example "There are 2 rows at this size. The grid adds rows when its items need them."
+- Select **−** or **+** to remove or add a column or a row, or enter how many you want.
+- Set **Column gap** and **Row gap** the same way, in pixels. You can also drag a gap on the page.
+- Drag an item across cells to make it wider.
 
-To name an area, open the **Areas** tab and drag across the grid to select cells. The panel counts them, for example "2 cells selected", and shows the name field. Type a name such as "header" and select **Save name**. The Areas tab lists each area on the grid. Select **Rename** to give an area a new name, and the items in it move with it. Select **Delete** to remove an area; each item in it keeps its place on the grid.
+A gap can come from your theme and change with the screen size. A line under the buttons says so. A gap you set in pixels stays the same on every screen size.
 
-In a free-layout section, a big column gap never makes the section wider than the page: the gaps stop growing when they fill the section.
+If a word breaks because its column is too narrow, a line names the column, such as "Column 2 is too narrow for its words on small phones." Use fewer columns, or let the item span more of them.
 
-While the panel on the right of the builder is open, the Edit grid controls take its place, so they never cover the grid. On a tablet or phone, the controls open in a short panel at the bottom of the screen. The **Grid** and **Areas** tabs and **Done** sit in its title row. Under the title are the Columns, Rows, Column gap and Row gap buttons. The top of the next part shows faded under them. Select the **i** button next to the title to see the key and the help in a small box. The panel keeps its height. On the Areas tab the short panel shows the first step and up to three of the grid's areas. When the grid has more, select the button that counts the rest, such as **+2 more**, to open the panel tall with every area. The name field shows after you select cells. On a touch screen the **−** and **+** buttons are bigger. On a tablet, Columns, Rows, Column gap and Row gap sit side by side in one row of small controls, or in two rows when their names are long, so the panel stays short. On a phone the short panel holds Columns, Rows, Column gap and Row gap, two side by side in each row, with finger-sized **−** and **+** buttons. When a word breaks in the middle because its column is too narrow at this screen size, a line under the Columns, Rows and gap controls names the column, on every screen size, such as "Column 2 is too narrow for its words on small phones." Use fewer columns, or let the item span more of them. The page scrolls so the grid sits in the open space above it. When the toolbar has no clear place next to the grid, it sits at the top of the short panel. On a phone, the whole grid shows between the toolbar and the short panel when it fits there, with the page moved as little as it can. When the grid is taller than that space, its first row shows in full just below the site's header, and its other rows run under the panel. When you scroll rows up out of sight, a small **⋮** mark above the row numbers shows that more rows are above. The number of the last row always shows. Drag the handle up to see every control, or down to leave only the handle. While you drag on the page, the panel shrinks to its handle and comes back when you let go.
+In a free-layout section you can change the columns only. Adding a column keeps every item where it is.
 
-The **i** button next to the panel's title shows a key to the two marks on the page: **Empty cell**, with the same thin stripes, and **Gap**, a plain faint band. On a grid that is not a free layout, it also says that you can drag an item across cells to make it wider. The button is in the same place on every screen size. The open tab is dark blue with white text. In the Areas tab, select an area's name to select its cells on the page. An area's name sits in a small label inside its top-left corner. When the page's text is in that corner, the name moves to a tab just above the corner. If the tab would touch the toolbar, the name moves along the area's top edge to the first spot with no words. When the top edge has no such spot, the name stays in the corner, over the text. It always stays a little apart from the toolbar. When a button, a link or the toolbar is in that corner, the name moves to the first clear spot: along the area's top edge, the top-right corner, a gap between the area's rows, down its left edge, a bottom corner, and last a tab just above the area.
+When the columns are too narrow to drag across one at a time, the builder joins them into groups. A drag then covers whole groups.
 
-A line under the panel's title says where your changes show, for example "Changes show on every screen size." When a screen size has a grid of its own, a second line names it, for example "On small phones: your own grid".
+### Name an area
 
-When the columns are too narrow to drag across one at a time, the builder joins them into groups and labels each group with the numbers of its first and last column. The **i** button next to the panel's title says so, for example "The columns show in groups of 2 at this screen size, so each is wide enough to drag across." A drag then covers whole groups.
+1. Open the **Areas** tab.
+2. Drag across the grid to select cells.
+3. Enter a name, such as "header".
+4. Select **Save name**.
 
-In a free-layout section you can change the columns only. Adding a column keeps every child where it is.
+The tab lists each area. Select an area's name to select its cells on the page. Select **Rename** to change the name; the items in the area move with it. Select **Delete** to remove the area; its items keep their place.
+
+### On a tablet or phone
+
+The controls open in a short panel at the bottom of the screen, so you can see the grid above it. Drag the handle up to see every control, or down to leave only the handle.
 
 ## Each screen size has its own values
 
-A change applies to the screen size you pick in **Editing for** in the top bar, such as **Every screen size** or **Tablets and wider**. **Messages** says where the change shows, such as "Changes show on tablets only" or "Changes show on every screen size". In **Styles › Position**, each screen size it leaves out gets a line of its own that names what that size shows, such as "On laptops and desktops: your own position", "On tablets and wider: pinned" or "On tablets: “Free position” off". A mode's name is in quotes. If you arranged the phones yourself, a change on a wider size reaches your phone arrangement too, and the line that says where the change shows names the phones. The builder also makes it on the wider sizes it covers, so a change always shows. When another size sets what the canvas shows, your move goes to that size, so you change what you see. **Styles › Position** then names the screens your selected size still covers, with a button to edit there.
+A change applies to the screen size you pick in **Editing for**, such as **Every screen size** or **Tablets and wider**. The builder has two phone sizes: **Small phones** (320 to 575 pixels) and **Large phones** (576 to 767 pixels).
 
-A size can have its own setting that hides your change. **Styles › Position** then says so, for example "On tablets: your own position", with a button such as **Edit for tablets**. For a free-layout section the line says "your own layout", such as "On laptops: your own layout". Only a phone line says “Your arrangement”. A mode's name shows in quotes, such as "On tablets: “Free position” off". Select the button to switch to that size, then make the change there. Phones get a line of the same kind, such as "On small and large phones: “Arranged for you”". The builder has two phone sizes: **Small phones** (320 to 575 pixels) and **Large phones** (576 to 767 pixels). When you edit a phone size that still uses **Arranged for you**, the line that says where the change shows also says what a move does, such as "Changes show on small and large phones only. Moving it starts “Your arrangement” on phones." For a section it says "Moving something" in place of "Moving it". For an element inside a free-layout section, that line also says what the other sizes keep, such as "Changes show on small and large phones only: tablets and wider keep their own layout."
+To see where your change shows, select **Messages** at the bottom of the builder. **This element** says it in words, such as "Changes show on tablets only".
 
-When you arranged only some phone sizes yourself, **Styles › Position** gives each its own line, such as "On small phones: “Your arrangement”" and "On large phones: “Arranged for you”".
+Another size can have its own setting that hides your change. To change that size too:
 
-An element that the Styles panel pinned to the screen shows a **Pinned** button, with a pin and a check mark, in its toolbar (select it to open **Styles › Position**), and a faint blue tint while it is selected. **Messages** says where it is pinned, such as "Changes show on every screen size. Pinned items stay in place while visitors scroll." When the pinned element passes over the page's text as visitors scroll, **Messages** also shows a warning whose title quotes the text it covers, such as "“See what we do” is covered", and whose words say how: "The pinned element stays on top of these words while visitors scroll." **Messages** lists that text only in this warning. While you select the covered text, the page shows the warning's mark beside it, as it does for other warnings. While you select the pinned element, a **Covers** label sits beside it. When it covers more than one text, the warning names up to three, the one it covers most first, such as "The pinned element stays on top of these words and “Get started” while visitors scroll." From a fourth text on, it counts the rest, such as "and 2 more". The warning names every screen size where the pinned element covers text, such as "On every screen size", with the same gray tag as other warnings, such as "Showing now". It says the same at any canvas width. Select **Show on page** to scroll the page until that text sits under the pinned element. A pin also shows on phones. To change it, select **Change in Styles › Position**.
+1. Open **Styles › Position**. Each size with its own setting has a line, such as "On tablets: your own position".
+2. Select the button on that line, such as **Edit for tablets**.
+3. Make the change there.
 
-The toolbar sits just above the element you selected, its left edge lined up with the element's at every screen size. When there is no room above, it sits just below the element. It stays inside the canvas, a small gap from its edges and clear of its scroll bar. It also stays clear of a panel open over the canvas, such as **Styles** or **Messages**: it moves aside, and tools that do not fit move into the **⋯** menu at its end. When a panel covers the whole canvas, as **Styles** does on a phone, the toolbar hides until you close the panel. The small label with the element's size, such as "Heading · 320 × 48 px", moves off the toolbar and the page's buttons when there is a clear place next to the element. In **Styles › Position**, each **Edit for** button sits on its own line.
+### Elements that stay on the screen
+
+An element that is pinned to the screen stays in place while visitors scroll. It has a **Pinned** button on its toolbar. Select the button to change the pin in **Styles › Position**.
+
+A pinned element can pass over your text. **Messages** then shows a warning that quotes the text, such as "“See what we do” is covered". Select **Show on page** to see the spot, or **Change in Styles › Position** to move the pin. A pin also shows on phones.
 
 ## Warnings
 
-The **Messages** button warns you when text is covered by another element, when an element sits outside its section, when a word breaks in the middle, and when text over a picture is hard to read. It sits at the right end of the bar under the page, after **Styles**, with the page's number of warnings. Select it to open one list. **This element** says where the selected element's changes show and lists its own warnings. **This page** lists the other warnings. **Notices** lists news that is no warning, such as "You're editing the shared layout." When an edit adds a warning, it pops up above the button for a few seconds; select **View** to open the list at it. On a phone, Messages opens as a sheet from the bottom of the screen; drag its grabber down to close it. A covered-text warning names the element on top first, then the text it covers. A word that does not fit on one line is a Problem, such as "A word in “Independent since 2014” breaks on small phones"; give its column more room, or make its text smaller. Two elements that meet are one warning. When they meet in different ways at different widths, such as boxes that touch at one width and text that is covered at another, Messages, the marks on the page and Site Audit all show the words for the width the canvas has open. Each warning names the screens it shows on, such as "On tablets and wider". The words are the same as in **Editing for**. When it shows on only part of a size, or the builder found it at one width only, it names that size, such as "On tablets". Point at the words to see the widths in pixels. These words stay the same at any canvas width. A gray tag after them says whether the canvas shows the warning: "Showing now" or "Not in this view". These warnings fold into one line under the others, such as "1 warning on small phones". A warning on the size you have open, but only at other widths, folds as "1 warning at other tablet widths"; the warning marks count only what the canvas shows now. The builder checks covered text at the other screen sizes after each change, so you see those warnings without running Site Audit. Select **Show on page** to outline both elements in orange for a moment.
-Site Audit lists the same warnings for the whole page. When the page has any and the Layout list is closed, a tile such as "5 layout warnings" comes first among the scores; select **See warnings** to open the list. The **Test device:** choice, **Phone** or **Desktop**, picks the scores the tiles show. In a narrow panel, the choice moves to the line under its label. The line under it says "Layout is checked at every screen size.", so that choice leaves the Layout section as it is. A rule sets these lines apart from the tiles under them. After a **Quick scan**, the line over the tiles reads "Quick scan · Scores for a test visit". The number of warnings is the same at any window size. The sections with the most serious warnings come first, and within each rank the warnings the canvas shows now come first. Each warning names its screens in one line, such as "On tablets and wider". A gray tag after it says whether the canvas shows the warning now: "Showing now" or "Not in this view". Each warning's colored dot has a word after it: "Problem", "Check" or "Note". In each list, every Problem comes before every Check, and every Check before every Note. Each warning's title quotes the element it is about, such as "“We help people and small…” is covered", "“Get started” and “Our work” overlap" or "“Opening hours and…” sits outside its section or the screen". An element with no words reads "Item sits outside its section or the screen". An element that holds two buttons quotes the words of each one apart, such as "“Get started · See what…”". Two titles never quote the same words. When two elements start with the same words, the quote grows until they differ. When they still match after 40 characters, the title names the kind of element and the kind of element with words just before it, such as "The paragraph “We help people and small…” under the heading is covered". Select **Show on page** on a warning to see the elements on the page. When the warning does not show at the size the canvas has now, the button names the size it opens, such as **Show on tablets**, and the canvas first changes to that size. On a tablet, **Show on page** keeps the Site Audit panel open and moves the page sideways, so the element shows beside the panel. The panel shows its title, "Site Audit", at every window size. On a tablet it also has a close button. On a phone, Site Audit opens as a sheet from the bottom of the screen, as **Messages** does, and the page stays in view above it. Drag its grabber down to close it. The panel rail and the bar under the page hide until you close it. **Show on page** closes the sheet, so the element shows on the page. While more of the list is below, a soft shadow shows at the panel's bottom edge.
+The **Messages** button, at the right end of the bar under the page, shows how many warnings the page has. The builder warns you when:
 
-The page also marks covered text while you work. An orange dashed box goes around the covered text, and thin orange lines mark the part the other element covers. The colors of both elements still show between the lines, and the lines stop short of the words, so the words stay easy to read. A **Covered** label sits just outside the box's top-left corner. When that spot lies on the page's words, on a picture or on the element on top, the label goes beside the box, on its right or left. The label keeps its word at every spot. Point at it to read the warning. Select **Covered** to select the element and read the warning. When two labels would touch, one label such as "2 covered" stands for both. While an element is selected, only its own labels show. When the whole page is selected (press Esc), no labels show. When you zoom the canvas out below 60%, the label is a small orange dot on the covered text's top-left corner. An element pinned to the screen, one that stays in place while visitors scroll, gets a thin outline with a soft shadow. Change that in the **Styles** panel.
+- another element covers text
+- an element sits outside its section
+- a word breaks in the middle
+- text over a picture is hard to read
+
+To fix a warning:
+
+1. Select **Messages**.
+2. Find the warning under **This element** or **This page**. It names the screens it shows on, such as "On tablets and wider".
+3. Select **Show on page**. The canvas changes to a size that shows the warning, and marks the elements.
+4. Move or resize one of the elements, or make the text smaller.
+
+The builder checks every screen size after each change. A gray tag says whether the canvas shows the warning at the moment: "Showing now" or "Not in this view". **Notices** lists news that is no warning, such as "You're editing the shared layout."
+
+The page marks covered text too, with an orange dashed box and a **Covered** label. Select the label to select the element and read the warning.
+
+### Layout warnings in Site Audit
+
+Site Audit lists the same warnings for the whole page, for every screen size. When a tile such as "5 layout warnings" shows among the scores, select **See warnings** to open the list.
+
+Each warning has a word that says how serious it is: "Problem", "Check" or "Note". Start with the Problems; they come first. Select **Show on page**, or a button such as **Show on tablets**, to see the elements.
 
 ## Ask your AI assistant
 
-A connected AI assistant can place an element and keep the space it took, turn Free layout on or off for a section, and put a child in a cell by its column and row lines. Its changes show in the builder at once, and you can undo them. See [Connecting AI tools](../dashboard/connecting-ai-tools.md).
+A connected AI assistant can place an element and keep the space it took, turn Free layout on or off for a section, and put an item in a cell by its column and row lines. Its changes show in the builder at once, and you can undo them. See [Connecting AI tools](../dashboard/connecting-ai-tools.md).
 
 ## If something goes wrong
 
 - **The buttons are turned off.** You need permission to change the site's styles. Ask the owner of the workspace.
-- **My change does not show on a phone.** A phone size can have its own setting. Select the phone size and make the change there.
-- **My change does not show on one screen size.** **Styles › Position** names the size that overrides it. Switch to that size.
-- **An element covers my text.** Select **Send back** on that element, or move it to other cells.
+- **My change doesn't show on one screen size.** That size can have a setting of its own. **Styles › Position** names it. Switch to that size and make the change there.
+- **An element covers my text.** In a free-layout section, open **Layer order** and select **Send backward**, or move the element to other cells.
+- **I can't find a tool on the toolbar.** On a narrow screen, some tools move into the **⋯** menu at the end of the toolbar.
 
 ## Where to go next
 
