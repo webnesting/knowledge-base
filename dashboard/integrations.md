@@ -10,8 +10,8 @@ Integrations connect WebNesting to the other tools you already use — your Goog
 
 | App | What it powers |
 |-----|----------------|
-| **Google** | A Gmail inbox for your helpdesk, helpdesk replies from your own Gmail address, and Google Analytics reports for your sites |
-| **Microsoft** | An Outlook / Microsoft 365 inbox for your helpdesk (shows **Not yet available** for now) |
+| **Google** | A Gmail inbox for your Helpdesk, Helpdesk replies from your own Gmail address, and Google Analytics reports for your sites |
+| **Microsoft** | An Outlook / Microsoft 365 inbox for your Helpdesk (shows **Not yet available** for now) |
 | **GitHub** | Content for your workspace's Internal Docs or a site's Knowledge Base, kept in a repository |
 
 > **Google may not be offered yet.** Reading Gmail, sending through Gmail, Google Analytics and Google Search Console each wait for Google's approval. Until then, the Google card may leave one of them out, or show **Not yet available**. An account you have already connected keeps working.

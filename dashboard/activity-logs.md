@@ -148,7 +148,7 @@ Click the bell icon to see recent activity. A change to content reads as one sen
 
 The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log.
 
-While you edit a site in the Website Builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
+While you edit a site in the builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
 
 ### Desktop notifications
 

@@ -20,7 +20,7 @@ If your site has its own domain connected (see [Connecting a custom domain](../g
 
 A new micro site uses the main site's theme. To pick another theme, open the micro site again and select the **Theme** row. It opens **Appearance**, then **Theme**, for that micro site. The row shows the name of the theme the micro site uses now.
 
-The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. A short message confirms the micro site was added. Its page then shows a notice with a **Build Home Page** button. Select the button to open the Builder on that micro site. The notice stays until you publish the home page.
+The micro site gets a draft home page with its own header and footer. They start as a copy of the main site's. A short message confirms the micro site was added. Its page then shows a notice with a **Build Home Page** button. Select the button to open the builder on that micro site. The notice stays until you publish the home page.
 
 If a save says an address or name is already in use, pick another one. When a micro site has it, the message names that micro site.
 

@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-22 1:14pm
 
-Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
+Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
 ---
 
@@ -407,7 +407,7 @@ The caption follows the picture itself, so it stays on the picture when **Object
 
 Turn on **Show only on hover** to show a caption over the picture only while the pointer is on the picture. On a phone, which has no pointer, the caption always shows.
 
-To animate how a caption appears, select the card, open the **Styler**, pick **figcaption** under **Inside**, and add an effect under **Motion**, such as a fade when it scrolls into view.
+To animate how a caption appears, select the card, open the **Styles** panel, pick **figcaption** under **Inside**, and add an effect under **Motion**, such as a fade when it scrolls into view.
 
 > **Tip:** Use cards in a group for a consistent, professional look. Add multiple cards inside a section, and they will line up side by side automatically.
 
@@ -596,7 +596,7 @@ Click **Reset** to go back to a plain preview.
 
 ## Categories and tags
 
-When Categories or Tags is on for your site, each category and each tag has its own page. A new page opens with a heading that shows the category's name and a list of the posts in that category. Open the page in the Website Builder to change the heading, add text, or move the list.
+When Categories or Tags is on for your site, each category and each tag has its own page. A new page opens with a heading that shows the category's name and a list of the posts in that category. Open the page in the builder to change the heading, add text, or move the list.
 
 To make a post list show only the posts of the category or tag whose page it sits on:
 
@@ -621,4 +621,4 @@ Leave that choice empty and the list shows every post. On a page that has no cat
 ## Next Steps
 
 - **[Adding components](adding-components.md)**: Review the full list of components you can add to your pages
-- **[Builder overview](builder-overview.md)**: Go back to the interface overview to review the Builder layout and tools
+- **[Builder overview](builder-overview.md)**: Go back to the interface overview to review the builder layout and tools

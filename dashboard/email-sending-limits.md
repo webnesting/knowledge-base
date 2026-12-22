@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-17 11:14am
 
-If your helpdesk sends email from the WebNesting shared address (`@webnesting.email`), the address has a sending limit. This guide shows where to read your use and how to remove the limit.
+If your Helpdesk sends email from the WebNesting shared address (`@webnesting.email`), the address has a sending limit. This guide shows where to read your use and how to remove the limit.
 
 ## Where to see your use
 
@@ -13,7 +13,7 @@ The page shows two bars. **Emails this month** counts the replies you sent this 
 
 You see the bars while any of your email uses the shared address. This includes email from your site when your main inbox is Gmail or Outlook. The bars go away when you verify your own domain for each product that sends email.
 
-## What the colours mean
+## What the colors mean
 
 | Colour | Meaning |
 |---|---|

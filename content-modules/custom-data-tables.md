@@ -180,7 +180,7 @@ A yes-or-no box.
 ### Image
 
 **Image (Single)**
-For one photo or graphic. When you add an entry, you will be able to pick an image from your File Manager.
+For one photo or graphic. When you add an entry, you will be able to pick an image from **Files**.
 
 **Image (Multiple)**
 For several pictures in one column, such as a gallery.
@@ -278,7 +278,7 @@ Repeat this for each item you want to add. The entries list shows the columns yo
 
 ## Displaying Your Custom Data on Your Site
 
-After you have added entries to your table, you can display them on any page of your website using the Website Builder.
+After you have added entries to your table, you can display them on any page of your website using the builder.
 
 1. Open the page where you want to show your custom data in the **Website Builder**.
 2. Add or select the list or group of cards that should show your entries.

@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-22 11:48am
 
-The Website Builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
+The builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
 ---
 
@@ -14,7 +14,7 @@ The pages panel is your home base for navigating between pages while you work in
 
 ### Opening the Pages Panel
 
-1. Open the Website Builder.
+1. Open the builder.
 2. Look at the column of icons down the right side. 
 3. Click the **Pages** icon (it looks like a small document).
 4. The pages panel opens, showing a list of all your pages. Click the icon again to pin the panel open so it stays put while you work.
@@ -67,7 +67,7 @@ If you delete a page that has child pages, the child pages will move up to the t
 
 ---
 
-## Creating a New Page from the Builder
+## Creating a New Page from the builder
 
 You do not need to go back to the dashboard to add a page. You can create one right from within the builder.
 
@@ -176,7 +176,7 @@ A menu description is one short line about the page, up to 80 characters, such a
 3. Type one line.
 4. Save your changes.
 
-To show it, click your header in the Website Builder, open **Settings** and set **Page details** to **Icon and description** (see [Layouts and structure](layouts-and-structure.md)). The top items of a menu never show a description. On a site in more than one language, give each language its own menu description.
+To show it, click your header in the builder, open **Settings** and set **Page details** to **Icon and description** (see [Layouts and structure](layouts-and-structure.md)). The top items of a menu never show a description. On a site in more than one language, give each language its own menu description.
 
 ### Lock Page
 
@@ -187,7 +187,7 @@ If you want to hide a page from visitors, you can lock it so only your team can 
 3. Check **Site Admin**.
 4. Save your changes.
 
-A locked page shows only to team members who can use the Website Builder on that site. Sign in to WebNesting first, then open the page on your published site: it sends you to WebNesting for a moment and brings you back. Everyone else sees your **Page Not Found** page.
+A locked page shows only to team members who can use the builder on that site. Sign in to WebNesting first, then open the page on your published site: it sends you to WebNesting for a moment and brings you back. Everyone else sees your **Page Not Found** page.
 
 ---
 

@@ -13,7 +13,7 @@ When you enable E-Commerce, you get two connected tools:
 - **Products** -- Create product listings with titles, descriptions, prices, images, and inventory tracking.
 - **Orders** -- Record and manage your orders.
 
-The **Add** panel in the Website Builder also gets **Product List** and **Product Detail** blocks, so you can show your products on your site.
+The **Add** panel in the builder also gets **Product List** and **Product Detail** blocks, so you can show your products on your site.
 
 ---
 
@@ -74,7 +74,7 @@ A photo of your product. This is what customers see when browsing your store.
 
 1. Find **Image** on the **Product** tab.
 2. Click **Add Image** to open the media picker.
-3. Choose an image from your File Manager, or upload a new one.
+3. Choose an image from **Files**, or upload a new one.
 
 > **Tip:** Use clear, well-lit product photos. Show the product from its best angle. If possible, include multiple photos showing different views or the product in use.
 
@@ -190,7 +190,7 @@ Until online checkout is available, record each sale yourself as an order in **O
 
 ## Displaying Products on Your Site
 
-To show your products to visitors, you add product components to your pages using the Website Builder.
+To show your products to visitors, you add product components to your pages using the builder.
 
 ### Adding a Product List to a Page
 

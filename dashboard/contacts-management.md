@@ -10,7 +10,7 @@ Contacts are your audience database in WebNesting. Every person who submits a fo
 
 ## What Are Contacts?
 
-Think of Contacts as your digital address book for everyone who interacts with your business. Each contact record stores a person's name, email address, phone number, and any other details you want to track. Contacts are the foundation that ties together your forms, email marketing, and helpdesk features.
+Think of Contacts as your digital address book for everyone who interacts with your business. Each contact record stores a person's name, email address, phone number, and any other details you want to track. Contacts are the foundation that ties together your forms, email marketing, and Helpdesk features.
 
 Contacts live at the workspace level, which means they are shared across all the websites in your workspace. A customer who fills out a form on one of your sites and submits a support ticket on another is still one contact -- not two separate records.
 
@@ -95,7 +95,7 @@ Under the name you see the email address, the phone number and the company:
 - Click the phone number to call it from a device that can make calls.
 - Click the company to open its page.
 
-To email the person, open a ticket for them from the **Tickets** tab (see below). The email then goes out from your helpdesk and the whole conversation stays on their page.
+To email the person, open a ticket for them from the **Tickets** tab (see below). The email then goes out from your Helpdesk and the whole conversation stays on their page.
 
 Below that, small boxes show the numbers that matter for this person, such as **Open tickets**, **Open tasks** and, when they have had campaign emails, the **Campaign emails** count and the open and click rates. A number with nothing to show is left out.
 
@@ -163,9 +163,9 @@ When a person can sign in to your website and the merge drops the address they u
 
 ### Downloading a Person's Data
 
-Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes, tasks and helpdesk tickets, for when they ask for a copy of it.
+Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes, tasks and Helpdesk tickets, for when they ask for a copy of it.
 
-The file holds only the tasks and helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+The file holds only the tasks and Helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
 
 ### Deleting a Contact
 
@@ -270,7 +270,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
 2. Click **+ Add Tag**.
 3. Fill in the tag details:
    - **Name** (required) -- A short, descriptive label like "VIP" or "Hot Lead."
-   - **Color** (optional) -- It starts grey. Choose another color to make this tag easy to spot when viewing your contact list.
+   - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot when viewing your contact list.
 4. Click **Create Tag**.
 
 ### Applying Tags to Contacts
@@ -393,9 +393,9 @@ When your contact database grows, finding the right people is simple.
 
 1. Go to the **Contacts** section.
 2. Enter a name or email address in the **Search** bar at the top of the screen.
-3. Pick the person in the results. To see every match in your contacts list, select **View all** beside **Contacts** instead.
+3. Pick the person in the results.
 
-The list then shows only the matches, with the word you searched for above it.
+If more people match than the results can show, a **View all** link stands under **Contacts**. Select it, and your contacts list shows only the matches.
 
 ### Filtering
 

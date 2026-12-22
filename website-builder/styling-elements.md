@@ -6,11 +6,11 @@ Every element on your page -- text, images, buttons, sections -- can be customiz
 
 ---
 
-## What Is the Styler?
+## What Is the Styles Panel?
 
-The Styler is the **Styles** panel, opened from the icon rail on the right side of the builder. It controls how things look -- colors, spacing, size, shadows, and more.
+The **Styles** panel is the **Styles** panel, opened from the icon rail on the right side of the builder. It controls how things look -- colors, spacing, size, shadows, and more.
 
-The top of the Styler has two tabs. Both change the same styles, so you can switch between them at any time:
+The top of the **Styles** panel has two tabs. Both change the same styles, so you can switch between them at any time:
 
 - **Visual** -- every setting, in sections you can expand, such as Typography, Spacing, Border and Motion. The settings most people need also have one-tap choices from your theme. You do not need to know CSS. See [Choices From Your Theme](#choices-from-your-theme).
 - **CSS** -- the element's CSS, as rules you can type in. It takes any CSS. See [The CSS Tab: Any CSS for One Element](#the-css-tab-any-css-for-one-element).
@@ -19,15 +19,15 @@ A style you set in one tab shows in the other. In a website's builder, the **Sit
 
 ---
 
-## How to Open the Styler
+## How to Open the Styles Panel
 
-1. Open your page in the Website Builder.
+1. Open your page in the builder.
 2. Click on any element on your page (a heading, image, section, button, etc.).
 3. Click **Styles** in the panel rail on the right.
-4. The Styler opens on **Visual** the first time. After that, it opens on the tab you used last.
-5. Click a section's name, like Spacing, Layout or Position, to open or close it. The Styler remembers which sections you keep open or closed, on every page and every element, until you change them.
+4. The **Styles** panel opens on **Visual** the first time. After that, it opens on the tab you used last.
+5. Click a section's name, like Spacing, Layout or Position, to open or close it. The **Styles** panel remembers which sections you keep open or closed, on every page and every element, until you change them.
 
-![The Styler open for a selected heading, with a ring on the Visual and CSS tabs above the Effects, Layout and Position sections](../images/website-builder/styler-panel.png)
+![The Styles panel open for a selected heading, with a ring on the Visual and CSS tabs above the Effects, Layout and Position sections](../images/website-builder/styler-panel.png)
 
 ---
 
@@ -82,7 +82,7 @@ When a setting shows a value from your theme, it says so. For example, a size pi
 
 The page itself has settings and styles, like any element. Use them for the page's background, its text color and anything else you want on the whole page.
 
-1. Open your page in the Website Builder.
+1. Open your page in the builder.
 2. Click an empty spot on the page, or press **Escape**. Settings shows **Page**. A blue line just inside the edge outlines the page, and its name shows at the top.
 3. Pick where the change applies with **Applies to** at the top of the panel.
 4. Set the **Background** or the **Text color** in **Settings**, or open **Styles** for every other setting.
@@ -137,7 +137,7 @@ An element normally sits in the flow of its section. Free position puts it exact
 2. Click Free position on its toolbar. The button turns on.
 3. Drag the element, or press an arrow key to move it 1 px. Hold Shift to move it 10 px.
 
-While you drag, the element snaps to the edges and centres of nearby elements and to your ruler guides. Hold Alt to move without snapping. Press Esc to cancel the drag. A drag under 4 px counts as a click and only selects the element. One drag is one Undo.
+While you drag, the element snaps to the edges and centers of nearby elements and to your ruler guides. Hold Alt to move without snapping. Press Esc to cancel the drag. A drag under 4 px counts as a click and only selects the element. One drag is one Undo.
 
 **Messages** says which screen sizes the position applies to. Click Free position again to put the element back in the flow.
 
@@ -172,7 +172,7 @@ Under the box's title, a line names the screen sizes the change applies to. The 
 
 ## Fine-Tuning Values with Your Keyboard
 
-Every number and text box in the Styler works like a design tool.
+Every number and text box in the **Styles** panel works like a design tool.
 
 - **Type a value.** The page shows it after a short pause, so you see the result without it flickering on every key.
 - **Press Enter** to apply the value. If the box is inside a small editor (like a spacing value), the editor stays open. Then press Tab to go on to the next setting, or Shift+Tab to go back to the one before. This works in every browser, Safari too.
@@ -199,7 +199,7 @@ An element can look different while a visitor points at it, while it has focus, 
 3. Change any style, such as a color, a shadow or a border. The change applies only on hover.
 4. Click **Default** to go back to the usual look.
 
-![The four looks at the top of the Styler, ringed, with Hover lit](../images/website-builder/styling-elements-states.png)
+![The four looks at the top of the Styles panel, ringed, with Hover lit](../images/website-builder/styling-elements-states.png)
 
 The four looks:
 
@@ -210,9 +210,9 @@ The four looks:
 
 While a look other than **Default** is on, a line under the element's toolbar reads, for example, "Showing the Hover look". It tells you the page shows a look you picked, not a change to the page. It goes when you click **Default** or select another element.
 
-A dot on a look means it already has styles. When you select another element, the Styler goes back to **Default**. When you change the screen size, it stays on the look you picked, so you can style a hover look for phones only.
+A dot on a look means it already has styles. When you select another element, the **Styles** panel goes back to **Default**. When you change the screen size, it stays on the look you picked, so you can style a hover look for phones only.
 
-A change to spacing, size, display or text size can move the rest of the page when the look changes. The Styler says so under those settings: "Changes the layout on hover — the page can jump."
+A change to spacing, size, display or text size can move the rest of the page when the look changes. The **Styles** panel says so under those settings: "Changes the layout on hover — the page can jump."
 
 While a look other than **Default** is on, two shortcuts show under the row:
 
@@ -232,7 +232,7 @@ You can change the background color and text color of most elements.
 ### Changing a Background Color
 
 1. Select the element you want to change.
-2. In the Styler, find the **Background** section and its **Color** field.
+2. In the **Styles** panel, find the **Background** section and its **Color** field.
 3. Click the color swatch (the small colored square).
 4. A color picker will appear. Choose your color by clicking in the color area, or type in a specific color code.
 5. The change appears instantly on your page.
@@ -240,7 +240,7 @@ You can change the background color and text color of most elements.
 ### Changing Text Color
 
 1. Select the text element.
-2. In the Styler, find the **Typography** section.
+2. In the **Styles** panel, find the **Typography** section.
 3. Click the color swatch next to **Color**.
 4. Pick your color from the color picker.
 
@@ -260,20 +260,20 @@ When choosing text colors, make sure your text is easy to read against its backg
 
 ## Backgrounds
 
-An element's background can hold several images, gradients and colors, stacked on top of each other. In the Styler's **Background** section, they are the rows of the **Layers** list. The first layer is drawn on top. The **Color** field below the list paints under every layer.
+An element's background can hold several images, gradients and colors, stacked on top of each other. In the **Styles** panel's **Background** section, they are the rows of the **Layers** list. The first layer is drawn on top. The **Color** field below the list paints under every layer.
 
 ### Adding a Background Image
 
 1. Select the element.
 2. In the **Background** section, click **Add a layer** and choose **Image**.
-3. Click the Media button beside **File** to choose an image from your Media library, or paste an image's web address into **File**.
+3. Click the Media button beside **File** to choose an image from **Files**, or paste an image's web address into **File**.
 4. The image covers the element, once, from its center. Change that with **Size**, **Position** and **Repeat**.
 
 A private file from Media cannot be used, because your visitors could not see it. Make it public in Media, then pick it again.
 
 Once the layer has a file, a **Describe this picture** box shows under it. Type a short description, such as "Friends at a long table". People who use a screen reader hear these words. Leave the box empty if the picture only adds looks.
 
-A picture from your Media library loads a smaller copy on a phone or other small screen, so the page opens faster. WebNesting makes the smaller copies when you save or publish.
+A picture from **Files** loads a smaller copy on a phone or other small screen, so the page opens faster. WebNesting makes the smaller copies when you save or publish.
 
 ### Adding a Gradient
 
@@ -315,7 +315,7 @@ A layer written by hand in a form the settings cannot show says **Custom**. It i
 
 ## Text and Fonts
 
-Select a text element and open the **Typography** section in the Styler. It holds the font, size, weight, spacing and decoration of the text.
+Select a text element and open the **Typography** section in the **Styles** panel. It holds the font, size, weight, spacing and decoration of the text.
 
 ### Choosing Fonts
 
@@ -380,7 +380,7 @@ Spacing controls how much room an element has around and inside it. Think of it 
 ### How to Adjust Spacing
 
 1. Select the element you want to adjust.
-2. In the Styler, find the **Spacing** section.
+2. In the **Styles** panel, find the **Spacing** section.
 3. You will see a visual box diagram. The outer box represents the margin, and the inner box represents the padding.
 4. Click on any value in the diagram (top, right, bottom, or left).
 5. A small editor will appear where you can type a number, drag a slider, or choose a preset value.
@@ -404,7 +404,7 @@ Size controls how wide and tall an element is.
 ### Width and Height
 
 1. Select the element.
-2. In the Styler, open the **Sizing** section. It has **Width** and **Height**, with **Min** and **Max** limits for each.
+2. In the **Styles** panel, open the **Sizing** section. It has **Width** and **Height**, with **Min** and **Max** limits for each.
 3. Type a number or drag the slider to set the size.
 4. Choose your unit from the **Unit** button next to the number.
 
@@ -432,7 +432,7 @@ Size controls how wide and tall an element is.
 
 ## Borders
 
-The **Border** section of the Styler has two settings: **Line** and **Corners**.
+The **Border** section of the **Styles** panel has two settings: **Line** and **Corners**.
 
 **Line** draws a line around the element. Set its **Width**, its **Style** (**Solid**, **Dashed** or **Dotted**, with more styles behind the arrow) and its **Color**. If you set a width or a color first, the line is solid, so you see it at once.
 
@@ -442,7 +442,7 @@ The **Border** section of the Styler has two settings: **Line** and **Corners**.
 
 **Corners** makes the corners round. Drag the slider or type a number to round all four corners the same. To set each corner on its own, select the link button. Four boxes then appear, each where its corner is: top left, top right, bottom left and bottom right. Select the link button again to round all four corners the same as the top left one.
 
-If you wrote a border yourself in the **CSS** tab, such as `border: 2px dashed red`, the **Line** setting shows its width, style and color, and you can change them there. A border that the Styler cannot show as settings (for example, one that uses a CSS variable for the whole line) shows as **Custom**, with the CSS you wrote. The Styler keeps it as you wrote it.
+If you wrote a border yourself in the **CSS** tab, such as `border: 2px dashed red`, the **Line** setting shows its width, style and color, and you can change them there. A border that the **Styles** panel cannot show as settings (for example, one that uses a CSS variable for the whole line) shows as **Custom**, with the CSS you wrote. The **Styles** panel keeps it as you wrote it.
 
 ### Outline
 
@@ -452,7 +452,7 @@ The **Outline** section draws a line outside the element's border. An outline ta
 
 ## Effects
 
-Effects change how an element looks without changing its content: how see-through it is, filters such as blur, and a shape to cut it to. They are in three sections of the Styler: **Visibility**, **Filter & Blend** and **Clip & Mask**.
+Effects change how an element looks without changing its content: how see-through it is, filters such as blur, and a shape to cut it to. They are in three sections of the **Styles** panel: **Visibility**, **Filter & Blend** and **Clip & Mask**.
 
 ### Opacity
 
@@ -497,7 +497,7 @@ To cut a picture into a circle, give it the same width and height, then pick **C
 **Mask**, below **Clip to a shape**, hides parts of the element. Where the mask is solid, the element shows. Where it is clear, the element is hidden. Click **Add a mask** and choose:
 
 - **Gradient fade** fades the element out at the bottom. Change the gradient as in [Adding a Gradient](#adding-a-gradient).
-- **Image** uses a picture from your Media library as the mask, for example a logo shape.
+- **Image** uses a picture from **Files** as the mask, for example a logo shape.
 
 Masks have **Size**, **Position** and **Repeat**, like background layers.
 
@@ -505,9 +505,9 @@ Masks have **Size**, **Position** and **Repeat**, like background layers.
 
 ## Motion
 
-Motion moves, turns and scales an element, animates a change such as a hover, and plays animations. It is in three sections of the Styler: **Transform**, **Transition** and **Motion**.
+Motion moves, turns and scales an element, animates a change such as a hover, and plays animations. It is in three sections of the **Styles** panel: **Transform**, **Transition** and **Motion**.
 
-![The Motion section of the Styler with a ring on the Add motion button, above the Keep it moving menu](../images/website-builder/styling-elements-motion.png)
+![The Motion section of the Styles panel with a ring on the Add motion button, above the Keep it moving menu](../images/website-builder/styling-elements-motion.png)
 
 ### Moving, Turning and Scaling (Transform)
 
@@ -535,7 +535,7 @@ Open **Move, turn and scale on their own** at the end of the **Transform** secti
 **Animate changes**, in the **Transition** section, makes a change happen smoothly instead of at once. For example, a button can lift slowly when a visitor points at it:
 
 1. Select the button.
-2. At the top of the Styler, click **Hover**, then add a **Move** step in **Transform** with **Y** set to -4.
+2. At the top of the **Styles** panel, click **Hover**, then add a **Move** step in **Transform** with **Y** set to -4.
 3. Click **Default** (or **Choose how it animates**, which goes back to Default and opens **Transition**).
 4. In **Transition**, click **Animate a change**.
 5. Under **Animate**, choose **Transform**. **Everything that changes** animates every change.
@@ -567,7 +567,7 @@ Shadows add depth to your elements, making them look like they are lifted off th
 ### Adding a Shadow
 
 1. Select the element.
-2. In the Styler, find the **Box Shadow** section (or **Text Shadow** for the shadow behind text).
+2. In the **Styles** panel, find the **Box Shadow** section (or **Text Shadow** for the shadow behind text).
 3. Click **Add Box Shadow**. The new shadow appears as a row in the list, and its settings open below the list.
 4. Adjust the shadow settings:
    - **The square pad** -- Drag the dot to move the shadow. You can also click the pad and use the arrow keys; hold Shift to move 10 at a time.
@@ -605,7 +605,7 @@ The Display and Layout controls determine how an element arranges the items insi
 
 ### Display Options
 
-In the Styler, the **Layout** section shows display buttons:
+In the **Styles** panel, the **Layout** section shows display buttons:
 
 - **Block** -- The element takes up the full width available and stacks on top of the next element. This is the default behavior for most elements.
 - **Flex** -- Items inside the element can be arranged side by side or with flexible spacing. Great for navigation bars, card rows, and any horizontal layout.
@@ -686,7 +686,7 @@ If you have made changes and want to start fresh, you can clear individual style
 
 ### Clearing a Single Property
 
-1. Find the property you want to reset in the Styler.
+1. Find the property you want to reset in the **Styles** panel.
 2. Look for a clear button (an "x" icon) next to the property value.
 3. Click it to remove your custom value and return to the default.
 
@@ -785,7 +785,7 @@ Apply the same Effect to another element, and it uses the same Style, so you nev
 
 ## The CSS Tab: Any CSS for One Element
 
-The **CSS** tab at the top of the **Styles** panel shows the CSS of the element you selected, as rules you can type in. It takes any CSS: properties the Styler has no control for, your own variables such as `--brand: #0af`, browser-prefixed properties, fallbacks and `!important`. Nothing you type is dropped or changed.
+The **CSS** tab at the top of the **Styles** panel shows the CSS of the element you selected, as rules you can type in. It takes any CSS: properties the **Styles** panel has no control for, your own variables such as `--brand: #0af`, browser-prefixed properties, fallbacks and `!important`. Nothing you type is dropped or changed.
 
 ![The Styles panel on the CSS tab, ringed, showing the element's rule with Raw CSS, Add a condition and Add a state block](../images/website-builder/styling-elements-css-tab.png)
 
@@ -829,7 +829,7 @@ The CSS tab does not save CSS that would break the rest of your site. A brace, b
 
 ## Your Own CSS
 
-The Styler can do most things with its controls. For anything it cannot do yet, write your own CSS. In a website's builder, the top of the **Styles** panel has a **Site stylesheet** button (the page icon) beside **Visual** and **CSS**.
+The **Styles** panel can do most things with its controls. For anything it cannot do yet, write your own CSS. In a website's builder, the top of the **Styles** panel has a **Site stylesheet** button (the page icon) beside **Visual** and **CSS**.
 
 ![The Styles panel on the Site stylesheet, with the Whole site, This layout and This page switch above the CSS editor](../images/website-builder/styler-stylesheet.png)
 
@@ -841,11 +841,11 @@ Pick where the CSS applies with the switch at the top:
 - **This layout** -- every page that uses the same layout as the page you are editing. The line under the switch names the layout and counts its pages. If you delete a layout, its CSS and that CSS's history are deleted with it.
 - **This page** -- only the page you are editing.
 
-Your CSS comes after the Styler's own styles: first the whole site's, then the layout's, then the page's. So when two rules match the same element equally, the later one wins.
+Your CSS comes after the **Styles** panel's own styles: first the whole site's, then the layout's, then the page's. So when two rules match the same element equally, the later one wins.
 
 ### Writing and Publishing CSS
 
-1. Open your page in the Website Builder.
+1. Open your page in the builder.
 2. Click **Styles**, then click **Site stylesheet** at the top.
 3. Choose **Whole site**, **This layout** or **This page**.
 4. Type your CSS. The page in the builder shows it as you type.
@@ -882,15 +882,15 @@ When your site or the page also loads code from other services, a line under the
 
 ## Breakpoint Indicators
 
-Some properties in the Styler show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). You will learn more about this in the Responsive Design guide.
+Some properties in the **Styles** panel show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). You will learn more about this in the Responsive Design guide.
 
 ---
 
 ## Site Styles and Micro Site Roles
 
-The styles you set in the Styler are saved for the whole site, so they can change pages in every [micro site](../dashboard/micro-sites.md). Only a person who can edit pages on the **Main site** can change them. A person whose role is [limited to micro sites](../dashboard/team-and-permissions.md#limit-a-role-to-micro-sites) without the main site sees the Styler as read-only, with the words "Only people who can edit pages on the main site can change the site styles. Ask your site owner."
+The styles you set in the **Styles** panel are saved for the whole site, so they can change pages in every [micro site](../dashboard/micro-sites.md). Only a person who can edit pages on the **Main site** can change them. A person whose role is [limited to micro sites](../dashboard/team-and-permissions.md#limit-a-role-to-micro-sites) without the main site sees the **Styles** panel as read-only, with the words "Only people who can edit pages on the main site can change the site styles. Ask your site owner."
 
-That person can still style an element they add or paste. Its styling is saved with the page, and they can keep changing it for 12 hours, until someone else changes it. If the styling cannot be saved, the Builder says "Your new element's styling was not saved. Ask someone who can edit pages on the main site."
+That person can still style an element they add or paste. Its styling is saved with the page, and they can keep changing it for 12 hours, until someone else changes it. If the styling cannot be saved, the builder says "Your new element's styling was not saved. Ask someone who can edit pages on the main site."
 
 When that person publishes a page while the site styles have changes nobody published yet, the page goes live and the site styles stay as they are. A notice says the changes go live when someone who can edit pages on the main site publishes.
 

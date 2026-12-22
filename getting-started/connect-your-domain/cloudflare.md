@@ -26,7 +26,7 @@ For each record in the table, do this.
 1. Select **Add record**.
 2. Choose the **Type**.
 3. Enter the **Name** and the value. The value box is named **Target** for a CNAME and **Content** for a TXT record.
-4. For a CNAME, set **Proxy status** to **DNS only**. The cloud icon turns grey.
+4. For a CNAME, set **Proxy status** to **DNS only**. The cloud icon turns gray.
 5. Leave **TTL** on **Auto**.
 6. Select **Save**.
 
@@ -39,7 +39,7 @@ For each record in the table, do this.
 
 For a bare domain, add the first three rows. For a subdomain, add the first row and the last row.
 
-Keep **Proxy status** on **DNS only** (grey cloud). With **Proxied** (orange cloud), Cloudflare answers for your domain with its own addresses, so WebNesting cannot check the record or issue your security certificate. If Cloudflare already lists a record with the same name, edit that record instead of adding a second one.
+Keep **Proxy status** on **DNS only** (gray cloud). With **Proxied** (orange cloud), Cloudflare answers for your domain with its own addresses, so WebNesting cannot check the record or issue your security certificate. If Cloudflare already lists a record with the same name, edit that record instead of adding a second one.
 
 Moving a site that is already live? Add the optional `_acme-challenge` CNAME from your list first. Set its **Proxy status** to **DNS only**. The [general guide](../connect-a-domain-from-another-registrar.md#moving-a-site-that-is-already-live) explains why. For a CAA record, choose **CAA** as the **Type** and follow [the general guide](../connect-a-domain-from-another-registrar.md#when-a-caa-record-blocks-you).
 
@@ -57,6 +57,6 @@ If it still fails after 48 hours, read the [troubleshooting steps](../connect-a-
 - https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-dns-records/ (DNS Records page, Add record, Type, Proxy status, TTL, Save)
 - https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-zone-apex/ (CNAME with Name @ and Target at the zone apex works because of CNAME flattening)
 - https://developers.cloudflare.com/dns/cname-flattening/set-up-cname-flattening/ (flattening on by default for all plans for a CNAME at the zone apex)
-- https://developers.cloudflare.com/dns/manage-dns-records/reference/proxied-dns-records/ (Proxied orange cloud, DNS only grey cloud)
+- https://developers.cloudflare.com/dns/manage-dns-records/reference/proxied-dns-records/ (Proxied orange cloud, DNS only gray cloud)
 Not stated on those pages, so check on first use: the sidebar path DNS > Records, and the label Content for a TXT value.
 -->

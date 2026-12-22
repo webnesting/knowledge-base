@@ -2,9 +2,9 @@
 
 **Last verified:** 2026-11-15 11:36am
 
-Sometimes the Builder has no block, setting or theme option for what you want. Then you, or the AI app you connected, may add your own code to get it: your own style rules, a Style, or an HTML component. That works, but your page now depends on code you have to look after yourself.
+Sometimes the builder has no block, setting or theme option for what you want. Then you, or the AI app you connected, may add your own code to get it: your own style rules, a Style, or an HTML component. That works, but your page now depends on code you have to look after yourself.
 
-We want to know each time this happens, because each report tells us what to build next. When the Builder can do it, we tell you, and you can swap your own code for the new built-in part.
+We want to know each time this happens, because each report tells us what to build next. When the builder can do it, we tell you, and you can swap your own code for the new built-in part.
 
 ## Before you start
 
@@ -13,13 +13,13 @@ We want to know each time this happens, because each report tells us what to bui
 
 ### What your connected AI app does
 
-When your AI adds its own code, or cannot do what you asked with the Builder's own parts, it sends us a short report. Then it tells you that it sent the report.
+When your AI adds its own code, or cannot do what you asked with the builder's own parts, it sends us a short report. Then it tells you that it sent the report.
 
 The report says:
 
 - what you asked for,
 - what your AI built instead, or that it could not do it,
-- why the Builder could not do it,
+- why the builder could not do it,
 - the names of the style rules, Styles and HTML components your AI made.
 
 WebNesting adds these details itself, and your AI cannot change them:
@@ -31,7 +31,7 @@ WebNesting adds these details itself, and your AI cannot change them:
 
 We also check whether each item your AI names is really on your site.
 
-The report goes only to WebNesting's own help desk. It never goes into your workspace, your Help Desk or your site, and it does not change your pages. Your AI can send up to 10 reports an hour for you. If it has more, it puts several in one report.
+The report goes only to WebNesting's support team. It never goes into your workspace, your Helpdesk or your site, and it does not change your pages. Your AI can send up to 10 reports an hour for you. If it has more, it puts several in one report.
 
 Do not want reports sent? Tell your AI not to send them.
 
@@ -59,10 +59,10 @@ What to write:
 
 ## Check it worked
 
-- **Send Feedback** says "Thanks. Your message is in our helpdesk." It goes to our help desk with your name and email.
+- **Send Feedback** says "Thanks. Your message is in our helpdesk." It goes to our support team with your name and email.
 - A connected AI app tells you in the chat that it sent WebNesting a report.
 
-When the Builder can do what you asked, we send you a message. It names your page and the custom work on it. It also gives you a ready request to paste into your AI app. That request asks your AI to remove your own code and use the new built-in part instead.
+When the builder can do what you asked, we send you a message. It names your page and the custom work on it. It also gives you a ready request to paste into your AI app. That request asks your AI to remove your own code and use the new built-in part instead.
 
 ## If something goes wrong
 

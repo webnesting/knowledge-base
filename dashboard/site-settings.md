@@ -81,7 +81,7 @@ Each language you add gets its own address. Your main language stays at the root
 4. Write the missing texts in that language, then click **Make Main Language** again.
 5. Read what changes, then click **Make Main Language** to confirm.
 
-Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working. Your redirects to a page that moved point at its new address. While the change runs, the Website Builder closes and opens again with the new text. A page you save during the change says "Your site is being updated, so nothing was changed. Try again in a minute." An entry or setting you save during the change keeps your text, and the change moves it too. If the change fails, your site stays as it was.
+Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working. Your redirects to a page that moved point at its new address. While the change runs, the builder closes and opens again with the new text. A page you save during the change says "Your site is being updated, so nothing was changed. Try again in a minute." An entry or setting you save during the change keeps your text, and the change moves it too. If the change fails, your site stays as it was.
 
 **Things to know**
 
@@ -93,11 +93,11 @@ Every page, article, setting and piece of code keeps its text in each language. 
 
 With more than one language, these settings have a **Language** menu at the top of the page. Pick a language to write its words:
 
-- **Header & Footer:** the header and footer each language shows. The announcement bar's words are in your header's **Settings** in the Website Builder, one row per language like the header's other words.
+- **Header & Footer:** the header and footer each language shows. The announcement bar's words are in your header's **Settings** in the builder, one row per language like the header's other words.
 - **Site Messages:** the maintenance message.
 - **SEO Settings:** the title and description search engines show.
 
-A box you leave empty shows your main language's words. They stand in the box in grey, as a hint, until you enter your own. The line beside **Save Changes** names the language you save in, for example **Saving in German**. Empty link words show "Learn more" in the visitor's language. Removing a language keeps what you wrote for it.
+A box you leave empty shows your main language's words. They stand in the box in gray, as a hint, until you enter your own. The line beside **Save Changes** names the language you save in, for example **Saving in German**. Empty link words show "Learn more" in the visitor's language. Removing a language keeps what you wrote for it.
 
 To write pages in another language, see [Publishing Your Site in More Than One Language](managing-pages.md#publishing-your-site-in-more-than-one-language).
 
@@ -152,7 +152,7 @@ Search engines sometimes shorten or rewrite what they show, so treat the preview
 When someone shares a link to your site on social media (Facebook, LinkedIn, X, etc.), this image appears alongside the link for any page that has no image of its own. It is sometimes called an OG image (Open Graph image).
 
 1. On the **SEO Defaults** page, find the **Image** setting.
-2. Click to choose an image from your File Manager, or upload a new one.
+2. Click to choose an image from **Files**, or upload a new one.
 3. Save your changes.
 
 To use a different picture for one page, open that page and choose a **Share Image** in its **SEO** group. A page with no Share Image shows the default image above. If you set no default image, a shared link shows text only.
@@ -168,7 +168,7 @@ Your homepage can tell search engines who you are, so Google can show your busin
 3. Under **Kind of business**, choose the kind that fits you: **Company or organization**, **Local business**, **Restaurant, cafe or bar**, **Hair or beauty salon**, **Medical or dental clinic**, **Plumber**, **Hotel, inn or rental stay**, **Place of worship**, **School or training provider** or **Nonprofit or charity**. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
 4. Add your **Logo**. Without one, search engines use your site logo, then your site icon. A square picture at least 112 pixels wide works best.
 5. Fill in your **Phone number**, **Email address** and address. Your site shows them, and search engines get them too. Pick your **Country** from the list, which shows country names in your language. Leave a field blank to share nothing for it.
-6. Under **Opening hours**, switch on each day you are open and set the times. Your site shows these hours, and search engines get them too. On a narrow screen, **Add Hours** sits under the day's last set of times. Click **Add Hours** for a second set of times on the same day, such as after a lunch break. The new set starts when the day's last set ends and lasts one hour, so you only change the times. To remove a second or later set, click the trash can beside it. **Add Hours** turns grey when the day already runs to midnight (11:59 PM). A set of times cannot run past midnight, so split it into two days. If two sets overlap or a time is empty, **Save Changes** shows the problem in red under that day and marks only the times to fix.
+6. Under **Opening hours**, switch on each day you are open and set the times. Your site shows these hours, and search engines get them too. On a narrow screen, **Add Hours** sits under the day's last set of times. Click **Add Hours** for a second set of times on the same day, such as after a lunch break. The new set starts when the day's last set ends and lasts one hour, so you only change the times. To remove a second or later set, click the trash can beside it. **Add Hours** turns gray when the day already runs to midnight (11:59 PM). A set of times cannot run past midnight, so split it into two days. If two sets overlap or a time is empty, **Save Changes** shows the problem in red under that day and marks only the times to fix.
 7. Add an optional **Hours note**, such as "Closed on public holidays". Enter **Year founded** as a four digit year from 1800 to this year. Your site shows it as "Since 2009". Leave it blank to hide it.
 8. Under **Link your social profiles**, choose **Yes, link them** to share the profiles from **Social**, or **No, keep them out**.
 9. Save your changes.
@@ -417,7 +417,7 @@ A verification tag at the bottom is refused when you publish, because services l
 
 Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#extra-code-for-every-pages-head)) runs first, before the code at the top of every page.
 
-> **Tip:** Showing a form? Use the **Form** block in the **Site modules** group of the Web Builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** block in the Web Builder.
+> **Tip:** Showing a form? Use the **Form** block in the **Site modules** group of the builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** block in the builder.
 
 Using the keyboard? After **Publish**, focus moves to the line that says what is live. While **Publish** works, focus stays on it.
 
@@ -553,14 +553,14 @@ Your logo appears in your site's header and anywhere else your theme displays it
 
 On a phone, the header shows your logo picture by itself. If your site has no logo picture, the phone header shows your site's name instead. A new site starts with no logo picture, so its header and footer show the site's name until you choose a logo.
 
-The header and the footer each choose whether they show the picture, your site's name, or both: click the header or the footer in the Website Builder and open **Settings → Logo**. One logo picture serves both.
+The header and the footer each choose whether they show the picture, your site's name, or both: click the header or the footer in the builder and open **Settings → Logo**. One logo picture serves both.
 
 1. Go to **Site Settings**, open **Content**, and click **Site Images**.
 2. Find **Logo**.
-3. Click to choose an image from your File Manager, or upload a new one.
+3. Click to choose an image from **Files**, or upload a new one.
 4. Save your changes.
 
-No logo yet? Click **Make a Logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use this logo** to save it to your File Manager and set it as your Logo. It also sets your **Favicon** to match.
+No logo yet? Click **Make a Logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use this logo** to save it to **Files** and set it as your Logo. It also sets your **Favicon** to match.
 
 The icons come from Lucide and the fonts from Google Fonts. Both are free for anyone, for any use, including in a logo. You own the logo you make, but not the icon or the font in it. Before you register it as a trademark, ask a trademark adviser.
 
@@ -571,7 +571,7 @@ The icons come from Lucide and the fonts from Google Fonts. Both are free for an
 A favicon is the tiny icon that appears in browser tabs next to your page title. It also shows up in bookmark lists and on mobile home screens.
 
 1. On the **Site Images** page, find **Favicon**.
-2. Click to choose an image from your File Manager, or upload a new one.
+2. Click to choose an image from **Files**, or upload a new one.
 3. Save your changes.
 
 > **Tip:** Favicons should be square and simple. A good size is 512 x 512 pixels. Complex images will be hard to see at such a small size, so use a simple icon or the first letter of your brand name.
@@ -581,7 +581,7 @@ A favicon is the tiny icon that appears in browser tabs next to your page title.
 The **Fallback image** is used wherever something has no picture of its own -- an empty slideshow or gallery slot, for example.
 
 1. On the **Site Images** page, find **Fallback image**.
-2. Click to choose an image from your File Manager, or upload a new one.
+2. Click to choose an image from **Files**, or upload a new one.
 3. Save your changes.
 
 The image that appears when someone shares a link to your site on social media is a separate setting -- see **Image** under [SEO Settings](#seo-settings) above.
@@ -665,7 +665,7 @@ The switch covers the whole site. A micro site uses the main site's choice.
 
 ### Site Messages and HTML Blocks
 
-**Site Messages** (under **Content**) holds your maintenance message. Your header and footer words are on the header and footer themselves: click them in the Website Builder and open **Settings** (see [Choosing what your header and footer show](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show)). **HTML Blocks** (under **Advanced**) holds named blocks of formatted text that your theme shows by name. Both keep your formatting: headings, bold and italic text, lists, tables, links, images and embedded videos or maps.
+**Site Messages** (under **Content**) holds your maintenance message. Your header and footer words are on the header and footer themselves: click them in the builder and open **Settings** (see [Choosing what your header and footer show](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show)). **HTML Blocks** (under **Advanced**) holds named blocks of formatted text that your theme shows by name. Both keep your formatting: headings, bold and italic text, lists, tables, links, images and embedded videos or maps.
 
 Code does not run there. If you paste a script, or a tag with code inside it, WebNesting removes the code when you save, and your visitors never run it. To add code from another service, such as a chat widget or a tracking tag, use **Code from Other Services**.
 

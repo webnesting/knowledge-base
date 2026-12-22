@@ -70,11 +70,11 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Manual Enrollment**: no automatic trigger. You choose who enters, whenever you like. Useful for one-off workflows or situations where you want full control over who enters. See [Starting an automation by hand](#starting-an-automation-by-hand).
 
-- **Ticket Created** -- Runs when a helpdesk ticket is created. This trigger is available when the Helpdesk product is enabled in your workspace. Use it to send a confirmation email to the customer or notify your team.
+- **Ticket Created** -- Runs when a Helpdesk ticket is created. This trigger is available when the Helpdesk product is enabled in your workspace. Use it to send a confirmation email to the customer or notify your team.
 
-- **Ticket Resolved** -- Runs when a helpdesk ticket is resolved. Available when the Helpdesk product is enabled. Great for sending satisfaction surveys or follow-up messages after a support issue is closed.
+- **Ticket Resolved** -- Runs when a Helpdesk ticket is resolved. Available when the Helpdesk product is enabled. Great for sending satisfaction surveys or follow-up messages after a support issue is closed.
 
-- **Ticket Rated**: runs when a customer rates a helpdesk ticket, or your team records a rating when closing one. Available when the Helpdesk product is enabled. The **Rating** choice picks which ratings start it: any rating, 1 or 2 stars, 3 stars, or 4 or 5 stars. Use it to reach out after a low rating or to ask a happy customer for a review.
+- **Ticket Rated**: runs when a customer rates a Helpdesk ticket, or your team records a rating when closing one. Available when the Helpdesk product is enabled. The **Rating** choice picks which ratings start it: any rating, 1 or 2 stars, 3 stars, or 4 or 5 stars. Use it to reach out after a low rating or to ask a happy customer for a review.
 
 - **Order Paid**: runs when a customer pays for a store order. Use it for a thank-you email, then a review request a week later. It starts only for people who are already contacts, and the email still waits for their consent.
 
@@ -86,7 +86,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 > **Tip:** Start with a simple trigger like "Contact Created" or "Added to List" for your first automation. You can always create more automations with different triggers later.
 
-> **Good to know:** Steps run only for contacts whose **Email marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the contact waits in the automation and gets nothing. When you set them to **Subscribed**, the automation continues for them. A contact who still waits after 14 days leaves the automation (2 days for an abandoned cart or a date trigger). The automation's page shows how many people wait. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a helpdesk ticket do not start it.
+> **Good to know:** Steps run only for contacts whose **Email marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the contact waits in the automation and gets nothing. When you set them to **Subscribed**, the automation continues for them. A contact who still waits after 14 days leaves the automation (2 days for an abandoned cart or a date trigger). The automation's page shows how many people wait. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a Helpdesk ticket do not start it.
 
 ---
 

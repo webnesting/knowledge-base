@@ -30,7 +30,7 @@ These are the events you can send:
 | A member joined the workspace | A person accepts an invitation. |
 | A site was created | A new site is made. |
 | A contact was created | A new contact is added by any route. |
-| A helpdesk ticket was created | A new ticket is opened. |
+| A Helpdesk ticket was created | A new ticket is opened. |
 | An invoice was paid | An invoice is marked paid. |
 | A campaign was sent | A campaign finishes sending. |
 | A page was published | A page goes live. |

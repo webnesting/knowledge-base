@@ -26,7 +26,7 @@ Before you can start creating events, you need to turn on the module.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
 
-Once enabled, **Events** appears in your site menu, below **Pages**. The **Add** panel in the Website Builder also gets **Event List** and **Event Detail** blocks. You are ready to start creating events.
+Once enabled, **Events** appears in your site menu, below **Pages**. The **Add** panel in the builder also gets **Event List** and **Event Detail** blocks. You are ready to start creating events.
 
 > **Tip:** The Events module includes showings (multiple dates/times) and ticketing at no extra cost. Everything you need to manage events is included.
 
@@ -83,7 +83,7 @@ A featured image represents your event visually. It appears on the event page an
 
 1. On the **Event** tab, find **Image**.
 2. Click **Add Image** to open the media picker.
-3. Choose an image from your File Manager, or upload a new one.
+3. Choose an image from **Files**, or upload a new one.
 4. The image will be attached to your event.
 
 > **Tip:** Use a high-quality photo that gives people a feel for your event. A photo from a past event, the venue, or the activity itself works great.
@@ -232,7 +232,7 @@ To rename or delete a category, select **View All Event Categories** under the e
 
 ## Displaying Events on Your Site
 
-To show your events to visitors, you add event components to your pages using the Website Builder.
+To show your events to visitors, you add event components to your pages using the builder.
 
 ### Adding an Event List to a Page
 

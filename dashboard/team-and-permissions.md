@@ -249,7 +249,7 @@ The **Site** list tags a role that has a limit with **Limited to micro sites**. 
 
 A person whose role allows only micro sites in the Trash or removed micro sites, or whose role needs the Micro Sites module while it is off, sees why on the site's card. The card asks them to contact a workspace owner. You can give them access again by restoring the micro site, turning the module back on, or changing the role.
 
-The site styles apply to the whole site, so only a person who can edit pages on the **Main site** can change them in the Builder. See [Styling elements](../website-builder/styling-elements.md#site-styles-and-micro-site-roles).
+The site styles apply to the whole site, so only a person who can edit pages on the **Main site** can change them in the builder. See [Styling elements](../website-builder/styling-elements.md#site-styles-and-micro-site-roles).
 
 If two people change the same role at the same moment, the second person sees "Another change to this role is in progress. Try again in a moment." Save again after a few seconds.
 
@@ -259,7 +259,7 @@ When you pick a site, the matrix has a **Builder Access** group. It sets what a 
 
 | Row | What it controls |
 |-----|------------------|
-| Page Editor | Edit pages and layouts in the Web Builder. |
+| Page Editor | Edit pages and layouts in the builder. |
 | Synced Sections | Make and edit synced sections. |
 | Custom Code | Add or change code in an HTML component, in **Site Settings → Code from Other Services** and **Security Policy**, in a page's **Custom Code** group (**Edit Custom Code**), in **SEO Defaults → Code for every page's `<head>`**, and your own CSS in the builder (**Styles → Site stylesheet**), and publish that CSS. This code runs for every visitor to your site, so give it only to people you trust. With **Read** only, a person sees that code but cannot change it. |
 

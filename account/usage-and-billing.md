@@ -264,7 +264,7 @@ A site on a paid plan can show a small "Powered by WebNesting" link at the botto
 
 ### Storage is shared
 
-All your storage is one pool for the whole workspace. It is the storage of each Websites plan, plus 2 GB for each paid Marketing, Helpdesk, Tasks or API plan. Your site files, helpdesk attachments and form uploads all use the same pool. A workspace with no paid plan has 500 MB for each site you are still building. Credits do not pay for more: go live to get more storage.
+All your storage is one pool for the whole workspace. It is the storage of each Websites plan, plus 2 GB for each paid Marketing, Helpdesk, Tasks or API plan. Your site files, Helpdesk attachments and form uploads all use the same pool. A workspace with no paid plan has 500 MB for each site you are still building. Credits do not pay for more: go live to get more storage.
 
 ---
 
@@ -341,7 +341,7 @@ Bandwidth is counted for each site, not for the whole workspace. It is the data 
 
 Your site, its pages and its files stay safe while it is held, and you can keep editing. If a site stays held for **30 days**, we email you again. Search engines can lower a site that stays unavailable for a long time.
 
-While a site is held, its pages do not open. The pictures and videos in **Files** are not touched: they keep loading, in **Files**, in the Builder and anywhere else they are linked, and they still count toward bandwidth. Your other sites keep working. When the hold ends, the site comes back within a few minutes.
+While a site is held, its pages do not open. The pictures and videos in **Files** are not touched: they keep loading, in **Files**, in the builder and anywhere else they are linked, and they still count toward bandwidth. Your other sites keep working. When the hold ends, the site comes back within a few minutes.
 
 ### Extra usage on your next bill
 
@@ -350,8 +350,8 @@ Some use is counted only after it happens, and some use never stops, so a limit 
 - the website bandwidth of each site, the 15% extra of a paid site included;
 - files sent from your workspace media library (not from a site), which keep loading at a limit;
 - the data your API calls send;
-- helpdesk attachments and form uploads;
-- helpdesk tickets past your plan, because Helpdesk never stops;
+- Helpdesk attachments and form uploads;
+- Helpdesk tickets past your plan, because Helpdesk never stops;
 - storage and open tasks you still have above your plan on the 1st.
 
 Credits pay for this use first. What credits did not pay for is extra usage, and you pay it on your next bill:

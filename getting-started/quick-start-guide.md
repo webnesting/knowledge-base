@@ -24,7 +24,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 1. In the site menu on the left, find **Website Builder** at the bottom of the panel.
 2. Select it to open the visual editor.
-3. The Website Builder loads your homepage in the main editing area, with controls along the top and a panel rail down the right side.
+3. The builder loads your homepage in the main editing area, with controls along the top and a panel rail down the right side.
 
 ![The Website Builder interface with the canvas, the toolbar and the panel rail](../images/getting-started/builder-first-open.png)
 

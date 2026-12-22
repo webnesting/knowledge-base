@@ -11,19 +11,19 @@ The Website Builder is where you design and create your web pages. It is a visua
 1. Log in and open the site you want to work on.
 2. In the site menu on the left, click **Website Builder** (it sits at the bottom of the panel).
 
-The Builder opens full-screen, giving you a complete workspace to design in.
+The builder opens full-screen, giving you a complete workspace to design in.
 
-> **Tip:** The Builder opens on your homepage by default. Use its **Pages** panel to jump to whichever page you actually want to work on.
+> **Tip:** The builder opens on your homepage by default. Use its **Pages** panel to jump to whichever page you actually want to work on.
 
 ### If you can view pages but not edit them
 
-If a workspace owner has let you view a site's pages without letting you change them, the Builder opens as a **View only** preview instead of the editing tools. You can read the page, click **Compare to published** to see the draft next to the live page, or click **Open in new tab**. **Close** takes you back to the site dashboard. To make changes, ask a workspace owner to give you edit access to the Website Builder.
+If a workspace owner has let you view a site's pages without letting you change them, the builder opens as a **View only** preview instead of the editing tools. You can read the page, click **Compare to published** to see the draft next to the live page, or click **Open in new tab**. **Close** takes you back to the site dashboard. To make changes, ask a workspace owner to give you edit access to the Website Builder.
 
 ---
 
 ## Tour of the Interface
 
-When the Builder opens, you will see three main areas. Here is what each one does.
+When the builder opens, you will see three main areas. Here is what each one does.
 
 ![The Website Builder interface showing the canvas, toolbar, and panel rail](../images/website-builder/builder-overview.png)
 
@@ -39,9 +39,9 @@ You can:
 
 The Canvas updates instantly as you make changes.
 
-When you pick a device width that is wider than the Canvas, the Builder zooms out so the whole page fits. It zooms out again when you make the window narrower. The zoom box in the top toolbar shows the zoom. On a tablet or phone the zoom box moves into the **More tools** menu, and a small chip next to the screen sizes shows the zoom instead, such as "50%".
+When you pick a device width that is wider than the Canvas, the builder zooms out so the whole page fits. It zooms out again when you make the window narrower. The zoom box in the top toolbar shows the zoom. On a tablet or phone the zoom box moves into the **More tools** menu, and a small chip next to the screen sizes shows the zoom instead, such as "50%".
 
-The Builder opens ready to edit both your page **and** its shared header and footer, so you can fix a nav link or a footer address without switching anywhere else.
+The builder opens ready to edit both your page **and** its shared header and footer, so you can fix a nav link or a footer address without switching anywhere else.
 
 **Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan.
 
@@ -68,7 +68,7 @@ The toolbar along the top of the screen holds your main controls:
 - **Save draft**: the disk icon. It saves your work as a draft
 - **Publish** -- Makes your changes live
 
-The toolbar always stays on one line. When the Builder has less room, some tools move into the **More** button (three dots), just left of **Publish**:
+The toolbar always stays on one line. When the builder has less room, some tools move into the **More** button (three dots), just left of **Publish**:
 
 - **On a smaller laptop screen**, with side panels open, the save status shows only its cloud icon. Point at it to read the status. **Preview motion** and **Manage breakpoints** move into **More**.
 - **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in words, such as **Every screen size**. **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**. **Edit mode**, **Add section** and **Canvas View** stay in the toolbar. When space is tight, the edit mode becomes one button with a menu, and **Canvas View** moves into **More**.
@@ -95,13 +95,13 @@ Everything else lives in a single column of icon buttons down the **right** side
 
 Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a screen narrower than 1024 pixels, a panel opens over the page with its name and a **×** at the top. Select **×** to close it. The panel ends above the bar under the page.
 
-On a window narrower than 1200px, such as a tablet, the workspace menu on the far left opens over the Builder instead of pushing it aside. The page you build keeps its room. The menu is pinned again when you leave the Builder or widen the window.
+On a window narrower than 1200px, such as a tablet, the workspace menu on the far left opens over the builder instead of pushing it aside. The page you build keeps its room. The menu is pinned again when you leave the builder or widen the window.
 
-> **Tip:** **Settings** and **Styles** need something selected before they have anything to show. If they look greyed out, click an element on your page first.
+> **Tip:** **Settings** and **Styles** need something selected before they have anything to show. If they look grayed out, click an element on your page first.
 
 ---
 
-## How the Builder Works
+## How the builder Works
 
 Building a page follows a simple pattern. Here is the basic workflow:
 
@@ -117,15 +117,15 @@ That is the entire process. Pick, place, edit, style, publish.
 
 ## Switching Between Pages
 
-You do not need to leave the Builder to work on a different page.
+You do not need to leave the builder to work on a different page.
 
 1. Click **Pages** in the panel rail on the right.
 2. You will see every page on your site.
 3. Click the page you want to switch to.
 
-The Builder will load that page so you can start editing it right away.
+The builder will load that page so you can start editing it right away.
 
-You can also create a page without leaving the Builder: use the **New page** button at the top of the Pages panel, or the shortcuts on each page row to add a sub-page under it or open its settings (rename, layout, menus, SEO). Any unsaved canvas work is saved first, and after creating you land straight on the new page.
+You can also create a page without leaving the builder: use the **New page** button at the top of the Pages panel, or the shortcuts on each page row to add a sub-page under it or open its settings (rename, layout, menus, SEO). Any unsaved canvas work is saved first, and after creating you land straight on the new page.
 
 > **Tip:** In Canvas View you can skip switching altogether -- add several pages as frames and edit them side by side.
 
@@ -139,7 +139,7 @@ There is an important difference between saving and publishing:
 
 - When you click **Save draft**, your changes are stored safely but are **not visible to your website visitors**.
 - Think of it as saving a draft. You can come back later, make more changes, and save again as many times as you like.
-- The Builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand. If you go to another page before that save, the Builder saves first.
+- The builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand. If you go to another page before that save, the builder saves first.
 - Drafts belong to the site, not to you personally -- teammates with builder access see the same draft, and can edit the same page alongside you.
 
 ### Publishing (Live)
@@ -160,13 +160,13 @@ Undo only ever undoes **your own** changes -- pressing Cmd+Z will never roll bac
 
 ### When an AI Tool Edits the Page
 
-If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md), it can change a page while you have it open in the Builder. You see its changes appear live, the same way you see a teammate's.
+If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md), it can change a page while you have it open in the builder. You see its changes appear live, the same way you see a teammate's.
 
 - **A chip in the top toolbar shows the AI.** It appears next to the teammate avatars and carries a magic-wand badge. Its name says whose AI it is and which model it uses, for example "Alex Rivera via Claude Opus 4". When the app does not say which model, the chip shows the app's name instead. A small "reported by the app" note marks a model name that came from the app, not from WebNesting.
 - **The elements it is changing get an outline** while it works, so you can see where it is.
 - **Click the chip to see what it did.** The panel shows which page it is working on, how many elements it changed, and when.
 - **Revert its last change.** Click **Revert last change** in the panel. Everything that one change did goes back -- text, settings, styles, added and removed elements. Edits that you and your teammates made to other elements stay as they are. Changed your mind? Press Cmd+Z (Ctrl+Z on Windows) to bring the change back.
-- **Pause AI edits on a page.** Click **Pause AI on this page**. Every AI tool then stops changing that page: its elements and their own styles, its text in every language, its settings (such as the title, address and search text), its custom code and the synced sections on it. An AI tool also can't publish, delete or restore the page. A synced section on a paused page is paused for AI tools everywhere it is used. The layout (for example the header and footer), the theme and class styles stay open to AI tools, because other pages use them. Point at the button to see this. Anyone else in the Builder sees that it is paused and who paused it. The AI is told the page is paused, so it can tell the person using it. While the page is paused, the toolbar keeps a chip with a pause badge, even when no AI tool is working, so anyone who can edit the page can open it and click **Resume AI** to let AI tools edit the page again.
+- **Pause AI edits on a page.** Click **Pause AI on this page**. Every AI tool then stops changing that page: its elements and their own styles, its text in every language, its settings (such as the title, address and search text), its custom code and the synced sections on it. An AI tool also can't publish, delete or restore the page. A synced section on a paused page is paused for AI tools everywhere it is used. The layout (for example the header and footer), the theme and class styles stay open to AI tools, because other pages use them. Point at the button to see this. Anyone else in the builder sees that it is paused and who paused it. The AI is told the page is paused, so it can tell the person using it. While the page is paused, the toolbar keeps a chip with a pause badge, even when no AI tool is working, so anyone who can edit the page can open it and click **Resume AI** to let AI tools edit the page again.
 - **You get a notice.** When an AI tool changes a page you have open, the bell in the top bar gets a notice with a link back to the page. Every AI change also shows in the **Activity Log**.
 
 To revert or pause, you need permission to edit the page. If you can only view it, the panel tells you to ask a teammate who can edit it.
@@ -175,7 +175,7 @@ To revert or pause, you need permission to edit the page. If you can only view i
 
 ## Next Steps
 
-Now that you know your way around the Builder, here are some good places to go next:
+Now that you know your way around the builder, here are some good places to go next:
 
 - **[Adding components](adding-components.md)**: Learn about all the different building blocks you can add to your pages
 - **[Editing content](editing-content.md)**: Learn how to edit text, images, buttons, and other content on your page

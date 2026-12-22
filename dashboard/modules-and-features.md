@@ -99,7 +99,7 @@ Here is how it works:
 - **Add a slot partway through the month** and you pay only for the days left. After that it renews on the 1st with your other plans.
 - **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the 1st, when the lower plan and its extra slots start.
 - **Extra slot prices appear on your plan invoice.**
-- **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a grey **Coming soon** label and a greyed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
+- **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
 
 > **Tip:** Visit the **Billing** section of your account to see exactly what you are being charged for each month.
 
@@ -159,7 +159,7 @@ When you enable the Events module, you also get support for event showings and t
 Events are laid out the way concert halls and venues show them, in your theme's colors, fonts and card style.
 
 - **Event List** shows a grid of cards. Each card has the event's first picture, a calendar badge with the date, the title and tagline, a status such as **On sale now**, and **Buy tickets** and **More info** buttons.
-- Choose which events a list shows with its **Show** setting: **Upcoming** (the start), **Past** or **All**. An upcoming event has a date still to come, or no date yet. For a "Past events" page, add an Event List block and set **Show** to **Past**. Past events are greyed out.
+- Choose which events a list shows with its **Show** setting: **Upcoming** (the start), **Past** or **All**. An upcoming event has a date still to come, or no date yet. For a "Past events" page, add an Event List block and set **Show** to **Past**. Past events are grayed out.
 - **Views visitors can pick** sets how visitors see the events: **Grid** (cards), **List** (one row per event) and **Calendar** (a month at a time, with arrows to the months before and after). Pick two or more and visitors get a button for each. Pick one and no buttons show. **Opens in** picks the view a visitor sees first. That view always shows, even when you did not tick it, and then it gets a button too. On a phone, the calendar shows only the days that have events, as a list.
 - **Events at a time** sets how many events show first (12 to start). **More events** sets how visitors see the rest: a **Load more events** button (the start), **Page numbers**, **Load as visitors scroll**, or **None** to show only the first ones.
 - The list's **Theme color** (**Primary** or **Secondary**) changes the color of the dates, the buttons and the view buttons. It adds no background behind the cards.
@@ -204,7 +204,7 @@ What you get when you enable it:
 
 **Refuse past dates.** On a Date or Date & Time question, add the rule **Earliest date: today**. Visitors then cannot pick a day that has passed.
 
-**Forms that open a helpdesk ticket.** The ticket's title is what the visitor wrote under Subject, or their name if the form has no Subject question. The form's name is a tag on the ticket, so you can still find every ticket from one form.
+**Forms that open a Helpdesk ticket.** The ticket's title is what the visitor wrote under Subject, or their name if the form has no Subject question. The form's name is a tag on the ticket, so you can still find every ticket from one form.
 
 A form that still gets junk can ask for a bot check. Open the form, go to Settings and set Bot check to Cloudflare Turnstile. Visitors then see a small box above the Send button, and most pass it with no click. If the check fails, or a blocker hides the box, the visitor reads a short message and the form is not sent. The first time a visitor uses that form, their browser loads a script from Cloudflare. The default, Standard (hidden checks only), loads nothing from outside your site.
 
@@ -230,7 +230,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **What the automatic reply says.** The automatic reply tells the visitor you got their message. It repeats their answers only where your own reply text names them. We cut such an answer to 100 characters and leave out any web address in it, so nobody can use your form to send their own message to someone else.
 
-**Files from visitors, per day.** Your workspace takes in up to 2 GB of files a day from form visitors and incoming helpdesk email together. After that you still get every message, but its files are not kept until the next day. The visitor reads "Your files did not come through. Please send them another way." The workspace owner gets one email that day.
+**Files from visitors, per day.** Your workspace takes in up to 2 GB of files a day from form visitors and incoming Helpdesk email together. After that you still get every message, but its files are not kept until the next day. The visitor reads "Your files did not come through. Please send them another way." The workspace owner gets one email that day.
 
 **When automatic replies come back.** Someone can type made-up addresses into your form. If too many of its automatic replies go to addresses that do not work, or get marked as spam, we pause that form's automatic reply and email the workspace owner. The form still works and you get every message. To start the replies again:
 

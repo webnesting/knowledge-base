@@ -77,7 +77,7 @@ You can delete a website that is not live and has no plan or add-on. You need pe
 
 A live website has no **Delete Website** button: take it offline first. A website with a plan or add-on: cancel the plan first. The **Sites** page has no delete button.
 
-**Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in your Media library, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Settings** > **Modules**.
+**Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in **Files**, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Settings** > **Modules**.
 
 > **Tip:** If you're unsure, keep the site. You can ask Support to remove it later. To give a site to someone else, see [Moving a site to someone else](moving-a-site-to-someone-else.md). To close a whole workspace, see [Closing your workspace or account](closing-your-account.md).
 

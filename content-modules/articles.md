@@ -26,7 +26,7 @@ Before you can start writing articles, you need to turn on the Articles module.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
 
-Once enabled, **Articles** appears under **Pages** in your site menu. This is where you create and manage all your articles. The **Add** panel in the Website Builder also gets **Article List** and **Article Detail** blocks.
+Once enabled, **Articles** appears under **Pages** in your site menu. This is where you create and manage all your articles. The **Add** panel in the builder also gets **Article List** and **Article Detail** blocks.
 
 ![The site menu with Articles under Pages](../images/content-modules/articles-site-menu.png)
 
@@ -94,7 +94,7 @@ A featured image appears at the top of your article and in article lists. It is 
 
 1. On the **Article** tab, find **Image** in the **Media** group.
 2. Click **Add Image** to open the media picker.
-3. Choose an image from your File Manager, or upload a new one.
+3. Choose an image from **Files**, or upload a new one.
 4. The image will be attached to your article.
 
 > **Tip:** Choose an eye-catching image that relates to your article's topic. Articles with images get more clicks and look more professional in lists.
@@ -135,7 +135,7 @@ To give a post its category and tags:
 
 Under each field, **View all categories** and **View all tags** open the full lists.
 
-Each category and each tag has its own page on your site. The page shows the name as a heading and lists the posts in it. To change how these pages look, open one in the Website Builder (see [Categories and tags](../website-builder/editing-content.md#categories-and-tags)). Your AI assistant can read and set a post's category and tags too.
+Each category and each tag has its own page on your site. The page shows the name as a heading and lists the posts in it. To change how these pages look, open one in the builder (see [Categories and tags](../website-builder/editing-content.md#categories-and-tags)). Your AI assistant can read and set a post's category and tags too.
 
 > **Note:** When you turn off Tags (or Categories), its field leaves the post editor. WebNesting keeps your tags and their links to posts, read-only. Turn the module back on and each post shows its tags again. Deleting a tag takes it off every post.
 
@@ -237,7 +237,7 @@ Changed your mind? You can bring back deleted articles.
 
 ## Displaying Articles on Your Site
 
-Creating articles in your dashboard is just the first step. To show them to your visitors, you need to add article components to your pages using the Website Builder.
+Creating articles in your dashboard is just the first step. To show them to your visitors, you need to add article components to your pages using the builder.
 
 ### Adding an Article List to a Page
 

@@ -2,24 +2,24 @@
 
 **Last verified:** 2026-12-19 1:01pm
 
-The File Manager is where every file in your workspace lives — images, videos, documents, helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
+**Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
 ---
 
 ## See Your Storage on Your Dashboard
 
-On your workspace home, click **Add Widget** and choose **Media Library**. It shows how many files you have, how much storage they use and a bar for each file type. **Open Media Library** opens the File Manager. You need permission to see **Files**.
+On your workspace home, click **Add Widget** and choose **Media Library**. It shows how many files you have, how much storage they use and a bar for each file type. **Open Media Library** opens **Files**. You need permission to see **Files**.
 
 ## Where to Find Your Files
 
-There are two ways to open the File Manager:
+There are two ways to open **Files**:
 
-- **The Files button** — Click **Files** in the top bar of your workspace. It opens the File Manager from anywhere, for organizing, uploading, and cleaning up.
-- **The picker** — Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), the same File Manager opens so you can pick a file.
+- **The Files button** — Click **Files** in the top bar of your workspace. It opens **Files** from anywhere, for organizing, uploading, and cleaning up.
+- **The picker** — Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), **Files** opens too, so you can pick a file.
 
 Both show the same files and folders.
 
-![The File Manager showing a grid of pictures, with search, a file type filter, sorting, and the storage total on the right](../images/dashboard/media-manager.png)
+![Files showing a grid of pictures, with search, a file type filter, sorting, and the storage total on the right](../images/dashboard/media-manager.png)
 
 Above your files, **Search files…** finds a file by name.
 
@@ -40,7 +40,7 @@ Everything starts at **Root** — the top of your workspace's file tree. Inside 
 - **A folder for each of your sites** — files that belong to a specific website.
 - **Your own folders** — create as many as you like, nested however you like.
 - **Managed folders** (marked with a small lock) — folders WebNesting creates and manages for you:
-  - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. If your workspace has team visibility on, you see only the attachments of tickets you can open. The File Manager's totals count only those, and a site's logo or image setting can't use an attachment you can't see.
+  - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. If your workspace has team visibility on, you see only the attachments of tickets you can open. The totals in **Files** count only those, and a site's logo or image setting can't use an attachment you can't see.
   - **Form Uploads**: files visitors upload through your forms, organized by form.
 
 Managed folders can't be renamed or deleted (files land in them automatically), but you can open them, download from them, and even store your own files in them.
@@ -86,7 +86,7 @@ When you select more than one file, a bar appears above the grid with **Move to 
 
 Click any file to open its detail panel, showing:
 
-![A picture selected in the File Manager, with its Title, Alt Text, decorative option and the crop point in the panel on the right](../images/dashboard/media-library-file-details.png)
+![A picture selected in Files, with its Title, Alt Text, decorative option and the crop point in the panel on the right](../images/dashboard/media-library-file-details.png)
 
 - A preview of the file.
 - Editable **Title**, **Alt Text**, and **Description**. **Alt Text** is what a screen reader says about a picture; **Description** shows with the picture on your site, as its caption.
@@ -96,7 +96,7 @@ Click any file to open its detail panel, showing:
 - The file's name, size, type, and upload date.
 - Where the file came from — for example "Email attachment (Helpdesk)" or "Form upload".
 - Its virus-scan status.
-- **Referenced by** — the helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
+- **Referenced by** — the Helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
 
 At the bottom of the panel are four buttons: **Open** shows the file in a new tab, **Move** picks another folder, **Public** or **Private** switches who can see it, and **Delete** removes it.
 
@@ -104,7 +104,7 @@ At the bottom of the panel are four buttons: **Open** shows the file in a new ta
 
 > **Tip:** Always add alt text to your images. It makes your site more accessible to people using screen readers, and it can improve your search engine ranking. To find the pictures that still need it, choose **Missing Alt Text** in the file type list above your files. A picture leaves that list when you give it alt text or mark it decorative, and you move on to another file.
 
-When you choose a picture with no alt text for a page, the File Manager asks for its alt text once, above **Select**. You can type it there, mark the picture decorative, or skip it. See **[Accessibility guide](../website-builder/accessibility-guide.md)**.
+When you choose a picture with no alt text for a page, **Files** asks for its alt text once, above **Select**. You can type it there, mark the picture decorative, or skip it. See **[Accessibility guide](../website-builder/accessibility-guide.md)**.
 
 On a tablet or phone, the detail panel shows under your files: choose a file, then scroll down to edit it.
 
@@ -112,7 +112,7 @@ On a tablet or phone, the detail panel shows under your files: choose a file, th
 
 A page often shows a photo in a box of a different shape (a wide banner, a square card, a slideshow), so part of the photo is cut off. **Where should this crop from?** lets you choose the part that must stay in view:
 
-1. Click the photo in the File Manager.
+1. Click the photo in **Files**.
 2. Drag the dot onto the part that matters, such as a face or a product.
 3. Check the three shapes under the photo: **Square**, **Wide** and **Tall** show how a page will crop it.
 
@@ -132,7 +132,7 @@ Every file is either **public** or **private**:
 - **Public** files can appear on your published websites — page images, backgrounds, downloads.
 - **Private** files (marked with a lock) are never publicly reachable. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
 
-When you're picking a file for a public page (for example in the website builder), private files appear greyed out — they can't be placed on a public site.
+When you're picking a file for a public page (for example in the website builder), private files appear grayed out — they can't be placed on a public site.
 
 A private file that arrived by email or a form can be of a type that Files does not accept, such as a web page or a program. You can download it, but you can't make it public. WebNesting says "That file type cannot be made public."
 
@@ -142,7 +142,7 @@ A private file that arrived by email or a form can be of a type that Files does 
 
 Every file is scanned for viruses, but the rules differ by where it came from:
 
-- **Files from outside** (helpdesk email attachments and form uploads) stay locked until their scan comes back clean. Until then they show a badge, and you can't download or pick them.
+- **Files from outside** (Helpdesk email attachments and form uploads) stay locked until their scan comes back clean. Until then they show a badge, and you can't download or pick them.
 - **Files you upload** are ready to use at once. The scan runs in the background, and we lock the file if it finds malware.
 
 Click a file to see its scan result in the detail panel:
@@ -164,7 +164,7 @@ When the scan finds malware in a public file, the file becomes private and stops
 1. Click the file you want to delete.
 2. Click **Delete** in the detail panel and confirm.
 
-If the file is attached to a helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking — but the file itself (and its storage usage) is gone.
+If the file is attached to a Helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking — but the file itself (and its storage usage) is gone.
 
 **Important:** If a file is used on a page of your site, deleting it will leave a broken image or missing file in its place. Check the file's "Referenced by" list first.
 
@@ -202,7 +202,7 @@ The smaller copies count toward your storage, and they are deleted with the vide
 
 **A pause badge on a video.** When WebNesting pauses video playback for billing, each public video in Files shows a pause badge. Its details say **Playback: Paused on your sites. See the Billing page.** The video stays in Files, and you can still open and use it in the editor. Only visitors to your sites cannot play it. The **Billing** page says why playback is paused and how to bring it back. See [Paused sites and videos](billing-and-usage.md#paused-sites-and-videos).
 
-**A site held at its bandwidth limit leaves your files alone.** The site's pages do not open for visitors, but its pictures, documents and videos show no pause badge. Files still shows their previews, and the Builder still shows them. See [Website bandwidth for each site](../account/usage-and-billing.md#website-bandwidth-for-each-site).
+**A site held at its bandwidth limit leaves your files alone.** The site's pages do not open for visitors, but its pictures, documents and videos show no pause badge. Files still shows their previews, and the builder still shows them. See [Website bandwidth for each site](../account/usage-and-billing.md#website-bandwidth-for-each-site).
 
 ### Documents
 - PDF, Word, Excel, PowerPoint

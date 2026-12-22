@@ -49,7 +49,7 @@ Alt text (short for "alternative text") is a written description of an image. It
 
 ### How to Add Alt Text
 
-1. Open your page in the Website Builder.
+1. Open your page in the builder.
 2. Click on the image you want to describe.
 3. Find the box under **Picture description** in the image settings panel. It is where the cursor lands when you choose a picture.
 4. Type a clear, brief description of what the image shows.
@@ -61,17 +61,17 @@ For a detailed walkthrough of image settings, see **[Editing content](editing-co
 
 ### When You Choose a Picture
 
-When you choose a picture that has no alt text, the File Manager asks for it. A short box shows under your files, above **Select**, with one line for each chosen picture that needs alt text.
+When you choose a picture that has no alt text, **Files** asks for it. A short box shows under your files, above **Select**, with one line for each chosen picture that needs alt text.
 
 - Type the alt text in the line. It saves when you press Enter or move on, and "Saved to this picture" shows under it.
 - Tick **This image is decorative (no alt text needed)** for a picture that only adds looks (see below).
 - You can skip it. **Select** adds the pictures either way.
 
-The File Manager asks once for each picture. If you skip a picture, it does not ask again. It asks again only if you later delete that picture's alt text. When you choose many pictures, the box shows up to three lines (fewer on a phone) and you scroll it for the rest.
+**Files** asks once for each picture. If you skip a picture, it does not ask again. It asks again only if you later delete that picture's alt text. When you choose many pictures, the box shows up to three lines (fewer on a phone) and you scroll it for the rest.
 
 ### Finding Pictures Without Alt Text
 
-In the File Manager, choose **Missing Alt Text** in the file type list. It shows every picture in your files that has no alt text and is not marked decorative. Click a picture, type its alt text, then click the next one. The fixed picture leaves the list.
+In **Files**, choose **Missing Alt Text** in the file type list. It shows every picture in your files that has no alt text and is not marked decorative. Click a picture, type its alt text, then click the next one. The fixed picture leaves the list.
 
 ### Tips for Writing Good Alt Text
 
@@ -82,11 +82,11 @@ In the File Manager, choose **Missing Alt Text** in the file type list. It shows
 
 ### Decorative Images
 
-Some images are purely decorative -- they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in the File Manager, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
+Some images are purely decorative -- they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in **Files**, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
 
-To mark a picture decorative on one page only, select it in the Website Builder and switch on **This image is decorative** under **Picture description**. The picture keeps its alt text in the File Manager and other pages still use it.
+To mark a picture decorative on one page only, select it in the builder and switch on **This image is decorative** under **Picture description**. The picture keeps its alt text in **Files** and other pages still use it.
 
-If the picture already has alt text, the File Manager keeps it but does not use it while the box is ticked. If you type new alt text for a decorative picture, the File Manager unticks the box for you.
+If the picture already has alt text, **Files** keeps it but does not use it while the box is ticked. If you type new alt text for a decorative picture, **Files** unticks the box for you.
 
 ---
 
@@ -231,7 +231,7 @@ If your site includes forms, make sure every form field has a visible label. Pla
 
 Use this checklist to review your site before publishing. It covers the most impactful things you can do to make your site accessible.
 
-- Every image has descriptive alt text, or is marked decorative (**Missing Alt Text** in the File Manager shows the ones left)
+- Every image has descriptive alt text, or is marked decorative (**Missing Alt Text** in **Files** shows the ones left)
 - Headings are used in proper order (Heading 1, then Heading 2, then Heading 3) without skipping levels
 - Text has strong contrast against its background (dark on light or light on dark)
 - All links have descriptive text that makes sense on its own

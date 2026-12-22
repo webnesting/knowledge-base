@@ -47,7 +47,7 @@ After each save, a dot shows at the top of the builder.
 | Amber | The checks found small problems. |
 | Red | The checks found a serious problem. |
 | Checking... | The checks are still running. This takes a few seconds. |
-| Grey | The checks could not run this time. Save again in a moment. |
+| Gray | The checks could not run this time. Save again in a moment. |
 
 A count sits next to the dot. Select the dot to open **Site Audit**. The group **Checks on your saved page** lists each problem and says "Checked saved draft at" with the time.
 
@@ -112,7 +112,7 @@ To connect an assistant, see [Connecting AI tools](../dashboard/connecting-ai-to
 
 | What you see | What to do |
 |---|---|
-| A grey dot | Save again. If it stays grey, wait a minute and try once more. |
+| A gray dot | Save again. If it stays gray, wait a minute and try once more. |
 | Checking... for a long time | Reload the page, then save again. |
 | A problem you cannot find on the page | Select **Show on page**. If it points at nothing, report the check. |
 | You cannot change the level | Ask the site owner, a site admin or the workspace owner. |

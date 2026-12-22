@@ -110,16 +110,16 @@ Images work best as **JPG**, **PNG**, **GIF**, **SVG**, or **WebP**. Other forma
 2. If it is not one of the supported formats, convert it to JPG or PNG using any image editing tool or free online converter.
 3. Upload the converted image to your **Files**.
 
-### Image Was Deleted from the File Manager
+### Image Was Deleted from Files
 
-If you (or a team member) deleted an image from the File Manager, any page that used that image will show a broken image.
+If you (or a team member) deleted an image from **Files**, any page that used that image will show a broken image.
 
 1. Select **Files** in the top bar and search for the image.
 2. If it is no longer there, upload the image again.
 3. Open the affected page in the **Website Builder**.
 4. Select the broken image element and replace it with the newly uploaded file.
 
-> **Tip:** Before deleting files from the File Manager, check if they are being used on any pages. Deleting a file that is in use will break those pages. For more on managing your files, see [Files](../dashboard/media-library.md).
+> **Tip:** Before deleting files from **Files**, check if they are being used on any pages. Deleting a file that is in use will break those pages. For more on managing your files, see [Files](../dashboard/media-library.md).
 
 ---
 
@@ -223,7 +223,7 @@ After your DNS connects successfully, WebNesting automatically sets up an SSL ce
 
 We have all been there. Here is what you can do depending on the situation.
 
-### Just Happened in the Builder
+### Just Happened in the builder
 
 If you just deleted something and are still in the builder, undo it right away.
 

@@ -38,6 +38,6 @@ You are done when you can tick all six boxes.
 
 ## Tell us what went wrong
 
-Click the **⋮** menu in the top bar, then **Send Feedback…**. Pick what it is about (something is not working, an idea, or a question), say which step you were on and what you expected, and click **Send**. Your message goes to our helpdesk. If the answer is lost and you click **Send** again, we still get one message. Text you typed before your session ended is waiting in the box after you sign in. You can send 10 messages an hour, and the box shows its messages in your language. The box works on every screen.
+Click the **⋮** menu in the top bar, then **Send Feedback…**. Pick what it is about (something is not working, an idea, or a question), say which step you were on and what you expected, and click **Send**. Your message goes to our support team. If the answer is lost and you click **Send** again, we still get one message. Text you typed before your session ended is waiting in the box after you sign in. You can send 10 messages an hour, and the box shows its messages in your language. The box works on every screen.
 
 ![The top bar menu with Send Feedback… ringed below Workspace Settings](../images/getting-started/alpha-first-30-minutes-send-feedback.png) Before you write, you can check the [known issues and recent changes](https://webnesting.app/whats-new).

@@ -269,9 +269,9 @@ The trash lists only tables you may delete, so built-in tables never show there.
 Database tables and content modules work together. When you create a new table, it becomes available as a content type throughout your site. Here is what that means:
 
 - **Your table appears in the dashboard menu** -- Once created, you can manage entries for your table just like you manage pages, articles, or any other content.
-- **You can display table data on your pages** -- Use the Website Builder to add components that pull in and display data from your custom tables.
+- **You can display table data on your pages** -- Use the builder to add components that pull in and display data from your custom tables.
 - **Relationships link everything together** -- By connecting tables to each other (and to built-in modules), you create a web of related content that keeps your site organized and flexible.
 
 An AI tool you connect to WebNesting can also create tables, add and change columns, and add entries for you. See [Connecting an AI tool](connecting-ai-tools.md).
 
-In other words, the Database section is where you design the structure. The content modules are where you fill in the actual content. And the Website Builder is where you display that content to your visitors.
+In other words, the Database section is where you design the structure. The content modules are where you fill in the actual content. And the builder is where you display that content to your visitors.

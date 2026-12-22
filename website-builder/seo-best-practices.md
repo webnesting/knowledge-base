@@ -96,7 +96,7 @@ First, alt text makes your site accessible. Visitors who use screen readers (ass
 
 ### How to Add Alt Text in WebNesting
 
-1. Click on an image in the Website Builder to select it.
+1. Click on an image in the builder to select it.
 2. Find the **Alt** field in the image settings panel.
 3. Type a short, descriptive phrase that explains what the image shows.
 4. Save your changes.

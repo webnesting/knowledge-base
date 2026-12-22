@@ -37,13 +37,13 @@ If a site's paid Websites plan is not renewed, a new page, a duplicate or a dele
 
 ### Storage
 
-All your storage is one pool for the whole workspace. It is the storage of each Websites plan, plus 2 GB for each paid Marketing, Helpdesk, Tasks or API plan. It covers your own uploads (images, videos, documents), helpdesk ticket attachments, and files visitors upload through your forms. A workspace with no paid plan has 500 MB for each site you are still building.
+All your storage is one pool for the whole workspace. It is the storage of each Websites plan, plus 2 GB for each paid Marketing, Helpdesk, Tasks or API plan. It covers your own uploads (images, videos, documents), Helpdesk ticket attachments, and files visitors upload through your forms. A workspace with no paid plan has 500 MB for each site you are still building.
 
 A workspace with no paid plan cannot use credits for storage. When its pool is full, uploads are refused, and the Usage page says "Your free storage is full. Go live to get more storage." With a paid plan, credits pay for more storage when the pool is full. When the credits are gone too, uploads, imports and site publishing that add files are refused, and the message tells you what is used. Helpdesk attachments and form uploads are still stored and paid with credits.
 
 Files belonging to a product you have turned off still count while they are kept, and stop counting once they are deleted.
 
-> **Tip:** You can see and manage every stored file from the File Manager (click **Files** in the top bar). Helpdesk attachments live in the managed **Helpdesk** folder and visitor uploads in **Form Uploads**. Deleting files you no longer need frees room in the pool.
+> **Tip:** You can see and manage every stored file in **Files**, in the top bar. Helpdesk attachments live in the managed **Helpdesk** folder and visitor uploads in **Form Uploads**. Deleting files you no longer need frees room in the pool.
 
 ### Website bandwidth
 
@@ -65,7 +65,7 @@ Website bandwidth is the data one site sends to its visitors: its pages, picture
 
 **When a site is held.** When the bandwidth and the credits are used up, the site is held. A site you are still building free is held right away: its share link shows the unavailable page until the 1st or until the site goes live. A paid site keeps working for a further 15% of its plan's bandwidth, and is held after that. That 15% is not free: credits you buy later pay for it first, and the rest is [extra usage on your next bill](../account/usage-and-billing.md#extra-usage-on-your-next-bill). A held site's pages show a page that says the site is **temporarily unavailable**. Your site, its pages and its files are safe, and you can keep editing in your dashboard. The hold ends when you buy credits, move the site to a bigger plan, or the month starts over and the plan's bandwidth starts again. Search engines can lower a site that stays unavailable for a long time, which is why we email you after 30 days.
 
-While a site is held, its pages do not open. Its pictures, videos and other files are not touched: they keep loading, in **Files**, in the Builder and anywhere else they are linked, and they still count toward bandwidth. Your other sites keep working. When the hold ends, the site's pages come back within a few minutes. See [Website bandwidth for each site](../account/usage-and-billing.md#website-bandwidth-for-each-site).
+While a site is held, its pages do not open. Its pictures, videos and other files are not touched: they keep loading, in **Files**, in the builder and anywhere else they are linked, and they still count toward bandwidth. Your other sites keep working. When the hold ends, the site's pages come back within a few minutes. See [Website bandwidth for each site](../account/usage-and-billing.md#website-bandwidth-for-each-site).
 
 **See where it went.** On the **Usage** page, click the **Website Bandwidth** row. It shows the GB each website sent (bytes that belong to no site show as **Workspace media library**), and **Files that sent the most**: your top 5 files, each with a small picture, its type and where it is.
 

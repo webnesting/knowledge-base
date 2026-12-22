@@ -46,7 +46,7 @@ Add the values exactly as your list shows them. When you select **Verify Now**, 
 
 - MX records on your bare domain (`example.com`). They carry the mail you read every day, for example in Gmail or Microsoft 365. WebNesting never asks you to change them. If your mail stopped, an MX record changed. Put the old values back.
 - Your name servers. A change moves every record to another provider.
-- A record you did not add and do not recognise. Another service may use it. Ask the service first.
+- A record you did not add and do not recognize. Another service may use it. Ask the service first.
 
 ## Two common mistakes
 

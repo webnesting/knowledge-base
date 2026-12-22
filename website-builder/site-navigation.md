@@ -32,7 +32,7 @@ The header navigation is the main menu at the top of your site. It is usually th
 
 That page will now appear in the main navigation at the top of your site. **Header Secondary** is a second header menu, for layouts that show one.
 
-> **Shortcut:** In the Website Builder, click your header (or footer) and open **Settings**. Under **Which menu**, click **Edit this menu's pages**. Your Pages list opens showing only the pages in that menu.
+> **Shortcut:** In the builder, click your header (or footer) and open **Settings**. Under **Which menu**, click **Edit this menu's pages**. Your Pages list opens showing only the pages in that menu.
 
 ### Controlling the Order of Pages
 
@@ -226,7 +226,7 @@ Breadcrumbs are especially helpful on sites with many pages or deep page hierarc
 
 To add breadcrumbs to a page:
 
-1. Open the page in the Website Builder.
+1. Open the page in the builder.
 2. Open the **Add** panel and drag a **Breadcrumbs** component from the **Site modules** group onto the page.
 3. Place it near the top of the content area, below the header.
 

@@ -22,7 +22,7 @@ The header and footer usually stay the same across all pages on your site. The m
 
 Every header and footer layout can show every part. The layout only decides where each part sits and which parts are on to start with.
 
-1. In the Website Builder, click the header (or the footer). **Settings** opens.
+1. In the builder, click the header (or the footer). **Settings** opens.
 2. Turn each part on or off, and fill in its words.
 
 ![The header's Settings with rings on the Glass and Content width menus, above the Logo group](../images/website-builder/layouts-header-settings.png)
@@ -62,7 +62,7 @@ With **Dropdown** and three or more levels, **Third level opens** decides where 
 - **Under its item** -- they open in place, under their page.
 - **Beside its item** -- they open in a list next to their page, on the side with room. Rest the mouse on a page to open its list. With the keyboard, the right arrow opens a list, the left arrow closes it, and Escape goes back one level. On a phone, the pages still open under their item.
 
-Both settings change the page in the Website Builder at once.
+Both settings change the page in the builder at once.
 
 The header's **Settings** also has **Phone menu opens from**: **Right**, **Left**, **Top** or **Full screen**. On phones and small tablets, the menu sits behind a menu button and opens from this side. **Full screen** covers the whole screen with large, well-spaced links. With the **Minimal** layout, the menu button shows on every screen, so the full-screen menu opens on a computer too.
 
@@ -71,7 +71,7 @@ When your menu has pages under its items, **Phone menu sub-pages** decides how t
 - **Under the item** -- the pages open in a list under their item. This is how the phone menu has always worked.
 - **Slide in** -- tap the arrow next to an item, and its pages slide in on their own. A **Back** button at the top names the item and takes you back. Pages under those pages slide in the same way.
 
-Both settings change the page in the Website Builder at once. Open the phone view and tap the menu button to try them.
+Both settings change the page in the builder at once. Open the phone view and tap the menu button to try them.
 
 **Phone menu animation** decides how the phone menu opens and closes. It closes the same way it opened:
 
@@ -101,7 +101,7 @@ The footer's parts:
 - **Email sign-up**: **Show an email sign-up** adds a box where visitors type their email to join your list, with a heading and a short text of your own. It shows while your workspace has the Marketing product on.
 - **Details** -- your footer details (such as your address), the copyright line and an extra line of text. **Name in the copyright line** shows a name of your choice, such as your own on a personal site. Leave it empty to use your business name from Site Settings. Under **Extra text position**, choose **Left** to put the extra line first in the bottom bar, where a copyright line usually sits, or **Right** to keep it at the end.
 - **Locations**: turn it on to list your offices or stores. Under **Your locations**, add up to six. Each has a **Name**, an **Address** and an optional **Phone**. Each line of the address shows on its own line, and visitors tap a phone number to call it. The locations sit side by side where they fit, after your footer details.
-- **Award logos**: turn it on to show small logos, such as a license or an award. Under **Your award logos**, add up to six. Each has a **Picture**, a **Description** and an optional **Link**, such as the page that confirms the logo. Leave **Description** empty to use the picture's description from your media library. A logo with no description stays off your live site, because screen readers need words to read. The Website Builder shows such a logo faded, with a note.
+- **Award logos**: turn it on to show small logos, such as a license or an award. Under **Your award logos**, add up to six. Each has a **Picture**, a **Description** and an optional **Link**, such as the page that confirms the logo. Leave **Description** empty to use the picture's description from your media library. A logo with no description stays off your live site, because screen readers need words to read. The builder shows such a logo faded, with a note.
 - **Legal text**: a short paragraph of fine print, such as your license number or a note about prices. It sits with your award logos, above the copyright line.
 - **Links and switches** -- your social links, the language switcher and the light and dark switch.
 - **Button** -- a button with your own words and link.
@@ -112,13 +112,13 @@ The boxes for the top bar's message, the text under the logo, your footer detail
 
 The words you type here replace the header and footer text that used to be in **Site Settings → Content → Site Messages**. Your old words were moved here for you.
 
-**More than one language.** If your site has more than one language, pick the language in the language menu in the builder's top bar. Each box for words (the logo's text, the button's words, the top bar, the footer text and details, and the announcement bar) then shows that language's words. A box with no words yet shows your main language's words in grey. Type your own words to replace them. Visitors read your main language's words until you do. Every box shows the language you picked. With one language, you see the plain box.
+**More than one language.** If your site has more than one language, pick the language in the language menu in the builder's top bar. Each box for words (the logo's text, the button's words, the top bar, the footer text and details, and the announcement bar) then shows that language's words. A box with no words yet shows your main language's words in gray. Type your own words to replace them. Visitors read your main language's words until you do. Every box shows the language you picked. With one language, you see the plain box.
 
 ### Your header's and footer's colors and sizes
 
 Each header and footer can have its own colors, lines, sizes and text style. The rest of your site keeps your theme's look.
 
-1. In the Website Builder, click the header (or the footer). **Settings** opens.
+1. In the builder, click the header (or the footer). **Settings** opens.
 2. Open **Header colors**, **Header border and shadow**, **Header size and spacing** or **Header text**. The footer's groups start with **Footer**.
 3. Pick a color, or type a size in pixels. The page shows the change at once.
 4. Save the page.
@@ -134,7 +134,7 @@ Leave a box empty, or pick **Same as the theme**, to use your theme's value. A c
 
 ### A picture behind your header or footer
 
-1. In the Website Builder, click your header (or your footer). **Settings** opens.
+1. In the builder, click your header (or your footer). **Settings** opens.
 2. Open **Header colors** (or **Footer colors**) and pick a **Background picture** from your media library.
 3. Set **Picture color layer**, the color laid over the picture so your words stay readable. Leave it empty to use the **Background** color.
 4. Set **Picture color layer strength**. **Light** shows more of the picture. **Strong** hides more of it and reads best.
@@ -156,8 +156,8 @@ How it works:
 
 **Glass** is a switch every header layout has, and a header of your own too. Turn it on and your header lies over the top of your page, so your first section's picture or color shows through it. The header stays see-through until it sticks to the top of the screen. From then on it is a frosted bar with a thin line under it.
 
-1. In the Website Builder, click your header. **Settings** opens.
-2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, go to **Site Settings → Appearance → Header & Footer** and turn on **Glass header**. The **Site design** panel in the Website Builder has the same switch.
+1. In the builder, click your header. **Settings** opens.
+2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, go to **Site Settings → Appearance → Header & Footer** and turn on **Glass header**. The **Site design** panel in the builder has the same switch.
 3. Publish the page.
 
 How it works:
@@ -177,7 +177,7 @@ How it works:
 
 ### What your header does when visitors scroll
 
-1. In the Website Builder, click your header. **Settings** opens.
+1. In the builder, click your header. **Settings** opens.
 2. Under **When visitors scroll**, pick one:
    - **Stays and shrinks**: the header stays at the top. The announcement bar, the top bar and the small links above the menu scroll away, and on wide screens the header gets shorter and the logo smaller. This is the default.
    - **Stays as is**: the whole header stays at the top at its full size.
@@ -208,7 +208,7 @@ To make one page stand out in your main menu:
 
 A **Highlighted** page is bolder and underlined, in your menu's hover color. On a phone it stays in the phone bar, next to the menu button, while your header has no button there. In a header you made your own, a **Site details** block set to **Highlighted page (phone bar)** does this. **Make It My Own** adds it for you. A **Button** page looks like your theme's outline button, with your theme's corners, for a sale or an event. Only the top items of your main menu take these looks. Your second menu and your footer show the page as a normal link.
 
-Click your header in the Website Builder to find these in its **Settings**:
+Click your header in the builder to find these in its **Settings**:
 
 - **Second menu look** draws your second menu as **Links** (the default) or **Buttons**. With **Buttons**, the first page is your theme's button, the second its outline button, and the rest stay links. Put your most important page first, such as Donate, then Membership.
 - **Top row look** shows for layouts with a row of small links above the menu. **Tab** draws that row as a box at the right end only, with rounded lower corners.
@@ -219,13 +219,13 @@ Click your header in the Website Builder to find these in its **Settings**:
 
 On a large screen, you choose how far your header's logo, menu and buttons spread, and how far your footer's columns spread. The background color always fills the whole width of the screen.
 
-1. In the Website Builder, click your header (or your footer). **Settings** opens.
+1. In the builder, click your header (or your footer). **Settings** opens.
 2. Under **Content width**, pick one:
    - **The theme's own** -- the header and the footer line up with your page, unless your theme sets another width.
    - **Line up with the page** (header only) -- the logo and the menu start and end where your page's sections do, whatever your theme sets. If a menu is a little too long, its words move closer together. If it still does not fit, it moves behind the menu button; **Full screen** gives it more room.
    - **Full screen** -- the content spreads to the sides of the screen, however wide it is.
    - **Custom** -- type the **Largest width** in pixels, from 480 to 3840.
-3. The page in the Website Builder changes at once. Publish the page.
+3. The page in the builder changes at once. Publish the page.
 
 This works with every header and footer layout, and with a header or footer you made your own from a layout. Each layout keeps its own choice, so a landing page can have a full-screen header while the rest of your site lines up with the page. On a phone, the header and footer always fit the screen.
 
@@ -233,7 +233,7 @@ This works with every header and footer layout, and with a header or footer you 
 
 The announcement bar is a short message in a bar above your header. Use it for a sale, a closing day or a new address. It shows on every page that uses this header.
 
-1. In the Website Builder, click your header. **Settings** opens.
+1. In the builder, click your header. **Settings** opens.
 2. Under **Announcement bar**, turn on **Show an announcement bar**.
 3. Type your **Message**. Use 140 characters or fewer. A line break becomes a space, so the bar stays on one line where it fits.
 4. If you want a link, type it in **Link**. Use a web address that starts with `https://`, `mailto:` or `tel:`, or a page on your site like `/sale`.
@@ -255,13 +255,13 @@ The bar used to be in **Site Settings → Appearance → Header & Footer**. Your
 
 A page layout can show its own header or footer. The other pages keep the header of your site.
 
-1. Open a page that uses the layout, in the Website Builder.
+1. Open a page that uses the layout, in the builder.
 2. Click the header (or the footer) on the page. **Settings** opens.
 3. Pick a **Layout**, or **Use** one of your own headers.
 
 Each choice starts as **Same as the rest of the site**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** on the header. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
 
-To go back, pick **Same as the rest of the site** again. **Settings → Header & Footer** lists the layouts that keep their own header or footer, with a link to the Builder.
+To go back, pick **Same as the rest of the site** again. **Settings → Header & Footer** lists the layouts that keep their own header or footer, with a link to the builder.
 
 **Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default**. Click it to make that layout your site's header. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
 
@@ -366,7 +366,7 @@ To use them:
 3. Open **Spacing**.
 4. Pick a size in **Space between rows**, or tick **Line above**.
 
-A blank box or Section also has a **Text width** setting in **Container**, next to **Width**. **Full** keeps the width the box already has. **Wide** limits the box to about 960px and **Narrow** to about 770px, and both centre the box. A box that is already narrower keeps its own width.
+A blank box or Section also has a **Text width** setting in **Container**, next to **Width**. **Full** keeps the width the box already has. **Wide** limits the box to about 960px and **Narrow** to about 770px, and both center the box. A box that is already narrower keeps its own width.
 
 A Section also has a **Section style** panel. **Background** sets the look of the section's background: **Plain** (the default) keeps the page's own background, **Page heading** adds a soft glow and faint dots behind the title with extra space above (it works anywhere on the page, and the glow stays inside the section), **Tinted** gives a light tinted background with a thin line at the top and bottom, and **Photo** fills the section with its first picture, under a dark wash, with light words on top. For **Photo**, put a Picture first in the section; to change the photo, select it and choose another. Pick one at a time. Your theme chooses the colors, so each style fits every theme, in light and dark mode.
 

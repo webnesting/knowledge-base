@@ -25,7 +25,7 @@ Here is a quick look at what the platform offers:
 - **Browse themes before you sign up** -- Open Themes on webnesting.com to see every theme live on a real demo site, in Light or Dark, on a computer or a phone, then click Use theme to start with it
 - **Edit text and images directly** -- Click on any text or image on your page and change it right there
 - **Manage your content** -- Organize blog posts, team members, products, and other content types using built-in modules
-- **Upload and organize media** -- Store your images and files in the built-in File Manager
+- **Upload and organize media** -- Store your images and files in **Files**
 - **Control who has access** -- Set permissions for team members who help manage your site
 - **Track how your site is doing** -- View visitor stats and site health from your dashboard
 - **Go live when you are ready.** Build and preview your site free, then put it on the web with **Go Live**.
@@ -62,7 +62,7 @@ The Website Builder is where the creative work happens. This is a visual editor 
 - Preview your page on different screen sizes (phone, tablet, desktop)
 - Save drafts and publish your changes to the site when you are ready
 
-The Builder opens in its own view so you can focus entirely on designing your page.
+The builder opens in its own view so you can focus entirely on designing your page.
 
 ![The Website Builder with a home page in the editing area and the Pages panel on the right](../images/getting-started/builder-first-open.png)
 

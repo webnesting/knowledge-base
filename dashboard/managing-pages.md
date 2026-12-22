@@ -63,7 +63,7 @@ You can update any page's basic information at any time.
 
 The settings are in groups: **Page Settings**, **Navigation**, **Advanced** and **SEO**. Under **Navigation**, **Menu Description** is one short line, up to 80 characters, that shows under the page's name in drop-down and mega menus. Under **Advanced**, **Page Icon** is the small picture shown with it. **Lock Page** set to **Site Admin** shows the page only to people who can edit your site.
 
-To edit the actual content of the page (text, images, sections), you will use the Website Builder. Click **Open in Builder** at the top of the page settings, or see the "Opening a Page in the Website Builder" section below. The **Content** tab next to the **Page** tab holds the builder inside the page settings, so you can change the content without leaving.
+To edit the actual content of the page (text, images, sections), you will use the builder. Click **Open in Builder** at the top of the page settings, or see the "Opening a Page in the Website Builder" section below. The **Content** tab next to the **Page** tab holds the builder inside the page settings, so you can change the content without leaving.
 
 ### Changing a page's web address
 
@@ -131,7 +131,7 @@ To take a published page offline:
 
 ## Organizing Pages with Parent and Child Hierarchy
 
-As your website grows, you may want to group related pages together. WebNesting lets you create a parent-child structure, which means you can nest pages under other pages. You set this up in the Website Builder's **Pages** panel.
+As your website grows, you may want to group related pages together. WebNesting lets you create a parent-child structure, which means you can nest pages under other pages. You set this up in the builder's **Pages** panel.
 
 For example, you might have a top-level page called "Services" with child pages for each service you offer:
 
@@ -222,7 +222,7 @@ Duplicate a page when you want a new page that starts from one you already have.
 
 The copy has the same sections, look, search settings and custom code as the page when you last saved it. It has the title "(copy)" added and the address ends in **-copy**. It is a draft, so visitors do not see it until you publish it. Change the title and address in the page settings.
 
-> **Tip:** The copy starts from the last saved version of the page. Save the page in the Website Builder first if you just changed it.
+> **Tip:** The copy starts from the last saved version of the page. Save the page in the builder first if you just changed it.
 
 ---
 
@@ -250,7 +250,7 @@ The **Filters** panel has a **Translation** group. Choose **Missing in French** 
 3. Type your text in the page settings.
 4. Save the page.
 
-Each empty box shows the main language text in grey. The grey text is a hint. It is not saved. The page keeps showing the main language text in that language until you type your own.
+Each empty box shows the main language text in gray. The gray text is a hint. It is not saved. The page keeps showing the main language text in that language until you type your own.
 
 The first save makes the language version. If you typed no text, the save makes nothing. The page then has an address in that language, for example **/fr/about**. The save line says **Saving in French**.
 
@@ -339,7 +339,7 @@ A page stays in the Trash for 30 days. After that, WebNesting deletes it for goo
 
 ## Opening a Page in the Website Builder
 
-The Website Builder is where you design and edit the actual content of your pages -- adding text, images, buttons, sections, and more.
+The builder is where you design and edit the actual content of your pages -- adding text, images, buttons, sections, and more.
 
 1. In the site menu on the left, click **Website Builder** (at the bottom of the panel).
 2. Once the builder opens, click **Pages** in the icon rail on the right.

@@ -178,7 +178,7 @@ The Device Breakdown widget shows what kinds of devices your visitors use.
 
 This is useful for making sure your site looks good on the devices your visitors actually use.
 
-> **Tip:** If a large percentage of your visitors use mobile phones, make sure your site looks great on small screens. Preview your pages on different screen sizes in the Website Builder.
+> **Tip:** If a large percentage of your visitors use mobile phones, make sure your site looks great on small screens. Preview your pages on different screen sizes in the builder.
 
 ### Geographic Data
 

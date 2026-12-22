@@ -55,7 +55,7 @@ To put a synced section inside a column, inside a layout or inside another synce
 2. Open the **Synced sections** group. It lists every synced section by name.
 3. Drag the section you want onto your canvas.
 
-A synced section can never hold itself. While you change a synced section, the **Synced sections** group greys out that section and every section that holds it, with the line "A synced section can't contain itself."
+A synced section can never hold itself. While you change a synced section, the **Synced sections** group grays out that section and every section that holds it, with the line "A synced section can't contain itself."
 
 ![A synced section placed on a page. Its name tag, Edit everywhere and Stop syncing sit above it, and the Synced sections group is open in the Add panel](../images/website-builder/synced-section-on-page.png)
 

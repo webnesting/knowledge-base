@@ -40,7 +40,7 @@ The columns are:
 
 ![The Tickets list with the Open, Unclaimed, Closed and All tabs above it](../images/dashboard/helpdesk-ticket-list.png)
 
-Under each ticket title, small grey text shows the first lines of the customer's email. A ticket that did not come from email has no text there.
+Under each ticket title, small gray text shows the first lines of the customer's email. A ticket that did not come from email has no text there.
 
 The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back.
 
@@ -172,11 +172,11 @@ Each customer email in a ticket has a small mark after the sender's name. It sho
 | Green check | The DMARC check passed, or every check passed. The note reads **Verified sender** and lists the other checks. |
 | Red triangle | The DMARC check failed, or a check failed and DMARC gave no result. The email may not come from the address it shows. The note names the failed check. |
 | Yellow mark | Some checks passed and the others gave no clear result. The note lists each check and its result. |
-| Grey question mark | No trusted email server checked the email, so the Helpdesk cannot tell. |
+| Gray question mark | No trusted email server checked the email, so the Helpdesk cannot tell. |
 
 The checks are SPF, DKIM and DMARC, the usual ways an email server proves who sent a message. DMARC decides when it has a result, because it checks the address you see. An email forwarded by the sender's own company can fail SPF and still pass DMARC.
 
-The Helpdesk reads only the checks of the server that received the email for you: the WebNesting email service for your Helpdesk address, or the provider of your connected Gmail, Outlook or IMAP inbox. A sender can write fake check results into an email, so the Helpdesk ignores all other results. An email from an IMAP server the Helpdesk does not know, or from a mailbox import, gets the grey mark.
+The Helpdesk reads only the checks of the server that received the email for you: the WebNesting email service for your Helpdesk address, or the provider of your connected Gmail, Outlook or IMAP inbox. A sender can write fake check results into an email, so the Helpdesk ignores all other results. An email from an IMAP server the Helpdesk does not know, or from a mailbox import, gets the gray mark.
 
 > **Warning:** Confirm a red-triangle request another way before you act on it. A fake sender often asks for a refund or for private account details.
 
@@ -499,7 +499,7 @@ There are **six options** for email in Helpdesk. Five of them bring your mail in
 
 ### Which path do I pick?
 
-Use this table to match your situation to a setup option. You can always change later, or use different options for different inboxes (e.g. helpdesk via forwarding + marketing via your own domain).
+Use this table to match your situation to a setup option. You can always change later, or use different options for different inboxes (e.g. Helpdesk via forwarding + marketing via your own domain).
 
 | Your situation | Recommended option | Why |
 |---|---|---|
@@ -591,7 +591,7 @@ One workspace can receive mail for an address domain such as `help.example.com`,
 **Why this is different from Option 4 (verified domain):**
 - Option 4 sets up *outbound* signing on your apex domain. It doesn't change where mail arrives.
 - Option 3 sets up *inbound* routing on a subdomain. It doesn't touch the apex.
-- Many customers use **both together** — verified domain for marketing campaigns + your own subdomain for helpdesk inbox.
+- Many customers use **both together** — verified domain for marketing campaigns + your own subdomain for Helpdesk inbox.
 
 > **Important:** You can only use Option 3 on a domain you control DNS for. If you can't publish DNS records on that domain, use Option 0 or Option 1 instead. (The wizard's DNS-control confirmation checkbox catches the most common mistake here.)
 
@@ -608,7 +608,7 @@ Best for: **branded outbound replies + required for marketing campaigns from you
    - **SPF** (1 TXT on apex)
    - **DMARC** (1 TXT on `_dmarc.<yourdomain>`)
 4. Publish at your DNS provider. Click **Verify now** in the wizard until everything resolves (typically 5-15 minutes).
-5. Once verified, helpdesk replies + marketing campaigns send from `support@acme.com` with full DKIM alignment.
+5. Once verified, Helpdesk replies + marketing campaigns send from `support@acme.com` with full DKIM alignment.
 
 This is the **strongest option for trust and deliverability**, but it does require DNS access.
 
@@ -734,7 +734,7 @@ The Helpdesk also catches common machine mail for you. Each built-in filter move
 | Mail system messages | On | Mail from mailer-daemon and postmaster addresses comes from mail servers. |
 | Bounced emails | On | A notice that an email could not be delivered needs no answer. |
 | Out-of-office replies | On | An "I am away" reply needs no answer either. |
-| Mail from your own helpdesk address | On | Mail from your own support address can start a loop of replies. |
+| Mail from your own Helpdesk address | On | Mail from your own support address can start a loop of replies. |
 | Bulk and automatic mail | Off | Newsletters carry the same marks as mail from some contact forms and customer tools. If you turn it on, check Filtered often for real messages. |
 
 The Helpdesk checks your own filters first, then the built-in ones.

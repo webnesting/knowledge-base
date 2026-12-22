@@ -66,7 +66,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
 | [Marketing automations](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
 | [Database tables](dashboard/database-management.md) | Create custom content structures with tables, columns, and relationships |
-| [Workspace data tables](dashboard/workspace-data-tables.md) | Add your own fields to workspace tables, create your own, and organise them into groups |
+| [Workspace data tables](dashboard/workspace-data-tables.md) | Add your own fields to workspace tables, create your own, and organize them into groups |
 
 ## Website builder
 

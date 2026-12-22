@@ -4,7 +4,7 @@
 
 Your workspace home shows the numbers you check most, on one screen. If your workspace has Marketing, Helpdesk and Tasks turned on, you can see your email results, your open tickets and your own tasks without opening each area. This guide shows a short daily routine that stays inside WebNesting.
 
-![The workspace home screen with overview, marketing, helpdesk and task cards](../images/getting-started/workspace-home.png)
+![The workspace home screen with overview, marketing, Helpdesk and task cards](../images/getting-started/workspace-home.png)
 
 ---
 

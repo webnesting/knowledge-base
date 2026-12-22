@@ -185,7 +185,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
 2. Click **+ Add Tag**.
 3. Fill in the tag details:
    - **Name** (required) -- A short, descriptive label like "VIP" or "Newsletter Subscriber."
-   - **Color** (optional) -- It starts grey. Choose another color to make this tag easy to spot.
+   - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot.
 4. Click **Create Tag**.
 
 ### Using Tags
@@ -225,7 +225,7 @@ When you set up forms with the Forms module, you can map form fields to custom f
 
 ## Collecting Signups on Your Website
 
-The Email Marketing product includes an **Email Signup** component that you can add to any page using the Website Builder. This gives your visitors a simple, clean way to subscribe to your newsletter or mailing list.
+The Email Marketing product includes an **Email Signup** component that you can add to any page using the builder. This gives your visitors a simple, clean way to subscribe to your newsletter or mailing list.
 
 ### Adding a Signup Form to a Page
 
@@ -295,7 +295,7 @@ Until you give the email a name, its name follows the subject. Only your team se
 Every email takes its look from one of your sites. Under **Looks like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
-- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are greyed out when you choose a picture for an email.
+- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are grayed out when you choose a picture for an email.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
 - In the builder's **Styles** panel, **Brand colors** lists your site's colors so you can use them on any block.
@@ -429,7 +429,7 @@ From the shared `webnesting.email` address the check starts sooner, at 50 emails
 
 A small list with one bad address never pauses. A temporary bounce, such as a full mailbox, never counts.
 
-**What you see.** The campaign page shows **Paused to protect your sending reputation**. It says what happened, the numbers, and the date and time when sending can start again. **Send Now** is greyed out until then. A campaign that was scheduled or already sending stops, its status changes to **Paused**, and you get a notification. Automation emails wait on their step and continue by themselves when the pause ends. Your **Send Test** emails to yourself still go.
+**What you see.** The campaign page shows **Paused to protect your sending reputation**. It says what happened, the numbers, and the date and time when sending can start again. **Send Now** is grayed out until then. A campaign that was scheduled or already sending stops, its status changes to **Paused**, and you get a notification. Automation emails wait on their step and continue by themselves when the pause ends. Your **Send Test** emails to yourself still go.
 
 **How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. If some people unsubscribed in the meantime, the page also shows how many were skipped. They do not get the email. You can also click **Schedule for Later** now and pick a time after the pause ends.
 
@@ -623,7 +623,7 @@ If you need branded outbound from Gmail-only infrastructure for low-volume notif
 
 ### Brand logo in recipient inbox (BIMI)
 
-Once you have a verified domain set up for marketing sending, you can also show **your company logo next to outbound email** in supporting inboxes (Yahoo, La Poste, and — with a Verified Mark Certificate — Gmail and Apple Mail). See the [BIMI section of the Helpdesk email guide](../dashboard/helpdesk.md#brand-logo-in-recipient-inbox-bimi) for the full setup. The same BIMI configuration applies to both your marketing and helpdesk mail.
+Once you have a verified domain set up for marketing sending, you can also show **your company logo next to outbound email** in supporting inboxes (Yahoo, La Poste, and — with a Verified Mark Certificate — Gmail and Apple Mail). See the [BIMI section of the Helpdesk email guide](../dashboard/helpdesk.md#brand-logo-in-recipient-inbox-bimi) for the full setup. The same BIMI configuration applies to both your marketing and Helpdesk mail.
 
 ---
 

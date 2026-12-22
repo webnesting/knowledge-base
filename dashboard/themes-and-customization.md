@@ -35,7 +35,7 @@ This theme is being redesigned and shows the Default look for now. When the rede
 
 ### Midnight Slate
 
-A quiet, lamp-lit look that opens in dark mode: a deep blue-grey page, chalk-white text and warm amber buttons that stand out like lit lamps. Headings use a calm serif with letters like carved stone. Cards and buttons have softly eased corners. The light mode is its own design: a pale slate-fog page with deep mahogany buttons. It suits interior designers, architects, studios and anyone whose work looks best in an evening light.
+A quiet, lamp-lit look that opens in dark mode: a deep blue-gray page, chalk-white text and warm amber buttons that stand out like lit lamps. Headings use a calm serif with letters like carved stone. Cards and buttons have softly eased corners. The light mode is its own design: a pale slate-fog page with deep mahogany buttons. It suits interior designers, architects, studios and anyone whose work looks best in an evening light.
 
 ### Bold Deco
 
@@ -173,7 +173,7 @@ Some colors show only on one kind of block, such as buttons, tabs, a pop-up or a
 
 #### Extra colors
 
-Some brands use more than three colors. **Extra colors**, under your six colors, holds up to 5 more, each with its own name. In the Website Builder, each one shows by its name wherever you pick a color: the **Color** choices under **Typography** and **Background** in the **Styles** panel, and the **Color** choices of an **Icon**.
+Some brands use more than three colors. **Extra colors**, under your six colors, holds up to 5 more, each with its own name. In the builder, each one shows by its name wherever you pick a color: the **Color** choices under **Typography** and **Background** in the **Styles** panel, and the **Color** choices of an **Icon**.
 
 To add one:
 
@@ -187,7 +187,7 @@ To remove one, click the trash can next to its name. If a style or an icon on yo
 
 When you have 5 extra colors, the **Add a Color** button goes away. Remove one to add another.
 
-You can also add, rename, recolor and remove extra colors in the Website Builder: open **Site design** and click **Colors**.
+You can also add, rename, recolor and remove extra colors in the builder: open **Site design** and click **Colors**.
 
 ### Fonts
 
@@ -219,7 +219,7 @@ Your uploaded fonts show under **Your fonts** at the top of both lists, and in t
 
 **When your fonts load** sets what visitors see in the moment before your fonts arrive. Click **Show Loading Options** to choose. The first choice, which shows text at once and then switches to your font, suits most sites.
 
-> **Tip:** Headings use your theme's heading font everywhere on your site. To give one heading a different font, select it in the Builder and set its font in the Style panel.
+> **Tip:** Headings use your theme's heading font everywhere on your site. To give one heading a different font, select it in the builder and set its font in the Style panel.
 
 ### Sizes and Shapes
 
@@ -231,7 +231,7 @@ Each slider moves through named steps:
 - **Heading letter spacing**: how close the letters in a heading sit (Very tight to Open). Tight suits big, bold headings.
 - **Heading line breaks**: Balanced splits a heading into lines of even length, so one word never sits alone on the last line. Plain breaks lines only when they are full.
 - **Big headline size**: the large headline at the top of a page, such as a hero (Smaller, Normal, Bigger). It also grows and shrinks with the screen.
-- **Text size on a tablet**: **Grows with the screen** (the default) makes headings and text a little larger on each wider screen. **Phone size** keeps them at their phone size on a screen narrower than 1024px, such as a tablet. It suits a page whose columns stack on tablets (**Columns stack** in the Website Builder).
+- **Text size on a tablet**: **Grows with the screen** (the default) makes headings and text a little larger on each wider screen. **Phone size** keeps them at their phone size on a screen narrower than 1024px, such as a tablet. It suits a page whose columns stack on tablets (**Columns stack** in the builder).
 - **Space between things**: gaps between columns, cards and blocks (Compact, Normal, Roomy).
 - **Corners**: buttons, fields and cards (Square to Pill buttons).
 - **Shadows**: under cards, buttons and the header (None, your theme's own, Subtle, Normal, Deep).
@@ -247,18 +247,11 @@ Every text size on your site comes from one type scale: your text size, and step
 - **Text sizes** covers the headlines, each heading level, card titles, big numbers, intro text and the small label above a heading. Each row shows its size in px on a phone and on a computer. Click **Smaller** or **Larger** to move that kind of text one step down or up the type scale, so it stays in proportion with the rest.
 - **Space and number circles** has two boxes per row, in px: **Phone**, the size on a phone screen, and **Computer**, the size on a computer screen. Screens in between get a size on the way. It covers the space above and below the hero, the space around section content, the space at the sides of the page (from the side of the screen to the text in your header, page and footer), each size of **Space between rows** (change one, and every block that uses that size follows), the space under a top line, the number circles on cards and steps, and the space beside and around a numbered step. A row you changed shows **Yours**. Click **Reset** on that row to go back to your theme's own size or step.
 
-**Exact sizes** lets you type a size yourself. A size you type here wins over **Text sizes** for that one size. Click **Show Exact Sizes** below the sliders. Each row has two boxes, in px:
-
-- **Phone** -- the size on a phone screen.
-- **Computer** -- the size on a computer screen.
-
-Screens in between get a size on the way from one to the other. The rows are in two groups. **Text sizes** covers the headlines, each heading level, card titles, big numbers, intro text, body text, labels, tags and the hero button text. **Space and number circles** covers the space above and below the hero, the space around section content, the space at the sides of the page (from the side of the screen to the text in your header, page and footer), each size of **Space between rows** (change one, and every block that uses that size follows), the space under a top line, the number circles on cards and steps, and the space beside and around a numbered step. A row you changed shows **Yours**. Click **Reset** on that row to go back to your theme's size, or to the size from your **Text sizes** when you set them.
-
-**Text sizes** and **Exact sizes** are also in the Website Builder: open **Site design**, then **Sizes and shapes**. They work the same way there.
+**Text sizes** and **Exact sizes** are also in the builder: open **Site design**, then **Sizes and shapes**. They work the same way there.
 
 > **Tip:** **Space above the hero** and **Space below the hero** are the space a visitor sees, from the edge of the hero to its first or last line.
 
-In the Website Builder, a Hero section's **Space above and below** setting (**Small** to **X-large**) sets the space at the top and the bottom of the hero. Leave it empty to use your theme's hero space.
+In the builder, a Hero section's **Space above and below** setting (**Small** to **X-large**) sets the space at the top and the bottom of the hero. Leave it empty to use your theme's hero space.
 
 #### Long Text
 
@@ -272,7 +265,7 @@ In the Website Builder, a Hero section's **Space above and below** setting (**Sm
 - **Links**: links in a paragraph or a list are underlined only when a visitor points at them, always underlined, or underlined a little lower. A button or an arrow link keeps its own look.
 - **Picture corners**: pictures in the text (Square to Very rounded). A picture with a shape of its own keeps it.
 
-**Long text** is also in the Website Builder: open **Site design**, then **Sizes and shapes**.
+**Long text** is also in the builder: open **Site design**, then **Sizes and shapes**.
 
 ### Previewing Your Changes
 
@@ -325,7 +318,7 @@ The theme joins **Your themes**. Nothing is added until you click **Add to This 
 - **A theme made from a theme your site doesn't have.** We keep its colors and fonts on top of Default, so it looks the same.
 - **A font that wasn't in the file.** A similar Google font stands in until you upload that font yourself.
 - **Settings WebNesting doesn't have yet.** We leave them out and name them.
-- **Ready-made sections.** A theme can come with its own sections. The upload says how many come with it, and they show in the Builder's **Add section** window, under **Made for your site's design**, while that theme is on your site. Some sections use named Styles. When you add one on a site that has none of them, the site gets those Styles first. If one section doesn't work, we leave it out and name it. The rest still come in.
+- **Ready-made sections.** A theme can come with its own sections. The upload says how many come with it, and they show in the builder's **Add section** window, under **Made for your site's design**, while that theme is on your site. Some sections use named Styles. When you add one on a site that has none of them, the site gets those Styles first. If one section doesn't work, we leave it out and name it. The rest still come in.
 - **A name your site already has.** The theme gets a number, such as "Bakery (2)". You can type another name.
 
 WebNesting refuses a file that isn't a theme file, or one that contains code, and adds nothing.
@@ -342,7 +335,7 @@ The copy is separate: changing one doesn't change the other. Its fonts come alon
 
 ## Header and Footer Layouts
 
-Pick the type of header at the top of every page, and the type of footer at the bottom. Your pages and menus stay the same; only their arrangement changes. Everything else about your header and footer is in the Website Builder: click the header or footer on a page and open **Settings**. See [Layouts and structure](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show).
+Pick the type of header at the top of every page, and the type of footer at the bottom. Your pages and menus stay the same; only their arrangement changes. Everything else about your header and footer is in the builder: click the header or footer on a page and open **Settings**. See [Layouts and structure](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show).
 
 1. In the site menu, open **Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Header & Footer**.
@@ -370,7 +363,7 @@ Pick the type of header at the top of every page, and the type of footer at the 
 
 The large pictures at the top of each part are your own home page with the layout you picked. They change the moment you click a layout, with no reload. The phone picture shows the menu open. The layout marked **This theme's default** is the one your theme comes with.
 
-On phones and small tablets, your menu sits behind a menu button. Visitors can open it with the keyboard too, and close it with **Esc**. It opens from the right. To change the side, click your header in the Website Builder and pick **Phone menu opens from** in its **Settings**.
+On phones and small tablets, your menu sits behind a menu button. Visitors can open it with the keyboard too, and close it with **Esc**. It opens from the right. To change the side, click your header in the builder and pick **Phone menu opens from** in its **Settings**.
 
 ### Page background
 
@@ -388,7 +381,7 @@ Some themes come with extra page backgrounds. Each one is a made design or pictu
 
 The preview shows the background you click before you save. **Page background** does not appear for a theme that has no extra backgrounds. A moving background shows a pause button on your site. By default it sits at the end of each page, after the footer, and reads "Pause the moving background". To float a small round button in the corner of the screen instead, pick **Floating corner** under **Pause button**. That field shows only when the background you picked moves. Visitors who asked their device for less motion never see it move. On webnesting.com, each theme page lists its backgrounds, and the full screen preview has a **Page background** list to switch between them.
 
-A page layout can have its own header or footer. This page then names those layouts and links to the Website Builder, where you change them. To give one layout its own header, see [Layouts and structure](../website-builder/layouts-and-structure.md#a-different-header-for-some-pages).
+A page layout can have its own header or footer. This page then names those layouts and links to the builder, where you change them. To give one layout its own header, see [Layouts and structure](../website-builder/layouts-and-structure.md#a-different-header-for-some-pages).
 
 > **Tip:** If your header menu has no pages yet, the page says so and links to **Pages**, where you add pages to the header menu.
 
@@ -400,7 +393,7 @@ The announcement bar is a part of your header. See [Announcement Bar](../website
 
 ## Back to Top and Page Fades
 
-Two settings for your whole site sit on the **Theme** page, under your themes: **Back to top** and **Between pages**. To open them, go to **Site Settings**, then **Appearance**, then **Theme**. In the Website Builder, the same two settings are in **Site design → Theme**.
+Two settings for your whole site sit on the **Theme** page, under your themes: **Back to top** and **Between pages**. To open them, go to **Site Settings**, then **Appearance**, then **Theme**. In the builder, the same two settings are in **Site design → Theme**.
 
 ### Back to Top Button
 
@@ -443,7 +436,7 @@ You can give your visitors a sun and moon button, so each person picks light or 
 
 The switch shows in your site's header, beside the menu. Visitors start in the mode you picked, and can switch.
 
-To show the switch somewhere else too, open the Website Builder and add the **Light / dark switch** block: on a layout, so it shows on every page that uses it, or on one page. Then publish the page. Until you turn the switch on, the block shows nothing on your site. In the Website Builder, it shows a note instead.
+To show the switch somewhere else too, open the builder and add the **Light / dark switch** block: on a layout, so it shows on every page that uses it, or on one page. Then publish the page. Until you turn the switch on, the block shows nothing on your site. In the builder, it shows a note instead.
 
 ### Colors for Each Mode
 

@@ -76,7 +76,7 @@ If you chose **Answer a few questions** and picked one of the ten kinds of busin
 - **Podcast**: Episodes, About, Subscribe and Contact. The Episodes page uses the Podcast episodes block, which also makes your RSS feed. The five sample episodes play a short sample sound. Replace each one with your own recording, and add a square cover picture, before you submit the feed to a podcast app.
 - **Real estate**: Listings, Sell with us, About and Contact. The homes sit in one list, a collection called Home listings, with a price, size, status and photo for each. Change a home there and the Home and Listings pages follow. A home with the status "Sold" moves to the sold section. A home has no page of its own, so each card links to your Contact page.
 - **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
-- **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no licence or title, so add your own credentials and the notices your profession requires.
+- **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no license or title, so add your own credentials and the notices your profession requires.
 
 - **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. The look screen shows the same looks as "Something else", and your site starts from the look you pick.
 
@@ -205,7 +205,7 @@ Your site shows the new look right away. To change colors and fonts, see [Themes
 Your site is set up. Here are your next steps:
 
 - **[Navigating the dashboard](navigating-the-dashboard.md)**: Tour the dashboard and find each tool.
-- **Edit your pages** -- Open the Website Builder to start replacing the sample content with your own text, images, and layout.
+- **Edit your pages** -- Open the builder to start replacing the sample content with your own text, images, and layout.
 - **Upload files** -- Click **Files** in the top bar and add your photos, graphics, and documents so they are ready to use on your pages.
 
 > **Tip:** The sample content from your template is there to show you what is possible and give you a starting structure. Feel free to change everything -- the text, images, layout, and colors are all yours to customize.

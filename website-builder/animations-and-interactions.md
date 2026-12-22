@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-08 2:41pm
 
-Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the Website Builder. Every effect on a block lives in one place: **Motion**, in the Styler.
+Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the builder. Every effect on a block lives in one place: **Motion**, in the **Styles** panel.
 
 ---
 
@@ -12,7 +12,7 @@ An entrance effect plays once when a block scrolls into view. The block waits ou
 
 ### Add an Entrance Effect
 
-1. Open your page in the Website Builder.
+1. Open your page in the builder.
 2. Click the block you want to animate: a heading, a picture, a card, a section.
 3. Click **Styles** in the panel rail on the right, then click **Visual** at the top of it.
 4. Open **Motion** and click **Add motion**. The block gets **Fade up**, played **When it scrolls into view**.
@@ -165,7 +165,7 @@ You can design an animation of your own and use it anywhere a built-in effect go
 
 ### Make a Keyframe
 
-1. Click any block, then open the Styler and click **CSS**.
+1. Click any block, then open the **Styles** panel and click **CSS**.
 2. Scroll down to **Keyframes** and click **New keyframe**.
 3. Type a name, such as `rise-soft`, and click **Create**. A name starts with a lower-case letter and uses letters, numbers and dashes.
 4. The new keyframe starts as a gentle fade up, so it already works. Change it the way you want.
@@ -184,7 +184,7 @@ To take a stop away, select it and click **Remove stop**. Start and End always s
 
 ### Use It
 
-In the Styler, open **Motion** in **Visual**, click **Add motion**, and pick your keyframe under **Effect**. Your keyframes show first, under **Your keyframes**, before the built-in effects. Then choose **When it plays**:
+In the **Styles** panel, open **Motion** in **Visual**, click **Add motion**, and pick your keyframe under **Effect**. Your keyframes show first, under **Your keyframes**, before the built-in effects. Then choose **When it plays**:
 
 - **When it scrolls into view**, to use it as an entrance effect.
 - **Always**, to play it when the page opens.
@@ -203,7 +203,7 @@ If your own device asks for less motion, **Play** shows the End look for two sec
 
 ### Ask an AI
 
-An AI connected to your site through MCP can read your keyframes, change their stops and rename them, the same way you do in the Styler.
+An AI connected to your site through MCP can read your keyframes, change their stops and rename them, the same way you do in the **Styles** panel.
 
 ---
 
@@ -265,7 +265,7 @@ Like other page settings, these can apply to every page, to one layout or to one
 
 Open **Site audit** in the builder and click **Quick scan**. The **Accessibility** score counts four motion checks: motion that never ends, motion longer than 5 seconds, motion only a mouse can stop, and a video that plays by itself with no controls. Click a finding to select its block. The **Full report** runs the same checks.
 
-### See It in the Builder
+### See It in the builder
 
 The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, next to the screen size menu. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
 
@@ -370,7 +370,7 @@ Visitors who turn on **Reduce motion** on their device see the section as normal
 
 ## Smooth Page Changes
 
-When a visitor clicks a link on your site, the next page can fade in over the last one. Without it, the screen can flash for a moment between pages. This setting is for your whole site, so it lives with your theme: on the **Theme** page in Site Settings, and in the Website Builder's **Site design** panel.
+When a visitor clicks a link on your site, the next page can fade in over the last one. Without it, the screen can flash for a moment between pages. This setting is for your whole site, so it lives with your theme: on the **Theme** page in Site Settings, and in the builder's **Site design** panel.
 
 ### Turn It On
 
@@ -381,7 +381,7 @@ When a visitor clicks a link on your site, the next page can fade in over the la
 
 ![The Theme page scrolled to Between pages, with Fade smoothly between pages ringed](../images/website-builder/animations-page-fade.png)
 
-To go back to normal page changes, turn the setting off. In the Website Builder, the same setting is in **Site design → Theme**.
+To go back to normal page changes, turn the setting off. In the builder, the same setting is in **Site design → Theme**.
 
 ### What Visitors See
 

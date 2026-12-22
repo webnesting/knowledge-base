@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-19 9:20pm
 
-The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
+The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
 This guide will walk you through every part of the site Dashboard so you always know where to find what you need.
 
@@ -56,7 +56,7 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 ### On the right
 
-- **Files** -- Opens the File Manager, where you can browse everything your workspace stores.
+- **Files** -- Opens **Files**, where you can browse everything your workspace stores.
 - **Notification bell** -- Shows what needs your attention. Click through to your activity feed.
 - **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Talk to a Person…**. **Talk to a Person…** opens a message box that goes to our Support team. A person answers within one business day.
 
@@ -118,9 +118,9 @@ This is where you manage all the pages on your website.
 
 ### Website Builder
 
-The Website Builder is where you visually design your pages. Clicking this link opens the full-screen page editor.
+The builder is where you visually design your pages. Clicking this link opens the full-screen page editor.
 
-In the Website Builder, you can:
+In the builder, you can:
 
 - **Drag and drop components** onto your page (text, images, buttons, cards, dividers, and more)
 - **Click on any element** to edit its content directly
@@ -129,9 +129,9 @@ In the Website Builder, you can:
 - **Save your work** as a draft without publishing
 - **Publish your changes** to save them to your site. They reach visitors once the site is live (**Go Live**).
 
-The Website Builder has its own toolbar with Save, Publish, Preview, undo/redo, and device-size controls, plus a panel rail down the right side for adding components, styling them, and managing pages.
+The builder has its own toolbar with Save, Publish, Preview, undo/redo, and device-size controls, plus a panel rail down the right side for adding components, styling them, and managing pages.
 
-> **Tip:** The Website Builder uses a draft-and-publish system. This means you can make changes and save them without visitors seeing anything until you click Publish on a live site. Take your time getting things right.
+> **Tip:** The builder uses a draft-and-publish system. This means you can make changes and save them without visitors seeing anything until you click Publish on a live site. Take your time getting things right.
 
 ---
 
@@ -160,15 +160,15 @@ To change a setting:
 
 ### Files
 
-Your files live at the workspace level, shared by every site. Click **Files** in the top bar to open the File Manager.
+Your files live at the workspace level, shared by every site. Click **Files** in the top bar to open **Files**.
 
-- **Browse your files** -- A folder tree covering your uploads, helpdesk email attachments, and files visitors submit through your forms
+- **Browse your files** -- A folder tree covering your uploads, Helpdesk email attachments, and files visitors submit through your forms
 - **Upload new files** -- Drag files from your computer, or upload into any folder
 - **Organize** -- Drag files between folders, rename files and folders, and select several at once to move or delete
 - **Search and filter** -- Find files quickly by name or type
-- **Use in your pages** -- When editing a page in the Builder, you can pull images directly from your files
+- **Use in your pages** -- When editing a page in the builder, you can pull images directly from your files
 
-> **Tip:** Upload your images before you start building pages. That way, they are ready to use when you need them in the Builder.
+> **Tip:** Upload your images before you start building pages. That way, they are ready to use when you need them in the builder.
 
 ---
 
@@ -193,7 +193,7 @@ To manage modules:
 
 When you enable a module, it adds its own item to the site menu. For example, enabling the Article module adds **Articles** under **Pages**, where you can create and manage articles.
 
-Each module may also add components to the Website Builder, letting you display that module's content on your pages (like an article list or a product grid).
+Each module may also add components to the builder, letting you display that module's content on your pages (like an article list or a product grid).
 
 ---
 
@@ -289,7 +289,7 @@ You can also navigate using any links within the page content. For example, clic
 
 Now that you know your way around the Dashboard, you are ready to start building. Here are some suggestions:
 
-- **Go to Pages** and review the pages that were created by your starter template. Open one in the Builder to see how it is put together.
+- **Go to Pages** and review the pages that were created by your starter template. Open one in the builder to see how it is put together.
 - **Click Files** in the top bar and upload your logo, photos, and any other images you want to use on your site.
 - **Go to Settings** and make sure your site name, logo, and SEO information are set the way you want.
 - **Open the Website Builder** and start making the site your own. Replace the sample text and images with your real content.

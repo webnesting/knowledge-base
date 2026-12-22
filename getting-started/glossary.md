@@ -58,7 +58,7 @@ This glossary explains common terms you will encounter while using WebNesting. I
 
 **Slug** (the **Page URI** field): the part of a URL that identifies a specific page. For example, in `example.com/about-us`, the slug is `about-us`. Slugs should be short, descriptive, and use hyphens between words.
 
-**Styler** -- The **Styles** panel in the Website Builder, which controls how elements look. Use it to change colors, spacing, fonts, borders, shadows, and other visual properties of a selected component. Open it from the icon rail on the right.
+**Styles** panel -- The panel in the Website Builder that controls how elements look. Use it to change colors, spacing, fonts, borders, shadows, and other visual properties of a selected component. Open it from the icon rail on the right.
 
 **Synced section**: a section you save once and add to many pages. When you change it with **Edit everywhere**, every page that uses it changes too. Use **Stop syncing** on one page to give that page its own copy. See [Synced sections](../website-builder/synced-sections.md).
 
