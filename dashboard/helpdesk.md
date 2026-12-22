@@ -265,9 +265,11 @@ Attached files appear as small chips under the message box — click the **×** 
 
 A few things to know:
 
-- Files on one reply are limited to **15 MB total** — for bigger files, share a link instead.
+- Files on one reply are limited to **7 MB in all**. For bigger files, share a link instead.
 - Once a reply is sent, its attachments can't be removed (the email has already left) — though deleting the file from Files later removes the stored copy.
-- Attachments start uploading the moment you add them, so if you navigate away mid-compose, your message is saved as a **draft** with its files — send, edit (from its **⋮** menu), or discard it from the conversation. Only the person who wrote a draft can send or discard it, since it goes out under their name.
+- Attachments start uploading the moment you add them. **Reply** waits until your files are ready.
+- A reply you did not send stays on its own ticket. Open another ticket, or close this one, and your text and files are there when you come back. Select **Discard** above the box to remove them. A new ticket you did not finish is kept the same way.
+- Your text is kept until you close the browser tab. The browser asks first. A message with files is also saved as a **draft** in the conversation: send, edit (from its **⋮** menu), or discard it there. Only the person who wrote a draft can send or discard it, since it goes out under their name.
 
 ### Ticket Files (Internal)
 
