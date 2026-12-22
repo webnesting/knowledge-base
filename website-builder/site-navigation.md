@@ -245,12 +245,12 @@ To add a sitemap:
 To list only part of your site, for example one small site inside your site:
 
 1. Select the Site Map component and open **Settings**.
-2. Next to **Pages to list**, choose **Pages under**.
+2. Next to **Pages to list**, choose **One page and the pages below it**.
 3. Choose the page in the **Page** list. The sitemap then lists that page beside the pages directly under it, the same way your home page sits beside your top-level pages. A small site's home page shows as **Home** until you give it a title of your own.
 
-If you choose **Pages under** and pick no page, the sitemap lists the whole site. Choose **Whole site** to go back to the full list.
+Until you pick a page, the sitemap lists the whole site. Choose **Whole site** to go back to the full list.
 
-To show every page in one plain list, with none indented, turn on **One list, no levels** in the component's **Settings**. It works with **Whole site** and with **Pages under**.
+To show every page in one plain list, with none indented, turn on **One list, no levels** in the component's **Settings**. It works with both choices of **Pages to list**.
 
 To change how many columns the list uses, open the component's **Settings** and pick a number in **Columns**. A short list looks tidier in fewer columns. On a phone the list always shows one column.
 

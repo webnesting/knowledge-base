@@ -341,7 +341,10 @@ When you select an accordion group, you can adjust these options in the settings
 2. The media picker will open. Select multiple images from your library, or upload new ones.
 3. The images will appear in the slideshow.
 
-You can reorder images by dragging them into the order you prefer.
+To change the pictures later, open **Settings** and look under **Pictures**. The list shows each picture in its order.
+
+- Press the **X** beside a picture to take it out.
+- Press **Add or remove pictures** to add more or to change the order. The media window opens with your pictures marked. Drag them into the order you prefer.
 
 ### Slideshow settings
 
@@ -351,7 +354,7 @@ When you select a slideshow, you will find these options in the settings panel:
 - **Arrows** -- Show left and right arrows for manual navigation between slides.
 - **Show thumbnails** -- Display small preview images below the slideshow.
 - **Pause on mouse over**: The slideshow pauses when a visitor hovers their mouse over it. A new slideshow has this on.
-- **Transition speed** -- How fast the slides change (a lower number means faster transitions).
+- **Transition speed** -- How fast the slides change, from 100 to 10,000 ms (a lower number means faster transitions). 1,000 ms is one second.
 - **Transition delay** -- How long each slide stays visible before moving to the next one.
 - **Slide transition** -- The animation style used when changing slides. Options include Fade, Slide, Slide Reverse, Slide Vertical, Flip, and more.
 - **Aspect preset**: Controls the height of the slideshow. You can choose tallest image, shortest image, or 25%, 50%, 75% or 100% of the screen height. A new slideshow uses the shortest image. Or choose Manual to set a custom **Aspect width** and **Aspect height**, which start at 30 and 10.
@@ -392,7 +395,7 @@ You can also control:
 - **Vertical size**: Makes the card at least 20%, 40%, 60%, 80% or all of the screen tall. The picture fills the extra height.
 - **Accent**: Sets the color of the card's small details, such as the top bar.
 - **Click anywhere opens the first link**: A switch. When it is on, a click anywhere on the card opens the first link in it. Other links and buttons in the card still work on their own. A visitor who uses the keyboard sees a ring around the whole card.
-- **Picture side**: **Picture on the right** puts the picture on the other side of the text. With the picture above the text, it goes below. Set it on a **Cards** group to move every picture.
+- **Picture on the other side**: **Picture on the right** puts the picture on the other side of the text. With the picture above the text, it goes below. Set it on a **Cards** group to move every picture.
 - **Object fit** and **Object position** (under **Media Object**) -- How the picture fills its space. **Cover** fills the space and trims the edges. **Contain** shows the whole picture and leaves space around it. **Object position** picks which part shows, or where the picture sits in its space.
 
 ### Picture captions

@@ -348,6 +348,12 @@ A **Divider** is a simple horizontal line that separates content visually. Use d
 2. Under **Layout**, find the **Divider** block.
 3. Drag it between the elements you want to separate.
 
+#### Changing the Line
+
+1. Click the divider and open **Styles**.
+2. At the bottom of the screen, press **Inside** and pick **hr**.
+3. Set the **Color** under **Background** for the color of the line. Under **Sizing**, **Height** is its thickness and **Width** its length.
+
 > **Tip:** Use dividers sparingly. Too many dividers can make your page look cluttered. Often, adding spacing (padding or margin) between sections is a cleaner alternative.
 
 ### Spacing inside a section or box
