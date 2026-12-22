@@ -72,7 +72,12 @@ The toolbar always stays on one line. When the builder has less room, some tools
 
 - **On a smaller laptop screen**, with side panels open, the save status shows only its cloud icon. Point at it to read the status. **Preview motion** and **Manage breakpoints** move into **More**.
 - **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in words, such as **Every screen size**. **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**. **Edit mode**, **Add section** and **Canvas View** stay in the toolbar. When space is tight, the edit mode becomes one button with a menu, and **Canvas View** moves into **More**.
-- **On a phone**, the toolbar shows the edit mode (one button with a menu), **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**. **More** also holds the save status, **Save draft** and who is editing with you. If a save fails, a red dot appears on **More**. When the row does not fit, **Preview** moves into **More**, and then the device button. If it still does not fit, the words in **Editing for** end in "…". **Undo** and **Redo** always stay in the toolbar. On a screen narrower than 480 pixels, the phone arrangement button and **Publish** show only their icons. Point at one to read its name. While the panel at the bottom of a phone screen is open, the bar under the page and the panel rail hide.
+- **On a phone**, the toolbar shows the edit mode (one button with a menu), **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**.
+  - **More** also holds the save status, **Save draft** and who is editing with you. If a save fails, a red dot appears on **More**.
+  - When the row does not fit, **Preview** moves into **More**, and then the device button.
+  - If it still does not fit, the words in **Editing for** end in "…". **Undo** and **Redo** always stay in the toolbar.
+  - On a screen narrower than 480 pixels, the phone arrangement button and **Publish** show only their icons. Point at one to read its name.
+  - While the panel at the bottom of a phone screen is open, the bar under the page and the panel rail hide.
 
 Press **Esc** or tap outside **More** to close it.
 
@@ -166,7 +171,14 @@ If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md)
 - **The elements it is changing get an outline** while it works, so you can see where it is.
 - **Click the chip to see what it did.** The panel shows which page it is working on, how many elements it changed, and when.
 - **Revert its last change.** Click **Revert last change** in the panel. Everything that one change did goes back -- text, settings, styles, added and removed elements. Edits that you and your teammates made to other elements stay as they are. Changed your mind? Press Cmd+Z (Ctrl+Z on Windows) to bring the change back.
-- **Pause AI edits on a page.** Click **Pause AI on this page**. Every AI tool then stops changing that page: its elements and their own styles, its text in every language, its settings (such as the title, address and search text), its custom code and the synced sections on it. An AI tool also can't publish, delete or restore the page. A synced section on a paused page is paused for AI tools everywhere it is used. The layout (for example the header and footer), the theme and class styles stay open to AI tools, because other pages use them. Point at the button to see this. Anyone else in the builder sees that it is paused and who paused it. The AI is told the page is paused, so it can tell the person using it. While the page is paused, the toolbar keeps a chip with a pause badge, even when no AI tool is working, so anyone who can edit the page can open it and click **Resume AI** to let AI tools edit the page again.
+- **Pause AI edits on a page.** Click **Pause AI on this page**.
+  - Every AI tool then stops changing that page: its elements and their own styles, its text in every language, its settings (such as the title, address and search text), its custom code and the synced sections on it.
+  - An AI tool also can't publish, delete or restore the page.
+  - A synced section on a paused page is paused for AI tools everywhere it is used.
+  - The layout (for example the header and footer), the theme and class styles stay open to AI tools, because other pages use them. Point at the button to see this.
+  - Anyone else in the builder sees that it is paused and who paused it.
+  - The AI is told the page is paused, so it can tell the person using it.
+  - While the page is paused, the toolbar keeps a chip with a pause badge, even when no AI tool is working, so anyone who can edit the page can open it and click **Resume AI** to let AI tools edit the page again.
 - **You get a notice.** When an AI tool changes a page you have open, the bell in the top bar gets a notice with a link back to the page. Every AI change also shows in the **Activity Log**.
 
 To revert or pause, you need permission to edit the page. If you can only view it, the panel tells you to ask a teammate who can edit it.

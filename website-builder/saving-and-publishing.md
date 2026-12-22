@@ -40,7 +40,13 @@ Your work saves instantly without needing to click anything.
 
 ### Option 3: Auto-save
 
-WebNesting automatically saves your work as you go. About two and a half seconds after you stop editing, the builder saves your progress in the background. If you keep editing without pausing, it saves anyway at least every ten seconds. The save pill in the top toolbar shows the current state: **Unsaved**, **Saving…**, **Saved** or **Save failed**. If a change takes a moment to appear on the page, the pill says **Updating…** and your mouse pointer shows that the builder is working. You can keep editing while it finishes. When it says **Save failed**, the builder tries again on its own, and you can press the pill to try at once. When only your site design has changes that are not saved, the pill says so and opens **Site design**. Text you are still typing is saved too, so you do not need to click out of it first.
+WebNesting automatically saves your work as you go. About two and a half seconds after you stop editing, the builder saves your progress in the background. If you keep editing without pausing, it saves anyway at least every ten seconds.
+
+The save pill in the top toolbar shows the current state: **Unsaved**, **Saving…**, **Saved** or **Save failed**. If a change takes a moment to appear on the page, the pill says **Updating…** and your mouse pointer shows that the builder is working.
+
+You can keep editing while it finishes. When it says **Save failed**, the builder tries again on its own, and you can press the pill to try at once. When only your site design has changes that are not saved, the pill says so and opens **Site design**.
+
+Text you are still typing is saved too, so you do not need to click out of it first.
 
 If someone deletes the page while you have it open, the builder tells you that your changes can't be saved. Leave the tab open, open **Pages** in another tab, choose the status **Trashed** and restore the page. Then save again.
 
@@ -67,7 +73,11 @@ Site checks find common problems. Passing them does not mean your site meets acc
 
 After you publish, WebNesting measures how fast the page loads on a phone. It runs in the background, so your publish takes no longer and is never held up. Open **Site Audit** and find **Speed after your last publish** to see the scores. The dot beside the toolbar turns amber when a score is under 90 and nothing more serious is open. When the panel says "Speed not checked", it gives the reason, such as when you can run a check again. The **Full report** button measures the page whenever you ask.
 
-If you think a check is wrong, tick **Notify WebNesting that this check is wrong** under the issue. The box is in the window and in the **Site Audit** panel. We receive the check, the part of the page it named, the page address and your site's level, and we reply by email to your account address. If other people report the same check, we read their reports with yours and send our answer to each of you. The issue stays on the list, and at Strict the page stays held until the check passes. If the report does not go, the box unticks and says "We couldn't send that. Try again."
+If you think a check is wrong, tick **Notify WebNesting that this check is wrong** under the issue. The box is in the window and in the **Site Audit** panel. We receive the check, the part of the page it named, the page address and your site's level, and we reply by email to your account address.
+
+If other people report the same check, we read their reports with yours and send our answer to each of you. The issue stays on the list, and at Strict the page stays held until the check passes.
+
+If the report does not go, the box unticks and says "We couldn't send that. Try again."
 
 > **Note:** **Publish** here is not **Go Live**. **Publish** saves your pages to your site. **Go Live** puts the whole site on the web and starts its plan. You find **Go Live** on the site's card or dashboard. Until the site is live, visitors cannot see it, and you check your changes with **Preview** or **Share**.
 

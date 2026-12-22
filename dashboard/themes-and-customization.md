@@ -57,15 +57,27 @@ Kiln draws a page background of its own, a fine speckle. It runs behind every se
 
 ### Monograph
 
-A confident look for a designer's portfolio, where the work brings the color. Headings are huge, heavy and tightly spaced, set on a mustard page with near-black text, and corners are square everywhere. The one accent is a deep tomato red. In dark mode the page turns a near-black brown, the text cream, and the mustard becomes the accent. It has two page backgrounds: Layout grid, twelve hairline columns like a poster grid, and Press sheet, a soft pool of light in one corner. Both stay still. It comes with seven ready-made sections: an opening with a huge name, one line about your work and a portrait; a two-column grid of projects; a ruled index of projects with small pictures; a case study opening with a wide picture, a facts table and a story in three parts; a run of wide and paired pictures; an about section with a portrait and two lists; and a contact line that sets your email across the full width.
+A confident look for a designer's portfolio, where the work brings the color. Headings are huge, heavy and tightly spaced, set on a mustard page with near-black text, and corners are square everywhere. The one accent is a deep tomato red.
+
+In dark mode the page turns a near-black brown, the text cream, and the mustard becomes the accent. It has two page backgrounds: Layout grid, twelve hairline columns like a poster grid, and Press sheet, a soft pool of light in one corner. Both stay still.
+
+It comes with seven ready-made sections: an opening with a huge name, one line about your work and a portrait; a two-column grid of projects; a ruled index of projects with small pictures; a case study opening with a wide picture, a facts table and a story in three parts; a run of wide and paired pictures; an about section with a portrait and two lists; and a contact line that sets your email across the full width.
 
 ### Marginalia
 
-A calm, bookish look for long reading. Headings and text use Literata, a serif made for screens. The page is warm, unbleached paper with dark ink text, ink-blue links and wide margins, and labels are small, spaced-out capitals. In dark mode the page turns a warm near-black with soft cream text and pale blue links. The theme has two page backgrounds: Laid paper, fine lines like good writing paper, and Lamplight, two soft pools of warm light that drift slowly and can be paused. It suits writers and bloggers whose sites are mostly essays or articles. It comes with six ready-made sections: a featured essay, an essay list, an author note, a book spotlight, talks and classes, and an email sign-up band.
+A calm, bookish look for long reading. Headings and text use Literata, a serif made for screens. The page is warm, unbleached paper with dark ink text, ink-blue links and wide margins, and labels are small, spaced-out capitals.
+
+In dark mode the page turns a warm near-black with soft cream text and pale blue links. The theme has two page backgrounds: Laid paper, fine lines like good writing paper, and Lamplight, two soft pools of warm light that drift slowly and can be paused. It suits writers and bloggers whose sites are mostly essays or articles.
+
+It comes with six ready-made sections: a featured essay, an essay list, an author note, a book spotlight, talks and classes, and an email sign-up band.
 
 ### Calling Card
 
-A warm, bold look for a one-page personal site. Colored sections are deep aubergine with saffron yellow headings and saffron pill buttons, and the page is a warm oat color. Headings use a heavy grotesk font, the text a softer, rounder one. Cards and link rows have large rounded corners, and labels are apricot. In dark mode the page turns a near-black plum and the saffron stays bright. The theme has two page backgrounds: Tea towel, a faint gingham check, and Saffron glow, saffron and apricot glows (plum and amber in dark mode) that drift slowly and can be paused. It suits cooks, makers, coaches and freelancers who want one page about themselves. It comes with four ready-made sections: a cover with your name, one line about you and a portrait, a list of link rows, three cards for your latest work, and a band for your next date with a button to book.
+A warm, bold look for a one-page personal site. Colored sections are deep aubergine with saffron yellow headings and saffron pill buttons, and the page is a warm oat color. Headings use a heavy grotesk font, the text a softer, rounder one.
+
+Cards and link rows have large rounded corners, and labels are apricot. In dark mode the page turns a near-black plum and the saffron stays bright. The theme has two page backgrounds: Tea towel, a faint gingham check, and Saffron glow, saffron and apricot glows (plum and amber in dark mode) that drift slowly and can be paused.
+
+It suits cooks, makers, coaches and freelancers who want one page about themselves. It comes with four ready-made sections: a cover with your name, one line about you and a portrait, a list of link rows, three cards for your latest work, and a band for your next date with a button to book.
 
 > **Tip:** Each theme card shows your own home page, and you can open any theme full screen before you switch. Take your time and try them all to see which one fits your brand best.
 
@@ -78,7 +90,13 @@ Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are m
 
 ### Loud Paper
 
-A poster look on an off-white paper page, with black text, black lines and square corners. Headings are tall, narrow capitals, and the text uses a typewriter font. Coral red fills the top bar and the buttons in a call-to-action section, and links turn coral when you point at them. Cards are plain white with no shadow, and labels are pale blue with a thin outline. In dark mode the text is off-white on near-black, with a lighter coral. It suits product brands, shops and food and drink makers. It comes with three ready-made sections: a flavor lineup of outlined cards with tags, a recipe card with a photo, and three pictures on a black band. It has two page backgrounds. Riso halftone is a screen of red printed dots that fades out from the top right corner and stays still. Pastel wash is soft pink, blue and yellow ink that drifts slowly, and you can pause it. Both have a darker version in dark mode.
+A poster look on an off-white paper page, with black text, black lines and square corners. Headings are tall, narrow capitals, and the text uses a typewriter font. Coral red fills the top bar and the buttons in a call-to-action section, and links turn coral when you point at them.
+
+Cards are plain white with no shadow, and labels are pale blue with a thin outline. In dark mode the text is off-white on near-black, with a lighter coral. It suits product brands, shops and food and drink makers.
+
+It comes with three ready-made sections: a flavor lineup of outlined cards with tags, a recipe card with a photo, and three pictures on a black band. It has two page backgrounds. Riso halftone is a screen of red printed dots that fades out from the top right corner and stays still.
+
+Pastel wash is soft pink, blue and yellow ink that drifts slowly, and you can pause it. Both have a darker version in dark mode.
 
 You can also get there from **Site Configuration**: its **Design** section has a link to the Theme page.
 
@@ -245,7 +263,10 @@ Every text size on your site comes from one type scale: your text size, and step
 **Exact sizes** changes one size at a time. Click **Show Exact Sizes** below the sliders. The rows are in two groups.
 
 - **Text sizes** covers the headlines, each heading level, card titles, big numbers, intro text and the small label above a heading. Each row shows its size in px on a phone and on a computer. Click **Smaller** or **Larger** to move that kind of text one step down or up the type scale, so it stays in proportion with the rest.
-- **Space and number circles** has two boxes per row, in px: **Phone**, the size on a phone screen, and **Computer**, the size on a computer screen. Screens in between get a size on the way. It covers the space above and below the hero, the space around section content, the space at the sides of the page (from the side of the screen to the text in your header, page and footer), each size of **Space between rows** (change one, and every block that uses that size follows), the space under a top line, the number circles on cards and steps, and the space beside and around a numbered step. A row you changed shows **Yours**. Click **Reset** on that row to go back to your theme's own size or step.
+- **Space and number circles** has two boxes per row, in px: **Phone**, the size on a phone screen, and **Computer**, the size on a computer screen.
+  - Screens in between get a size on the way.
+  - It covers the space above and below the hero, the space around section content, the space at the sides of the page (from the side of the screen to the text in your header, page and footer), each size of **Space between rows** (change one, and every block that uses that size follows), the space under a top line, the number circles on cards and steps, and the space beside and around a numbered step.
+  - A row you changed shows **Yours**. Click **Reset** on that row to go back to your theme's own size or step.
 
 **Text sizes** and **Exact sizes** are also in the builder: open **Site design**, then **Sizes and shapes**. They work the same way there.
 
@@ -379,7 +400,11 @@ Some themes come with extra page backgrounds. Each one is a made design or pictu
 
 4. Click **Save Changes**.
 
-The preview shows the background you click before you save. **Page background** does not appear for a theme that has no extra backgrounds. A moving background shows a pause button on your site. By default it sits at the end of each page, after the footer, and reads "Pause the moving background". To float a small round button in the corner of the screen instead, pick **Floating corner** under **Pause button**. That field shows only when the background you picked moves. Visitors who asked their device for less motion never see it move. On webnesting.com, each theme page lists its backgrounds, and the full screen preview has a **Page background** list to switch between them.
+The preview shows the background you click before you save. **Page background** does not appear for a theme that has no extra backgrounds. A moving background shows a pause button on your site. By default it sits at the end of each page, after the footer, and reads "Pause the moving background".
+
+To float a small round button in the corner of the screen instead, pick **Floating corner** under **Pause button**. That field shows only when the background you picked moves. Visitors who asked their device for less motion never see it move.
+
+On webnesting.com, each theme page lists its backgrounds, and the full screen preview has a **Page background** list to switch between them.
 
 A page layout can have its own header or footer. This page then names those layouts and links to the builder, where you change them. To give one layout its own header, see [Layouts and structure](../website-builder/layouts-and-structure.md#a-different-header-for-some-pages).
 
@@ -397,7 +422,11 @@ Two settings for your whole site sit on the **Theme** page, under your themes: *
 
 ### Back to top button
 
-**Back to top** has one setting, **Show a Back to top button**. It saves the moment you click it, and a message says so. When it is on, a small arrow button shows in the corner of the page when a visitor, more than one screen down, starts to scroll back up. It fades away while the visitor reads down the page, so it never covers the words, and it comes back when they scroll up. At the end of the page it rides above your footer, so it never covers your footer's links. A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
+**Back to top** has one setting, **Show a Back to top button**. It saves the moment you click it, and a message says so. When it is on, a small arrow button shows in the corner of the page when a visitor, more than one screen down, starts to scroll back up.
+
+It fades away while the visitor reads down the page, so it never covers the words, and it comes back when they scroll up. At the end of the page it rides above your footer, so it never covers your footer's links.
+
+A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
 
 ### Fade between pages
 

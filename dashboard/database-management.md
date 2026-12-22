@@ -232,7 +232,11 @@ You can also choose whether the relationship allows one or many connections:
 7. With **Other records link to this one** and **Multiple** both on, check **Allow selecting existing records** if a form should offer an entry that already exists, as well as a new one.
 8. Click **Create Column** (or **Save Changes** on an existing column).
 
-A column with **Other records link to this one** shows an inline form when editing entries, letting you add related items directly. With **Allow selecting existing records** on, the form also has a search box beside **+ New**, so you can pick an entry that exists instead of making a new one. A picked entry is one record used in several forms: a change to it shows in every form that uses it, and removing it from one form only unlinks it. The search box lists published entries only, and a line under it says so. A column with **This links to another record** shows a dropdown selector where you pick from existing entries in the related table.
+A column with **Other records link to this one** shows an inline form when editing entries, letting you add related items directly. With **Allow selecting existing records** on, the form also has a search box beside **+ New**, so you can pick an entry that exists instead of making a new one.
+
+A picked entry is one record used in several forms: a change to it shows in every form that uses it, and removing it from one form only unlinks it. The search box lists published entries only, and a line under it says so.
+
+A column with **This links to another record** shows a dropdown selector where you pick from existing entries in the related table.
 
 ---
 

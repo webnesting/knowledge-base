@@ -157,7 +157,11 @@ Sometimes one person ends up as two contacts, for example after signing up with 
 4. Where the two records disagree, for example on email or phone, choose which value to keep.
 5. Click **Merge and Delete Duplicate**.
 
-The kept contact gets the duplicate's tickets, campaign history, automations, notes, tasks, lists, tags, site memberships and form submissions, and then the duplicate is deleted. Custom table entries that name the duplicate in an Owner Contact column move to the kept contact too. Form entries and those custom table entries move in the background, so they reach the kept contact within a few minutes. If either record unsubscribed from email or from a list, the kept contact stays unsubscribed. A merge never makes anyone receive email they opted out of. If both records have their own password for the same website, WebNesting asks you to remove one of them from that site first.
+The kept contact gets the duplicate's tickets, campaign history, automations, notes, tasks, lists, tags, site memberships and form submissions, and then the duplicate is deleted. Custom table entries that name the duplicate in an Owner Contact column move to the kept contact too.
+
+Form entries and those custom table entries move in the background, so they reach the kept contact within a few minutes. If either record unsubscribed from email or from a list, the kept contact stays unsubscribed.
+
+A merge never makes anyone receive email they opted out of. If both records have their own password for the same website, WebNesting asks you to remove one of them from that site first.
 
 When a person can sign in to your website and the merge drops the address they use for that, WebNesting sends that address one email about the change. Links in older emails to the dropped address, such as a password reset or a sign-up link, stop working.
 

@@ -32,7 +32,11 @@ You can create a site from two places. Both ask the same questions:
 Under **How do you want to start?**, pick one of these:
 
 - **Start from a theme** -- pick a look, with or without example pages. This is the quickest way to a site that looks finished.
-- **Answer a few questions**: answer up to six short questions about your business: its kind, the site name, your logo, the pages you want, a look, and products you might add. On the logo screen, click **Upload Your Logo**, or **Make One** to design a logo from your business name. Each screen has **Back** and **Skip**. The look screen shows up to four looks, each drawn with your name and logo. A look uses your logo's colors when they read well on it. When they do not, the look keeps its own colors and says so. WebNesting builds the site from your answers. See [Create your site in a few minutes](create-your-site-in-a-few-minutes.md).
+- **Answer a few questions**: answer up to six short questions about your business: its kind, the site name, your logo, the pages you want, a look, and products you might add.
+  - On the logo screen, click **Upload Your Logo**, or **Make One** to design a logo from your business name. Each screen has **Back** and **Skip**.
+  - The look screen shows up to four looks, each drawn with your name and logo.
+  - A look uses your logo's colors when they read well on it.
+  - When they do not, the look keeps its own colors and says so. WebNesting builds the site from your answers. See [Create your site in a few minutes](create-your-site-in-a-few-minutes.md).
 - **Bring over an existing page** -- bring in a page you built somewhere else. This one says **Coming soon** and can't be picked yet.
 - **Build it with your AI** -- connect your own AI assistant (such as Claude or ChatGPT), and it builds the pages with you. WebNesting shows the steps to connect it and a starter prompt with your site's name. Click **Copy Prompt** and paste it into your assistant once it is connected. Your site starts on the Default look.
 
@@ -47,7 +51,13 @@ If you picked a theme on WebNesting.com before you signed up or signed in, that 
 The list comes in this order:
 
 1. **Themes with an example site**: a full look plus example pages and sample text.
-2. **Starter pages**: **Brand**, **Business**, **Events**, **Help center**, **Personal**, **Portfolio** and **Writer**. Each brings a set of pages, like About and Contact, on the Default look. **Brand** is for a company that makes a product and sells it through shops: it brings pages for the products, recipes and stories, questions, and shops that want to stock it. **Events** also brings sample events, each with its own page, and a page that tells visitors how to book tickets. **Help center** turns on the Knowledge Base and brings three help topics with four sample articles each, and a Contact support page. **Writer** is for one writer's blog: essays, a list of every essay and an About page. If you use **Answer a few questions**, some kinds of business start with a full example site; the list is under [Example sites for ten kinds of business](#example-sites-for-ten-kinds-of-business). Sample cards for people show pictures with no faces. Replace them with your own photos.
+2. **Starter pages**: **Brand**, **Business**, **Events**, **Help center**, **Personal**, **Portfolio** and **Writer**.
+   - Each brings a set of pages, like About and Contact, on the Default look.
+   - **Brand** is for a company that makes a product and sells it through shops: it brings pages for the products, recipes and stories, questions, and shops that want to stock it.
+   - **Events** also brings sample events, each with its own page, and a page that tells visitors how to book tickets.
+   - **Help center** turns on the Knowledge Base and brings three help topics with four sample articles each, and a Contact support page.
+   - **Writer** is for one writer's blog: essays, a list of every essay and an About page.
+   - If you use **Answer a few questions**, some kinds of business start with a full example site; the list is under [Example sites for ten kinds of business](#example-sites-for-ten-kinds-of-business). Sample cards for people show pictures with no faces. Replace them with your own photos.
 3. **Themes with just a look**: colors and fonts only. Your site starts with one empty home page.
 
 ![The Pick a look list with Kiln selected, next to the Business and Personal starter pages](../images/getting-started/setting-up-your-site-pick-a-look.png)

@@ -81,7 +81,11 @@ Each language you add gets its own address. Your main language stays at the root
 4. Write the missing texts in that language, then click **Make Main Language** again.
 5. Read what changes, then click **Make Main Language** to confirm.
 
-Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working. Your redirects to a page that moved point at its new address. While the change runs, the builder closes and opens again with the new text. A page you save during the change says "Your site is being updated, so nothing was changed. Try again in a minute." An entry or setting you save during the change keeps your text, and the change moves it too. If the change fails, your site stays as it was.
+Every page, article, setting and piece of code keeps its text in each language. Only which language is the main one changes. The layout stays the same. The main language moves to the root address (`/about`), and the old main language moves under its code (`/en/about`). Each old address sends visitors to its new one, so links and search results keep working.
+
+Your redirects to a page that moved point at its new address. While the change runs, the builder closes and opens again with the new text. A page you save during the change says "Your site is being updated, so nothing was changed. Try again in a minute." An entry or setting you save during the change keeps your text, and the change moves it too.
+
+If the change fails, your site stays as it was.
 
 **Things to know**
 
@@ -168,7 +172,15 @@ Your homepage can tell search engines who you are, so Google can show your busin
 3. Under **Kind of business**, choose the kind that fits you: **Company or organization**, **Local business**, **Restaurant, cafe or bar**, **Hair or beauty salon**, **Medical or dental clinic**, **Plumber**, **Hotel, inn or rental stay**, **Place of worship**, **School or training provider** or **Nonprofit or charity**. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
 4. Add your **Logo**. Without one, search engines use your site logo, then your site icon. A square picture at least 112 pixels wide works best.
 5. Fill in your **Phone number**, **Email address** and address. Your site shows them, and search engines get them too. Pick your **Country** from the list, which shows country names in your language. Leave a field blank to share nothing for it.
-6. Under **Opening hours**, switch on each day you are open and set the times. Your site shows these hours, and search engines get them too. On a narrow screen, **Add Hours** sits under the day's last set of times. Click **Add Hours** for a second set of times on the same day, such as after a lunch break. The new set starts when the day's last set ends and lasts one hour, so you only change the times. To remove a second or later set, click the trash can beside it. **Add Hours** turns gray when the day already runs to midnight (11:59 PM). A set of times cannot run past midnight, so split it into two days. If two sets overlap or a time is empty, **Save Changes** shows the problem in red under that day and marks only the times to fix.
+6. Under **Opening hours**, switch on each day you are open and set the times.
+   - Your site shows these hours, and search engines get them too.
+   - On a narrow screen, **Add Hours** sits under the day's last set of times.
+   - Click **Add Hours** for a second set of times on the same day, such as after a lunch break.
+   - The new set starts when the day's last set ends and lasts one hour, so you only change the times.
+   - To remove a second or later set, click the trash can beside it.
+   - **Add Hours** turns gray when the day already runs to midnight (11:59 PM).
+   - A set of times cannot run past midnight, so split it into two days.
+   - If two sets overlap or a time is empty, **Save Changes** shows the problem in red under that day and marks only the times to fix.
 7. Add an optional **Hours note**, such as "Closed on public holidays". Enter **Year founded** as a four digit year from 1800 to this year. Your site shows it as "Since 2009". Leave it blank to hide it.
 8. Under **Link your social profiles**, choose **Yes, link them** to share the profiles from **Social**, or **No, keep them out**.
 9. Save your changes.
@@ -263,7 +275,11 @@ While the checks are on, WebNesting refuses two changes that would rewrite live 
 - **Standard**: a serious issue opens a warning that names it, and you may publish anyway.
 - **Off**: no publish warnings. Accessibility issues still show as a dot. For a design-only site. The page goes live with no check and no window.
 
-When you click **Publish** in the builder or on a page's form, a window lists the issues the checks found. At **Standard**, click **Publish Anyway** to publish with the issues, or **Not Now** to keep your changes as a draft. At **Strict**, the window lists what to fix before the page can go live, and it has only an **OK** button. In the builder, **Fix** next to each issue takes you to the element. If the checks have not finished, the window says "Checks are still running. Try again in a few seconds." The builder saves your changes in every case. The same window, without **Fix** buttons, opens when you publish or restore from the Pages list or publish many pages at once.
+When you click **Publish** in the builder or on a page's form, a window lists the issues the checks found. At **Standard**, click **Publish Anyway** to publish with the issues, or **Not Now** to keep your changes as a draft.
+
+At **Strict**, the window lists what to fix before the page can go live, and it has only an **OK** button. In the builder, **Fix** next to each issue takes you to the element.
+
+If the checks have not finished, the window says "Checks are still running. Try again in a few seconds." The builder saves your changes in every case. The same window, without **Fix** buttons, opens when you publish or restore from the Pages list or publish many pages at once.
 
 In the builder, a small dot in the top bar shows the result of your last save: green for no issues, amber for small ones, red for serious ones. Click it to open **Site Audit** and read them. At **Off**, only accessibility issues show as a dot.
 

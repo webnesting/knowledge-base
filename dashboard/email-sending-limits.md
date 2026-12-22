@@ -73,7 +73,13 @@ The spam levels also need a minimum number of complaints: 1 for the warning, 2 f
 
 Automatic emails to an address that someone typed do not count here, because anyone can type an address that does not exist. If too many of them come back, only the automatic emails of that form or inbox are paused. The owner gets an email, and you turn them back on in the form or on the **Email** tab. See [Forms](modules-and-features.md#forms) and [Automatic Emails](helpdesk.md#automatic-emails).
 
-The owner gets one email at each level. A banner shows on the **Email** tab and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box. A slowdown ends by itself when the rates fall. A stop does not end by itself. It ends when you verify your own domain, or when our support team lifts it after a review. After support lifts it, only the emails you send from then on count toward the rates. With your own domain, these rules no longer apply to you. If your domain later stops working, your emails go out from the shared address again and count again. A stop that ended through your domain then starts again.
+The owner gets one email at each level. A banner shows on the **Email** tab and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box.
+
+A slowdown ends by itself when the rates fall. A stop does not end by itself. It ends when you verify your own domain, or when our support team lifts it after a review.
+
+After support lifts it, only the emails you send from then on count toward the rates. With your own domain, these rules no longer apply to you. If your domain later stops working, your emails go out from the shared address again and count again.
+
+A stop that ended through your domain then starts again.
 
 While sending is stopped, the email for each new form entry stops too. Your forms keep every entry. Once a day, from 8 am in your workspace's time zone, the owner gets one email with the number of new entries for each form and a link to it. The email comes only on a day with new entries. It holds no details of the people who filled in the forms. These emails end when the stop ends.
 

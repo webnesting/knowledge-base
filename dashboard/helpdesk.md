@@ -298,7 +298,13 @@ If you delete the ticket you kept, the merged tickets come back, and so do the t
 
 To act on many tickets at once, tick them in the list and choose **Merge** or **Make Children Of…** in the bar that appears. Pick the target ticket. The tickets run one at a time and the dialog shows a result for each. A refused ticket stays ticked so you can see why.
 
-On a parent ticket, a public reply shows the box **Also send to the N reporters of its child tickets**. It starts ticked when a feature grouped the tickets, for example site check reports, and unticked when you linked them yourself. Each reporter gets the reply on their own ticket. An address gets one mail, even when it has several tickets or is already on the ticket or its CC list. A ticket you may not open gets no mail. A reply can go to 25 child reporters at most. If a reply would reach more, nothing is sent and you see a message: untick the box, or reply on the child tickets. The people who wrote in before a merge always get your reply, however many there are. If a copy does not leave, you see how many. Send the reply again from that ticket.
+On a parent ticket, a public reply shows the box **Also send to the N reporters of its child tickets**. It starts ticked when a feature grouped the tickets, for example site check reports, and unticked when you linked them yourself. Each reporter gets the reply on their own ticket.
+
+An address gets one mail, even when it has several tickets or is already on the ticket or its CC list. A ticket you may not open gets no mail. A reply can go to 25 child reporters at most.
+
+If a reply would reach more, nothing is sent and you see a message: untick the box, or reply on the child tickets. The people who wrote in before a merge always get your reply, however many there are.
+
+If a copy does not leave, you see how many. Send the reply again from that ticket.
 
 If you link two tickets a second time, or unlink tickets that are not linked, you see no error. The result is what you asked for.
 

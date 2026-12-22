@@ -20,7 +20,11 @@ Using your own domain makes your site look more professional, builds trust with 
 
 - **Use the WebNesting address.** Every site gets one when you use **Go Live**. A site you are still building has no public address. Use **Preview** or **Share** until then.
 - **Connect your domain after you create the site.** The **Create Site** form does not ask for a domain. Open the **Domains** screen of your site to connect one.
-- **Choose how your address is written.** Open your site, then **Settings** > **Site Settings** > **Site Configuration**. Under **Web address**, **Always use a secure address?** decides whether anyone who types `http://` is sent to the secure address. **Should your address start with "www."?** decides whether visitors who type it the other way are sent to your choice. Both settings start on **Either works**. When you pick one, search engines are told the move is permanent, so they list only the address you chose. Once a domain is live, the page also names your **Main address** there. With your own domain, the "www." question and the main address on the **Domains** screen are the same choice, so changing one changes the other.
+- **Choose how your address is written.** Open your site, then **Settings** > **Site Settings** > **Site Configuration**.
+  - Under **Web address**, **Always use a secure address?** decides whether anyone who types `http://` is sent to the secure address.
+  - **Should your address start with "www."?** decides whether visitors who type it the other way are sent to your choice. Both settings start on **Either works**.
+  - When you pick one, search engines are told the move is permanent, so they list only the address you chose.
+  - Once a domain is live, the page also names your **Main address** there. With your own domain, the "www." question and the main address on the **Domains** screen are the same choice, so changing one changes the other.
 
 ![The two web address questions on the Site Configuration page, each with its choices ringed](../images/getting-started/custom-domains-web-address-settings.png)
 
