@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-20 12:36am
+**Last verified:** 2026-12-22 11:08am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -223,6 +223,8 @@ The form tells the visitor before it sends when something is too long or too lar
 **Preview a form.** Open the form and click **Preview Form**. Choose **Desktop** or **Phone**. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
 
 **Open a form on a date.** Open the form, go to **Settings** and set **Opening Date**. Until then, visitors read "This form is not open yet." The form opens by itself, and a page can take about a minute to show it. Leave the date empty to open the form now. The opening date must be before the **Close Date**.
+
+**Only for people with an account.** Open the form, go to **Settings** and set **Require Login** to **Yes**. Visitors who are not signed in on your site read "Please sign in to use this form." with a link to your sign-in page. Embedded on another website, such a form always asks to sign in.
 
 **When a form gets many messages.** A form sends you at most 20 emails an hour. After that, each address on the form's email notifications gets one summary email an hour, with the number of new messages and a link to them. Every message is still saved under **Submissions**.
 

@@ -1,6 +1,6 @@
 # Database tables
 
-**Last verified:** 2026-12-19 12:09am
+**Last verified:** 2026-12-22 11:08am
 
 The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
@@ -82,7 +82,7 @@ Each column has several settings you can configure:
 - **Type** -- The kind of data this column holds (see "Column Types" below).
 - **Default Value** -- A value that is filled in automatically when creating a new entry. Leave blank if you do not need a default.
 - **Multiple** -- Check this box if the column should accept more than one value. For example, a "Tags" column might allow multiple selections.
-- **Required** -- Check this box if every entry must have a value for this column. If checked, you will not be able to save an entry without filling in this field.
+- **Required** -- Check this box if every entry must have a value for this column. If checked, you will not be able to save an entry without filling in this field. On contacts, tickets, tasks, projects and campaigns that are older than the column, the field stays empty until someone fills it in, and it does not stop you from changing other fields.
 - **Unique** -- Check this box if no two entries can have the same value in this column. Useful for things like email addresses or employee IDs. If you mark a column as Unique, the system will prevent you from saving an entry with a duplicate value in that column. You can turn Unique on later too. If two entries already share a value, including deleted entries, you are asked to change them first.
 - **Show in List** -- Check this box if you want this column's value to appear when browsing entries in a list view.
 - A text, text area, rich text or markdown column can hold text in each of your site's languages. You do not turn this on. Pick a language in the **Language** switch to write that language's text.

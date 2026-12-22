@@ -1,6 +1,6 @@
 # Synced sections
 
-**Last verified:** 2026-12-16 6:32pm
+**Last verified:** 2026-12-22 11:08am
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 
@@ -34,6 +34,7 @@ An **HTML** component comes into a synced section empty unless you have the **Cu
 
 | The line says | What to do |
 |---|---|
+| Ask a team member who can edit synced sections. | You do not have the edit right of the **Synced Sections** permission. **Edit everywhere**, **Rename** and **Delete** are off. Ask a team member who has it. |
 | Ask a team member who can make synced sections. | You do not have the **Synced Sections** permission. Ask a team member who has it. |
 | Not available inside a synced section. | You are changing a synced section. Make a new one from a page. |
 | This section is already synced. | Nothing to do. The section is already a synced section. |
@@ -142,7 +143,7 @@ A synced section that shows records from a collection stays synced. Its **Stop s
 In the **Add section** window, choose **Saved by you** and open the **⋮** menu in the top right corner of the section's picture.
 
 - **Rename** gives the section a new name everywhere it is listed. It needs permission to edit synced sections.
-- **Delete** asks first. Deleting completely needs permission to delete synced sections.
+- **Delete** asks first. It needs permission to edit synced sections. Deleting completely needs permission to delete them.
 
 If pages show the section, the window says "This section is on 3 pages. Each page keeps showing it, but it leaves your list. To give a page its own copy, select the section there and choose Stop syncing." With one page, it says "That page keeps showing it". No page breaks. **Edit everywhere** and **Stop syncing** still work on those pages. A section that no page shows leaves your synced sections for good.
 
@@ -177,6 +178,8 @@ A list on your page can show only the entries of the person who is signed in. A 
 5. Pick the Owner Contact column as the field.
 6. Keep the condition **Belongs to this visitor**. It needs no value.
 7. Select **Save**.
+
+Form submissions, orders and payments are private, so a page never lists them for everyone. When you pick form submissions, the condition is there already, and you can't save the list without it.
 
 A visitor who is not signed in sees no entries. WebNesting loads the page fresh for each visitor, so one visitor never sees another visitor's entries. In the builder and in the data preview, you see every entry.
 
