@@ -295,7 +295,7 @@ Until you give the email a name, its name follows the subject. Only your team se
 Every email takes its look from one of your sites. Under **Looks like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
-- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures.
+- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are greyed out when you choose a picture for an email.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
 - In the builder's **Styles** panel, **Brand colors** lists your site's colors so you can use them on any block.
@@ -379,6 +379,8 @@ Check each row of **Ready to send**, then click **Send Now**. WebNesting asks yo
 
 To send it later, open **When**, pick **At a set time**, pick the date and the time, and click **Schedule Email**. The confirm names the time. You can cancel the schedule until the email goes out. WebNesting checks the email again at that time. If it is no longer ready (for example, its subject was cleared) or no one in its audience can get it, it does not go out. It goes back to a draft, and you get a notification that says why. Fix the problem, then send or schedule it again.
 
+To reach each person at the hour they usually open your emails, open **When** and turn on **Send at each person's best time**. People who have not opened an email from you yet get it at 10 AM in your workspace timezone. Sending can take a day or more, and the page shows how many emails go out on which day. If your plan does not include it, the switch is off and the page names the plan that does.
+
 If no one in the audience can get the email, the **To** row says why: the lists are empty, or no one is **Subscribed** (for a single-site audience, no one opted in on that site). Change a contact's Email Status on their page, then send again.
 
 An email with no design cannot be sent or scheduled. If you start from a template that has no design yet, it shows **No design yet**: design it under **Marketing → Templates** first, or pick another. A scheduled email that still has no sender name or address at its time does not go out. Your notification about it links to **Marketing > Settings**.
@@ -429,7 +431,7 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 
 **What you see.** The campaign page shows **Paused to protect your sending reputation**. It says what happened, the numbers, and the date and time when sending can start again. **Send Now** is greyed out until then. A campaign that was scheduled or already sending stops, its status changes to **Paused**, and you get a notification. Automation emails wait on their step and continue by themselves when the pause ends. Your **Send Test** emails to yourself still go.
 
-**How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. You can also click **Schedule for Later** now and pick a time after the pause ends.
+**How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. If some people unsubscribed in the meantime, the page also shows how many were skipped. They do not get the email. You can also click **Schedule for Later** now and pick a time after the pause ends.
 
 **When a sending campaign is no longer ready.** A campaign that is sending or sent cannot be edited, so the last people get the same email as the first. If you clear the Company Address or the sender name in Marketing settings while a campaign is sending, sending pauses within about a minute. The emails still waiting stay queued, and you get one notice. The campaign page says what is missing. Add it, then click **Send Now** to continue where the campaign stopped. Marketing settings warns you, before you save, when you clear the Company Name or Address while a campaign is sending or scheduled. A scheduled campaign that still lacks them at its send time does not send, and you schedule it again.
 

@@ -58,7 +58,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 ### Available Triggers
 
-- **Form Submitted** -- Runs when a visitor submits a form on your website that sends its answers to Marketing. It runs for every such form (the Form choice reads "Any form"). Great for sending a thank-you email after someone fills out a contact form, registration form, or survey.
+- **Form Submitted** -- Runs when a visitor submits a form on your website that sends its answers to Marketing. Choose one form, or keep "Any form" to run it for every such form. If you have more than one site, the list shows the site next to each form. Great for sending a thank-you email after someone fills out a contact form, registration form, or survey.
 
 - **Contact Created** -- Runs when a new contact is added to your marketing database, regardless of how they were added (form signup, import, manual entry). Use this for universal welcome messages.
 
@@ -86,7 +86,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 > **Tip:** Start with a simple trigger like "Contact Created" or "Added to List" for your first automation. You can always create more automations with different triggers later.
 
-> **Good to know:** Steps run only for contacts whose **Email marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the automation shows that contact as paused and sends nothing. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a helpdesk ticket do not start it.
+> **Good to know:** Steps run only for contacts whose **Email marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the contact waits in the automation and gets nothing. When you set them to **Subscribed**, the automation continues for them. A contact who still waits after 14 days leaves the automation (2 days for an abandoned cart or a date trigger). The automation's page shows how many people wait. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a helpdesk ticket do not start it.
 
 ---
 
@@ -240,7 +240,7 @@ An automation with the **Manual Enrollment** trigger runs only for the contacts 
 2. Tick the contacts you want, then choose **Start Automation**. On one contact's page, choose **Start an Automation** instead.
 3. Pick the automation and choose **Start for These Contacts**.
 
-A message tells you how many contacts started. A contact who is already in that automation is skipped. A contact who is not subscribed to email marketing still enters, but the automation pauses for them at the first step and sends nothing. You can start up to 500 contacts at a time.
+A message tells you how many contacts started. A contact who is already in that automation is skipped. A contact who is not subscribed to email marketing still enters, but waits at the first step and gets nothing until they are **Subscribed**, for up to 14 days (2 days for an abandoned cart or a date trigger). You can start up to 500 contacts at a time.
 
 ### Pausing an Automation
 

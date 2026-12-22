@@ -13,7 +13,7 @@ Pick a date and a time, and your draft goes live by itself. You can do this for 
 
 A bar at the top of the editor now shows when it goes live and who set the time. The list shows a **Scheduled** label with the date.
 
-Until then, visitors see no change. Changes you save before that time go live too, so you can keep working on the draft. That includes the page's design in the website builder.
+Until then, visitors see no change. Changes you save before that time go live too, so you can keep working on the draft. That includes the page's design in the website builder. If the person who set the time may not edit the design, the page goes live without the new design, and a message in the bell says so.
 
 > **Note:** The site checks run first, so your page can appear a short while after the time you picked.
 
