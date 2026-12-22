@@ -343,8 +343,9 @@ For example, a real estate agent might add a "Property Interest" field. A fitnes
 2. Click **+ Add Field**.
 3. Fill in the field details:
    - **Display Name** (required) -- The name people see on the form, like "Membership Level" or "Preferred Language."
-   - **Field Name** (required) -- Fills itself in from the display name. It uses lowercase letters, numbers and underscores, like `membership_level` or `address_2`.
+   - **Code Name** (required) -- Fills itself in from the display name. It uses lowercase letters, numbers and underscores, like `membership_level` or `address_2`.
    - **Type** -- The kind of data this field stores, such as **Text**, **Number**, **Date**, **Checkbox** or **Dropdown**.
+   - **Choices** (for **Dropdown** and **Radio Buttons**) -- The values to pick from. Write one on each line.
 4. Click **Create Field**.
 
 To change or delete a field later, click its row (or press Enter on it) to open it.

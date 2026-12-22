@@ -78,14 +78,15 @@ Columns define what information each entry in your table contains. For example, 
 Each column has several settings you can configure:
 
 - **Display Name** -- The label that appears when adding or editing entries. For example, "Job Title" or "Phone Number."
-- **Field Name** -- The internal name used by the system. This is generated automatically from the display name using lowercase letters, numbers and underscores.
+- **Code Name** -- The short name that templates, imports and the API use. This is generated automatically from the display name using lowercase letters, numbers and underscores.
 - **Type** -- The kind of data this column holds (see "Column Types" below).
+- **Choices** -- Shows for the types **Dropdown** and **Radio Buttons**. Write one choice on each line. An entry keeps the words it was saved with, also when you change or remove that choice later.
 - **Default Value** -- A value that is filled in automatically when creating a new entry. Leave blank if you do not need a default.
 - **Multiple** -- Check this box if the column should accept more than one value. For example, a "Tags" column might allow multiple selections.
 - **Required** -- Check this box if every entry must have a value for this column. If checked, you will not be able to save an entry without filling in this field. On contacts, tickets, tasks, projects and campaigns that are older than the column, the field stays empty until someone fills it in, and it does not stop you from changing other fields.
 - **Unique** -- Check this box if no two entries can have the same value in this column. Useful for things like email addresses or employee IDs. If you mark a column as Unique, the system will prevent you from saving an entry with a duplicate value in that column. You can turn Unique on later too. If two entries already share a value, including deleted entries, you are asked to change them first.
 - **Show in List** -- Check this box if you want this column's value to appear when browsing entries in a list view.
-- A text, text area, rich text or markdown column can hold text in each of your site's languages. You do not turn this on. Pick a language in the **Language** switch to write that language's text.
+- A Text, Long Text, Formatted Text or Markdown column can hold text in each of your site's languages. You do not turn this on. Pick a language in the **Language** switch to write that language's text.
 
 ### Column Types Explained
 
@@ -94,8 +95,8 @@ When adding a column, you choose the type of data it will hold. Here is what eac
 **Text types:**
 
 - **Text** -- A single line of text. Good for names, titles, short labels, and any brief piece of information.
-- **Textarea** -- A larger text area for longer content. Good for descriptions, notes, or summaries.
-- **Rich Text (WYSIWYG)** -- A rich text field with formatting options like bold, italic, links, and lists. Best for content that needs formatting, like bios or detailed descriptions.
+- **Long Text** -- A larger text area for longer content. Good for descriptions, notes, or summaries.
+- **Formatted Text** -- A rich text field with formatting options like bold, italic, links, and lists. Best for content that needs formatting, like bios or detailed descriptions.
 - **Markdown** -- A text field that uses Markdown formatting. Similar to rich text, but uses a different writing style.
 - **Email** -- An email address.
 
@@ -106,7 +107,7 @@ When adding a column, you choose the type of data it will hold. Here is what eac
 
 **Choice:**
 
-- **Select Dropdown** -- Pick one value from a dropdown list.
+- **Dropdown** -- Pick one value from a dropdown list.
 - **Radio Buttons** -- Pick one value from a short list shown all at once.
 - **Checkbox** -- A yes-or-no box.
 
@@ -122,9 +123,9 @@ When adding a column, you choose the type of data it will hold. Here is what eac
 
 - **Number** -- A numeric value. Good for quantities, prices, ratings, or any countable item.
 
-**Relationship:**
+**Link:**
 
-- **Relationship** -- Links this column to another table. See "Setting Up Relationships" below for details.
+- **Link to Another Record** -- Links this column to another table. See "Setting Up Relationships" below for details.
 
 > **Tip:** If you are unsure which type to choose, "Text" works for most simple fields. You can always adjust your table structure later.
 
@@ -185,20 +186,20 @@ Each table has additional options that control how its entries are displayed and
 
 You can set the following:
 
-- **Default Label**: which column's value is the main label for entries in lists and dropdowns.
-- **Default Query Field**: which column searches and filters use by default.
-- **Paginate**: how many entries to show per page when browsing. Leave blank to show all entries at once.
+- **Name of a Record**: which column's value is the main label for entries in lists and dropdowns.
+- **Search Field**: which column searches and filters use by default.
+- **Records on One Page**: how many entries to show per page when browsing. Enter 0 to show all entries at once.
 - **Group By**: puts entries into groups by a column's value. It can also group by a field of a linked entry. **Group → Name** puts each FAQ under its group's name.
 - **Group Direction**: whether groups run ascending (A to Z) or descending (Z to A).
 - **Sort By**: which column sorts the entries within each group.
 - **Sort Direction**: whether entries sort ascending or descending.
-- **Children Depth**: if your table supports nested entries (parent and child), how many levels deep the nesting goes.
+- **Levels Below a Record**: if your table supports nested entries (parent and child), how many levels deep the nesting goes.
 
 Each list offers the table's built-in fields, the columns you added, and the dates each entry was created and updated. **Manual order** sorts by the order you drag entries into.
 
 Click **Save Options** to apply your changes.
 
-> **Tip:** Setting a good "Default Label" is important. This is the value that shows up in dropdowns and lists throughout your site. For a "Team Members" table, you would want to set this to the "Name" column.
+> **Tip:** Setting a good **Name of a Record** is important. This is the value that shows up in dropdowns and lists throughout your site. For a "Team Members" table, you would want to set this to the "Name" column.
 
 ---
 
@@ -208,30 +209,30 @@ Relationships let you link one table to another. For example, you might want eac
 
 ### How Relationships Work
 
-When you add a column with the "Related Table" type, you are creating a link between two tables. There are two directions a relationship can go:
+When you add a column with the type **Link to Another Record**, you are creating a link between two tables. There are two directions a link can go:
 
-- **Has** -- This table contains items that belong to the related table. Think of it as "this table owns entries in the other table." For example, a "Category" table might "have" many products.
-- **Belongs to** -- This table's entries are owned by entries in the related table. For example, a "Product" might "belong to" a category.
+- **Other records link to this one** -- This table contains items that belong to the related table. Think of it as "this table owns entries in the other table." For example, a "Category" table might "have" many products.
+- **This links to another record** -- This table's entries are owned by entries in the related table. For example, a "Product" might "belong to" a category.
 
 You can also choose whether the relationship allows one or many connections:
 
-- **Has** + **Single** -- This table has one related entry (for example, a page has one author).
-- **Has** + **Multiple** -- This table has many related entries (for example, a category has many products).
-- **Belongs to** + **Single** -- This entry belongs to one item in the other table.
-- **Belongs to** + **Multiple** -- This entry can belong to many items in the other table.
+- **Other records link to this one** + **Single** -- This table has one related entry (for example, a page has one author).
+- **Other records link to this one** + **Multiple** -- This table has many related entries (for example, a category has many products).
+- **This links to another record** + **Single** -- This entry belongs to one item in the other table.
+- **This links to another record** + **Multiple** -- This entry can belong to many items in the other table.
 
 ### Adding a Relationship
 
 1. Open the columns page for your table.
 2. Add a new column or edit an existing one.
-3. Set the **Type** to "Relationship."
-4. Choose **Has (this table owns children)** or **Belongs To (this table references parent)** in **Direction**.
-5. Choose the table you want to link to in **Related Table**.
+3. Set the **Type** to **Link to Another Record**.
+4. Choose **This links to another record** or **Other records link to this one** in **Direction**. The first one is set for you, and it is right for most links.
+5. Choose the table you want to link to in **Links To**.
 6. Check the **Multiple** box if the relationship should allow many connections.
-7. With **Has** and **Multiple** both on, check **Allow selecting existing records** if a form should offer an entry that already exists, as well as a new one.
+7. With **Other records link to this one** and **Multiple** both on, check **Allow selecting existing records** if a form should offer an entry that already exists, as well as a new one.
 8. Click **Create Column** (or **Save Changes** on an existing column).
 
-"Has" relationships will show an inline form when editing entries, letting you add related items directly. With **Allow selecting existing records** on, the form also has a search box beside **+ New**, so you can pick an entry that exists instead of making a new one. A picked entry is one record used in several forms: a change to it shows in every form that uses it, and removing it from one form only unlinks it. The search box lists published entries only, and a line under it says so. "Belongs to" relationships will show a dropdown selector where you pick from existing entries in the related table.
+A column with **Other records link to this one** shows an inline form when editing entries, letting you add related items directly. With **Allow selecting existing records** on, the form also has a search box beside **+ New**, so you can pick an entry that exists instead of making a new one. A picked entry is one record used in several forms: a change to it shows in every form that uses it, and removing it from one form only unlinks it. The search box lists published entries only, and a line under it says so. A column with **This links to another record** shows a dropdown selector where you pick from existing entries in the related table.
 
 ---
 

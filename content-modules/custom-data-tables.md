@@ -72,8 +72,9 @@ Columns define what information each entry in your table will hold. Think of col
 2. Select **+ Add Column**. The **New Column** form opens.
 3. For each column, fill in:
    - **Display Name**: The label for this column. You see it when you add or edit entries. For example, "Full Name" or "Job Title."
-   - **Field Name**: An internal name used by the system. It comes from the display name. It uses lowercase letters, numbers and underscores (like `full_name` or `address_2`), and never starts with a number.
+   - **Code Name**: The short name that templates, imports and the API use. It comes from the display name. It uses lowercase letters, numbers and underscores (like `full_name` or `address_2`), and never starts with a number.
    - **Type**: What kind of information this column holds (see the section below for details).
+   - **Choices**: Shows for the types **Dropdown** and **Radio Buttons**. Write one choice on each line.
    - **Default Value**: A value that fills in for each new entry. Leave it empty if you do not need one.
    - **Tab** and **Group**: Where the field sits in the entry form. Leave both empty to keep the default place.
    - **Description**: Help text that shows under the field when you add or edit an entry.
@@ -82,7 +83,7 @@ Columns define what information each entry in your table will hold. Think of col
    - **Required**: Check this if every entry must have a value in this column.
    - **Unique**: Check this if no two entries can have the same value in this column (for example, an email address). WebNesting blocks an entry that repeats a value.
    - **Show in List**: Check this if you want this column in the list view of your entries.
-   - A text, text area, rich text or markdown column can hold text in each of your site's languages. You do not turn this on. With more than one language, pick a language in the **Language** switch to write that language's text for the entry. A visitor reads the text in the language of the page. A language you leave empty shows your main language's text.
+   - A Text, Long Text, Formatted Text or Markdown column can hold text in each of your site's languages. You do not turn this on. With more than one language, pick a language in the **Language** switch to write that language's text for the entry. A visitor reads the text in the language of the page. A language you leave empty shows your main language's text.
 5. Select **Create Column**. The column shows in the list.
 6. Repeat for each column you need.
 
@@ -105,12 +106,12 @@ For short pieces of text like a name, title, email address, or phone number. Thi
 
 *Use it for:* Names, job titles, phone numbers, short labels, URLs.
 
-**Textarea**
+**Long Text**
 For longer text that might be several lines, but does not need fancy formatting. This gives you a bigger text box.
 
 *Use it for:* Short descriptions, notes, addresses.
 
-**Rich Text (WYSIWYG)**
+**Formatted Text**
 For rich, formatted text. This gives you a full text editor with formatting tools -- bold, italics, headings, bullet points, links, and more.
 
 *Use it for:* Biographies, detailed descriptions, article content, answers to FAQ questions.
@@ -163,11 +164,13 @@ For just a year.
 
 ### Choice Types
 
-**Select Dropdown**
-Lets the person pick one value from a dropdown list.
+**Dropdown**
+Lets the person pick one value from a dropdown list. You write the choices in the **Choices** box, one on each line.
 
 **Radio Buttons**
-Lets the person pick one value from a short list shown all at once.
+Lets the person pick one value from a short list shown all at once. You write the choices in the **Choices** box, one on each line.
+
+An entry keeps the words it was saved with, also when you change or remove that choice later.
 
 **Checkbox**
 A yes-or-no box.
@@ -184,21 +187,20 @@ For several pictures in one column, such as a gallery.
 
 *Use them for:* Team member photos, product images, portfolio thumbnails, logos.
 
-### Relationship
+### Link to Another Record
 
-**Relationship**
+**Link to Another Record**
 For connecting entries in one table to entries in another table. This is how you link related information together.
 
-For example, if you have a "Team Member" table and a "Department" table, you could add a Relationship column to Team Member that points to Department. Then each team member could be assigned to a department.
+For example, if you have a "Team Member" table and a "Department" table, you could add a **Link to Another Record** column to Team Member that points to Department. Then each team member could be assigned to a department.
 
 *Use it for:* Connecting entries across different tables (team members to departments, products to categories, articles to authors).
 
 When you choose this type, you will also select:
-- **Related Table** -- the table to connect to.
-- **Direction** -- the direction of the relationship:
-  - **Has** means this table owns related entries. For example, a "Departments" table *has* team members.
-  - **Belongs To** means entries in this table are owned by another table. For example, a "Team Members" table *belongs to* a department.
-  - In most cases, add the relationship on the "child" table (the one with many entries) using "Belongs to", pointing to the "parent" table (the one with fewer entries).
+- **Links To** -- the table to connect to.
+- **Direction** -- which side holds the link:
+  - **This links to another record** is set for you, and it is right for most links. For example, each team member links to one department.
+  - **Other records link to this one** is the other side. For example, a department shows the team members that link to it.
 
 > **Tip:** You do not need to use relationships right away. Start with simple columns like text, number, and image. You can always add relationship columns later as your content grows more complex.
 

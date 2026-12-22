@@ -38,8 +38,8 @@ Say you want to record which trade show a contact came from, or how urgent a tic
 1. Go to **Settings → Database**.
 2. Find the table you want to add to and click **Columns** on its row.
 3. Click **+ Add Column**. A **New Column** form opens.
-4. Give it a **Display Name** -- what you and your team will see on screen, like "Trade show". The **Field Name** fills in by itself.
-5. Choose the **Type** -- Text, Number, Date, Select Dropdown, Checkbox, and so on.
+4. Give it a **Display Name** -- what you and your team will see on screen, like "Trade show". The **Code Name** fills in by itself.
+5. Choose the **Type** -- Text, Number, Date, Dropdown, Checkbox, and so on. For **Dropdown** and **Radio Buttons**, write your choices in the **Choices** box, one on each line.
 6. Click **Create Column**.
 
 ![The New Column form for the Contacts table with the Display Name field circled in orange](../images/dashboard/workspace-data-tables-new-column.png)
