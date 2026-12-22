@@ -47,7 +47,7 @@ To set an exact value instead, use the setting under the choices.
 Where the choices are:
 
 - **Typography**: **Font Family** (**Body font** or **Heading font**), **Font Size** (from **Small** to **XL**, with more sizes in the menu at the end of the row) and **Color** (your theme's brand colors and [extra colors](../dashboard/themes-and-customization.md#extra-colors), each by its name, then its page and text colors). For the weight, use the **Font Weight** buttons.
-- **Background**: **Color**, with the same colors from your theme. If the element has a photo behind it, **Overlay** under the layers puts a dark tint over the photo, so text on top is easier to read. Click **Add overlay**, then pick **Light**, **Medium** or **Strong**, or click **Remove overlay**.
+- **Background**: **Color**, with the same colors from your theme. If the element has a photo behind it, **Overlay** under the layers puts a dark tint over the photo, so light text on top is easier to read. Click **Add overlay**, then pick **Light**, **Medium** or **Strong**. If your text is dark, click **Make the words light**: they stay light in dark mode too. **Remove overlay** takes the tint away.
 - **Spacing**: **Space inside** (the room between the element's edge and its content) and **Space around** (the room between the element and its neighbors), above the spacing diagram. Each sets all four sides. The numbers are the steps of your theme's spacing scale, from **0** (none) to **10**. The line under the row says the step's size, for example "Step 4 of 10 · 22px". Steps 6 to 10 are in the menu at the end of the row.
 - **Border**: **Corners** has **None**, **Subtle**, **Rounded**, **Extra round** or **Pill**.
 - **Box Shadow**: **None**, **Soft**, **Medium** or **Strong**.
@@ -175,7 +175,7 @@ Under the box's title, a line names the screen sizes the change applies to. The 
 Every number and text box in the **Styles** panel works like a design tool.
 
 - **Type a value.** The page shows it after a short pause, so you see the result without it flickering on every key.
-- **Press Enter** to apply the value. If the box is inside a small editor (like a spacing value), the editor stays open. Then press Tab to go on to the next setting, or Shift+Tab to go back to the one before. This works in every browser, Safari too.
+- **Press Enter** to apply the value. If the box is inside a small editor (like a spacing value), the editor stays open. Then press Tab to go on to the next setting, or Shift+Tab to go back to the one before. This works in every browser, Safari too. The up and down arrows still nudge the number after Enter.
 - **Press Esc** to go back to the value you started with. You stay in the box, so you can type again. In a small editor, press Esc once to undo your typing and a second time to close the editor.
 - **Press the up or down arrow** to nudge a number by one step (for example 1px, or 0.1 for rem).
 - **Hold Shift** with the arrows for bigger steps (ten times as big), or **hold Alt** (Option on a Mac) for smaller steps (a tenth of a step).
@@ -809,7 +809,7 @@ To style a state or a part of the element, click **Add a state block** and pick 
 
 Click **×** at the top of a block to remove the block and all its rows. The main block of the element has no **×**.
 
-A property you set under a condition shows an **In CSS** badge on the **Visual** tab. Visual shows the value without conditions. Change the condition's value in the CSS tab.
+A property you set under a condition says **Also set in the CSS tab** on the **Visual** tab, and names the condition. Visual shows the value without conditions. Change the condition's value in the CSS tab.
 
 ### Less motion
 
