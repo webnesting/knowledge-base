@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-22 1:14pm
+**Last verified:** 2026-12-22 1:31pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -41,9 +41,7 @@ Adding a new page to your site takes just a few steps.
 3. Enter a **Title**. This is the name visitors will see at the top of the page and in their browser tab.
 4. Set the **Page URI**. This is the part of the web address that comes after your domain name. For example, if your domain is `example.com` and the **Page URI** is `about`, the page address will be `example.com/about`. It fills in from the title, and you can change it.
 5. Choose a **Layout**. Layouts control the overall structure of your page, such as whether it has a sidebar, a full-width design, or a specific header and footer style.
-6. Click **Create**.
-
-Your new page is now ready. It will start as a draft, so it will not be visible to the public until you publish it.
+6. Select **Create & Publish** to put the page on your site at once. Select **Create draft** to keep it out of sight until you publish it.
 
 Every page needs its own **Page URI**. If you enter one that another page already uses, you'll see a message under the field and can pick a different one.
 

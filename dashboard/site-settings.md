@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-20 4:15am
+**Last verified:** 2026-12-22 1:31pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -91,13 +91,13 @@ Every page, article, setting and piece of code keeps its text in each language. 
 
 **Multiple languages in your settings**
 
-With more than one language, a row of language names sits under these settings. Click a language to write its words:
+With more than one language, these settings have a **Language** menu at the top of the page. Pick a language to write its words:
 
 - **Header & Footer:** the header and footer each language shows. The announcement bar's words are in your header's **Settings** in the Website Builder, one row per language like the header's other words.
 - **Site Messages:** the maintenance message.
 - **SEO Settings:** the title and description search engines show.
 
-A language you leave empty shows your main language's words. A hollow circle next to a language name means it has no words of its own yet. Empty link words show "Learn more" in the visitor's language. Removing a language keeps what you wrote for it.
+A box you leave empty shows your main language's words. They stand in the box in grey, as a hint, until you enter your own. The line beside **Save Changes** names the language you save in, for example **Saving in German**. Empty link words show "Learn more" in the visitor's language. Removing a language keeps what you wrote for it.
 
 To write pages in another language, see [Publishing Your Site in More Than One Language](managing-pages.md#publishing-your-site-in-more-than-one-language).
 
@@ -415,7 +415,7 @@ When your site has more than one language, pick a language in the **Language** s
 
 A verification tag at the bottom is refused when you publish, because services look for it at the top. Put it in **Top of every page**.
 
-Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#code-for-every-pages-head)) runs first, before the code at the top of every page.
+Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#extra-code-for-every-pages-head)) runs first, before the code at the top of every page.
 
 > **Tip:** Showing a form? Use the **Form** block in the **Site modules** group of the Web Builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** block in the Web Builder.
 

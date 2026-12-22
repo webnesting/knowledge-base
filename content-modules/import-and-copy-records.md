@@ -1,6 +1,6 @@
-# Import records from a file and copy them to another site
+# Import records or copy them to another site
 
-**Last verified:** 2026-12-20 4:37am
+**Last verified:** 2026-12-22 1:31pm
 
 Two buttons save you typing. **Import** adds many records at once from a spreadsheet. **Also Publish On** copies one record to another site in your workspace.
 

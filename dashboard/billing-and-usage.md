@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-12-18 10:07am
+**Last verified:** 2026-12-22 1:31pm
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -47,7 +47,7 @@ Files belonging to a product you have turned off still count while they are kept
 
 ### Website bandwidth
 
-Website bandwidth is the data one site sends to its visitors: its pages, pictures, videos and files. **Each site has its own bandwidth,** set by its Websites plan: 5 GB on Starter, 15 GB on Growth and 40 GB on Pro each month. The line is named **Website Bandwidth** on the **Usage** page.
+Website bandwidth is the data one site sends to its visitors: its pages, pictures, videos and files. **Each site has its own bandwidth,** set by its Websites plan: 2 GB on Starter, 15 GB on Growth, 38 GB on Pro and 85 GB on Business each month. The line is named **Website Bandwidth** on the **Usage** page.
 
 - **What is not counted.** Visits to your WebNesting dashboard and the website builder, and API calls (those are API data). A request that fails, such as a page not found, is not counted. If a visitor stops a video partway, only about the part that was sent is counted.
 - **It updates once a day.** The **Usage** page row says "Updated daily" and shows the date the count runs through. The newest hours can take a day to appear.

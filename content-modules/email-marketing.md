@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-21 9:40pm
+**Last verified:** 2026-12-22 1:31pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -309,7 +309,7 @@ To change a site's colors and fonts, see [Themes and customization](../dashboard
 A template is a design you saved to use again. A new email starts blank, with the starter layout. You choose a template only when you want one.
 
 1. In the email, click **Start from a Template**.
-2. A window shows **Your templates** and the **Built-in templates**. Each one is drawn in the look of the site you chose under **Looks like**.
+2. A window shows **Your templates**. If you added the Store automations, it also shows the **Built-in templates** that came with them. Each one is drawn in the look of the site you chose under **Looks like**.
 3. Click the template you want.
 
 ![The Start from a Template window with the saved templates drawn in the look of the chosen site](../images/content-modules/email-marketing-template-gallery.png)

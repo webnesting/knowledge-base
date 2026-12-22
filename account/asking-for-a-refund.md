@@ -1,6 +1,6 @@
 # Asking for a refund
 
-**Last verified:** 2026-12-17 3:42pm
+**Last verified:** 2026-12-22 1:31pm
 
 This guide shows how to ask Support for a refund of a charge that was billed in error, and what happens next.
 
@@ -9,7 +9,7 @@ This guide shows how to ask Support for a refund of a charge that was billed in 
 ## Before you start
 
 - **What WebNesting refunds.** A charge it billed in error, in full. An error is a bug, a duplicate charge or a wrong usage figure.
-- **What it does not refund.** Usage that was billed correctly. WebNesting bills each month's usage after you have used it.
+- **What it does not refund.** A charge that was right. You pay for plans and credits before you use them. Use that your plans and credits do not cover goes on your next bill.
 - **How long you have.** Ask within 30 days of the invoice date.
 - **Who can ask.** You need permission to manage billing in the workspace.
 

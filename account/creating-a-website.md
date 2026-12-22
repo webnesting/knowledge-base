@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-21 4:10pm
+**Last verified:** 2026-12-22 1:31pm
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -60,7 +60,7 @@ If you already own a domain name (like example.com), you connect it after you cr
 
 ### How you want to start, and the look
 
-Under **How do you want to start?** you pick **Start from a theme**, **Bring over an existing page** (marked **Coming soon**) or **Build it with your AI**. If you start from a theme, **Pick a look** shows each theme drawn with your site name. [Setting up your site](../getting-started/setting-up-your-site.md) explains each choice.
+Under **How do you want to start?** you pick **Start from a theme**, **Answer a few questions**, **Bring over an existing page** (marked **Coming soon**) or **Build it with your AI**. If you start from a theme, **Pick a look** shows each theme drawn with your site name. [Setting up your site](../getting-started/setting-up-your-site.md) explains each choice.
 
 ---
 
@@ -116,4 +116,4 @@ To create another site, select **+ New Site** on the **Sites** page and follow t
 
 ## Deleting a Site
 
-You can delete a website that is not live and has no plan, from the **Cost Calculator** tab of **Plans & Billing**. See [Managing your websites](managing-your-websites.md#deleting-a-website).
+You can delete a website that is not live and has no plan, in **Settings** > **Products**. See [Managing your websites](managing-your-websites.md#deleting-a-website).

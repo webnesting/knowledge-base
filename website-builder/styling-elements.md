@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-08 6:00pm
+**Last verified:** 2026-12-22 1:31pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -876,7 +876,7 @@ Only people with the **Custom Code** permission can change your CSS or publish i
 
 ### Code That Also Runs on the Page
 
-When your site or the page also loads code from other services, a line under the editor says so, for example "This page also loads code from www.googletagmanager.com." Its links open **Code from Other Services** or the page's **Custom Code**, where that code is changed.
+When your site or the page also loads code from other services, a line under the editor says so, for example "This page also loads code from `www.googletagmanager.com`." Its links open **Code from Other Services** or the page's **Custom Code**, where that code is changed.
 
 ---
 

@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-08 3:21pm
+**Last verified:** 2026-12-22 1:31pm
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -475,7 +475,7 @@ On a computer, both side columns stay on screen while a visitor scrolls the text
 
 The **Columns layout** panel has more settings. The part after the next one explains **Last row**.
 
-- **Columns stack**, on the Element that holds your columns, sets where the columns stack in one column, one under the other. **On phones**, the default, stacks them on a screen narrower than 768px. A tablet then shows them side by side. **On phones and tablets** stacks them on a screen narrower than 1024px, so a tablet shows one column, as a phone does. A laptop or a wider screen shows them side by side. With **On phones and tablets**, the **Space between rows on a phone** of that Element shows on a tablet too.
+- **Columns stack**, on the Element that holds your columns, sets where the columns stack in one column, one under the other. **On phones**, the default, stacks them on a phone. With **2 columns**, **3 columns** or **4 columns**, that is a screen narrower than 576px. With **Set widths**, it is a screen narrower than 768px. A tablet then shows them side by side. **On phones and tablets** stacks them on a screen narrower than 1024px, so a tablet shows one column, as a phone does. A laptop or a wider screen shows them side by side. With **On phones and tablets**, the **Space between rows on a phone** of that Element shows on a tablet too.
 - **Space between columns**, on the Element that holds your columns, sets the space between the columns. Choose **None**, **Small**, **Medium**, **Large**, **X-large** or **XX-large**. **Default** keeps the space the layout already has. Your theme can change each size, under **Exact sizes** in the theme editor.
 
 #### Place a Block in a Row

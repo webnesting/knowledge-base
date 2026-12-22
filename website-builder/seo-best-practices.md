@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-19 12:15pm
+**Last verified:** 2026-12-22 1:31pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -277,7 +277,7 @@ Once connected, you can learn things like:
 
 Google Search Console shows you how your site appears in Google search results. You can see which search terms bring people to your site, how often your pages appear in results, and whether Google has any trouble accessing your pages.
 
-You set up Search Console on Google's website. To prove the site is yours, Google gives you a verification tag. Paste it in **SEO Defaults**, under **Advanced**, in **Code for every page's `<head>`**, then click **Save Changes** (see [Site settings](../dashboard/site-settings.md#code-for-every-pages-head)). Pinterest and Bing verification tags work the same way. Only people with the Custom Code permission can change this field.
+You set up Search Console on Google's website. To prove the site is yours, Google gives you a verification tag. Paste it in **SEO Defaults**, under **Advanced**, in **Code for every page's `<head>`**, then click **Save Changes** (see [Site settings](../dashboard/site-settings.md#extra-code-for-every-pages-head)). Pinterest and Bing verification tags work the same way. Only people with the Custom Code permission can change this field.
 
 ![The SEO Defaults page scrolled to Advanced, with the Code for every page's head box ringed](../images/website-builder/seo-defaults-advanced.png)
 

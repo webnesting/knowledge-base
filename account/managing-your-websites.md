@@ -1,6 +1,6 @@
 # Managing your websites
 
-**Last verified:** 2026-12-18 9:04pm
+**Last verified:** 2026-12-22 1:31pm
 
 The **Sites** page inside a workspace is where you manage all your sites. This guide covers everything you need to know about viewing, opening, editing, and deleting your websites.
 
@@ -69,10 +69,11 @@ Open the site with **Manage Site**, then open **Settings** > **Site Settings**. 
 
 You can delete a website that is not live and has no plan or add-on. You need permission to manage websites.
 
-1. Open **Settings** > **Plans & Billing**, then the **Cost Calculator** tab.
-2. Open the website's section, **Website - (its name)**.
+1. Open **Settings** > **Products**.
+2. Select the website's row to open it.
 3. Select **Delete Website**.
-4. Type the website's name, then select **Delete Website**.
+4. Enter the website's name exactly as the window shows it.
+5. Select the red **Delete Website** button.
 
 A live website has no **Delete Website** button: take it offline first. A website with a plan or add-on: cancel the plan first. The **Sites** page has no delete button.
 

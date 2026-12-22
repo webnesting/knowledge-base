@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-22 1:00pm
+**Last verified:** 2026-12-22 1:31pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -44,7 +44,7 @@ Under each ticket title, small grey text shows the first lines of the customer's
 
 The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back.
 
-You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, assignee, or tag. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
+You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, assignee, team or date. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
 
 Above the list, quick tabs let you switch what you're looking at with one click:
 
@@ -61,7 +61,7 @@ The number beside **Unclaimed** in the menu is how many there are across the wor
 
 ### Saved Views
 
-If you find yourself applying the same filters often, you can save them as a view for quick access. For example, you might create a saved view for "My Open Tickets" or "Urgent Unassigned Tickets." Click **Filters**, set them, then click **Save as View…**. Your saved views are listed in the same filter panel, so you can switch between them with one click.
+If you find yourself applying the same filters often, you can save them as a view for quick access. For example, you might create a saved view for "My Open Tickets" or "Urgent Unassigned Tickets." Click **Filters**, set them, then click **Save as View…**. Your saved views are in the side menu under **My tickets**, so you can switch between them with one click.
 
 > **Tip:** Start your day by checking the inbox for any new or unassigned tickets. This helps you stay on top of incoming requests and make sure nothing falls through the cracks.
 
@@ -151,7 +151,7 @@ To assign a ticket, open it and use the **Assigned To** and **Teams** fields in 
 
 Tags are labels you can attach to tickets to categorize and organize them. For example, you might use tags like "Billing," "Bug Report," "Feature Request," or "Account Issue."
 
-Tags make it easy to filter your inbox and spot patterns. If you notice many tickets tagged "Billing," you might want to update your billing help articles in the knowledge base.
+Tags make it easy to spot patterns. Add the **Tags** column to the ticket list to see them. If you notice many tickets tagged "Billing," you might want to update your billing help articles in the knowledge base.
 
 ### Watchers
 
@@ -493,7 +493,7 @@ A contact made this way is not signed up for your marketing email. It counts tow
 
 ## Connecting Your Email
 
-There are **five ways** to set up email in Helpdesk, ranging from "zero DNS, working in 30 seconds" to "fully branded on your own infrastructure." The wizard at **Settings → Email → + Add Inbox** walks you through whichever path fits.
+There are **six options** for email in Helpdesk. Five of them bring your mail in, and Option 4 lets you send from your own domain. They range from "zero DNS, working in 30 seconds" to "fully branded on your own infrastructure." The wizard at **Settings → Email → + Add Inbox** walks you through whichever path fits.
 
 **Your support address always has to be one of these two things:** your WebNesting-hosted address, or a domain you've verified here. If you try to set up an inbox with an address on a domain nobody's verified for your workspace, you'll see "Use your workspace address or a domain you've verified in Email settings" and the save won't go through. This keeps anyone from receiving or sending support mail that looks like it came from a different company (including us).
 

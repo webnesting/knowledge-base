@@ -1,6 +1,6 @@
 # Website records and email records
 
-**Last verified:** 2026-12-18 8:30am
+**Last verified:** 2026-12-22 1:31pm
 
 Your domain can hold records for a website and records for email. WebNesting asks you to add some of each. This guide says which records belong to which job, which ones you must keep, and how to fix the usual mistakes.
 
@@ -34,7 +34,7 @@ The list on **Settings** > **Email** shows only the records your setup needs.
 | Type | Name | What it does | When you need it |
 |------|------|--------------|------------------|
 | TXT | A name your list shows | Shows that you own the domain. | Verifying a domain to send mail |
-| CNAME (3 records) | `<code>._domainkey.example.com` | Signs your outgoing mail so inboxes trust it. This is called DKIM. | Verifying a domain to send mail |
+| CNAME (3 records) | `your-code._domainkey.example.com` | Signs your outgoing mail so inboxes trust it. This is called DKIM. | Verifying a domain to send mail |
 | MX and TXT | `bounces.example.com` | Makes bounce notices name your domain, not ours. | Verifying a domain to send mail |
 | TXT | `example.com` | Says which servers may send for your domain. This is called SPF. | Verifying a domain to send mail |
 | TXT | `_dmarc.example.com` | Tells inboxes what to do with mail that fails the checks. This is called DMARC. | Recommended. Your list shows it. |

@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-21 12:50pm
+**Last verified:** 2026-12-22 1:31pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -392,9 +392,10 @@ When your contact database grows, finding the right people is simple.
 ### Searching
 
 1. Go to the **Contacts** section.
-2. Use the search bar at the top of the list.
-3. Type a name or email address.
-4. The list will update to show matching contacts.
+2. Enter a name or email address in the **Search** bar at the top of the screen.
+3. Pick the person in the results. To see every match in your contacts list, select **View all** beside **Contacts** instead.
+
+The list then shows only the matches, with the word you searched for above it.
 
 ### Filtering
 
@@ -413,7 +414,7 @@ The list also has **Stage** and **Lead Score** columns. Click a column title to 
 
 You can combine multiple filters to get exactly the view you need. For example, you might filter for "Active contacts tagged as VIP who are on the Newsletter list."
 
-> **Tip:** If you find yourself applying the same filters regularly, consider creating a segment that captures those criteria. Segments save your filtering rules and update automatically.
+> **Tip:** Do you use the same filters often? Open **Filters**, set them, then select **Save as View…**. The view keeps them for next time.
 
 ---
 
@@ -435,8 +436,6 @@ To set the points:
 New rules apply from the next open, click or form entry. Old scores stay as they are. Each email's first open and first click count once, and each form entry counts once.
 
 A paid store order moves a contact to **Customer** only when that email address is already a contact. An order never adds someone to your contacts.
-
-**Stage** and **Lead Score** are also fields you can use when you build a segment.
 
 ---
 

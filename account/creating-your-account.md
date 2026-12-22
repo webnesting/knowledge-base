@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-20 6:54am
+**Last verified:** 2026-12-22 1:31pm
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -88,11 +88,13 @@ An emailed sign-in link also verifies your address, and so does **Link Account**
 
 ## What You See After Verification
 
-Once your email is verified, you'll land on your **account portal**. This is your home base for managing personal account details. You'll see a few cards on this page:
+Once your email is verified, you'll land on your **account portal**. This is your home base for managing personal account details. You'll see six cards on this page:
 
 - **Profile** -- Your personal information.
 - **Security** -- Your password, two-factor authentication, and where you're signed in.
 - **Connected Apps**: The AI tools you connected to WebNesting.
+- **Your Data** -- Ask for a copy of your data, or delete your account.
+- **Accessibility** -- Text size, motion and contrast for your own screen.
 - **Workspaces** -- Open one of your workspaces. Workspaces are where your websites, billing, usage, and team members live.
 
 ![The account portal with the Profile, Security, Connected Apps and Workspaces cards](../images/account/your-account-portal-cards.png)

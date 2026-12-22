@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-19 10:45pm
+**Last verified:** 2026-12-22 1:31pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -105,7 +105,7 @@ This view is great for:
 
 ### Timeline View
 
-The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Tasks appear as bars spanning from their start date to their due date.
+The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date.
 
 Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray when it counts as Closed. The legend under the timeline shows every color.
 
@@ -127,7 +127,7 @@ A task with no estimate or no due date has no place on a week. The section says 
 
 ### Calendar View
 
-The Calendar view shows your tasks on a monthly or weekly calendar based on their due dates. Tasks appear on the date they are due, giving you a clear picture of upcoming deadlines.
+The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next.
 
 ![The Calendar view for one month with tasks and milestones on their dates](../images/dashboard/tasks-and-projects-calendar-view.png)
 
@@ -228,12 +228,9 @@ To move a task into a different project, open it and pick a project in the **Pro
 
 ### Dates
 
-Tasks support two types of dates:
+A task has one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished.
 
-- **Due date** -- When the task needs to be finished
-- **Start date** -- When work on the task should begin
-
-Both dates are optional, and you can set or change them any time from the task's details sidebar -- the due date shows **Overdue** once it has passed on a task that isn't finished. Tasks with due dates appear on the Calendar view and show on the Timeline view. Setting both a start date and due date lets the Timeline view display the task as a bar spanning the full duration of work.
+A task with a due date shows in the Calendar view and the Timeline view.
 
 ### Estimated Hours
 
@@ -253,11 +250,7 @@ To remove a task entirely, open it and click **Delete Task** at the bottom of th
 
 ---
 
-## Subtasks and Checklists
-
-For tasks that involve multiple steps, you have two ways to break them down.
-
-### Subtasks
+## Subtasks
 
 Subtasks are full tasks nested under a parent task. Each subtask has its own status, priority, assignee, and all the other properties of a regular task. Use subtasks when the individual steps are substantial enough to track independently.
 
@@ -265,13 +258,7 @@ To add a subtask, open the task and click **+ Link Task**. Choose **Subtask**, t
 
 To take a subtask back out, open the **⋮** menu on its row and choose **Remove from Subtasks** -- it becomes a task of its own again (nothing is deleted).
 
-### Checklists
-
-Checklists are simpler -- they are a list of items within a task that you check off as you complete them. Each checklist item can have an assignee, but they do not have their own status, priority, or other task properties.
-
-Use checklists for quick, lightweight steps that do not need individual tracking. For example, a task called "Prepare launch materials" might have a checklist with items like "Write announcement email," "Update website banner," and "Post on social media."
-
-> **Tip:** Use subtasks for steps that are complex enough to need their own assignee, status, and due date. Use checklists for simpler items you just need to check off.
+> **Tip:** Use a subtask for a step that needs its own assignee, status and due date. Write small steps as a list in the task's description.
 
 ---
 
@@ -387,7 +374,7 @@ Add the **Time Report** widget from **+ Add Widget** to see the same hours witho
 
 Tags let you organize and categorize tasks across projects. You might use tags like "Design," "Bug Fix," "Client Request," or "Quick Win" to group related tasks together regardless of which project they belong to.
 
-To add a tag to a task, open the task and look for the **Tags** field. You can add existing tags or create new ones. A task can have multiple tags.
+To add a tag to a task, open the task and pick it in the **Tags** field. A task can have more than one tag. The field shows once your workspace has a tag. You make new tags under **Contacts** > **Tags**.
 
 Tags are shared across your workspace, so the same tag can be used in different projects. This makes it easy to find all tasks related to a specific topic, no matter where they live.
 
