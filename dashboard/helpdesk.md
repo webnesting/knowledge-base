@@ -412,7 +412,7 @@ Canned responses are pre-written replies you can save and reuse when responding 
 1. Go to the **Canned Responses** tab in the Helpdesk settings.
 2. Click **+ Add Response**.
 3. Give it a **Title** and a **Shortcut** (a short keyword, such as /thanks, that helps you find the response quickly when you search the Canned Responses menu). You can also set a **Category**.
-4. Write the response text in **Body**. Type `{{` anywhere in the body to insert a placeholder that fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." If we don't know the customer's name, `{{first_name}}` becomes "there".
+4. Write the response text in **Body**. Type `{{` anywhere in the body to insert a placeholder that fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language.
 5. Click **Save Response**.
 
 ### Using a Canned Response

@@ -279,7 +279,7 @@ Common use cases:
 - Syncing product data between your online store and a point-of-sale system
 - Automatically creating articles or events from an external content workflow
 
-Any workspace with a paid plan can make 5,000 API requests a month with no API plan. Starter includes 25,000 requests and 3 GB of data a month, Growth 110,000 requests and 11 GB, and Pro 340,000 requests and 34 GB. Growth and Pro keep your audit log longer, and Pro has a higher rate limit. Each token can make 60 requests a minute and the whole workspace 300, or 1,000 and 5,000 on Pro. Past the included amount, prepaid credits pay for more. Active API tokens are unlimited.
+Any workspace with a paid plan can make 5,000 API requests a month with no API plan, with 0.5 GB of data. Turn it on in **Settings → Products**. Starter includes 25,000 requests and 3 GB of data a month, Growth 110,000 requests and 11 GB, and Pro 340,000 requests and 34 GB. Growth and Pro keep your audit log longer, and Pro has a higher rate limit. Each token can make 60 requests a minute and the whole workspace 300, or 1,000 and 5,000 on Pro. Past the included amount, prepaid credits pay for more. Active API tokens are unlimited.
 
 > **Tip:** Connecting an AI assistant (Claude, ChatGPT, Cursor, and similar) is a **separate, free** feature, it does not need this product and is not metered. See [Connecting an AI tool](connecting-ai-tools.md).
 

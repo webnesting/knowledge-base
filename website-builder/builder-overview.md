@@ -87,7 +87,7 @@ Everything else lives in a single column of icon buttons down the **right** side
 | **Settings** | Options for whatever you currently have selected |
 | **Styles** | Colors, spacing, size, fonts, borders, shadows, and layout for the selected element |
 | **Site design** | Change your whole site's look while you build. The panel opens on your theme, shown in its own fonts and colors. Click it to try another theme. Below it, change the colors, fonts, sizes and shapes, header and footer, and light or dark mode. Every change shows on the page at once. **Save Changes** and **Cancel** appear once you change something. Click **Save Changes** (**Use This Theme** after you pick a theme) to keep it, or **Cancel** to put the page back. Site design changes go live as soon as you save them, without **Publish** |
-| **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things |
+| **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things. A group is named by what it holds, such as "2 buttons" or "Text and image" |
 | **Site Audit** | Scores your page on performance, accessibility, best practices, and SEO before you publish |
 | **Builder settings** | Your own preferences -- canvas overlays, guide colors, default measurement unit |
 

@@ -86,7 +86,7 @@ The sample photos come from Unsplash. You may keep them, and **Make it yours** s
 
 ### Products your kind of site suggests
 
-If you chose **Answer a few questions**, the last question lists products that fit your kind of business, such as Marketing. Each shows its price and starts off. Switch on the ones you want. Nothing turns on or charges yet. When your site is ready, the **See the price and turn it on** button opens the page that shows the price and asks for your yes.
+If you chose **Answer a few questions**, the last question lists products that fit your kind of business, such as Marketing. Each shows its price and starts off. Switch on the ones you want. Nothing turns on or charges yet. When your site is ready, the **See the Price and Turn It On** button opens the page that shows the price and asks for your yes.
 
 Click the look you like. If it is a theme with an example site, choose one:
 

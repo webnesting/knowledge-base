@@ -51,7 +51,7 @@ If the site plan's renewal payment failed, **Take Offline** also works at once. 
 
 The builder's **Publish** button is a different step. It publishes a page. It does not put the site on the web.
 
-Any workspace with a paid plan can make 5,000 API requests a month at no charge, even with no API plan.
+Any workspace with a paid plan can make 5,000 API requests a month at no charge, even with no API plan. This includes 0.5 GB of API data. To turn it on, open **Settings → Products** and select **Turn on** under API Access. A free trial does not count as a paid plan.
 
 ### Module slots and feature add-ons
 
@@ -375,7 +375,7 @@ If the invoice is still unpaid after that day, your paid plans go on hold. **Not
 - Marketing, Helpdesk and API turn off, as when you turn a product off yourself. Their data stays saved. Tasks moves to its Free plan and stays on.
 - **Paying the invoice brings everything back at once,** and turns those products back on.
 
-When you cancel a product's plan, or it is fully refunded, the product stays on through the month you paid for. It turns off on the 1st, and its data stays saved. A cancel soon after a price rise turns it off at once. See [Cancel a plan](#cancel-a-plan).
+When you cancel a product's plan, or it is fully refunded, the product stays on through the month you paid for. It turns off on the 1st, and its data stays saved. A cancel soon after a price rise turns it off at once. API Access is different: while the workspace has another paid plan, it stays on with 5,000 free requests a month. See [Cancel a plan](#cancel-a-plan).
 
 An unpaid renewal invoice is cancelled on the next 1st. After that, open **Settings** > **Products**, pick a plan for the site and select **Review and Turn On**. The site comes back at once.
 
