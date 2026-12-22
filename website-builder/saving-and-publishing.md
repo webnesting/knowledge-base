@@ -69,7 +69,7 @@ If you think a check is wrong, tick **Notify WebNesting that this check is wrong
 
 > **Note:** **Publish** here is not **Go Live**. **Publish** saves your pages to your site. **Go Live** puts the whole site on the web and starts its plan. You find **Go Live** on the site's card or dashboard. Until the site is live, visitors cannot see it, and you check your changes with **Preview** or **Share**.
 
-Publishing saves and promotes everything at once -- your page and its shared header/footer are published together. You can also publish from a list, one item or many at once. The saved design goes live with the item. If your role does not let you edit that design, the item goes live, the design stays a draft, and a message tells you.
+Publishing saves and promotes everything at once -- your page and its shared header/footer are published together. You can also publish from an item's edit page, or from a list, one item or many at once. The saved design goes live with the item. If your role does not let you edit that design, the item goes live, the design stays a draft, and a message tells you.
 
 To have a page go live by itself at a later time, see [Schedule a page or a post to go live later](../content-modules/schedule-publishing.md).
 
