@@ -296,6 +296,7 @@ The **Cookie Banner** page tells visitors about your site's cookies and lets the
 1. Turn on **Show a cookie banner on this site**. It is off until you turn it on.
 2. Under **Who do you ask before using cookies?**, pick one:
    - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
+   - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post or Disqus comments. If you pasted your own tracking code, keep the first choice.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
@@ -314,7 +315,7 @@ Click **Customize the banner** to change the banner message, the button words, t
 A visitor who has not chosen yet sees the banner at the bottom of the page. It sits on top of the page, so nothing on the page moves.
 
 - A visitor in one of the places asked first gets a question. Tracking stays off until they say yes, with **Accept all** or in **Manage preferences**. The same applies when WebNesting cannot tell the visitor's country, when the visitor's browser sends the Global Privacy Control signal, or when the browser blocks the storage that remembers their choice.
-- A visitor anywhere else gets a notice. Analytics and Marketing run, and the visitor can click **Reject non-essential** to stop them.
+- A visitor anywhere else gets a notice. Analytics and Marketing run, and the visitor can click **Reject non-essential** to stop them. If you picked **with no banner for anyone else**, this visitor sees no notice and uses the footer links instead. That includes a visitor whose browser sends Global Privacy Control: their Marketing stays off.
 - **Manage preferences** opens one switch for Analytics and one for Marketing, each with a sentence about what it does. Necessary cookies stay on because the site needs them.
 - The banner stays away on later visits. It comes back a year after the visitor chose, after you click **Ask everyone again**, or after the visitor clears their browser data. When the banner comes back, whatever a visitor turned off before stays off until they choose.
 - Every page has a **Cookie settings** link in the footer. It opens the choices so a visitor can change their mind. A page with no footer gets a small **Cookie settings** button in the bottom corner.

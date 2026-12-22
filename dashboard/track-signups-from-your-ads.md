@@ -25,7 +25,16 @@ On a free site that is not live yet, the page says "Works once your site is live
 
 Google Ads and LinkedIn count no signup until you fill in both of their values.
 
-Meta gets only the visit and the signup. WebNesting turns off Meta's own automatic events, such as button clicks, so your Meta reports do not show them.
+Meta gets only the visit and the signup. Its own automatic events, such as button clicks, are off, so your Meta reports do not show them.
+
+### Turn on Meta's automatic events (optional)
+
+With this on, Meta also collects the buttons visitors click and details of each page, such as its title. Do not use it on pages about health, money or other private subjects.
+
+1. Save your Meta Pixel ID.
+2. Turn on **Let Meta collect automatic events**.
+3. Select **Save Changes**.
+4. Copy the new privacy paragraph under the Meta fields into your privacy page.
 
 ## Send signups from your server too (optional)
 
@@ -53,9 +62,22 @@ WebNesting stores every token and key encrypted. After you save one, the field s
 
 The server send uses your main site's ID and token. A micro site with its own ID for a platform reports its signups from the visitor's browser only, so they never reach your main site's ad account.
 
+## Send signups from the server only
+
+You can count signups with no ad platform code or cookies on your site. Your server tells each platform about a signup, unless the visitor said no. It works with Meta, Reddit, Google Ads and TikTok.
+
+**Before you start:** LinkedIn, Pinterest and Microsoft Advertising count nothing while this is on. A micro site with its own ID counts nothing either. A platform can match fewer signups to your ads, because it has no cookie to go by.
+
+1. Save each platform's ID and its token or key. A platform with no token hears nothing.
+2. Under **How signups are sent**, turn on **Send signups from the server only**.
+3. Select **Save Changes**.
+4. Copy the new privacy paragraph under each platform into your privacy page.
+
+Google Analytics and Tag Manager are separate. To take them off too, clear their fields in [Google Settings](site-settings.md#google-settings). With no outside code left, you can also show the cookie banner only where the law asks for it: see [Cookie Banner](site-settings.md#cookie-banner).
+
 ## Check that it works
 
-Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The test does not change your own signup numbers. You need permission to edit the site's settings to send one.
+Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The test does not change your own signup numbers. You need permission to edit the site's settings to send one. The button is not there while signups go from the server only, because it tests the code on your pages. Look on the platform's events page after a real signup instead.
 
 On a site with micro sites, the test uses the IDs of the micro site whose settings you have open.
 
@@ -76,7 +98,7 @@ When you save a server token, your server also sends that platform these details
 - a scrambled (hashed) copy of the visitor's email address
 - the time of the signup and a random ID for it
 - the ID of the ad the visitor clicked
-- for Meta, Reddit and TikTok, also the visitor's IP address, their browser and device type, the address of the page, and the ID the platform's cookie gave the browser
+- for Meta, Reddit and TikTok, also the visitor's IP address, their browser and device type, the address of the page, and the ID the platform's cookie gave the browser (not sent while signups go from the server only)
 
 Your server cuts the page address at the `?`, because the part after it can hold personal details. It sends all this only when advertising cookies are on for that visitor, and never for a browser with Global Privacy Control turned on. The plain email address stays in WebNesting.
 

@@ -19,7 +19,7 @@ This is where your personal information lives. The page opens with your account 
 - **Profile picture**. Select **Upload Photo**. The file can be JPG, PNG or GIF, up to 2 MB.
 - **First name** and **last name**
 - **Email address**. A change asks for your password first. WebNesting then sends a link to the new address and tells your current address about it. You keep signing in with your current address until you open the link, and you can cancel until then. See [Changing your email address](../dashboard/account-security.md#changing-your-email-address).
-- **Phone** and **Date of Birth**
+- **Phone**
 - **Timezone**. Every date and time you see is shown in this timezone. If you leave it empty, your workspace's timezone is used. Due dates always show exactly as they were set, whatever your timezone.
 - **Email Preferences**. The **Send me product updates and tips** checkbox. Turn it on to get occasional emails about new features, or off to stop them at any time.
 
