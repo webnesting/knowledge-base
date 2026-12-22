@@ -46,7 +46,7 @@ Lists the AI tools you connected to WebNesting, such as Claude or Cursor, with t
 
 Download a copy of the data WebNesting holds about you: your profile, your sign-ins, your workspaces and their invoices, and the terms you agreed to. Select **Download My Data** and type your password. WebNesting emails you when the copy is ready. See [Requesting a copy of your data](requesting-your-data.md#get-a-copy-of-your-account-data).
 
-**Delete Your Account** on the same page deletes your account and the workspaces you own, 14 days or more after you ask. You can cancel until then. See [Closing your workspace or account](account-closing-your-account.md#delete-your-account-yourself).
+**Delete Your Account** on the same page deletes your account and the workspaces you own, 14 days or more after you ask. You can cancel until then. See [Closing your workspace or account](closing-your-account.md#delete-your-account-yourself).
 
 ### Accessibility
 

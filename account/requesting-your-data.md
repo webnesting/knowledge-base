@@ -129,4 +129,4 @@ Nothing stops a later import or form from adding the person again. If they asked
 ## Where to go next
 
 - [Contacts management](../dashboard/contacts-management.md)
-- [Closing your workspace or account](account-closing-your-account.md)
+- [Closing your workspace or account](closing-your-account.md)

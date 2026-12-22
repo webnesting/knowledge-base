@@ -15,7 +15,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Usage and billing](account/usage-and-billing.md) | Understand pricing, view usage, pay bills, and manage costs |
 | [Getting help](account/getting-help.md) | Reach Support, when a person answers, and what to put in your message |
 | [Asking for a refund](account/asking-for-a-refund.md) | Find the invoice, ask Support, and see how a refund reaches you |
-| [Closing your workspace or account](account/account-closing-your-account.md) | Save what you need, then ask Support to close a workspace or your account |
+| [Closing your workspace or account](account/closing-your-account.md) | Save what you need, then ask Support to close a workspace or your account |
 | [Moving a site to someone else](account/moving-a-site-to-someone-else.md) | Add a team member or ask Support to transfer a workspace |
 | [Requesting a copy of your data](account/requesting-your-data.md) | Download your data yourself or ask Support for a copy |
 | [Reporting abuse, and reports about your content](account/reports-about-content.md) | Report content that breaks the rules, and read a decision email about your content |

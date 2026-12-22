@@ -73,4 +73,4 @@ The workspace owner pays the workspace's bill. After a transfer, the new owner s
 ## Where to go next
 
 - [Team and permissions](../dashboard/team-and-permissions.md)
-- [Closing your workspace or account](account-closing-your-account.md)
+- [Closing your workspace or account](closing-your-account.md)
