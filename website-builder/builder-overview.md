@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-22 11:48am
+**Last verified:** 2026-12-22 2:03pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -43,7 +43,9 @@ When you pick a device width that is wider than the Canvas, the builder zooms ou
 
 The builder opens ready to edit both your page **and** its shared header and footer, so you can fix a nav link or a footer address without switching anywhere else.
 
-**Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan.
+**Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan. **Zoom to fit** in the zoom menu shows every page of the canvas.
+
+The **Canvases** menu lists your own canvas and the ones your team shares. **New Canvas** starts an empty one and keeps the one you had in the list.
 
 ### The top toolbar
 
@@ -64,7 +66,7 @@ The toolbar along the top of the screen holds your main controls:
 **On the right:**
 - **Save status**: a small pill that reads Saved, Unsaved, Saving… or Save failed, so you always know where your work stands
 - **Who else is here** -- Avatars of any teammates editing the same page with you
-- **Preview**: hides all the editing chrome so you can see the page as a visitor would. Click a link in the preview to open that page of your site in the preview too
+- **Preview**: hides all the editing chrome so you can see the page as a visitor would. Click a link in the preview to open that page of your site in the preview too. Press **Escape** to close it
 - **Save draft**: the disk icon. It saves your work as a draft
 - **Publish** -- Makes your changes live
 
@@ -161,7 +163,7 @@ There is an important difference between saving and publishing:
 
 You and your teammates can edit the same page at the same time. You will see each other's cursors, text selections, and typing live, and everyone's changes merge without anyone overwriting anyone else. Avatars in the top toolbar show who else is currently on the page.
 
-Undo only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
+Undo works in every language of your page. It only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
 
 ### When an AI tool edits the page
 
