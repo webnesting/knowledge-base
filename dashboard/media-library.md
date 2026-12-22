@@ -25,6 +25,8 @@ Above your files, **Search files…** finds a file by name.
 
 A search also finds free photos, shown after your own files in the same list. WebNesting photos come first: these are photos we already keep, ready to use. Unsplash photos come after them. Under each photo you see where it is from and who took it, for example **WebNesting · Clay Banks**. Click a photo to see its details: what it shows, who took it, its size and its license. Nothing is added yet. To keep it, click **Add to my files**. Scroll down to load more photos.
 
+**Photo credit on your site.** These free photos come from photographers on Unsplash. When a page of your site shows one, a small line at the bottom of the page names the photographer, for example **Photo by Clay Banks on Unsplash**. It is added for you, uses your footer's colors, and is there only while the page shows such a photo. Your own pictures get no line.
+
 To look through every WebNesting photo without typing a search, click **WebNesting photos** beside the search box. The search box then searches only those photos. Click the button again, or click any folder, to go back to your files.
 
 The first list narrows the view to one kind of file: **Images**, **Missing Alt Text**, **Videos**, **Documents**, **Audio**, **Archives**, **Animations** or **3D Models**. The second list sorts by **Date**, **Name**, **Size** or **Type**, and the two buttons after it switch between a grid and a list. When no file is selected, the panel on the right shows how many files you have and how much storage they use.
