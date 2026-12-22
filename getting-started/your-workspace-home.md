@@ -19,7 +19,7 @@ Sign in and click your workspace. The home screen opens with cards. You may see:
 - **Helpdesk Stats** -- open tickets, unassigned tickets, tickets closed today and the average response time
 - **My Work** -- the tasks assigned to you
 - **Upcoming Deadlines**: the tasks due soon, with the nearest date first
-- **Usage and Cost** -- this month's charges so far, your estimated total, your bill by product and a usage chart
+- **Usage and Cost** -- your extra usage so far this month, what you paid this month, your next bill so far, your bill by product and a usage chart
 - **Website Bandwidth** -- the GB your websites sent this month, the free GB left, and your top sites and files
 - **Email Reputation** -- your bounce and complaint rates, your sending status and your daily sends
 - **API Usage** -- API requests, data transfer, active tokens and the latest token activity

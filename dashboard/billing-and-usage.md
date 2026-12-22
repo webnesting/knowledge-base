@@ -13,7 +13,7 @@ Your bill has two kinds of charges:
 1. **Plans and add-ons.** A flat monthly price for each plan you have (Websites for each site, Marketing, Helpdesk, Tasks, API) and each feature add-on or extra module slot. They are all charged together on the 1st. A free trial of Helpdesk or Marketing charges nothing until its last day: see [Free trial of Helpdesk and Marketing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
 2. **Credits.** Money you add to your workspace to pay for use past your plans. You buy credits when you choose, or with auto top-up. Each purchase has its own invoice.
 
-You pay in advance. Nothing is billed after the month, unless your workspace has an Enterprise contract.
+You pay your plans in advance. Use past what a plan includes comes from your credits first. Use that your credits do not cover goes on your next bill.
 
 ---
 
