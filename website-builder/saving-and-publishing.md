@@ -71,6 +71,8 @@ If you think a check is wrong, tick **Notify WebNesting that this check is wrong
 
 Publishing saves and promotes everything at once -- your page and its shared header/footer are published together.
 
+To have a page go live by itself at a later time, see [Schedule a page or a post to go live later](../content-modules/schedule-publishing.md).
+
 ### What Happens When You Publish
 
 - Your saved draft becomes the current version of your site.
