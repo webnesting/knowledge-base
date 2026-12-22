@@ -93,7 +93,7 @@ The section turns into a grid of cells, and the grid editor opens. Everything in
 
 - **Move an item:** drag it. It lands in whole cells. A blue tint marks the cells, and a label names them, such as "Column 5 of 24 · row 3".
 - **Resize an item:** drag a handle on its edge or corner.
-- **Overlap two items:** let them share cells. Then select **Layer order** on the toolbar and choose **Bring forward**, **Send backward**, **Bring to front** or **Send to back**.
+- **Overlap two items:** let them share cells. The item that you move lands in front. To change that, select **Layer order** on the toolbar and choose **Bring forward**, **Send backward**, **Bring to front** or **Send to back**.
 - **Add an item:** a new element starts in the next free row at full width. Drag it where you want it.
 - **Remove a button:** open its settings and select **Delete button**. Its small × hides while the handles show.
 
@@ -112,7 +112,9 @@ To arrange a phone yourself:
 1. Pick a phone size in **Editing for**.
 2. Drag an item in the section where you want it.
 
-The section now uses **Your arrangement** on phones. A button next to **Editing for** shows which of the two the section uses. Select it to see what each choice means.
+The section now uses **Your arrangement** on that phone size. Small and large phones stand alone: arrange one of them, and the other keeps **Arranged for you**. To arrange both at once, pick a size that covers both.
+
+A button next to **Editing for** shows which of the two the section uses. Select it to see what each choice means.
 
 To let the builder stack the section again, select that button, then **Arranged for you**. This removes your phone changes to the section. Select **Undo** in the message to get them back.
 
