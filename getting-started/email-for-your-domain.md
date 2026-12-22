@@ -15,9 +15,9 @@ Your website domain is a separate job. See [Connecting a custom domain](custom-d
 | You want WebNesting to read your Google Workspace inbox itself | Gmail, when it is offered | None |
 | You want a new support address with no link to your own mailbox | Your own subdomain, for example `help.example.com` | 1 MX record |
 | You want replies and campaigns to come from your domain | Verified domain | Up to 8 records |
-| You use another mail provider | IMAP / SMTP | None |
+| You use another mail provider | Another mail server (IMAP) | None |
 
-Outlook and Microsoft 365 sign-in is not available yet. Use your own subdomain, or IMAP / SMTP with an app password.
+Outlook and Microsoft 365 sign-in is not available yet. Use your own subdomain, or your mail server (IMAP) with an app password.
 
 You can combine these. A common setup uses a subdomain for support mail and a verified domain for sending.
 
@@ -34,14 +34,14 @@ You can combine these. A common setup uses a subdomain for support mail and a ve
 
 ![The Email settings page the first time, with the Add My First Inbox button and three quick paths](../images/getting-started/email-for-your-domain-first-run.png)
 
-3. Under **What is this inbox for?**, pick **Helpdesk** for support mail. Pick **Marketing** for an address that only sends campaigns.
-4. Type a **Display name**. Customers see it as the sender's name, for example "Acme Support".
-5. Type the **Email address customers see**.
+3. Under **What is it for?**, pick **Helpdesk** for support mail. Pick **Marketing** for an address that only sends campaigns.
+4. Type a **Display name**. Customers see it beside your address, for example "Acme Support".
+5. Type the **Email address**. A Marketing address must be on a domain that you own. The form then shows the address your campaigns go out from, such as `news@mail.example.com`.
 
 ![The Add an inbox form with Helpdesk picked, a display name and an address](../images/getting-started/email-for-your-domain-add-inbox.png)
 
-6. Under **Where does mail arrive?**, pick one choice from the table above: **Forwarding**, **Gmail**, **Your own subdomain** or **IMAP / SMTP (advanced)**. **Forwarding** is picked for you. You may not see **Gmail** yet: it waits for Google's approval.
-7. Under **How are replies sent?**, keep **Same as incoming**. Select **Change anyway** to pick **Verified custom domain** or **WebNesting shared sender**. With **Forwarding** you may also see **Your own Gmail address**. It sends replies from your Google Workspace address, and WebNesting cannot read your mail. See [Reply from your own Gmail address](../dashboard/helpdesk.md#reply-from-your-own-gmail-address).
+6. Under **How does mail arrive?**, pick one choice from the table above: **Forwarding**, **Gmail**, **Your own subdomain** or **Another mail server**. **Forwarding** is picked for you. You cannot change this choice later; to use another way, add another inbox. You may not see **Gmail** yet: it waits for Google's approval.
+7. With **Forwarding** or **Another mail server**, the form asks **How do answers go out?** Pick **WebNesting address** or **Your own domain**. With **Forwarding** you may also see **Your own Gmail address**. It sends replies from your Google Workspace address, and WebNesting cannot read your mail. See [Reply from your own Gmail address](../dashboard/helpdesk.md#reply-from-your-own-gmail-address).
 
 ![The mail choices, with Your own subdomain picked and its note about the MX record](../images/getting-started/email-for-your-domain-where-mail-arrives.png)
 

@@ -711,7 +711,7 @@ Some settings apply to the whole site, such as site status and secure addresses.
 
 A micro site can have its own theme. Open **Appearance**, then **Theme**, with the micro site picked, and choose one. The micro site gets its own copy, and the main site keeps its theme. Colors and fonts work the same way: saving a change gives the micro site its own copy. See [Micro sites](micro-sites.md#settings-and-look-in-a-micro-site).
 
-The Email page has a Sender name. A form notification comes from that name, so a micro site can send in its own name.
+The Email page has a Sender name. A form notification comes from that name, so a micro site can send in its own name. If you leave it empty, the mail comes from the name of your site.
 
 Click **Save** to keep your changes. Saving in a micro site never changes the main site.
 

@@ -135,7 +135,7 @@ With a micro site picked, open **Settings**, then **Appearance**, then **Theme**
 
 A micro site with no theme of its own shows "Same as main site" on the Theme page. Change its colors or fonts under Color Mode or in the theme editor, and the micro site gets its own copy when you save. The main site stays as it is. Click "Use the Main Site's Theme" to put the micro site back on the main theme.
 
-Settings has an Email page with a Sender name. A form notification comes from the name of the micro site the entry was sent to. If that micro site has no name, it uses the main site's name, then your workspace's name. The sending address stays the same.
+Settings has an Email page with a Sender name. A form notification comes from the name of the micro site the entry was sent to. If that micro site has no Sender name, the mail uses the main site's, then the name of the site itself. The sending address stays the same.
 
 A micro site has its own **Code from Other Services**. Code you add there, in any language, runs only on that micro site's pages, and the main site's code does not run on them. The Security Policy mode (Report only or Enforce) is one setting for the whole site, which you switch in the main site.
 

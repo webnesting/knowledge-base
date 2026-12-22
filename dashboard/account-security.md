@@ -151,7 +151,7 @@ If you want to update your password, you can do so from your account security pa
 5. If you connected an AI tool to your account, the box **Also disconnect my AI tools** is on. Turn it off to keep your tools connected.
 6. Select **Update Password**.
 
-Your new password must be at least 8 characters long.
+Your new password must be at least 8 characters long. It must differ from the password you use now.
 
 When you change your password, WebNesting signs you out on every other device. The device you changed it on stays signed in.
 
@@ -202,28 +202,28 @@ WebNesting offers two ways to receive your verification code:
 - **Authenticator app:** A free app on your phone generates a new code every 30 seconds. This is the most secure option.
 - **Email code:** A 6-digit code is sent to your email address each time you sign in. This code expires after 10 minutes.
 
-You can enable one or both methods. If you have both enabled, you can pick which one you prefer to use at sign-in.
+You can turn on one or both methods. With both on, you choose which one sign-in asks for first.
 
-![The Two-Factor Authentication status with the Enable Authenticator App and Enable Email 2FA buttons](../images/dashboard/account-security-two-factor.png)
+![The Two-Factor Authentication status with the Set Up Authenticator App and Turn On Email Codes buttons](../images/dashboard/account-security-two-factor.png)
 
-### How to enable 2FA with an authenticator app
+### How to Turn On 2FA with an Authenticator App
 
 1. Sign in to your account.
 2. Open the **Security** page (avatar > **Manage Account** > **Security**).
-3. Under **Authenticator App**, select **Enable Authenticator App**.
+3. Under **Authenticator App**, select **Set Up Authenticator App**.
 4. Enter your password, then select **Set Up Authenticator App**. A QR code appears.
 5. Open your authenticator app on your phone (see suggestions below).
 6. Use the app to scan the QR code shown on screen.
 7. Your app will begin displaying a 6-digit code that changes every 30 seconds.
-8. Type that code into the **Verification Code** field on the WebNesting page.
-9. Select **Confirm** within 15 minutes to finish setup. After that, start again from step 3.
-10. Save the 8 codes shown under **Recovery Codes** before you leave the page. WebNesting shows them only once.
+8. Type that code into the **6-digit code** field on the WebNesting page.
+9. Select **Turn On Authenticator App** within 15 minutes. After that, start again from step 3. To stop, select **Cancel**.
+10. Save the 8 codes shown under **Recovery Codes** before you leave the page. Select **Download Codes** for a text file, or **Copy Codes** to paste them into a password manager. WebNesting shows them only once.
 
 You will see a confirmation message once the authenticator app is connected.
 
 To move to a new phone or a different app, turn off the authenticator app first, then set it up again. WebNesting does not offer a new QR code while your current app is on, so your sign-in stays protected the whole time.
 
-> **Tip:** If you can't scan the QR code, look for **Manual Entry** next to it. You can type that code into your authenticator app instead.
+> **Tip:** If you can't scan the QR code, use the key next to it (**No camera? Type this key into the app**). Type that key into your authenticator app.
 
 #### Recommended authenticator apps
 
@@ -233,13 +233,13 @@ Any authenticator app will work. Here are some popular free options:
 - **Microsoft Authenticator** (iPhone and Android)
 - **Authy** (iPhone, Android, and Desktop)
 
-### How to enable 2FA with email
+### How to Turn On 2FA with Email
 
 1. Sign in to your account.
 2. Open the **Security** page.
-3. Under **Email Codes**, select **Enable Email 2FA**.
+3. Under **Email Codes**, select **Turn On Email Codes**.
 4. Enter your password, then select **Send Me a Code**. WebNesting emails you a 6-digit code.
-5. Enter that code in **Verification Code**, then select **Confirm**. If the email does not come, select **Resend Code**.
+5. Enter that code in **6-digit code**, then select **Turn On Email Codes**. If the email does not come, select **Send a New Code**. To stop, select **Cancel**.
 
 From then on, a 6-digit code is sent to your email each time you sign in. Enter that code to complete your sign-in.
 
@@ -261,19 +261,19 @@ Each code signs you in only once. If a code was just used, wait for your authent
 
 Enter the code within 15 minutes of your password. After that, or when the password was changed in the meantime, you start again at the sign-in page.
 
-If you have both methods enabled, you will see a link to switch between them. For example, if the page asks for your authenticator code, you can select **Email Me a Code Instead** to get a code by email, or **Use My Authenticator App Instead** to switch back.
+If you have both methods on, you will see a link to switch between them. For example, if the page asks for your authenticator code, you can select **Email Me a Code Instead** to get a code by email, or **Use My Authenticator App Instead** to switch back.
 
 > **Tip:** If your email code doesn't arrive, select **Send a New Code** below the form to get a fresh one.
 
-### Setting your preferred 2FA method
+### Choosing Which Method Comes First
 
-If you have both the authenticator app and email codes enabled, you can choose which method appears first when you sign in.
+With both the authenticator app and email codes on, you can choose which one sign-in asks for first.
 
 1. Open the **Security** page.
-2. Under **Preferred Sign-In Method**, use **Default Method** to pick the method you want sign-in to ask for first (**Authenticator App** or **Email Code**).
+2. Under **First Method at Sign-In**, pick **Authenticator App** or **Email Codes**.
 3. Enter your password, then select **Use Email Codes** or **Use Authenticator App**. Select **Cancel** to keep the method you have.
 
-You can always switch to the other method on the sign-in screen, but your preferred choice will be shown first.
+You can always switch to the other method on the sign-in screen.
 
 ### What to do if you lose access to your 2FA
 
@@ -291,11 +291,11 @@ Each recovery code can only be used once. After using one, it is removed from yo
 
 1. Sign in to your account.
 2. Open the **Security** page.
-3. Under **Authenticator App**, select **Regenerate Recovery Codes**.
+3. Under **Authenticator App**, select **Make New Recovery Codes**.
 4. Enter your password, then select **Make New Codes**.
-5. Save the new codes shown under **Recovery Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
+5. Save the new codes shown under **Recovery Codes** with **Copy Codes** or **Download Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
 
-> **Tip:** Did you leave the page before you saved your codes? Select **Regenerate Recovery Codes** to make new ones. Did you lose both your authenticator and your recovery codes? See [getting your account back](#if-you-are-locked-out-or-somebody-took-your-account).
+> **Tip:** Did you leave the page before you saved your codes? Select **Make New Recovery Codes** to make new ones. Did you lose both your authenticator and your recovery codes? See [getting your account back](#if-you-are-locked-out-or-somebody-took-your-account).
 
 ### Turning off 2FA
 
@@ -303,8 +303,8 @@ If you no longer want to use two-factor authentication:
 
 1. Sign in to your account.
 2. Open the **Security** page.
-3. To turn off just one method, select the disable button for that method (**Disable Authenticator App** or **Disable Email 2FA**).
-4. To turn off 2FA entirely, select **Disable All 2FA** under **Disable Two-Factor Authentication** at the bottom of the page.
+3. To turn off one method, select **Turn Off Authenticator App** or **Turn Off Email Codes**. If it is your only method, this turns 2FA off.
+4. To turn off both methods at once, select **Turn Off Two-Factor** at the bottom of the page. This button shows only while both methods are on.
 5. A window shows how signing in works now and after the change. Enter your password, then select the button that names the change, such as **Turn Off Two-Factor**, **Turn Off Authenticator App** or **Turn Off Email Codes**.
 
 > **Tip:** We recommend keeping at least one 2FA method turned on to protect your account.

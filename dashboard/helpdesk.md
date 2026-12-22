@@ -472,6 +472,14 @@ You can connect your websites to the Helpdesk. A connected site can send form su
 
 The **Connected Sites** list shows each site with its **Active** and **Widget** status and the date it was **Connected**. A connected site can also turn a form into a ticket, as described below.
 
+### Disconnecting a Site
+
+1. Click **Site Connections** in the Helpdesk menu.
+2. Click the **⋮** menu on the site's row, then **Disconnect**.
+3. Click **Disconnect** again to confirm.
+
+The site leaves the list and its widget switches off. Its tickets stay. A form that makes tickets still does: switch that off on the form's **Routing** tab. To bring the site back, click **Connect Site** and pick it again.
+
 ### Turning a form on your site into a ticket
 
 A form on your website -- a contact form, a support request form, a "get a quote" form -- can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
@@ -544,7 +552,7 @@ You need a Google Workspace account, such as `you@example.com`. A free `@gmail.c
 
 1. Go to **Settings → Email → + Add Inbox** and pick **Helpdesk**.
 2. Leave **Forwarding** picked.
-3. Under **How are replies sent?**, pick **Your own Gmail address**. Save the inbox.
+3. Under **How do answers go out?**, pick **Your own Gmail address**. Save the inbox.
 4. Google opens. Pick the account and let WebNesting send email for you. Leave that permission ticked.
 
 For an inbox you already have, open it in **Settings → Email** and click **Connect Gmail for Sending**.
@@ -623,9 +631,9 @@ This is the **strongest option for trust and deliverability**, but it does requi
 For Zoho, FastMail, ProtonMail (via Bridge), your own SMTP server, or any provider that supports IMAP. Also works for Gmail or Outlook if you'd rather use an app password than OAuth.
 
 1. Go to **Settings → Email → + Add Inbox**.
-2. Pick **IMAP / SMTP (advanced)** as the inbound source.
-3. The wizard offers one-click presets for common providers (Gmail, Outlook, Fastmail, iCloud, Yahoo, ProtonMail) — pick one or fill in custom server + port + TLS.
-4. Enter your username + **app password** (not your regular account password — most providers block IMAP with the regular password for security).
+2. Pick **Another mail server** under **How does mail arrive?**.
+3. The form offers one-click presets for common providers (Gmail, Outlook, Fastmail, iCloud, Yahoo, ProtonMail) — pick one or fill in custom server + port + TLS.
+4. Enter your username + **app password** (not your regular account password — most providers block IMAP with the regular password for security). We only read mail from your server. Your answers go out from your own domain (Option 4) or your WebNesting address.
 5. Save → we run a live LOGIN + SELECT INBOX test → you're live.
 
 We check the inbox for new mail every minute. After an interruption we read on from the last email we saved, so mail that arrived in between still becomes tickets.
@@ -636,17 +644,25 @@ We read an email up to 64 MB. A larger email does not become a ticket. We try it
 
 ### Multiple inboxes (`support@`, `billing@`, `careers@`)
 
-Add another inbox via the same wizard for each address. Each inbox has its own routing (which team handles tickets), its own inbound source, and its own signature and "we got your message" auto-reply. A ticket always answers from the inbox it arrived on: a customer who wrote to `billing@` gets the billing inbox's auto-reply, your replies go out from `billing@` with its signature, and the ticket is routed to the billing inbox's team. Inboxes on the same domain share its DNS setup, so you only publish the records once — and each inbox still sends from its own address.
+Add another inbox via the same wizard for each address. Each inbox has its own name, which customers see as the sender of your replies. Each one also has its own team for new tickets (the form asks when your workspace has teams), its own way that mail arrives, and its own signature and "we got your message" auto-reply. A ticket always answers from the inbox it arrived on: a customer who wrote to `billing@` gets the billing inbox's auto-reply, your replies go out from `billing@` with its signature, and the ticket is routed to the billing inbox's team. Inboxes on the same domain share its DNS setup, so you only publish the records once — and each inbox still sends from its own address.
 
 ### Changing an inbox's address
 
 If an inbox uses your own verified domain, you can change the part of its address before the @ — for example from `support@acme.com` to `help@acme.com`:
 
 1. Go to **Settings → Email** and open the inbox (**⋮ → Edit Settings…**).
-2. Under **Email address customers see**, type the new name. The domain stays the one you verified, and the preview on the right shows the new **From:** line.
+2. Under **Email address**, type the new name. The domain stays the one you verified, and the preview shows the new address.
 3. Click **Save Changes**, then use **Send Test** on the inbox to confirm it works. You can send 20 test emails an hour.
 
 Customers reply to this address, so before you switch, make sure mail sent to the new address reaches the inbox the same way mail to the old one does (for example, set up the same forwarding for it). Addresses from Gmail, Outlook, or IMAP accounts come from that account and aren't changed here, and a marketing inbox's sending address follows your domain.
+
+### Removing an inbox
+
+1. Go to **Settings → Email**.
+2. Click the **⋮** menu on the inbox's row, then **Remove**.
+3. Confirm.
+
+The inbox's tickets stay, and you can still answer them. Your main inbox answers them from then on. Later you can add an inbox with the same address again. The main inbox cannot be removed, since it catches all mail that no other inbox takes.
 
 ### What happens when DNS setup isn't finished
 
