@@ -404,7 +404,7 @@ Two settings for your whole site sit on the **Theme** page, under your themes: *
 
 ### Back to Top Button
 
-**Back to top** has one setting, **Show a Back to top button**. It saves the moment you click it, and a message says so. When it is on, a small arrow button shows in the corner of the page after a visitor scrolls down one screen. It fades away while the visitor reads down the page, so it never covers the words, and it comes back when they scroll up. At the end of the page it rides above your footer, so it never covers your footer's links. A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
+**Back to top** has one setting, **Show a Back to top button**. It saves the moment you click it, and a message says so. When it is on, a small arrow button shows in the corner of the page when a visitor, more than one screen down, starts to scroll back up. It fades away while the visitor reads down the page, so it never covers the words, and it comes back when they scroll up. At the end of the page it rides above your footer, so it never covers your footer's links. A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
 
 ### Fade Between Pages
 
@@ -450,7 +450,7 @@ To show the switch somewhere else too, open the Website Builder and add the **Li
 Each theme comes with colors for both modes. Click **Show Light and Dark Colors** under **Colors for each mode** to see a light and a dark color for each of your six main colors.
 
 - If your site uses one of your own themes, click a color to change it. Click **Save Changes** to save the mode and the colors together.
-- If your site uses a built-in theme, your first change makes your site's own version of it, under **Your themes**. Click **Customize [theme name]** to start.
+- A built-in theme's colors cannot change here. Click **Customize [theme name]** to make your site's own version of it, under **Your themes**. After that you can change the colors here too.
 
 Your **Primary color**, **Secondary color** and **Tertiary color** stay the same in both modes until you change one of them for one mode.
 

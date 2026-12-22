@@ -51,13 +51,15 @@ The section shows up to six published testimonials in your order, each with its 
 
 The builder lists your drafts too, each with a note that says visitors do not see it yet. A count in the builder leaves your drafts out, so it shows the same number as your live page. **Preview** counts your drafts, so its number can be higher.
 
+The words on a card come from your list, so the card's **Settings** do not show them. Select **Open the list** there to change them.
+
 To show only your featured testimonials:
 
 1. Click one testimonial card on the page.
 2. In the small bar above the card, click the green database button. **Data source** opens.
 3. Scroll down and switch on **Advanced filters**.
 4. Under **Match ALL of these**, click **Add condition**.
-5. Open the first box, type `feat`, and pick **featured**.
+5. Open the first box, type `feat`, and pick **Featured**.
 6. Click **Yes**, then click **Save**.
 
 The section then shows only the testimonials that have **Show as featured** switched on.

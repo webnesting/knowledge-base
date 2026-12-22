@@ -158,7 +158,7 @@ A synced section can show entries from a data module such as Articles, Events or
 3. Select **Data source** in its small toolbar.
 4. Under **Where does this content come from?**, choose **Module**, then pick the module under **Module**.
 5. Under **How many records?**, choose **First (one record)**, **All (a list)** or **Paginated**.
-6. Set **Limit**. With **Paginated**, also set **Per page** and **Pagination style**: **Page links**, **Load-more button** or **Infinite scroll**.
+6. Set **Limit**: a whole number, or empty for every record. With **Paginated**, also set **Per page** and **Pagination style**: **Page links**, **Load-more button** or **Infinite scroll**.
 7. Select **Save**, then **Publish everywhere**.
 
 ### Show an item's values in text
@@ -166,6 +166,17 @@ A synced section can show entries from a data module such as Articles, Events or
 Type `{{` in a text box inside the section to pick a value of each item, such as `{{ item.title }}`. A value of a linked item works too. A product's page title is `{{ item.page.title }}`, and you can follow up to two links. To show one entry of a list, add its place in the list, counting from 0. The time of an event's first showing is `{{ item.showing.0.date_time }}`, and its first category is `{{ item.event_category.0.name }}`.
 
 A whole linked item or a whole list shows nothing, so pick one of its values. Passwords and other private details never show.
+
+To show a date, a price or a yes/no value the way a reader expects, put the format in front of the value:
+
+| You write | Your page shows |
+| --- | --- |
+| `{{ @date item.baked_on "long" }}` | December 24, 2026 |
+| `{{ @date item.starts_at "time" }}` | 6:30 PM |
+| `{{ @currency item.price "USD" }}` | $4.50. Put your own currency's code between the quotes, such as `"EUR"`. |
+| `{{ @yesno item.fresh "Fresh today" "Sold out" }}` | The first words for yes, the second for no |
+
+You do not have to type these yourself. In the preview of the **Data source** window, click a field's name to copy it, then paste it into your text. A date or a yes/no value already has its format in it.
 
 ### Show each visitor only their own entries
 
@@ -181,7 +192,7 @@ A list on your page can show only the entries of the person who is signed in. A 
 
 Form submissions, orders and payments are private, so a page never lists them for everyone. When you pick form submissions, the condition is there already, and you can't save the list without it.
 
-A visitor who is not signed in sees no entries. WebNesting loads the page fresh for each visitor, so one visitor never sees another visitor's entries. In the builder and in the data preview, you see every entry.
+A visitor who is not signed in sees no entries. WebNesting loads the page fresh for each visitor, so one visitor never sees another visitor's entries. In the builder and in the data preview, you see every entry that your role lets you open. A list that your role does not cover stays empty there and says why.
 
 ## Good uses for synced sections
 
