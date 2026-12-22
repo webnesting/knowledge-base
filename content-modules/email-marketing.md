@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-21 12:50pm
+**Last verified:** 2026-12-21 9:40pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -365,6 +365,10 @@ Someone who unsubscribes stops getting email whichever audience you pick -- unsu
 
 Each row that is not done says what is missing, and links to the place where you fix it. **Send Now** stays off until every row is done. The reason shows right under the button, for example "Add a subject above the email."
 
+If your emails don't all fit in one day, a line above **Send Now** says how many go out on which day. For example: "Your first emails go out over 3 days: 500 today, 1,000 tomorrow, 700 on Thursday. This helps them reach the inbox." You don't have to do anything: the rest goes out by itself. You see the same line when you confirm.
+
+When a campaign goes to more than 200 people who never got a marketing email from you, 200 of them get it first. The rest goes out by itself about an hour later. If more than 3% of the first 200 bounce, or 3 or more of them mark it as spam, the campaign pauses and tells you what to clean up in your list. Then send it again.
+
 A new email starts with sample text. **Send Now** and **Schedule Email** stay off until you change the design. The reason says "This email still has the placeholder text it started with. Edit the design before you send it."
 
 ![The Ready to send summary with the To, From, Footer details and When rows](../images/content-modules/email-marketing-ready-to-send.png)
@@ -562,7 +566,7 @@ Click **Settings** under the Marketing section. The page has four tabs:
 - **Email merge fields**: **Campaign Fields** are extra details you can fill in on every campaign. **Per-Recipient Fields** are details recorded for each person a campaign goes to. Click **Add Field** to create one; fields save as soon as you create them.
 - **Sign-ups and limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again.
 
-  The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty for no limit. It's handy while a new sending domain builds its reputation, or to spread a big campaign over several days. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
+  The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty to set no limit of your own. It's handy to spread a big campaign over several days. Under it you see how many marketing emails you can send today. New senders start at 500 a day, so that mailbox providers learn to trust them. The number grows after each day you send at least half of it: 1,000, then 2,000, 5,000 and 10,000. It starts again at 500 when you change your sending domain, or after your sending was paused for bounces or spam complaints. It also goes down one step for each 30 days without a marketing email. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
 
 ![The Sign-ups and limits tab with the confirm-by-email checkbox and the Daily Sending Limit](../images/content-modules/email-marketing-settings-signups.png)
 
