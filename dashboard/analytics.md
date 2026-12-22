@@ -1,6 +1,6 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-17 10:44pm
+**Last verified:** 2026-12-22 2:52pm
 
 Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from -- all from your dashboard.
 
@@ -166,7 +166,7 @@ The **Conversions** widget lists every form on your site as a goal. You set up n
 
 If your site has a store, add the **Orders** widget. It shows the paid orders and the revenue for the dates you pick, the average order, and your latest orders. It compares them with the period before. An order you refunded in part counts at the amount you kept, and the latest orders show it as **Partly refunded** with the amount that went back.
 
-To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, the site that sent the visitor, and the first page of the visit.
+To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, ad, the site that sent the visitor, and the first page of the visit.
 
 ### Device breakdown
 

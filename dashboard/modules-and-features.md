@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-22 11:08am
+**Last verified:** 2026-12-22 2:52pm
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -201,6 +201,10 @@ What you get when you enable it:
 - An **Analytics** page for each form (the **Analytics** button on the form's **Submissions** tab) that shows which sources and campaigns bring you signups, such as "facebook · social" ([how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
 
 **Send people to a form with an answer already chosen.** Add the question's field name and the answer to the page address, such as `yoursite.com/contact?class=sunday-morning`. It works for questions with a list of choices. The visitor can still change the answer.
+
+**Let visitors finish a form later.** Turn on **Save & Resume** in the form. The visitor's browser then keeps the answers while they type. When they come back in the same browser, the answers are there, with a **Clear** button. Files, passwords and signatures are not kept.
+
+**Read an entry.** Open an entry to see its answers first, then where the visitor came from. You can change its **Status**. The answers stay as the visitor sent them.
 
 **Refuse past dates.** On a Date or Date & Time question, add the rule **Earliest date: today**. Visitors then cannot pick a day that has passed.
 

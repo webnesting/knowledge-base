@@ -192,6 +192,8 @@ A list on your page can show only the entries of the person who is signed in. A 
 
 Form submissions, orders and payments are private, so a page never lists them for everyone. When you pick form submissions, the condition is there already, and you can't save the list without it.
 
+A form submission belongs to a visitor only when WebNesting can link it to a contact. In the form, turn on **Create Contact** and link the form's email field to the contact's email. The list then shows the entries that were sent with the visitor's own email address.
+
 A visitor who is not signed in sees no entries. WebNesting loads the page fresh for each visitor, so one visitor never sees another visitor's entries. In the builder and in the data preview, you see every entry that your role lets you open. A list that your role does not cover stays empty there and says why.
 
 ## Good uses for synced sections

@@ -143,7 +143,7 @@ When a contact marks one of your emails as spam, WebNesting sets them to **Unsub
 When someone creates an account on one of your websites, they appear in your Contacts, and their page shows a **Sites** section: which sites they belong to, when they joined, when they last signed in, and whether they opted in to marketing email on each site. Site opt-ins are separate from the workspace-wide email marketing setting above -- a campaign sent to one site's audience reaches the people who opted in on that site.
 
 - **Remove from this site** takes away their account on that one site and leaves the rest alone.
-- Removing them from their **last** site erases the whole contact for good, the same as **Erase for Good** below. The confirmation message tells you when that is about to happen.
+- Removing them from their **last** site erases the whole contact for good, the same as **Erase for Good** below. The window then names what goes and asks you to type their email first.
 
 You can also filter your contact list by site. **Export CSV** always downloads exactly what the list is showing -- the same filters, search, and sort order -- and confirms what the file held ("Downloaded contacts.csv -- 23 contacts matching your filters"). The file includes each contact's email, name, phone, company, status, tags, sites, and when they were added -- in your own timezone (the one on your profile, or your workspace's), which the column heading names, for example **Created (America/New_York)**.
 

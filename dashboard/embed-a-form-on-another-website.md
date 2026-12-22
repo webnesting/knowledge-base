@@ -1,6 +1,6 @@
 # Put a form on another website
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-22 2:52pm
 
 You can show a form from your WebNesting site on any other website, such as your blog or a partner's page. The form keeps your site's look. Every answer arrives on the form's **Submissions** tab, the same as an answer sent on your own site.
 
@@ -21,9 +21,9 @@ You can show a form from your WebNesting site on any other website, such as your
    - **Popup** adds a button that opens the form over the page.
    - **Slide-In** adds a button that opens the form from the side of the page.
 6. For **Popup** or **Slide-In**, type the words for the button in **Button Text**.
-7. Choose a code and click its **Copy** button:
-   - **HTML Embed (iframe)** works on any website. With **Popup** or **Slide-In**, this code is a link that opens the form in a new tab.
-   - **JavaScript Embed** makes the form grow to fit, so it has no scroll bar of its own. Use it when the other website lets you add a script.
+7. Choose a code and click its **Copy** button. The code marked **Recommended** suits most websites.
+   - For **Inline**, **HTML Embed (iframe)** works on any website. **JavaScript Embed** makes the form grow to fit, so it has no scroll bar of its own. Use it when the other website lets you add a script.
+   - For **Popup** or **Slide-In**, **Popup Button (JavaScript)** or **Slide-In Button (JavaScript)** adds the button. If the other website does not allow a script, use **Link, Without JavaScript**. It is a link that opens the form in a new tab.
    - **Direct Link** opens the form on a page of its own. You can share it in an email or a post.
 8. Paste the code into the other website's page, where you want the form.
 9. Save or publish that page.
@@ -42,4 +42,4 @@ The new answer is at the top. Its page is the address of the other website's pag
 - **The page shows nothing where the form should be.** Check that the form is still published and **Active**. Then check that you pasted the whole code.
 - **The form has a scroll bar inside it.** The **HTML Embed (iframe)** code has a fixed height. Use the **JavaScript Embed** code, which grows to fit the form.
 - **A visitor who sends the form leaves the other website.** The form has a **Success Redirect URL**, so it sends visitors to that page after they submit. That page opens in the whole browser tab, in place of the other website's page. To keep visitors on the other website, clear **Success Redirect URL**. The form then shows its success message in place.
-- **The other website does not accept a script.** Use the **HTML Embed (iframe)** code.
+- **The other website does not accept a script.** Use **HTML Embed (iframe)** for **Inline**, or **Link, Without JavaScript** for **Popup** and **Slide-In**.

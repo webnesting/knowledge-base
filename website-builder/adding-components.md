@@ -255,7 +255,7 @@ Written content.
   - Visitors can drag the divider with a mouse or a finger, or tab to it and press the left and right arrow keys to move it 5% at a time. Nothing animates.
   - If a visitor's browser runs no scripts, both pictures show, one under the other.
 - **Lightbox gallery**: A grid of small pictures that open large when a visitor clicks one.
-  - Under **Pictures**, choose **Choose from my media** and pick the files.
+  - Under **Pictures**, choose **Choose from My Media** and pick the files.
   - Choose **Add or remove pictures** to change the set, or **Remove** to take one out.
   - A visitor clicks a picture to see it full size, then moves with the **Previous** and **Next** buttons, the left and right arrow keys, or a swipe on a phone. After the last picture, **Next** shows the first.
   - **Escape**, the close button or a click on the dark background closes it and puts the visitor back on the picture they were looking at. Under **Picture description**, type what each picture shows. Screen readers read it, and search engines use it.
@@ -267,7 +267,7 @@ Written content.
   - Thumbnails are cropped to the shape you pick; the large view never is.
   - Only pictures are shown: a video in the list is left out. It is in the **Media** group of the **Add** panel.
 - **Logo strip**: A row of logos, such as your clients or partners.
-  - Under **Logos**, choose **Choose from my media** and pick the logo files.
+  - Under **Logos**, choose **Choose from My Media** and pick the logo files.
   - Choose **Add or remove logos** to change the set, or **Remove** to take one out.
   - Under **Logo description**, type the company name for each logo. Screen readers read it.
   - A logo with no description here uses the alt text of its file in **Files**.
@@ -279,7 +279,7 @@ Written content.
 - **Icon**: One icon, such as a phone, a star or a company logo.
   - Under **Icon from**, choose **Icon list** and type a word in the **Icon** box, such as "phone" or "star". Pick one from the list that shows.
   - Solid icons are filled, outline icons are drawn with a line and brand icons are company logos.
-  - Or choose **My SVG file**, then **Choose from my media** and pick an SVG file.
+  - Or choose **My SVG file**, then **Choose from My Media** and pick an SVG file.
   - A file with one color takes the color you choose; a file with two or more colors keeps its own.
   - Set the **Size** (**Extra small** to **Extra large**) and the **Color**.
   - The colors come from your theme, so the icon follows light and dark mode. **Link color** is the color your theme gives links.
@@ -422,7 +422,7 @@ Visual content.
   - If you delete a picked file, make it private in your media, or the virus scan holds it back, the card shows without it, and the editor says why a picture or video is missing.
   - A post over 5000 characters, a name over 120 characters or a handle over 60 characters is not accepted. It is in the **Media** group of the **Add** panel.
 - **Audio** -- A player for one audio file, such as a podcast trailer, a song or a recorded message.
-  - Under **Audio file**, choose **Choose from my media** and pick an audio file, such as an MP3, or upload one in the media window.
+  - Under **Audio file**, choose **Choose from My Media** and pick an audio file, such as an MP3, or upload one in the media window.
   - Type a **Title** to show over the player, or leave it empty to show only the player.
   - Under **More options**, turn **Repeat** on to play it again from the start when it ends. It never plays on its own: a visitor presses play.
   - The player is the visitor's own browser player, and it turns dark on a dark page. A title over 120 characters is not accepted.
@@ -468,7 +468,7 @@ Blocks a visitor can click or open.
 
 - **Button** -- A clickable button linking to another page, a section of your site, or an external website. Under **Width**, choose **Auto** (the button is as wide as its label, and the default), **Full** (the button fills the row) or **Full on phones** (full width on a phone, label width on larger screens). A group of buttons shares one choice. Buttons you placed before keep their look, because **Auto** is how they always showed.
 - **File download** -- A button that gives visitors a file from your media, such as a menu, a price list or a brochure.
-  - Under **File**, choose **Choose from my media** and pick any file, or upload one in the media window.
+  - Under **File**, choose **Choose from My Media** and pick any file, or upload one in the media window.
   - Type the **Button text**, or leave it empty to use the file's name.
   - The button shows a small label with the file's type and size, such as "PDF · 2.4 MB". It is read from your media, so a file you replace shows its new size.
   - Turn **Show file type and size** off to hide the label.

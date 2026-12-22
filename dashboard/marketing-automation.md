@@ -131,6 +131,8 @@ The step has two outputs, **Yes** and **No**. Connect the steps for each answer 
 
 A contact who matches the rules goes down **Yes**, and anyone else goes down **No**. If an output has nothing connected to it, the automation ends there for contacts with that answer. You cannot save a Condition step that has no rules, or a rule with no field or test.
 
+Capital letters make no difference: "hello" matches "HELLO". For a date field, pick a day and use **is before**, **is** or **is after**.
+
 #### See how contacts answered
 
 Open the automation and find **Condition results** on the **Workflow** tab. It lists the latest 50 checks with the contact, the step and the answer.

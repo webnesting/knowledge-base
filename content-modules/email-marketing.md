@@ -324,13 +324,27 @@ WebNesting copies the template into your email, and the email stays yours to edi
 
 The template keeps the design and the **Looks like** site of the email. The email itself stays as it is. Find your templates under **Marketing → Templates**. Open one to change its design or its **Looks like** site. Automations that send a template always use its latest design.
 
+### Using a person's name and other details
+
+An email can print details of each person, such as their first name.
+
+1. Click in a text of the email.
+2. In the toolbar above the text, click **Insert Field**.
+3. Pick a field.
+
+The **Subject** and **Preview Text** have the same **Insert Field** menu under them. Pick **First name, or "there" when there is none** for a greeting: it prints "Hi Ada" to Ada, and "Hi there" to a person whose name you do not know.
+
+If the email holds a code that is not a field, the page names it. Such a code prints nothing in the sent email.
+
 ### Emails in dark mode
 
 Many people read email with their phone or email app in dark mode. A reader in dark mode sees your email with a dark background and light text. A reader in light mode sees it as you designed it. The button label stays readable in both.
 
 A color you pick yourself for a block stays as you picked it. Only the standard colors change.
 
-A logo with dark lettering can disappear on a dark background. To avoid this, add a second logo:
+If the email shows your site's logo and the logo is too dark for a dark background, readers in dark mode see it on a light background. You do not need to do anything.
+
+A logo you chose in the **Header** block itself gets no light background. If it has dark lettering, add a second logo:
 
 1. Select the **Header** block in the email.
 2. In its settings, find **Logo for dark mode**.
@@ -415,6 +429,12 @@ Open a campaign that has gone out. It opens on its results, with the email and i
 - **A/B test** (A/B test campaigns only) -- each version with how many people it went to and its open and click rates. While the test is running, a note says how many people got the test and how many are waiting for the winner, and the version currently ahead is marked **Leading**. No version is marked until someone opens (or clicks) one. Once its wait time has passed, the version with the best score (open rate or click rate, whichever you chose) automatically goes to everyone who hasn't received the campaign yet, and is marked **Winner**. Don't want to wait? Click **Send to Everyone Else** on the version you want and confirm -- it goes out right away and the test ends.
 - **Links people clicked** -- every link in the email except the unsubscribe link, how many times it was clicked, how many people clicked it, and its share of all clicks.
 - **Deliverability** -- how many emails bounced, how many people unsubscribed, and how many marked the email as spam (**Marked as spam**). A person who marks it as spam is unsubscribed.
+
+### Pausing a campaign that is sending
+
+While a campaign sends, its page shows how many emails went out and how many are still to go. To stop it, click **Pause** at the top of the page, or choose **Pause** in the campaign's menu in the list. The next email does not go out. Emails that already went out cannot be taken back.
+
+To go on, open the campaign and click **Send Now**. It goes only to the people who did not get it yet. A paused campaign cannot be edited, so the last people get the same email as the first.
 
 ### Why sending can be paused
 
@@ -570,7 +590,7 @@ Click **Settings** under the Marketing section. The page has four tabs:
 - **Senders**: the addresses your campaigns and automations are sent from. Click **+ Add Sender** to set one up. With no sender yet, the tab shows **Set up sending in 3 steps**: pick your domain, add the DNS records (each has a copy button and a line on what it does), then let WebNesting check them. Once a sender name is set, the card says **Sending is set up** instead and offers **Add Your Own Domain**. It's the same setup as **Workspace Settings > Email**, so a sender you add in either place shows up in both. See [Setting Up Your Sending Domain](#setting-up-your-sending-domain) below.
 - **Email Footer**: your **Company Name**, **Company Address** and an optional **Sender Name**. The **Sender Name** is the name your subscribers see in the From line; leave it empty to use the Company Name. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless the email has a **From Name** of its own in the **From** row of **Ready to send**. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
 - **Email merge fields**: **Campaign Fields** are extra details you can fill in on every campaign. **Per-Recipient Fields** are details recorded for each person a campaign goes to. Click **Add Field** to create one; fields save as soon as you create them.
-- **Sign-ups and limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again.
+- **Sign-ups and limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
 
   The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty to set no limit of your own. It's handy to spread a big campaign over several days. Under it you see how many marketing emails you can send today. New senders start small, so that mailbox providers learn to trust them. The number grows after each day you send at least half of it. With your own verified domain you start at 500 a day, then 1,000, 2,000, 5,000 and 10,000. From the shared `webnesting.email` address you start at 50 a day, then 100, and then 200 with your replies included. It goes back to the start when you change your sending domain, or after your sending was paused for bounces or spam complaints. It also goes down one step for each 30 days without a marketing email. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
 
