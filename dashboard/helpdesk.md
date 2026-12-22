@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-20 4:27am
+**Last verified:** 2026-12-22 1:00pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -499,12 +499,13 @@ There are **five ways** to set up email in Helpdesk, ranging from "zero DNS, wor
 
 ### Which path do I pick?
 
-Use this table to match your situation to a setup option. You can always change later, or use different options for different inboxes (e.g. helpdesk via Gmail OAuth + marketing via your own domain).
+Use this table to match your situation to a setup option. You can always change later, or use different options for different inboxes (e.g. helpdesk via forwarding + marketing via your own domain).
 
 | Your situation | Recommended option | Why |
 |---|---|---|
-| **I just want to try Helpdesk in 30 seconds** | Option 0 — WebNesting-hosted | No DNS, no accounts. Customers email a `@webnesting.email` address we provide. Easy to switch later. |
-| **I already use Gmail / Google Workspace for support** | Option 1: Gmail OAuth | Connect with one click. Existing `support@example.com` keeps working unchanged; tickets are read from your inbox and replies thread cleanly. |
+| **I just want to try Helpdesk in 30 seconds** | Option 0: Forwarding | No DNS, no accounts. Customers email a `@webnesting.email` address we provide. Easy to switch later. |
+| **I already have a support address, in Gmail or anywhere else** | Option 0: Forwarding | Forward its mail to the address we give you. Your `support@example.com` stays the address customers write to. |
+| **I want WebNesting to read my Google Workspace inbox itself** | Option 1: Gmail OAuth (when available) | Tickets are read from your inbox and replies thread cleanly. |
 | **I already use Microsoft 365 / Outlook for support** | Option 2: Outlook OAuth (when available) | Same as Gmail but for Microsoft. |
 | **I'm setting up a brand-new branded support address and I don't want to give a third-party OAuth access** | Option 3: Your own subdomain | Publish one MX record on a subdomain like `help.example.com`. Multiple addresses (`support@`, `billing@`, `careers@`) work automatically. No mailbox accounts to create. |
 | **I want to send marketing emails from my own domain** | Option 4 — Verified domain (DKIM-signed outbound) | The setup our **deliverability** rests on. Required for marketing campaigns. Works alongside any of the inbound options above. |
@@ -512,19 +513,45 @@ Use this table to match your situation to a setup option. You can always change 
 
 > **Already using a custom domain for your website?** That's separate from email DNS. Your website domain decides where visitors browse. Your email setup decides where mail arrives and gets signed. See [Connecting a custom domain](../getting-started/custom-domains.md) for the website side.
 
-### Option 0: WebNesting-hosted (fastest)
+### Option 0: Forwarding (fastest)
 
 The default. Every workspace already has a hosted address we manage, `support@yourworkspace.webnesting.email`, and tickets sent to it arrive at once. **No DNS changes, no account connections, no setup time.** Customers reply to that address, and their replies thread back into the original ticket. **Settings → Email** shows your exact address. Before you add your first inbox, that page shows **+ Add My First Inbox** in place of **+ Add Inbox**.
 
-Trade-off: the address shows our brand (`@webnesting.email`) rather than yours. Good for trying things out or for internal-only support; upgrade to Options 1-4 whenever you want branded mail.
+On the form this choice is called **Forwarding**, and it is picked for you.
 
-Replies sent from this address have a limit of 1,000 a month and 200 a day. See [Email sending limits on the shared address](email-sending-limits.md).
+**Already have a support address?** Keep it. In your mail provider's settings, forward the mail of `support@example.com` to your WebNesting address. Customers go on writing to the address they know, and each mail becomes a ticket. Some providers, Gmail included, first send a code to the new address to confirm it. That mail arrives in Helpdesk as a ticket, so open the ticket to read the code.
+
+**What address do replies come from?** Your WebNesting address, which shows our brand (`@webnesting.email`). To reply from your own address, use one of these:
+
+- **Your own domain.** Verify it once, and replies come from it. See [Option 4](#option-4-verified-domain-dkim-signed-outbound).
+- **Your own Gmail address**, if you use Google Workspace. See the next part.
+
+Replies sent from the WebNesting address have a limit of 1,000 a month and 200 a day. See [Email sending limits on the shared address](email-sending-limits.md).
+
+#### Reply from your own Gmail address
+
+> **This may not be offered yet.** It waits for Google's approval. If you don't see **Your own Gmail address**, use your own domain (Option 4). An account you have already connected keeps working.
+
+Your mail arrives by forwarding, and your replies go out from your Google Workspace address. WebNesting gets permission to send, and cannot read your mail.
+
+You need a Google Workspace account, such as `you@example.com`. A free `@gmail.com` account cannot be connected.
+
+1. Go to **Settings → Email → + Add Inbox** and pick **Helpdesk**.
+2. Leave **Forwarding** picked.
+3. Under **How are replies sent?**, pick **Your own Gmail address**. Save the inbox.
+4. Google opens. Pick the account and let WebNesting send email for you. Leave that permission ticked.
+
+For an inbox you already have, open it in **Settings → Email** and click **Connect Gmail for Sending**.
+
+Keep the forwarding on. Customers answer to your own address, and forwarding brings their answers back into the ticket.
+
+To stop, open the inbox and click **Disconnect**. New mail still arrives, and replies go out from your own domain or your WebNesting address again. The same happens when Google ends the connection. The inbox then tells you, and **Reconnect Gmail** puts it right.
 
 ### Option 1: Connect Gmail (OAuth)
 
-> **Gmail may not be offered yet.** This option waits for Google's approval. If you don't see **Gmail** when you add an inbox, use Option 0 (WebNesting-hosted), Option 3 (your own subdomain) or Option 5 (IMAP with a Google app password). A Gmail inbox you have already connected keeps working.
+> **Gmail may not be offered yet.** This option waits for Google's approval. If you don't see **Gmail** when you add an inbox, use Option 0 (Forwarding), Option 3 (your own subdomain) or Option 5 (IMAP with a Google app password). A Gmail inbox you have already connected keeps working.
 
-Best for teams already running on Google Workspace or personal Gmail with a `support@example.com` address you've been using for a while.
+Best for teams already running on Google Workspace with a `support@example.com` address you've been using for a while. A free `@gmail.com` account cannot be connected.
 
 1. Go to **Settings → Email** → click **+ Add Inbox**.
 2. Pick **Helpdesk**. Marketing campaigns use their own sender, added with **Marketing**.

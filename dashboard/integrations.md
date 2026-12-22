@@ -1,6 +1,6 @@
 # Integrations
 
-**Last verified:** 2026-12-21 7:00pm
+**Last verified:** 2026-12-22 1:00pm
 
 Integrations connect WebNesting to the other tools you already use — your Google or Microsoft account for email and analytics, and GitHub for content. Everything lives on one page: **Settings** > **Integrations** in your workspace (the **⋮** menu in the top bar also opens **Workspace Settings**). You can also reach the same page from a site's settings, where it shows just the connections that power that site.
 
@@ -10,11 +10,11 @@ Integrations connect WebNesting to the other tools you already use — your Goog
 
 | App | What it powers |
 |-----|----------------|
-| **Google** | A Gmail inbox for your helpdesk, and Google Analytics reports for your sites |
+| **Google** | A Gmail inbox for your helpdesk, helpdesk replies from your own Gmail address, and Google Analytics reports for your sites |
 | **Microsoft** | An Outlook / Microsoft 365 inbox for your helpdesk (shows **Not yet available** for now) |
 | **GitHub** | Content for your workspace's Internal Docs or a site's Knowledge Base, kept in a repository |
 
-> **Google may not be offered yet.** Gmail, Google Analytics and Google Search Console each wait for Google's approval. Until then, the Google card may leave one of them out, or show **Not yet available**. An account you have already connected keeps working.
+> **Google may not be offered yet.** Reading Gmail, sending through Gmail, Google Analytics and Google Search Console each wait for Google's approval. Until then, the Google card may leave one of them out, or show **Not yet available**. An account you have already connected keeps working.
 
 Each connection shows which products it powers, when it was last used, and whether it's healthy. More apps are on the way.
 
