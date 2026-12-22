@@ -171,7 +171,7 @@ You can also design a logo from your business name.
 1. On the **Site Images** page, find **Logo**.
 2. Select **Make a Logo**.
 3. Pick a font, an icon and a color set. The logo changes as you work.
-4. Select **Use this logo**.
+4. Select **Use This Logo**.
 
 WebNesting saves the logo and a matching tab icon to your media library and fills in **Logo** and **Favicon**.
 

@@ -274,6 +274,7 @@ Written content.
   - Switch on **This image is decorative** for a logo that only adds looks.
   - When you choose a logo, the cursor moves into its description box.
   - Turn on **Gray until hover** to show the logos in gray and turn each one to its own color when a visitor points at it.
+  - Turn on **Light plate in dark mode** when dark logos are hard to see on a dark page. Each logo then stands on a light plate, in dark mode only.
   - Under **More options**, set the **Alignment** (**Left**, **Center**, **Right** or **Spread out**) and the **Gap** (**Small** to **Extra large**).
   - On a narrow screen the logos move onto more rows. It is in the **Marketing** group of the **Add** panel.
 - **Icon**: One icon, such as a phone, a star or a company logo.

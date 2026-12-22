@@ -316,6 +316,8 @@ A template is a design you saved to use again. A new email starts blank, with th
 
 WebNesting copies the template into your email, and the email stays yours to edit. A later change to the template does not change your email, and your changes do not change the template. The email notes which template it started from. If you changed the email's design, WebNesting asks **Replace this email?** before it replaces it. A new email that still holds the starter design you have not touched is replaced without a question. You cannot undo that.
 
+On a template's own page, the preview shows the whole email with the unsubscribe line every email ends with. Switch between computer and phone, and between light and dark.
+
 ### Saving an email as a template
 
 1. In the email, click **Save as Template**.
@@ -401,7 +403,7 @@ An email with no design cannot be sent or scheduled. If you start from a templat
 
 Under **Ready to send**, **Send a Test** sends the email to an address you pick. It is filled in with your own address. Use it to see how the email looks in a real inbox before it goes to your people.
 
-In an A/B test campaign, click **+ Add Version** under the email to add another version of the email. Each version needs its own subject and design. The versions share the test send evenly. To remove the version you are looking at, click **Delete Version** and confirm.
+In an A/B test campaign, click **+ Add Version** under the email to add another version of the email. You need at least two versions before you can send. Each version needs its own subject and design. The versions share the test send evenly. To remove the version you are looking at, click **Delete Version** and confirm.
 
 To make a campaign an A/B test, open **More options** and turn on the A/B test switch. There you also set how the test runs, then click **Save**:
 
@@ -415,11 +417,17 @@ To make a campaign an A/B test, open **More options** and turn on the A/B test s
 
 You can show or hide part of an email depending on the recipient -- for example, showing a different offer to contacts on a particular list. Set the rules on the block, and each recipient sees only the content that matches them.
 
+A rule can read the contact's name, email and phone, their **Tags** and **Lists**, their **Status** and their **Source**. For a tag or a list, pick it from the menu. A rule with nothing picked shows the block to nobody, so content meant for a few never goes to everyone. A list that builds itself from rules (a segment) is not in the menu.
+
+The preview and a test email have no real contact behind them. A block that asks for a tag or a list does not show there.
+
 > **Tip:** Send yourself a test before sending to a real list. It is the fastest way to catch a broken link or an image that did not load.
 
 You can send 20 test emails an hour. This counts every **Send Test** you click, on campaigns and on inboxes. When you reach it, WebNesting tells you how many minutes until you can send the next one. A test email also counts toward your **Daily Send Limit**, if you set one. When today's limit is used up, the test is not sent until midnight. If the shared WebNesting address has reached its limit, or sending from it is slowed or stopped, the message after you click says so and tells you what to do.
 
 ### Seeing how a campaign did
+
+You can also send a draft from the **Campaigns** page: open its menu and click **Send Now**. The window says how many people get it, who it is from and its subject. If something is missing, the window says what, and **Open Email** takes you there.
 
 The **Campaigns** page shows each campaign's open and click rates, with the number of people under each. A dash means there is no rate to show yet.
 

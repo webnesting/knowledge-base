@@ -329,6 +329,8 @@ Accidentally deleted a page? You may be able to bring it back.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The page returns to your page list.
 
+Under each page in the Trash you see **Was live** or **Was a draft**. A page that was live goes live again. A page that was a draft comes back as a draft. If the [site checks](../website-builder/site-checks.md) find a serious issue on a page that was live, it comes back as a draft and a window asks what to do.
+
 A child page keeps its web address while its parent is in the Trash. For example, `/services/seo` stays `/services/seo` after you delete Services, so links to it keep working. Restoring Services changes no address.
 
 To remove a page from the Trash for good, choose **Permanently Delete** in the same menu instead. This cannot be undone.

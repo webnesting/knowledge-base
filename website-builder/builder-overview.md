@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-22 2:03pm
+**Last verified:** 2026-12-22 3:08pm
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -100,7 +100,7 @@ Everything else lives in a single column of icon buttons down the **right** side
 
 ![The panel rail on the right side of the builder, ringed](../images/website-builder/builder-overview-panel-rail.png)
 
-Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a screen narrower than 1024 pixels, a panel opens over the page with its name and a **×** at the top. Select **×** to close it. The panel ends above the bar under the page.
+Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a screen narrower than 1024 pixels, a panel opens over the page with its name and a **×** at the top. Select **×** or press **Esc** to close it. The panel ends above the bar under the page.
 
 On a window narrower than 1200px, such as a tablet, the workspace menu on the far left opens over the builder instead of pushing it aside. The page you build keeps its room. The menu is pinned again when you leave the builder or widen the window.
 
@@ -161,7 +161,7 @@ There is an important difference between saving and publishing:
 
 ## Working with teammates
 
-You and your teammates can edit the same page at the same time. You will see each other's cursors, text selections, and typing live, and everyone's changes merge without anyone overwriting anyone else. Avatars in the top toolbar show who else is currently on the page.
+You and your teammates can edit the same page at the same time. You see each other's typing and changes live, and everyone's changes merge without anyone overwriting anyone else. The element a teammate has selected gets a colored outline with their name on it. In Canvas View you also see each other's mouse pointers. Avatars in the top toolbar show who else is currently on the page.
 
 Undo works in every language of your page. It only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
 

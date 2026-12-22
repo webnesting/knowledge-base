@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-22 1:14pm
+**Last verified:** 2026-12-22 3:08pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -148,16 +148,17 @@ Links let visitors click on text to go to another page or website.
 
 1. Select the text you want to turn into a link (click and drag across it).
 2. Click **Insert link** in the toolbar, or press Ctrl+K (Cmd+K on Mac).
-3. Type or paste the **Address**: a web address (example.com), a page of your site (/contact), or an email address.
-4. To open the link in a new browser tab, turn on **Open in a new tab**.
-5. Click **Save link**.
+3. Under **Page**, choose a page of your site. For anything else, type or paste a **Web address**: a website (example.com), an email address or a phone number.
+4. To link to a file, such as a menu or a price list, click **Choose a file**.
+5. To open the link in a new browser tab, check **Open in a new tab**.
+6. Click **Insert link**.
 
-**To change a link:** click in the linked text, then click **Insert link**. The window shows the link you have now.
+**To change a link:** click in the linked text, then click **Insert link**. The window shows the link you have now. Change it and click **Save link**.
 
 **To remove a link:**
 
 1. Click in the linked text.
-2. Click **Remove link** in the toolbar.
+2. Click **Remove link** in the toolbar, or click **Insert link** and then **Remove link**.
 
 #### Blockquotes
 
@@ -191,7 +192,7 @@ The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert vide
 
 ### Showing a visitor's own name
 
-Type `{{` and a space in a text to pick a value. A value from the **user** group, such as `{{ user.first_name }}`, shows each signed-in visitor their own details. The page fills it in after it loads, so every visitor gets the same fast page.
+Type `{{` and a space in a text to pick a value. Type a word, such as "phone", to find one faster. A value from the **Signed-in visitor** group, such as `{{ user.first_name }}`, shows each signed-in visitor their own details. The page fills it in after it loads, so every visitor gets the same fast page.
 
 To give everyone else a word, add `or`: `Hi {{ user.first_name or "friend" }}` shows "Hi Ada" to Ada and "Hi friend" to a visitor who is not signed in.
 

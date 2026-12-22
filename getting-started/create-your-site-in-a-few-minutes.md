@@ -39,7 +39,7 @@ The last screen says "That is all. Create your site when you are ready."
 2. Pick a **Font**. Turn on **Bold** if you want it.
 3. Pick an icon under **Icon (optional)**, or choose **No icon**. Type a word to search the icons.
 4. Pick a color set under **Colors**, then change the **Name** and **Tab icon** colors if you like.
-5. Select **Use this logo**.
+5. Select **Use This Logo**.
 
 WebNesting saves the logo and a small tab icon (the favicon) to your media library. Icons and fonts in the logo maker are free for anyone to use, so other logos may use them too. Before you register your logo as a trademark, ask a trademark adviser.
 

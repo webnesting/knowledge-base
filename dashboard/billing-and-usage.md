@@ -127,7 +127,7 @@ You are never charged for time you did not use. A new plan or add-on is charged 
 **Example:** If you add an extra module slot halfway through a 30-day month, you pay about $4 instead of the full $8.
 
 - **A bigger plan** starts right away. You pay the difference for the rest of the month.
-- **A smaller plan** starts on the next 1st. You keep the bigger plan until then.
+- **A smaller plan** starts on the next 1st. You keep the bigger plan until then. Until that day, the **Keep** button beside the change calls it off.
 - **A part-month charge under $0.50** is not sent to your card. It is added to your next renewal.
 
 If you turn a site module off, it becomes read-only and frees its slots. Nothing deletes its records on a timer. See [Modules and features](modules-and-features.md#how-to-disable-a-module). A workspace product gives you a choice when you turn it off: see [Workspace products](workspace-products.md#disabling-a-product).

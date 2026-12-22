@@ -146,7 +146,7 @@ Recent activity also appears in the notification bell at the top of your workspa
 
 Click the bell icon to see recent activity. A change to content reads as one sentence with the person, the item's title, its type and the site, for example: Ana updated the "Summer Sale" Product in Shop. An edit also lists the fields that changed. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
-The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log.
+The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either.
 
 While you edit a site in the builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
 

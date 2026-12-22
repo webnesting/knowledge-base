@@ -41,7 +41,7 @@ These are the events you can send:
 1. Find the webhook in the list.
 2. Select **Send Test**.
 
-A message appears with what your address answered. A test shows `"test": true` in its body. A test does not appear in the Deliveries list.
+A message appears with what your address answered. A test shows `"test": true` in its body. The **Deliveries** tab lists the test too, so you can look at it again.
 
 ## Change, pause or delete a webhook
 

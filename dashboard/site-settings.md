@@ -119,13 +119,16 @@ On a free site that is not live yet, this page says "Works once your site is liv
 
 ### Title
 
-This is the name that appears in browser tabs and in search engine results for pages that do not have their own custom title.
+This is the name that appears in browser tabs and in search engine results for pages that do not have their own **SEO Title**.
+
+- With `{{ page.title }}` in it, every page uses it, and each page shows its own name there.
+- Without `{{ page.title }}`, only your homepage uses it. Every other page shows its title and your site name, for example "About Us | Smith & Co. Accounting".
 
 1. On the **SEO Defaults** page, find the **Title** field.
 2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting -- Tax Services in Portland."
 3. Save your changes.
 
-You can insert your site's name or the current page's title automatically by typing `{{ site.name }}` or `{{ page.title }}`. For example, `{{ site.name }} | {{ page.title }}` shows as "Smith & Co. Accounting | About Us" on your About Us page.
+You can insert your site's name or the current page's title automatically by typing `{{ site.name }}` or `{{ page.title }}`. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one.
 
 A title or description shows the same words to every visitor. `{{ user.first_name or "friend" }}` shows "friend" here, in search results too.
 
@@ -576,7 +579,7 @@ The header and the footer each choose whether they show the picture, your site's
 3. Click to choose an image from **Files**, or upload a new one.
 4. Save your changes.
 
-No logo yet? Click **Make a Logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use this logo** to save it to **Files** and set it as your Logo. It also sets your **Favicon** to match.
+No logo yet? Click **Make a Logo** under **Logo**. Type your business name, pick a font, an icon if you like, and colors. Your logo changes as you pick. Click **Use This Logo** to save it to **Files** and set it as your Logo. It also sets your **Favicon** to match.
 
 The icons come from Lucide and the fonts from Google Fonts. Both are free for anyone, for any use, including in a logo. You own the logo you make, but not the icon or the font in it. Before you register it as a trademark, ask a trademark adviser.
 

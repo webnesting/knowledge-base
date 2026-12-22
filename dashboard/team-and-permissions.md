@@ -148,7 +148,7 @@ If someone turns off the page of an event or a product, WebNesting deletes that 
 
 ### Limit a role to some micro sites
 
-A site with [micro sites](micro-sites.md) shows **Where this role can work** under the **Site** list. Its help text names the site you picked.
+A site with [micro sites](micro-sites.md) shows **Where this role can work** under the **Permissions for** list. Its help text names the site you picked.
 
 1. Open the role's **Edit Permissions** page and pick the site.
 2. Open **Where this role can work**.
@@ -228,15 +228,15 @@ Permissions can be set at two levels:
 - **Workspace-wide** — Applies across all sites in your workspace (default)
 - **Per-site** — Applies only to a specific site
 
-When editing permissions for a role, use the **Site** list at the top right to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
+When editing permissions for a role, use the **Permissions for** list to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
 
 A person whose role is for one site only sees that site on the workspace home and in the **Sites** panel, and nothing else of the workspace.
 
 ### Limit a role to micro sites
 
-When the site you pick has micro sites, a **Where this role can work** list shows under the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
+When the site you pick has micro sites, a **Where this role can work** list shows under the **Permissions for** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
 
-1. Pick the site in the **Site** list.
+1. Pick the site in the **Permissions for** list.
 2. Open **Where this role can work**.
 3. Pick **Main site**, the micro sites the role may work in, or both.
 4. Select **Save**.
@@ -245,13 +245,15 @@ A role with every place picked has no limit, and every role starts that way. Sav
 
 A person with a limited role sees only the allowed micro sites in the switch above each CMS page. With one allowed place there is nothing to pick, so its name stands there as text. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
 
-The **Site** list tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
+The **Permissions for** list tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
 
 A person whose role allows only micro sites in the Trash or removed micro sites, or whose role needs the Micro Sites module while it is off, sees why on the site's card. The card asks them to contact a workspace owner. You can give them access again by restoring the micro site, turning the module back on, or changing the role.
 
 The site styles apply to the whole site, so only a person who can edit pages on the **Main site** can change them in the builder. See [Styling elements](../website-builder/styling-elements.md#site-styles-and-micro-site-roles).
 
 If two people change the same role at the same moment, the second person sees "Another change to this role is in progress. Try again in a moment." Save again after a few seconds.
+
+A row with the tag **Off on this site** belongs to a module that is turned off on that site. Its boxes count again when the module is on.
 
 ### Builder Access
 
@@ -260,7 +262,7 @@ When you pick a site, the matrix has a **Builder Access** group. It sets what a 
 | Row | What it controls |
 |-----|------------------|
 | Page Editor | Edit pages and layouts in the builder. |
-| Synced Sections | Make and edit synced sections. |
+| Synced Sections | Make and edit synced sections. The row **Synced Sections (List)** under **Content Modules** covers only their list. |
 | Custom Code | Add or change code in an HTML component, in **Site Settings → Code from Other Services** and **Security Policy**, in a page's **Custom Code** group (**Edit Custom Code**), in **SEO Defaults → Code for every page's `<head>`**, and your own CSS in the builder (**Styles → Site stylesheet**), and publish that CSS. This code runs for every visitor to your site, so give it only to people you trust. With **Read** only, a person sees that code but cannot change it. |
 
 ![The Builder Access group with the Custom Code row ringed and unticked](../images/dashboard/team-and-permissions-builder-access.png)

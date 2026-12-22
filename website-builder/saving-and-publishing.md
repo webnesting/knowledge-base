@@ -245,4 +245,4 @@ A change to your emails or email templates while WebNesting updates your workspa
 
 Your **visitors** cannot -- they continue to see the last published version until you publish again.
 
-Your **teammates** can. The draft belongs to the site, so anyone on your team with builder access opens the same draft you saved. If you are both in the builder on the same page at the same time, you will see each other's cursors and edits live.
+Your **teammates** can. The draft belongs to the site, so anyone on your team with builder access opens the same draft you saved. If you are both in the builder on the same page at the same time, you see each other's edits live.

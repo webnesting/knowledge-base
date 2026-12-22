@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-19 1:01pm
+**Last verified:** 2026-12-22 3:45pm
 
 **Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -23,7 +23,7 @@ Both show the same files and folders.
 
 Above your files, **Search files…** finds a file by name.
 
-A search also finds free photos, shown after your own files in the same list. WebNesting photos come first: these are photos we already keep, ready to use. Unsplash photos come after them. Under each photo you see where it is from and who took it, for example **WebNesting · Clay Banks**. Click a photo to see its details: what it shows, who took it, its size and its license. Nothing is added yet. To keep it, click **Add to my files**. Scroll down to load more photos.
+A search also finds free photos, shown after your own files in the same list. WebNesting photos come first: these are photos we already keep, ready to use. Unsplash photos come after them. Under each photo you see where it is from and who took it, for example **WebNesting · Clay Banks**. Click a photo to see its details: what it shows, who took it, its size and its license. Nothing is added yet. To keep it, click **Add to My Files**. Scroll down to load more photos.
 
 **Photo credit on your site.** These free photos come from photographers on Unsplash. When a page of your site shows one, a small line at the bottom of the page names the photographer, for example **Photo by Clay Banks on Unsplash**. It is added for you, uses your footer's colors, and is there only while the page shows such a photo. Your own pictures get no line.
 
@@ -67,18 +67,26 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 - **Create a folder:** Click the **+** next to "Folders" in the sidebar. The new folder is created wherever you're currently browsing.
 - **Rename a folder:** Hover over the folder in the sidebar and click the pencil. Everything inside moves with it.
 - **Delete a folder:** Hover over the folder and click the ×. You'll be asked what should happen to the files inside:
-  - **Keep files (move them up one level)** — the folder disappears, the files don't.
-  - **Delete files too** — removes the folder and everything in it.
+  - **Keep the files** — the folder disappears, and its files move up one level.
+  - **Delete the files too** — removes the folder and everything in it.
 
 ---
 
 ## Moving and renaming files
 
-- **Drag and drop:** Drag any file onto a folder — either a folder tile in the main area or a folder in the sidebar tree. Select several files first to move them together.
+- **Drag and drop:** Drag any file onto a folder — either a folder tile in the main area or a folder in the sidebar tree. Choose several files first to move them together.
 - **The Move button:** Click a file, then click **Move** in the detail panel and pick a destination from the folder list.
 - **Rename:** Click a file, then click the pencil next to its filename in the detail panel. Renaming changes how the file appears in your library — links to it keep working.
 
-When you select more than one file, a bar appears above the grid with **Move to folder…** and **Delete** for the whole selection.
+### Working with several files at once
+
+When you open **Files** from the top bar, you can choose more than one file:
+
+- Click the tick in the corner of each file you want.
+- Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
+- Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
+
+When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them.
 
 ---
 
@@ -88,7 +96,7 @@ Click any file to open its detail panel, showing:
 
 ![A picture selected in Files, with its Title, Alt Text, decorative option and the crop point in the panel on the right](../images/dashboard/media-library-file-details.png)
 
-- A preview of the file.
+- A preview of the file. A video plays right there.
 - Editable **Title**, **Alt Text**, and **Description**. **Alt Text** is what a screen reader says about a picture; **Description** shows with the picture on your site, as its caption.
 - For a picture, **This image is decorative (no alt text needed)**. Tick it for a picture that only adds looks, such as a texture or a divider. Screen readers then skip it on every page. Alt text you already wrote is kept but not used while it is ticked, and typing new alt text unticks it.
 - For a photo, **Where should this crop from?** (see below).
@@ -132,7 +140,7 @@ Every file is either **public** or **private**:
 - **Public** files can appear on your published websites — page images, backgrounds, downloads.
 - **Private** files (marked with a lock) are never publicly reachable. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
 
-When you're picking a file for a public page (for example in the website builder), private files appear grayed out — they can't be placed on a public site.
+When you're picking a file for a public page (for example in the website builder), private files appear grayed out — they can't be placed on a public site. A setting that needs a picture, such as a logo, lets you choose only pictures.
 
 A private file that arrived by email or a form can be of a type that Files does not accept, such as a web page or a program. You can download it, but you can't make it public. WebNesting says "That file type cannot be made public."
 
