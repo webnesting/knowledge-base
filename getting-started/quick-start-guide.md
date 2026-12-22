@@ -6,7 +6,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 ---
 
-## Step 1: Log In and Open Your Site
+## Step 1: Log in and open your site
 
 1. Sign in to the WebNesting app with your email and password, and open your **workspace**.
 2. If you have two-factor authentication turned on, enter your verification code when prompted.
@@ -32,7 +32,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 ---
 
-## Step 3: Edit Your Homepage
+## Step 3: Edit your homepage
 
 1. Click on any text on your page to select it. A cursor will appear and you can start typing to change the text.
 2. To swap an image, click on the image you want to replace, then use the settings panel to choose a new image from your files.
@@ -43,7 +43,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 ---
 
-## Step 4: Add a New Page
+## Step 4: Add a new page
 
 1. In the builder, select the **Pages** icon at the top of the rail on the right (it looks like a small document).
 2. Select **New page** at the top of the pages panel.
@@ -61,7 +61,7 @@ The form also lets you choose which menus show the page, such as **Header** and 
 
 ---
 
-## Step 5: Add Your Logo and Favicon
+## Step 5: Add your logo and favicon
 
 1. In the site menu on the left, open **Settings**, then **Site Settings**.
 2. Under **Content**, select **Site Images**.
@@ -74,7 +74,7 @@ The form also lets you choose which menus show the page, such as **Header** and 
 
 ---
 
-## Step 6: Set Up SEO Basics
+## Step 6: Set up SEO basics
 
 1. From the site menu, open **Settings** > **Site Settings**.
 2. Under **Your site**, select **SEO Defaults**.
@@ -93,7 +93,7 @@ You can also set SEO details for each individual page. Open any page's settings 
 
 ---
 
-## Step 7: Preview Your Site
+## Step 7: Preview your site
 
 1. In the builder, select **Save draft** (the disk icon) at the top right, next to **Publish**.
 2. Select **Preview (hide editing chrome)** (the eye icon) next to it.
@@ -104,7 +104,7 @@ You can also use the device buttons in the top toolbar to see your site at diffe
 
 ---
 
-## Step 8: Publish Your Changes
+## Step 8: Publish your changes
 
 1. In the builder, find the blue **Publish** button at the top right.
 2. Select **Publish**.
@@ -118,7 +118,7 @@ Until you publish, your changes are saved as drafts that only you can see. This 
 
 ---
 
-## Step 9: Next Steps
+## Step 9: Next steps
 
 You have set up your site, made your first edits, and published your changes. Here are some things to explore next:
 

@@ -8,7 +8,7 @@ Your workspace home shows the numbers you check most, on one screen. If your wor
 
 ---
 
-## What the Home Screen Shows
+## What the home screen shows
 
 Sign in and click your workspace. The home screen opens with cards. You may see:
 
@@ -38,7 +38,7 @@ To change what shows, click **Add Widget** or **Reset Layout** at the bottom of 
 
 ---
 
-## A Five-Minute Morning Routine
+## A five-minute morning routine
 
 ### 1. Check for tickets nobody has picked up
 
@@ -77,7 +77,7 @@ Each campaign shows its status, how many people received it, and how many opened
 
 ---
 
-## Next Steps
+## Next steps
 
 - Read [Navigating the dashboard](navigating-the-dashboard.md) to learn how the left bar works.
 - Open [Workspace products](../dashboard/workspace-products.md) to turn on Marketing, Helpdesk or Tasks.

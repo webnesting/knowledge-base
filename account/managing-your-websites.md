@@ -6,7 +6,7 @@ The **Sites** page inside a workspace is where you manage all your sites. This g
 
 ---
 
-## Viewing All Your Websites
+## Viewing all your websites
 
 1. Open your **account portal** and click the **Workspaces** card.
 2. Pick the workspace that contains the sites you want to manage.
@@ -33,7 +33,7 @@ Select **Filters** at the top right. Pick a status (**Active**, **Provisioning**
 
 ---
 
-## Opening Your Site's Admin Dashboard
+## Opening your site's admin dashboard
 
 The admin dashboard is where you manage content, change the design, and adjust settings for a specific site.
 
@@ -47,7 +47,7 @@ You're automatically signed in. There's no need to enter your email and password
 
 ---
 
-## Visiting Your Live Site
+## Visiting your live site
 
 Want to see what your site looks like to visitors?
 
@@ -59,13 +59,13 @@ This is exactly what your visitors see when they come to your site.
 
 ---
 
-## Editing Site Details
+## Editing site details
 
 Open the site with **Manage Site**, then open **Settings** > **Site Settings**. **Site Configuration** holds the site's name, web address, visibility and timezone. **SEO Defaults** holds the title and description search engines show. See [Site settings](../dashboard/site-settings.md).
 
 ---
 
-## Deleting a Website
+## Deleting a website
 
 You can delete a website that is not live and has no plan or add-on. You need permission to manage websites.
 
@@ -83,7 +83,7 @@ A live website has no **Delete Website** button: take it offline first. A websit
 
 ---
 
-## Creating Additional Websites
+## Creating additional websites
 
 You can create as many websites as you need within a workspace. Each one has its own admin dashboard, its own content, and its own web address.
 
@@ -95,7 +95,7 @@ To create a new site:
 
 ---
 
-## Tips for Managing Multiple Sites
+## Tips for managing multiple sites
 
 - **Use clear, descriptive site names.** If you have several sites, distinct names help you quickly find the one you need.
 - **Check usage by site.** The workspace **Usage** page lists your pages for each website, so you can see which sites use the most.

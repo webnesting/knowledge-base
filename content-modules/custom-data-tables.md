@@ -8,7 +8,7 @@ This is one of the most flexible features in WebNesting. While modules like Arti
 
 ---
 
-## What Are Custom Data Tables?
+## What are custom data tables?
 
 Imagine you need a "Team Members" section on your website. You want to show each person's name, photo, job title, and a short bio. A custom data table lets you create exactly that:
 
@@ -23,7 +23,7 @@ Custom data tables work the same way for any type of structured information -- t
 
 ---
 
-## When Would You Use a Custom Data Table?
+## When would you use a custom data table?
 
 Use a custom data table whenever you have a collection of similar items that you want to display on your website. Here are some common examples:
 
@@ -42,17 +42,17 @@ If your content fits a repeating pattern (the same set of details for each item)
 
 ---
 
-## Creating a New Data Table
+## Creating a new data table
 
 Here is how to set up a custom data table from scratch.
 
-### Step 1 -- Go to the Database Section
+### Step 1 -- Go to the Database section
 
 1. Log in to your WebNesting dashboard.
 2. In the site menu, open **Settings** and click **Database Tables**.
 3. You will see a list of all existing data tables.
 
-### Step 2 -- Create a New Table
+### Step 2 -- Create a new table
 
 1. Select **+ Create Table**.
 2. Enter a **Display Name**. This is the name that appears in menus and lists. Use a clear, descriptive name like "Team Members," "Testimonials," or "FAQ."
@@ -64,7 +64,7 @@ Here is how to set up a custom data table from scratch.
 
 > **Tip:** Use a singular name for your table (like "Team Member" instead of "Team Members"). WebNesting will handle the plural form automatically where needed.
 
-### Step 3 -- Add Columns
+### Step 3 -- Add columns
 
 Columns define what information each entry in your table will hold. Think of columns as the headers in a spreadsheet -- they describe what goes in each cell.
 
@@ -95,11 +95,11 @@ Each column row shows badges for its type and settings, such as **Text**, **Requ
 
 ---
 
-## Column Types Explained
+## Column types explained
 
 When you add a column to your table, you choose a type that tells WebNesting what kind of information it will hold. Here is what each type means, in plain language:
 
-### Text Types
+### Text types
 
 **Text**
 For short pieces of text like a name, title, email address, or phone number. This gives you a single line of text to type in.
@@ -135,7 +135,7 @@ A Number field holds up to 11 digits before the decimal point (up to 99,999,999,
 
 *Use it for:* Prices, star ratings, order numbers, quantities, years of experience.
 
-### Date and Time Types
+### Date and time types
 
 **Date**
 For a calendar date (without a specific time).
@@ -162,7 +162,7 @@ For just a year.
 
 *Use it for:* Founding year, graduation year.
 
-### Choice Types
+### Choice types
 
 **Dropdown**
 Lets the person pick one value from a dropdown list. You write the choices in the **Choices** box, one on each line.
@@ -187,7 +187,7 @@ For several pictures in one column, such as a gallery.
 
 *Use them for:* Team member photos, product images, portfolio thumbnails, logos.
 
-### Link to Another Record
+### Link to another record
 
 **Link to Another Record**
 For connecting entries in one table to entries in another table. This is how you link related information together.
@@ -204,7 +204,7 @@ When you choose this type, you will also select:
 
 > **Tip:** You do not need to use relationships right away. Start with simple columns like text, number, and image. You can always add relationship columns later as your content grows more complex.
 
-### Owner Contact
+### Owner contact
 
 **Owner Contact**
 Links each entry to one person from your Contacts, for example the member who owns a listing.
@@ -226,7 +226,7 @@ You can add an Owner Contact column to a site's custom tables. Workspace tables 
 
 ---
 
-## Adding Entries to Your Table
+## Adding entries to your table
 
 Once your table and columns are set up, you can start adding data. Each entry is like a row in your spreadsheet.
 
@@ -248,9 +248,9 @@ Repeat this for each item you want to add. The entries list shows the columns yo
 
 ---
 
-## Editing and Deleting Entries
+## Editing and deleting entries
 
-### Editing an Entry
+### Editing an entry
 
 1. In the site menu, select your table.
 2. Find the entry you want to update in the list.
@@ -258,14 +258,14 @@ Repeat this for each item you want to add. The entries list shows the columns yo
 4. Make your changes.
 5. Select **Save**.
 
-### Deleting an Entry
+### Deleting an entry
 
 1. In the site menu, select your table.
 2. Find the entry you want to remove.
 3. Open the ⋮ menu on its row and choose **Delete**.
 4. Confirm that you want to delete it.
 
-### Restoring a Deleted Entry
+### Restoring a deleted entry
 
 1. In your table's list, select **Filters** and set **Status** to **Trashed**.
 2. Find the entry you want to recover.
@@ -276,7 +276,7 @@ Repeat this for each item you want to add. The entries list shows the columns yo
 
 ---
 
-## Displaying Your Custom Data on Your Site
+## Displaying your custom data on your site
 
 After you have added entries to your table, you can display them on any page of your website using the builder.
 
@@ -295,11 +295,11 @@ To show the same list on many pages, save it as a synced section with **Keep in 
 
 ---
 
-## Tips and Real-World Examples
+## Tips and real-world examples
 
 Here are some practical examples of how to set up common custom data tables. Use these as a starting point and adjust them to fit your needs.
 
-### Team Members Table
+### Team members table
 
 Display your team on an "About Us" or "Our Team" page.
 
@@ -313,7 +313,7 @@ Display your team on an "About Us" or "Our Team" page.
 
 ---
 
-### Testimonials Table
+### Testimonials table
 
 Show quotes from happy customers to build trust with new visitors.
 
@@ -328,7 +328,7 @@ Show quotes from happy customers to build trust with new visitors.
 
 ---
 
-### FAQ Table
+### FAQ table
 
 Answer common questions so visitors can find answers without contacting you.
 
@@ -340,7 +340,7 @@ Answer common questions so visitors can find answers without contacting you.
 
 ---
 
-### Portfolio Table
+### Portfolio table
 
 Showcase your best work to impress potential clients.
 
@@ -354,7 +354,7 @@ Showcase your best work to impress potential clients.
 
 ---
 
-### Services Table
+### Services table
 
 List all the services you offer in one organized place.
 
@@ -367,23 +367,23 @@ List all the services you offer in one organized place.
 
 ---
 
-## Getting the Most Out of Custom Data Tables
+## Getting the most out of custom data tables
 
 Here are a few final tips to help you use custom data tables effectively.
 
-### Start Simple
+### Start simple
 
 You do not need to create every column you can think of right away. Start with the essential information and add more columns later if needed.
 
-### Use Clear Names
+### Use clear names
 
 Give your tables and columns names that make sense to anyone on your team. "Team Member" is better than "TM_Data." "Job Title" is better than "Field_3."
 
-### Keep Data Consistent
+### Keep data consistent
 
 When entering data, try to be consistent. If one team member's title is "Marketing Manager" and another's is "marketing manager," they will not group or sort the same way. Pick a format and stick with it.
 
-### Review Before Publishing
+### Review before publishing
 
 After adding entries and placing them on a page, preview the page to make sure everything looks right. Check that images appear correctly, text is not cut off, and the layout looks good on both desktop and mobile.
 

@@ -6,7 +6,7 @@ Your WebNesting account is the key to everything you build. This guide walks you
 
 ---
 
-## Logging In to Your Account
+## Logging in to your account
 
 1. Go to the WebNesting app sign-in page.
 2. Enter your address in **Email**.
@@ -22,7 +22,7 @@ When you sign in, webnesting.com and the WebNesting help site also know you are 
 
 ---
 
-## Signing In with an Email Link
+## Signing in with an email link
 
 You can sign in without your password. WebNesting emails you a link instead.
 
@@ -45,7 +45,7 @@ Good to know:
 
 ---
 
-## Signing In with a Passkey
+## Signing in with a passkey
 
 A passkey lets you sign in with your fingerprint, your face or your device PIN. Your phone or computer keeps it, so nobody can guess it, and a fake website cannot trick you into giving it away. Your password still works.
 
@@ -86,7 +86,7 @@ Good to know:
 
 ---
 
-## Signing In with Google or Microsoft
+## Signing in with Google or Microsoft
 
 You can sign in with your Google or Microsoft account instead of your password. Your password still works.
 
@@ -137,7 +137,7 @@ One Google or Microsoft account can sign in to one WebNesting account only.
 
 ---
 
-## Changing Your Password
+## Changing your password
 
 If you want to update your password, you can do so from your account security page.
 
@@ -161,7 +161,7 @@ Leave the box on if someone else may know your password. That person could have 
 
 ---
 
-## Where You're Signed In
+## Where you're signed in
 
 The Security page also lists every browser or device that is currently signed in to your account. It shows which browser it is, its network address, when it last did something, and when it signed in. The one you are using right now is marked **This device**.
 
@@ -184,9 +184,9 @@ AI tools stay connected when you sign out a device. To disconnect one, select **
 
 ---
 
-## Setting Up Two-Factor Authentication (2FA)
+## Setting up two-factor authentication (2FA)
 
-### What Is 2FA?
+### What is 2FA?
 
 Two-factor authentication adds an extra layer of security to your account. When 2FA is turned on, signing in requires two things:
 
@@ -195,7 +195,7 @@ Two-factor authentication adds an extra layer of security to your account. When 
 
 Even if someone learns your password, they still can't get into your account without that second code. We strongly recommend turning on 2FA.
 
-### Choosing a 2FA Method
+### Choosing a 2FA method
 
 WebNesting offers two ways to receive your verification code:
 
@@ -206,7 +206,7 @@ You can enable one or both methods. If you have both enabled, you can pick which
 
 ![The Two-Factor Authentication status with the Enable Authenticator App and Enable Email 2FA buttons](../images/dashboard/account-security-two-factor.png)
 
-### How to Enable 2FA with an Authenticator App
+### How to enable 2FA with an authenticator app
 
 1. Sign in to your account.
 2. Open the **Security** page (avatar > **Manage Account** > **Security**).
@@ -225,7 +225,7 @@ To move to a new phone or a different app, turn off the authenticator app first,
 
 > **Tip:** If you can't scan the QR code, look for **Manual Entry** next to it. You can type that code into your authenticator app instead.
 
-#### Recommended Authenticator Apps
+#### Recommended authenticator apps
 
 Any authenticator app will work. Here are some popular free options:
 
@@ -233,7 +233,7 @@ Any authenticator app will work. Here are some popular free options:
 - **Microsoft Authenticator** (iPhone and Android)
 - **Authy** (iPhone, Android, and Desktop)
 
-### How to Enable 2FA with Email
+### How to enable 2FA with email
 
 1. Sign in to your account.
 2. Open the **Security** page.
@@ -245,7 +245,7 @@ From then on, a 6-digit code is sent to your email each time you sign in. Enter 
 
 > **Tip:** Check your spam or junk folder if you don't see the email within a minute. The code expires after 10 minutes, so enter it promptly.
 
-### Signing In with 2FA
+### Signing in with 2FA
 
 Once 2FA is turned on, the sign-in process adds one extra step:
 
@@ -265,7 +265,7 @@ If you have both methods enabled, you will see a link to switch between them. Fo
 
 > **Tip:** If your email code doesn't arrive, select **Send a New Code** below the form to get a fresh one.
 
-### Setting Your Preferred 2FA Method
+### Setting your preferred 2FA method
 
 If you have both the authenticator app and email codes enabled, you can choose which method appears first when you sign in.
 
@@ -275,7 +275,7 @@ If you have both the authenticator app and email codes enabled, you can choose w
 
 You can always switch to the other method on the sign-in screen, but your preferred choice will be shown first.
 
-### What to Do If You Lose Access to Your 2FA
+### What to do if you lose access to your 2FA
 
 When you set up the authenticator app, WebNesting generates **8 recovery codes**. These are one-time-use backup codes that let you sign in if you lose access to your authenticator app or email.
 
@@ -297,7 +297,7 @@ Each recovery code can only be used once. After using one, it is removed from yo
 
 > **Tip:** Did you leave the page before you saved your codes? Select **Regenerate Recovery Codes** to make new ones. Did you lose both your authenticator and your recovery codes? See [getting your account back](#if-you-are-locked-out-or-somebody-took-your-account).
 
-### Turning Off 2FA
+### Turning off 2FA
 
 If you no longer want to use two-factor authentication:
 
@@ -353,7 +353,7 @@ If the email says your address has already changed, write to the support address
 
 Wrong passwords never lock your account on a browser you signed in on before, so a stranger cannot keep you out that way. After 30 wrong passwords in an hour, a browser that has never signed in to your account waits until the hour is over. After 30 sign-in codes in an hour, WebNesting takes no more codes for your account until the hour is over. If somebody else used them up, reset your password and you can sign in at once.
 
-### If You Are Locked Out, or Somebody Took Your Account
+### If you are locked out, or somebody took your account
 
 Support can give your account back when you cannot get in by yourself. This is for you when:
 
@@ -394,7 +394,7 @@ Your websites, your workspaces and your plans stay as they are.
 
 ---
 
-## Changing Your Email Address
+## Changing your email address
 
 1. Select your avatar (top right), then **Manage Account**, then the **Profile** card.
 2. Enter the new address in **Email**, then select **Save Changes**.
@@ -416,9 +416,9 @@ WebNesting emails your current address when you ask for the change, and again wh
 
 ---
 
-## Single Sign-On (SSO)
+## Single sign-on (SSO)
 
-### What Is SSO?
+### What is SSO?
 
 You sign in to WebNesting once. That one sign-in covers your account, your workspaces and every site dashboard in them. You never sign in a second time to open a site.
 
@@ -433,7 +433,7 @@ You sign in to WebNesting once. That one sign-in covers your account, your works
 
 ---
 
-## Logging Out
+## Logging out
 
 To sign out of your account:
 
@@ -445,7 +445,7 @@ You will be signed out and returned to the sign-in page. This also ends "Keep me
 
 ---
 
-## What to Do If You Forget Your Password
+## What to do if you forget your password
 
 If you can't remember your password, you can reset it by email.
 
@@ -470,7 +470,7 @@ One account gets at most 5 reset emails an hour, so nobody can fill your inbox w
 
 ---
 
-## Keeping Your Account Secure
+## Keeping your account secure
 
 Here are some simple things you can do to protect your WebNesting account:
 

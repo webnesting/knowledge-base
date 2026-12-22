@@ -6,7 +6,7 @@ Thanks for choosing WebNesting! This guide will help you get comfortable with th
 
 ---
 
-## What Is WebNesting?
+## What is WebNesting?
 
 WebNesting is a platform that lets you build, design, and manage professional websites -- all from your browser. No need to write code, install software, or deal with hosting. Everything is handled for you.
 
@@ -14,7 +14,7 @@ Whether you are creating a website for your business, your portfolio, or a perso
 
 ---
 
-## What Can You Do with WebNesting?
+## What can you do with WebNesting?
 
 Here is a quick look at what the platform offers:
 
@@ -32,11 +32,11 @@ Here is a quick look at what the platform offers:
 
 ---
 
-## The Two Main Areas
+## The two main areas
 
 WebNesting has two main workspaces. Each one is designed for a different part of managing your site.
 
-### The Dashboard
+### The dashboard
 
 The Dashboard is your home base. Think of it as the control room for your website. This is where you:
 
@@ -68,7 +68,7 @@ The builder opens in its own view so you can focus entirely on designing your pa
 
 ---
 
-## How to Log In
+## How to log in
 
 1. Open your browser and go to the WebNesting app.
 2. Enter your **email address** and **password**.
@@ -89,7 +89,7 @@ If you have forgotten your password, select **Forgot password?** on the sign-in 
 
 ---
 
-## What to Expect When You Create a Site
+## What to expect when you create a site
 
 You set up a new site in one short form. It takes about a minute:
 
@@ -105,7 +105,7 @@ Then select **Go to Sites** and **Manage Site** on your new site's card to open 
 
 ---
 
-## Where to Go from Here
+## Where to go from here
 
 Now that you know the basics, here are some great next steps:
 

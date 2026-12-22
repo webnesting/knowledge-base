@@ -10,7 +10,7 @@ WebNesting has no AI of its own, and we do not train AI on your content. Your AI
 
 ---
 
-## What You'll Need
+## What you'll need
 
 - An AI app that supports connectors (Claude Desktop, Claude Code, Cursor, the Claude Code VS Code extension, or any MCP-compatible client).
 - Your WebNesting sign-in.
@@ -38,7 +38,7 @@ Changed your mind, or don't recognize the app asking? Click **Cancel** instead. 
 
 ---
 
-## What "Acts as You" Means
+## What "Acts as You" means
 
 The AI is signed in as **your** WebNesting account, so:
 
@@ -50,7 +50,7 @@ The AI is signed in as **your** WebNesting account, so:
 
 ---
 
-## What an AI Tool Can and Can't Do
+## What an AI tool can and can't do
 
 **It can:**
 
@@ -113,7 +113,7 @@ For any of those, the AI won't act — it will hand you a direct link to the rig
 
 ---
 
-## Ready-Made Requests
+## Ready-made requests
 
 WebNesting gives your AI app a few ready-made requests. Each one tells your AI, step by step, how to do a job well in WebNesting. Your AI does the work, and nothing happens until you start one.
 
@@ -133,13 +133,13 @@ Your AI can also read your theme's settings list (the colors, spacing, text size
 
 ---
 
-## Using an AI App That Only Supports Local Connectors
+## Using an AI app that only supports local connectors
 
 Some older AI apps can only connect to tools running on your own computer (a "stdio" connector) and can't add a web address directly. For those, a small free open-source helper called **`mcp-remote`** bridges the gap — it runs locally and forwards to `https://webnesting.app/mcp`, handling the sign-in for you. Most current apps (Claude Desktop, Claude Code, Cursor) support web connectors directly and don't need it.
 
 ---
 
-## Connecting the WebNesting CLI with a Code
+## Connecting the WebNesting CLI with a code
 
 The WebNesting CLI (a program you run in a terminal) signs in with a code instead of a browser window.
 
@@ -205,7 +205,7 @@ If you did not approve the tool, use the link in the email to reset your passwor
 
 ---
 
-## Frequently Asked
+## Frequently asked
 
 **Is this the same as the API plan?**
 No. Connecting an AI tool this way is free. The paid **API Access** plan is a separate product for developers who paste an access token into their own code.

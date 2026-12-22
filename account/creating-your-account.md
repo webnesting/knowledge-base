@@ -6,7 +6,7 @@ Welcome to WebNesting! Getting started takes just a few minutes. This guide walk
 
 ---
 
-## Signing Up
+## Signing up
 
 > **New accounts are not open everywhere yet.** For now, you can't create an account from the European Union, Iceland, Liechtenstein, Norway or the United Kingdom. The sign-up page says so in place of the form. This also applies when a team invites you. If you already have an account, you can still sign in.
 
@@ -53,7 +53,7 @@ That's it! You're now logged in and taken to your account portal.
 
 ---
 
-## Verifying Your Email Address
+## Verifying your email address
 
 Before you can create a website, you need to verify your email address. This confirms that you own the email you signed up with.
 
@@ -86,7 +86,7 @@ An emailed sign-in link also verifies your address, and so does **Link Account**
 
 ---
 
-## What You See After Verification
+## What you see after verification
 
 Once your email is verified, you'll land on your **account portal**. This is your home base for managing personal account details. You'll see six cards on this page:
 

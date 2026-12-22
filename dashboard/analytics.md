@@ -6,7 +6,7 @@ Analytics help you understand how people find and use your website. WebNesting i
 
 ---
 
-## What Analytics Are Available
+## What analytics are available
 
 WebNesting gives you two ways to track your website traffic:
 
@@ -18,11 +18,11 @@ WebNesting gives you two ways to track your website traffic:
 
 ---
 
-## WebNesting's Built-In Analytics
+## WebNesting's built-in analytics
 
 WebNesting includes a privacy-friendly analytics system that tracks your visitors without using cookies or collecting personal information. Your visitors are never tracked across other websites.
 
-### How to Enable Built-In Analytics
+### How to enable built-in analytics
 
 Built-in analytics are enabled by default for all sites. To check or change this setting:
 
@@ -38,7 +38,7 @@ That is it. Once enabled, WebNesting automatically starts collecting visitor dat
 
 > **Tip:** WebNesting analytics respect your visitors' privacy. No cookies are used, no personal information is stored, and the system automatically honors "Do Not Track" browser settings.
 
-### Dashboard Overview
+### Dashboard overview
 
 Your analytics dashboard shows key numbers about your website's performance. To view it:
 
@@ -67,7 +67,7 @@ Here is what each metric means:
 
 > **Very busy sites:** when your site records more than 600 events in one minute, WebNesting keeps every page of 1 visit in 10 for the rest of that minute and counts each kept visit 10 times. Your totals are then close estimates instead of exact counts, and every chart and widget stays in proportion. Above 12,000 events in one minute, which only a flood of fake traffic reaches, WebNesting records nothing more for the rest of that minute, so that minute counts low.
 
-### Viewing Traffic Over Time
+### Viewing traffic over time
 
 The Traffic Chart widget shows your traffic as a visual graph over time. This makes it easy to spot trends and see how your traffic changes from day to day or week to week.
 
@@ -77,7 +77,7 @@ The Traffic Chart widget shows your traffic as a visual graph over time. This ma
 
 > **Tip:** Look for patterns in your traffic. Do you get more visitors on certain days of the week? Does traffic spike after you publish new content? These patterns can help you plan when to post new content.
 
-### Top Pages
+### Top pages
 
 The Top Pages widget shows which pages on your site get the most visits.
 
@@ -87,7 +87,7 @@ The Top Pages widget shows which pages on your site get the most visits.
 
 This helps you understand what content your visitors find most interesting.
 
-### Traffic Sources
+### Traffic sources
 
 Traffic Sources shows where your visitors come from before they arrive at your site.
 
@@ -106,7 +106,7 @@ Under each type, you see each source by name and its number of visits, for examp
 
 If your site has a form, each channel, source and campaign also shows its **Signups** and its **Rate**. The rate is the signups divided by the visits. A dash means the signups came from visits the widget has no count for. These are the same sources you see on your form's **Analytics** page.
 
-### Tag Your Links to See Where Visitors Come From
+### Tag your links to see where visitors come from
 
 Many apps hide where a click came from. A link in an Instagram story or an email often arrives as "Direct". To know for sure, add tags to the end of the links you share. These are called UTM tags.
 
@@ -128,7 +128,7 @@ The finished link looks like this:
 
 WebNesting keeps a visitor's tags for the whole visit, without cookies. If someone opens your link, then clicks to your signup page, the signup still counts for that link.
 
-### See Where Your Signups Come From
+### See where your signups come from
 
 Each form shows which sources, campaigns and ads bring you signups.
 
@@ -147,7 +147,7 @@ What the names mean:
 - **Direct** means no tag and no sending site.
 - **Unknown** appears only on older signups, sent before WebNesting kept where each visit began, when the visitor first opened another page of your site.
 
-### See Your Form Results on the Dashboard
+### See your form results on the dashboard
 
 The **Form Analytics** widget puts the same numbers on your dashboard.
 
@@ -158,17 +158,17 @@ The **Form Analytics** widget puts the same numbers on your dashboard.
 
 The widget shows **Views**, **Signups** and **Conversion**. Views and conversion count the whole life of the form. Signups count the dates you picked. Below them you see a chart of signups by day, and the signups by source and by campaign.
 
-### See How Each Form Converts
+### See how each form converts
 
 The **Conversions** widget lists every form on your site as a goal. You set up nothing. Each form shows its signups in the last 30 days and the share of your visits that signed up. Goals you set up yourself also stay in the list.
 
-### See Your Store Orders
+### See your store orders
 
 If your site has a store, add the **Orders** widget. It shows the paid orders and the revenue for the dates you pick, the average order, and your latest orders. It compares them with the period before. An order you refunded in part counts at the amount you kept, and the latest orders show it as **Partly refunded** with the amount that went back.
 
 To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, the site that sent the visitor, and the first page of the visit.
 
-### Device Breakdown
+### Device breakdown
 
 The Device Breakdown widget shows what kinds of devices your visitors use.
 
@@ -180,7 +180,7 @@ This is useful for making sure your site looks good on the devices your visitors
 
 > **Tip:** If a large percentage of your visitors use mobile phones, make sure your site looks great on small screens. Preview your pages on different screen sizes in the builder.
 
-### Geographic Data
+### Geographic data
 
 The Geographic Breakdown widget shows where in the world your visitors are located.
 
@@ -189,7 +189,7 @@ The Geographic Breakdown widget shows where in the world your visitors are locat
 
 This can help you understand your audience and tailor your content to the regions where most of your visitors live.
 
-### Real-Time Visitors
+### Real-time visitors
 
 The Real-Time Visitors widget shows who is on your site right now.
 
@@ -201,11 +201,11 @@ The Real-Time Visitors widget shows who is on your site right now.
 
 ---
 
-## Google Analytics Integration
+## Google Analytics integration
 
 If you use Google Analytics, you can connect it to your WebNesting dashboard to see your Google Analytics data without leaving your site's admin area.
 
-### How to Connect Your Google Analytics Account
+### How to connect your Google Analytics account
 
 Connecting a Google account adds it to your workspace's integrations, so only the workspace owner and people whose role can add integrations (the Admin role, by default) can do it. Everyone else sees "Ask a workspace admin to connect Google Analytics." in the widget settings instead of the button.
 
@@ -220,7 +220,7 @@ Connecting a Google account adds it to your workspace's integrations, so only th
 6. Choose which metrics you would like to see (sessions, users, pageviews, bounce rate, or average duration).
 7. Click **Save**.
 
-### Viewing Google Analytics Data in Your Dashboard
+### Viewing Google Analytics data in your dashboard
 
 After connecting, the Google Analytics widget will display your selected metrics right on your dashboard. The data updates each time you load the dashboard. Google Analytics data may take 24-48 hours to appear after initial connection.
 
@@ -234,7 +234,7 @@ To disconnect Google Analytics:
 
 Only the person who connected the account can disconnect it, and their role must still be allowed to remove integrations.
 
-### Count Signups in Google Analytics or Google Tag Manager
+### Count signups in Google Analytics or Google Tag Manager
 
 Each time a visitor sends one of your forms, your site tells your tracking code about it. Nothing you type is shared, only which form was sent.
 
@@ -252,11 +252,11 @@ This also works when a form sends visitors to a thank-you page. A form with a fo
 
 ---
 
-## Understanding Your Analytics
+## Understanding your analytics
 
 Here is a deeper look at what the key metrics mean and how to use them.
 
-### What "Bounce Rate" Means
+### What "Bounce Rate" means
 
 Your bounce rate is the percentage of visitors who arrive at your site and leave without visiting a second page.
 
@@ -266,14 +266,14 @@ Your bounce rate is the percentage of visitors who arrive at your site and leave
 
 Keep in mind that some pages naturally have higher bounce rates. A contact page or a specific answer page might satisfy the visitor in one view, which is perfectly fine.
 
-### What "Session Duration" Means
+### What "Session Duration" means
 
 Session duration is the average amount of time a visitor spends on your site during a single visit.
 
 - Longer sessions generally mean visitors find your content interesting and are spending time reading or exploring.
 - Very short sessions (under 10 seconds) might mean visitors are not finding what they need.
 
-### How to Use Analytics to Improve Your Site
+### How to use analytics to improve your site
 
 Here are some practical ways to use your analytics data:
 
@@ -289,7 +289,7 @@ Here are some practical ways to use your analytics data:
 
 ---
 
-## Tips for Growing Your Traffic
+## Tips for growing your traffic
 
 - **Publish regularly.** Fresh content gives search engines new pages to find and gives visitors a reason to come back.
 

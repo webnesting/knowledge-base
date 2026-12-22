@@ -6,7 +6,7 @@ Pages are the foundation of your website. Each page on your site has its own web
 
 ---
 
-## Viewing All Your Pages
+## Viewing all your pages
 
 When you log in to your WebNesting dashboard, you can see all of your pages in one place.
 
@@ -32,7 +32,7 @@ Each row also has a ⋮ menu with **Edit**, **Duplicate**, **Publish** or **Unpu
 
 ---
 
-## Creating a New Page
+## Creating a new page
 
 Adding a new page to your site takes just a few steps.
 
@@ -49,7 +49,7 @@ Every page needs its own **Page URI**. If you enter one that another page alread
 
 ---
 
-## Editing a Page
+## Editing a page
 
 You can update any page's basic information at any time.
 
@@ -73,7 +73,7 @@ On a published page, the **Page URI** field says "Changing this keeps the old ad
 
 A page cannot take an address that one of your redirects uses to send visitors somewhere else. The **Page URI** field then says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect on the URL Redirects page, or pick another address. A redirect that sends visitors to this same page is removed for you, so moving a page back to its old address works.
 
-### Custom Code for One Page
+### Custom code for one page
 
 A page can hold code that should run on that page only, such as a booking widget on your Contact page. Most pages need none. The page's settings show a **Custom Code** group, after **SEO**, when you have the **Custom Code** permission. It has one line for **Top of this page** and one for **Bottom of this page**: what the code there does, or **None**. An article, or another item that has its own page such as a Knowledge Base article, has the same group on its **Page** tab. The code runs on that item's own page. Save a new item first, because its page does not exist before that.
 
@@ -104,14 +104,14 @@ Each place has a **History** link. It shows the place's earlier versions in the 
 
 ---
 
-## Draft vs. Published Pages
+## Draft vs. published pages
 
 Every page has a status that controls whether your visitors can see it.
 
 - **Draft** -- The page is only visible to you in the dashboard. Visitors to your website cannot see it. Use drafts when you are still working on a page and it is not ready yet.
 - **Published** -- The page is live on your website and anyone can visit it.
 
-### How to Change a Page's Status
+### How to change a page's status
 
 To publish a draft:
 
@@ -129,7 +129,7 @@ To take a published page offline:
 
 ---
 
-## Organizing Pages with Parent and Child Hierarchy
+## Organizing pages with parent and child hierarchy
 
 As your website grows, you may want to group related pages together. WebNesting lets you create a parent-child structure, which means you can nest pages under other pages. You set this up in the builder's **Pages** panel.
 
@@ -142,7 +142,7 @@ For example, you might have a top-level page called "Services" with child pages 
 
 Child pages appear beneath their parent page in your site's navigation and in the page list.
 
-### How to Add a Child Page
+### How to add a child page
 
 1. Open the **Website Builder** and click **Pages** in the icon rail on the right.
 2. Point at the parent page's row and click **New sub-page under** that page (the arrow at the end of the row).
@@ -152,7 +152,7 @@ The new page appears indented under its parent. See [Managing pages in the build
 
 The child page's URL will update to reflect the hierarchy. For example, the "Web Design" page might have the address `example.com/services/web-design`.
 
-### Giving a Section Its Own Header Menu
+### Giving a section its own header menu
 
 A group of pages can act like a small site inside your site, with its own header menu. Use the **Sub-Menu** setting for this.
 
@@ -174,13 +174,13 @@ A few things to know:
 
 ---
 
-## Making a Page a Menu Link
+## Making a page a menu link
 
 A page can link your menus to another address, such as your shop or a booking page. Open the page and type the address in **Menu Link**, under **Navigation**. Menus then link straight there, and a visitor who opens the page goes there too. For the steps, see [Site navigation](../website-builder/site-navigation.md#linking-a-menu-item-to-another-address).
 
 ---
 
-## Reordering Pages
+## Reordering pages
 
 You can control the order in which your pages appear in navigation menus and the page list.
 
@@ -192,7 +192,7 @@ You can control the order in which your pages appear in navigation menus and the
 
 ---
 
-## Searching and Filtering Pages
+## Searching and filtering pages
 
 When you have many pages, searching and filtering makes it easy to find exactly what you need.
 
@@ -212,7 +212,7 @@ The **View** choice under **Status** narrows the list to the pages in one menu, 
 
 ---
 
-## Duplicating a Page
+## Duplicating a page
 
 Duplicate a page when you want a new page that starts from one you already have.
 
@@ -226,7 +226,7 @@ The copy has the same sections, look, search settings and custom code as the pag
 
 ---
 
-## Publishing Your Site in More Than One Language
+## Publishing your site in more than one language
 
 A page is one page in every language. It has one layout, and each language has its own text. You turn on more languages with the **Language** module and add them in **Languages** in the site menu. See [Site settings](site-settings.md#languages).
 
@@ -293,7 +293,7 @@ When you change the main language text of a page, its other versions show, for e
 
 ---
 
-## Deleting a Page
+## Deleting a page
 
 If you no longer need a page, you can delete it.
 
@@ -308,7 +308,7 @@ When the page is published, the confirmation also asks **Send visitors to:**. Yo
 
 When your site has more than one language, the confirmation has two choices, for example **French version** and **All versions**. **French version** removes only the French text. The page then shows the main language text in that language. **All versions** deletes the page. In your main language, only **All versions** is offered.
 
-### Pages That Cannot Be Deleted or Moved
+### Pages that cannot be deleted or moved
 
 Some pages are essential to your site working properly -- your homepage, your "page not found" page, and other built-in pages. These are protected: you will not be able to delete or unpublish them, so they cannot be removed by accident.
 
@@ -318,7 +318,7 @@ A part of your site with its own header and footer can have its own Page Not Fou
 
 Their web address is fixed as well. When you open one of these pages, the **Page URI** field shows its current value with a note that it can't be changed, and you can't nest the page under another page (which would change its address). Everything else about the page -- its title, layout, content, and search settings -- can still be edited as usual.
 
-### Restoring a Deleted Page
+### Restoring a deleted page
 
 Accidentally deleted a page? You may be able to bring it back.
 
@@ -337,7 +337,7 @@ A page stays in the Trash for 30 days. After that, WebNesting deletes it for goo
 
 ---
 
-## Opening a Page in the Website Builder
+## Opening a page in the Website Builder
 
 The builder is where you design and edit the actual content of your pages -- adding text, images, buttons, sections, and more.
 

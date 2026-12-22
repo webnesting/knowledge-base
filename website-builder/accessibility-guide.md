@@ -6,7 +6,7 @@ Accessibility means making sure everyone can use your website, regardless of how
 
 ---
 
-## Check Your Page with Site Audit
+## Check your page with Site Audit
 
 The builder has a built-in **Site Audit** panel that checks the page you are working on and scores it in four categories: **Performance**, **Accessibility**, **Best Practices**, and **SEO**.
 
@@ -25,7 +25,7 @@ Running the audit before you publish is the quickest way to catch issues while y
 
 ---
 
-## What Is Accessibility and Why Does It Matter?
+## What is accessibility and why does it matter?
 
 Web accessibility means designing your website so that people with disabilities can use it effectively. This includes visitors who are blind or have low vision, people who are deaf or hard of hearing, people with motor disabilities who cannot use a mouse, and people with cognitive disabilities.
 
@@ -43,11 +43,11 @@ Site Audit runs automatic checks, and automatic checks find only some problems. 
 
 ---
 
-## Adding Alt Text to Images
+## Adding alt text to images
 
 Alt text (short for "alternative text") is a written description of an image. It serves two important purposes: screen readers read it aloud so visitors who cannot see the image know what it shows, and search engines use it to understand your images.
 
-### How to Add Alt Text
+### How to add alt text
 
 1. Open your page in the builder.
 2. Click on the image you want to describe.
@@ -59,7 +59,7 @@ A Gallery, a Lightbox gallery, a Logo strip and a Slideshow work the same way. T
 
 For a detailed walkthrough of image settings, see **[Editing content](editing-content.md)**: the Working with Images section.
 
-### When You Choose a Picture
+### When you choose a picture
 
 When you choose a picture that has no alt text, **Files** asks for it. A short box shows under your files, above **Select**, with one line for each chosen picture that needs alt text.
 
@@ -69,18 +69,18 @@ When you choose a picture that has no alt text, **Files** asks for it. A short b
 
 **Files** asks once for each picture. If you skip a picture, it does not ask again. It asks again only if you later delete that picture's alt text. When you choose many pictures, the box shows up to three lines (fewer on a phone) and you scroll it for the rest.
 
-### Finding Pictures Without Alt Text
+### Finding pictures without alt text
 
 In **Files**, choose **Missing Alt Text** in the file type list. It shows every picture in your files that has no alt text and is not marked decorative. Click a picture, type its alt text, then click the next one. The fixed picture leaves the list.
 
-### Tips for Writing Good Alt Text
+### Tips for writing good alt text
 
 - **Describe what you see.** Write a short sentence or phrase that tells someone what the image shows. "A family sitting around a dinner table" is much better than "image1.jpg" or "photo."
 - **Be specific but concise.** One or two sentences is usually enough. You do not need to describe every tiny detail.
 - **Include important context.** If the image shows a product, mention the product name. If it shows a person, mention who they are if it is relevant.
 - **Skip "image of" or "picture of."** Screen readers already announce that something is an image, so starting with "Image of..." is redundant.
 
-### Decorative Images
+### Decorative images
 
 Some images are purely decorative -- they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in **Files**, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
 
@@ -90,11 +90,11 @@ If the picture already has alt text, **Files** keeps it but does not use it whil
 
 ---
 
-## Using Headings Properly
+## Using headings properly
 
 Headings are not just a way to make text bigger. They create a structure for your page that helps all visitors understand how your content is organized. Screen readers use headings to let visitors jump between sections, much like a table of contents.
 
-### Heading Levels
+### Heading levels
 
 Headings come in four levels, from Heading 1 (the largest and most important) to Heading 4 (the smallest). Here is how to use them:
 
@@ -103,7 +103,7 @@ Headings come in four levels, from Heading 1 (the largest and most important) to
 - **Heading 3** -- Subsections within a Heading 2 section. Use these for smaller topics within a larger section.
 - **Heading 4** -- A further subsection, if needed. Most pages will not need to go beyond Heading 3.
 
-### How to Set Heading Levels
+### How to set heading levels
 
 1. Click into a text block on your page.
 2. Select the text you want to turn into a heading.
@@ -112,7 +112,7 @@ Headings come in four levels, from Heading 1 (the largest and most important) to
 
 For a full guide to the text toolbar, see **[Editing content](editing-content.md)**: the Block Type section.
 
-### Common Mistakes to Avoid
+### Common mistakes to avoid
 
 - **Do not skip levels.** Going from Heading 1 directly to Heading 4 confuses the structure. Go in order: Heading 1, then Heading 2, then Heading 3.
 - **Do not use headings just for visual size.** If you want text to look bigger but it is not actually a section title, use the font size controls instead of making it a heading. Headings should reflect the structure of your content, not just its appearance.
@@ -121,22 +121,22 @@ For a full guide to the text toolbar, see **[Editing content](editing-content.md
 
 ---
 
-## Color Contrast
+## Color contrast
 
 Color contrast is the difference in brightness between your text and its background. When contrast is low -- like light gray text on a white background -- many visitors will struggle to read it, including people with low vision and people with color blindness.
 
-### Why Contrast Matters
+### Why contrast matters
 
 About one in twelve men and one in two hundred women have some form of color blindness. Many more people have low vision, especially older visitors. Even visitors with perfect eyesight will find low-contrast text harder to read in bright sunlight or on a dim screen.
 
-### Best Practices for Readable Colors
+### Best practices for readable colors
 
 - **Dark text on light backgrounds** works well in most situations. Black or dark gray text on a white or light background is the easiest to read.
 - **Light text on dark backgrounds** also works well, as long as the contrast is strong. White text on a dark blue or black background is clear and readable.
 - **Avoid light text on light backgrounds** or dark text on dark backgrounds. These combinations are hard to read for everyone.
 - **Be careful with color alone.** Do not use color as the only way to communicate something. For example, if you highlight required form fields in red, also add a text label like "required."
 
-### Checking Your Colors
+### Checking your colors
 
 Use the responsive preview in the builder to view your site on different screen sizes and at different zoom levels. This can help you spot areas where text might be hard to read.
 
@@ -146,15 +146,15 @@ For details on changing colors and backgrounds, see **[Styling elements](styling
 
 ---
 
-## Writing Descriptive Link Text
+## Writing descriptive link text
 
 Links are how visitors move between pages on your site and out to other websites. The text you use for a link matters more than you might think.
 
-### Why Link Text Matters
+### Why link text matters
 
 Screen readers can pull up a list of all the links on a page so visitors can jump directly to the one they need. If every link says "click here" or "read more," that list becomes useless -- the visitor has no idea where each link goes.
 
-### Good vs. Poor Link Text
+### Good vs. poor link text
 
 - **Poor:** "Click here to see our services."
 - **Good:** "View our full list of **services**."
@@ -163,7 +163,7 @@ Screen readers can pull up a list of all the links on a page so visitors can jum
 
 The key is that the link text itself should make sense even if you read it on its own, without the surrounding sentence.
 
-### Tips for Better Links
+### Tips for better links
 
 - Make the link text describe where the link goes. "Download the pricing guide" is clear and helpful.
 - Keep link text concise. A few words is ideal. Linking an entire paragraph makes it hard to tell what is clickable.
@@ -171,16 +171,16 @@ The key is that the link text itself should make sense even if you read it on it
 
 ---
 
-## Keyboard Navigation
+## Keyboard navigation
 
 Not every visitor uses a mouse. Some people navigate websites entirely with their keyboard, using the Tab key to move between interactive elements like links, buttons, and form fields. This includes people with motor disabilities, power users, and visitors who prefer keyboard shortcuts.
 
-### What Your Site Does for You
+### What your site does for you
 
 - **Skip link.** On every page, the first press of Tab shows a **Skip to main content** link. Keyboard visitors use it to go past the menu to the page's content.
 - **Current page.** Your menus mark the page a visitor is on with a line under its name, and they tell screen readers which page it is.
 
-### What You Can Do
+### What you can do
 
 - **Use proper components.** When you add a button from the component palette, it is automatically reachable by keyboard. The same goes for links created in the text toolbar. These built-in components are designed to work with keyboard navigation.
 - **Avoid using styled text as a fake button.** If something looks like a button but is really just bold, colored text, keyboard users will not be able to reach it or click it. Always use a real Button component for clickable actions.
@@ -191,7 +191,7 @@ Not every visitor uses a mouse. Some people navigate websites entirely with thei
 
 ---
 
-## Labels for Screen Readers (Advanced)
+## Labels for screen readers (advanced)
 
 Most blocks need nothing extra. When a block needs a label that only screen readers hear, use an **Element** block (see [Adding components](adding-components.md#layout)):
 
@@ -206,7 +206,7 @@ The settings panel warns you about two common mistakes, and still saves your wor
 
 ---
 
-## Motion and Reduced Motion
+## Motion and reduced motion
 
 Some visitors feel dizzy or sick when parts of a page move as they scroll. Phones and computers have a setting for this, often called **Reduce motion**. Your site follows it for every visitor who turns it on, even while your page is already open:
 
@@ -221,13 +221,13 @@ Every other visitor needs a way to stop motion that keeps going. Your site gives
 
 ---
 
-## Form Accessibility
+## Form accessibility
 
 If your site includes forms, make sure every form field has a visible label. Placeholder text alone is not enough, as it disappears when visitors start typing. A visible label above or beside each field ensures that all visitors -- including those using screen readers -- can understand what information is being requested.
 
 ---
 
-## Quick Accessibility Checklist
+## Quick accessibility checklist
 
 Use this checklist to review your site before publishing. It covers the most impactful things you can do to make your site accessible.
 
@@ -244,7 +244,7 @@ Going through this checklist each time you publish an update will help you catch
 
 ---
 
-## Next Steps
+## Next steps
 
 - **[Editing content](editing-content.md)**: Learn how to add alt text to images and set heading levels
 - **[Styling elements](styling-elements.md)**: Adjust colors and contrast for better readability

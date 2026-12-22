@@ -6,7 +6,7 @@ Integrations connect WebNesting to the other tools you already use — your Goog
 
 ---
 
-## What You Can Connect
+## What you can connect
 
 | App | What it powers |
 |-----|----------------|
@@ -20,7 +20,7 @@ Each connection shows which products it powers, when it was last used, and wheth
 
 ---
 
-## Connecting an App
+## Connecting an app
 
 1. Open **Settings** > **Integrations** in your workspace.
 2. Find the app under **Browse apps** and click it. A panel opens showing exactly what the app will be able to access, in plain English.
@@ -67,7 +67,7 @@ If you remove a repository from the app's access in GitHub, any setup rows using
 
 ---
 
-## Testing a Connection
+## Testing a connection
 
 Every connection has a **Test** button that performs a real round-trip — sending a test email to the connected inbox, reading your Analytics account, or checking which repositories WebNesting can reach. If something is wrong, the connection shows **Needs attention** with a **Reconnect** button; your settings are kept while you reconnect.
 

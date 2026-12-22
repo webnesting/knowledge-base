@@ -268,7 +268,7 @@ All your storage is one pool for the whole workspace. It is the storage of each 
 
 ---
 
-## When You Pay
+## When you pay
 
 - **Buying a plan:** You pay for the time left in the month, down to the second, and you get the matching share of what the plan includes. The charge goes to your saved card.
 - **Renewing:** Every plan and add-on renews in one charge on the 1st of the month. You get an invoice and an email.
@@ -313,7 +313,7 @@ What a credit pays for:
 
 ---
 
-## What Happens at a Limit
+## What happens at a limit
 
 You always see your numbers on the **Usage** page, under **Included This Month**. When you use all of a plan's included amount, credits pay first. When the credits are gone too, this is what happens:
 
@@ -364,7 +364,7 @@ Each month is billed once. If a later check finds the month was counted a little
 
 ---
 
-## If a Renewal Payment Fails
+## If a renewal payment fails
 
 If your card does not pay on the 1st, **everything keeps working for 7 days.** We try the card again on days 1, 3, 5 and 7, and email you each time. If the card first fails later in the month, you still get at least 3 days. While your workspace is turned off, we do not charge the card, and your plans stay on until the end of that month. When you turn it back on, we try the card once more. Each email names the last day everything works. You can also pay the invoice yourself at any time with **Pay Now**.
 
@@ -390,7 +390,7 @@ An Enterprise contract also names a spending line for each month. We email you t
 
 ---
 
-## Viewing Your Usage
+## Viewing your usage
 
 ### Where to find it
 
@@ -432,7 +432,7 @@ Under **Usage This Period**, the **From WebNesting** section lists everything We
 
 ---
 
-## Viewing Your Bills
+## Viewing your bills
 
 ### Where to find them
 
@@ -474,7 +474,7 @@ Details and the messages a refused code shows: [Promotion codes](../dashboard/bi
 
 ---
 
-## Paying Your Bill
+## Paying your bill
 
 When an invoice is outstanding, a banner at the top of the **Billing** page names the amount and has a **Pay Now** button. You can also select **Pay** beside an invoice on the **Invoice History** tab.
 

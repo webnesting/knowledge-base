@@ -6,7 +6,7 @@ Navigation is how visitors find their way around your website. Good navigation h
 
 ---
 
-## How Navigation Works
+## How navigation works
 
 Your site's navigation menus are built automatically from your pages. You do not need to create menus by hand or type out lists of links. Instead, WebNesting looks at each page's menu visibility settings and includes it in the appropriate menus.
 
@@ -16,11 +16,11 @@ For full details on how to find and change menu visibility settings for a page, 
 
 ---
 
-## Setting Up Header Navigation
+## Setting up header navigation
 
 The header navigation is the main menu at the top of your site. It is usually the first thing visitors look at when they want to find a page, so it is the most important menu to get right.
 
-### How to Add a Page to the Header Menu
+### How to add a page to the header menu
 
 1. Open the **Website Builder** and click **Pages** in the panel rail on the right.
 2. Point at the page's row and click the **gear icon** (**Page settings for** that page).
@@ -34,7 +34,7 @@ That page will now appear in the main navigation at the top of your site. **Head
 
 > **Shortcut:** In the builder, click your header (or footer) and open **Settings**. Under **Which menu**, click **Edit this menu's pages**. Your Pages list opens showing only the pages in that menu.
 
-### Controlling the Order of Pages
+### Controlling the order of pages
 
 The order of items in your header navigation matches the order of pages in your pages list. The first page in the list appears first in the menu, and so on.
 
@@ -48,11 +48,11 @@ To change the navigation order:
 
 ---
 
-## Footer Navigation
+## Footer navigation
 
 The footer is the section at the bottom of every page on your site. It is a great place for links that visitors might need but that do not belong in the main header menu.
 
-### Footer Menu Visibility Options
+### Footer menu visibility options
 
 WebNesting gives you three footer-related checkboxes in the menu visibility settings:
 
@@ -60,7 +60,7 @@ WebNesting gives you three footer-related checkboxes in the menu visibility sett
 - **Footer Secondary**: a second footer menu. It shows as a row of small links under the first menu.
 - **Footer Important**: the legal row at the very bottom, beside the copyright line. Use it for links such as your privacy policy and terms.
 
-### Footer Menu Headings
+### Footer menu headings
 
 Footer headings come from your pages. A page with pages under it heads a column, and its pages list below it. A page with no pages under it is a plain link.
 
@@ -73,7 +73,7 @@ To make a column with a heading, such as **Company**:
 
 A footer menu with no headings spreads its links into even columns. The second footer menu and the **Simple** footer show only your top pages, in one row.
 
-### Starting a Menu at One Page
+### Starting a menu at one page
 
 Your header and footer menus start at your top pages. To show only the pages under one page, such as the groups under **Products**:
 
@@ -84,14 +84,14 @@ Your header and footer menus start at your top pages. To show only the pages und
 
 To go back, pick **Top pages**. A section of your site with its own menu still shows its own pages.
 
-### Adding a Page to the Footer
+### Adding a page to the footer
 
 1. Open the page properties by clicking the **gear icon** on the page's row in the **Pages** panel.
 2. Find the **Menu Visibility** checkboxes.
 3. Check the footer option you want -- **Footer**, **Footer Secondary**, or **Footer Important**.
 4. Save your changes.
 
-### What Belongs in the Footer
+### What belongs in the footer
 
 Footer navigation is best for pages that visitors may need but that do not deserve top billing in the main menu. Common footer links include:
 
@@ -104,7 +104,7 @@ Footer navigation is best for pages that visitors may need but that do not deser
 
 ---
 
-## Linking a Menu Item to Another Address
+## Linking a menu item to another address
 
 A menu can link to a place outside your site, such as your online shop, a booking page or a sign-in page.
 
@@ -117,7 +117,7 @@ The menu now links straight to that address. A visitor who opens the page's own 
 
 ---
 
-## Linking a Menu Item to a Section
+## Linking a menu item to a section
 
 A menu item or a button can jump to one section of a page, such as **Our work** on your home page.
 
@@ -129,11 +129,11 @@ A visitor who clicks it lands on that section, just below your sticky header. Fo
 
 ---
 
-## Dropdown Menus via Parent and Child Pages
+## Dropdown menus via parent and child pages
 
 If your site has pages organized into parent and child relationships, your navigation will automatically create dropdown menus. When a visitor hovers over or clicks a parent page in the header, its child pages appear in a dropdown beneath it.
 
-### How It Works
+### How it works
 
 When you create a child page under a parent, and both the parent and child pages have their **Header** menu visibility checked, the child pages will appear as a dropdown under the parent in the header navigation.
 
@@ -145,7 +145,7 @@ Where the dropdown opens follows your header's layout. With **Menu in the middle
 
 Keyboard visitors press Tab to move through the menu. On a menu item that has a third-level menu, Tab also stops on its arrow: press Space to open or close that menu. A closed menu is skipped by Tab.
 
-### Creating Child Pages
+### Creating child pages
 
 To create a child page:
 
@@ -158,7 +158,7 @@ To create a child page:
 
 For a full walkthrough, see **[Managing pages in the builder](page-management.md)**: the section on creating child pages.
 
-### Best Practices for Dropdown Menus
+### Best practices for dropdown menus
 
 - Keep dropdowns to one or two levels deep. A dropdown inside a dropdown inside another dropdown is confusing and hard to use, especially on phones.
 - Limit the number of items in each dropdown. Five to seven items is a comfortable maximum.
@@ -166,11 +166,11 @@ For a full walkthrough, see **[Managing pages in the builder](page-management.md
 
 ---
 
-## Mega Menus
+## Mega menus
 
 A mega menu opens a wide panel below your header instead of a short list. It suits a site with many pages: the panel shows an item's pages side by side in columns, with the pages under each one listed below it. You can also fill a panel with your own components, such as a picture, a short text and a button.
 
-### Turn On a Mega Menu
+### Turn on a mega menu
 
 A mega menu is a style of the **Site menu** component, the menu in your own header (see [Your own header and footer](your-own-header-and-footer.md) for how to make your own header).
 
@@ -182,7 +182,7 @@ A mega menu is a style of the **Site menu** component, the menu in your own head
 
 Each top item that has pages under it now opens a panel. An item with no pages under it stays a plain link.
 
-### Choose What a Panel Shows
+### Choose what a panel shows
 
 On the menu's bar, click an item under **Open on the page**. The builder opens that item's panel, and **What opens** shows what the panel holds:
 
@@ -190,7 +190,7 @@ On the menu's bar, click an item under **Open on the page**. The builder opens t
 - **A menu panel**: one of your menu panels. Pick it in **What opens**, and the menu shows that panel instead of the pages. Only menu panels are listed here. A synced section is not.
 - **+ New Panel**: makes a new menu panel named after the item (for example "Services menu panel") with three columns, picks it for the item, and opens it on your page. In the menu panel's **Settings**, **Columns** picks two, three or four columns.
 
-### Change a Panel on Your Page
+### Change a panel on your page
 
 Click **Edit Panel** on the menu's bar. The panel opens under its item. The rest of the page is dimmed and locked while you work on it.
 
@@ -202,7 +202,7 @@ A menu panel shows on your site once you publish it. Until then, the menu shows 
 
 If you are already changing your header on the page, **Edit Panel** opens the menu panel on its own page in the builder instead. To change it on the page, click **Close** on your header's bar first.
 
-### How Visitors Use It
+### How visitors use it
 
 - **With a mouse** -- Point at an item for a moment and its panel opens. Moving the pointer into the panel keeps it open. Move away, click somewhere else on the page or press Escape to close it.
 - **With a keyboard** -- Press Tab to reach the arrow beside an item, then press Enter or Space to open its panel. The Down arrow moves into the panel and the Up arrow moves back. The Left and Right arrows move between the top items. Escape closes the panel and puts you back on the arrow.
@@ -214,7 +214,7 @@ Visitors who turn on reduced motion on their device see the panel appear without
 
 ---
 
-## Using Breadcrumbs and Sitemap Components
+## Using breadcrumbs and sitemap components
 
 Beyond your header and footer menus, WebNesting offers two components that help visitors navigate your site.
 
@@ -232,7 +232,7 @@ To add breadcrumbs to a page:
 
 The breadcrumbs will automatically generate based on the page's position in your site hierarchy. For details on adding components, see **[Adding components](adding-components.md)**.
 
-### Sitemap Component
+### Sitemap component
 
 The Site Map component displays a list of the pages on your site. It is useful for creating a dedicated sitemap page that helps visitors find what they are looking for and helps search engines discover all your content.
 
@@ -258,41 +258,41 @@ To change how many columns the list uses, open the component's **Settings** and 
 
 ---
 
-## Tips for Effective Navigation
+## Tips for effective navigation
 
 Good navigation can make or break a visitor's experience. Here are some guidelines to keep your site easy to use.
 
-### Keep It Simple
+### Keep it simple
 
 Aim for seven items or fewer in your main header navigation. When there are too many options, visitors feel overwhelmed and have a harder time finding what they need. If you have more pages, group related ones under parent pages to create tidy dropdowns.
 
-### Use Clear, Descriptive Page Names
+### Use clear, descriptive page names
 
 Page names like "Services," "About Us," and "Contact" tell visitors exactly what they will find. Avoid clever or vague names that might confuse people. "Our Story" is fine, but "The Journey" might leave visitors guessing.
 
-### Put the Most Important Pages First
+### Put the most important pages first
 
 Visitors tend to notice and click on the first and last items in a navigation menu more than the ones in the middle. Put your highest-priority pages at the beginning of the list.
 
-### Mobile Navigation
+### Mobile navigation
 
 On mobile devices, your navigation menu automatically collapses into a hamburger menu (three horizontal lines). Visitors tap the icon to open the menu. Keyboard visitors press Tab to reach the icon, which shows an outline, and press Space to open the menu. On a phone, a menu item with child pages has a small arrow beside it. Tap it to show the child pages, or reach it with Tab and press Space. Use the responsive preview in the builder to check that your menus are easy to open and read on all screen sizes.
 
-### Active Page Highlighting
+### Active page highlighting
 
 The current page has a line under its name in the header menu, the phone menu and the footer menu, so visitors always know where they are on your site. When a visitor is on a page under a menu item, that item has the line too. The line uses the color of the menu's words, so it fits every theme. There is nothing to set up.
 
-### Do Not Hide Important Pages
+### Do not hide important pages
 
 If a page is important to your visitors or your business, make sure it is visible in at least one navigation menu. A page that exists but cannot be found from any menu is essentially invisible to most visitors.
 
-### Check the Include on Sitemap Setting
+### Check the Include on sitemap setting
 
 For search engine visibility, make sure your important pages have the **Include on Sitemap** checkbox checked in their menu visibility settings. This helps search engines discover and index your content.
 
 ---
 
-## Next Steps
+## Next steps
 
 - **[Managing pages in the builder](page-management.md)**: Learn how to create pages, set properties, and control menu visibility
 - **[Adding components](adding-components.md)**: Add breadcrumbs, sitemaps, and other navigation components

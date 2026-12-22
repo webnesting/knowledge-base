@@ -8,7 +8,7 @@ A great website is built on a solid structure. Before you add text, images, and 
 
 ---
 
-## How Pages Are Structured
+## How pages are structured
 
 Every page in WebNesting is made up of layers, like a sandwich:
 
@@ -269,7 +269,7 @@ The **Content area** block represents the primary content area of your page. Mos
 
 ---
 
-## Choosing a Page Layout
+## Choosing a page layout
 
 When you create a new page (or edit an existing one), you choose a **layout**. The layout determines the overall structure of the page -- where the header, footer, and main content area are placed, and whether there are sidebars or other structural elements.
 
@@ -279,7 +279,7 @@ Your layout acts like a blueprint. Once you choose it, you fill in the main cont
 
 ---
 
-## Layout Blocks
+## Layout blocks
 
 The blocks in the **Layout** group of the **Add** panel are the building blocks you use to organize content within the main content area. Think of them as invisible containers that hold and arrange your visible content.
 
@@ -293,7 +293,7 @@ Common uses for sections:
 - A testimonials section with customer quotes
 - A contact section with your information and a form
 
-#### Adding a Section
+#### Adding a section
 
 1. In the builder, open the **Add** panel from the rail on the right.
 2. Look under **Layout** for the **Section** block.
@@ -302,7 +302,7 @@ Common uses for sections:
 
 ![The Add panel with the Layout group open and the Section block ringed, beside Blank box, Divider, Spacer and Content area](../images/website-builder/layouts-add-panel.png)
 
-#### Giving a Section a Dark Background
+#### Giving a section a dark background
 
 1. Click the section, then open its settings.
 2. Under **Theme color**, pick **Dark**.
@@ -311,7 +311,7 @@ The section turns dark and its words, links, buttons and cards change to stay ea
 
 A **Primary**, **Secondary** or **Tertiary** section has a **Fill** setting. **Gradient** fades the color across the band. **Flat** paints one solid color. Text and buttons stay easy to read on both.
 
-#### Giving a Section a Link Name
+#### Giving a section a link name
 
 A link name lets a menu item or button jump to a section of the page.
 
@@ -325,13 +325,13 @@ The page can now link to `/#work`. Each name works once per page. The page stops
 
 > **Tip:** Build your page by stacking sections from top to bottom. Each section should focus on one idea or purpose. This keeps your page organized and easy for visitors to scan.
 
-### Groups and Blank Boxes
+### Groups and blank boxes
 
 A **Blank box** (listed under **Layout** in the **Add** panel) is an empty box that holds other elements together. While a section spans the full width of your page, blank boxes are used inside sections to group related content.
 
 Think of a blank box like a box on a shelf. You might have one box for photos, another for documents, and another for supplies. Each blank box groups related items together.
 
-#### Adding a Blank Box
+#### Adding a blank box
 
 1. Open the **Add** panel.
 2. Under **Layout**, find the **Blank box** block.
@@ -342,7 +342,7 @@ Think of a blank box like a box on a shelf. You might have one box for photos, a
 
 A **Divider** is a simple horizontal line that separates content visually. Use dividers when you want to create a visual break between two areas without starting a whole new section.
 
-#### Adding a Divider
+#### Adding a divider
 
 1. Open the **Add** panel.
 2. Under **Layout**, find the **Divider** block.
@@ -350,7 +350,7 @@ A **Divider** is a simple horizontal line that separates content visually. Use d
 
 > **Tip:** Use dividers sparingly. Too many dividers can make your page look cluttered. Often, adding spacing (padding or margin) between sections is a cleaner alternative.
 
-### Spacing Inside a Section or Box
+### Spacing inside a section or box
 
 Sections, blank boxes and Elements have a **Spacing** panel in **Settings**.
 
@@ -374,17 +374,17 @@ A Section also has a **Band spacing** panel. **Space above and below** sets the 
 
 ![A section's Settings with the Space between rows menu ringed, above Space between rows on a phone](../images/website-builder/layouts-section-settings.png)
 
-#### Text Width
+#### Text width
 
 Text fills the column it is in. For shorter lines, such as long reading text on a wide page, put the text in a narrower column: see [Creating Multi-Column Layouts](#creating-multi-column-layouts).
 
 ---
 
-## Creating Multi-Column Layouts
+## Creating multi-column layouts
 
 One of the most common things you will want to do is place content side by side -- like text next to an image, or three feature cards in a row.
 
-### Method 1: Side-by-Side (Flex) Layout
+### Method 1: Side-by-side (flex) layout
 
 The easiest way to put items next to each other is to use a Flex layout on a blank box.
 
@@ -399,7 +399,7 @@ You can further adjust the layout:
 - Click the gear icon next to "Flex" to set direction, wrapping, and alignment.
 - Set the direction to **Row** (items go left to right) or **Column** (items stack top to bottom).
 
-### Method 2: Grid Layout
+### Method 2: Grid layout
 
 For evenly spaced columns, use the Grid layout.
 
@@ -412,9 +412,9 @@ For evenly spaced columns, use the Grid layout.
 
 ![The Layout section for a group of items, with a ring on the Grid display button and the Grid options below it: Cols, Rows and Gap](../images/website-builder/layouts-flex-grid-options.png)
 
-### Common Layout Examples
+### Common layout examples
 
-#### Two-Column: Text + Image
+#### Two-column: Text + image
 
 This is perfect for an "About" section or a feature highlight.
 
@@ -426,7 +426,7 @@ This is perfect for an "About" section or a feature highlight.
 
 > **Tip:** To control how much space each item takes, select each item individually and set its width to a percentage. For example, set the text to 60% and the image to 40%.
 
-#### Three-Column Features
+#### Three-column features
 
 Great for showcasing services, features, or team members.
 
@@ -437,7 +437,7 @@ Great for showcasing services, features, or team members.
 5. Under **Grid**, set **Cols** to 3.
 6. Each item will take up one-third of the width.
 
-#### Staggered Columns
+#### Staggered columns
 
 For a zigzag, where every second column sits lower than its neighbor.
 
@@ -447,7 +447,7 @@ For a zigzag, where every second column sits lower than its neighbor.
 
 With two columns, the second column of each pair sits lower. With three columns, the middle one sits lower. **Even** puts every column at the same height again. On a phone, the columns stack in one even column, so nothing is offset.
 
-#### Show a Column Last
+#### Show a column last
 
 Use this when a column should come first on a phone but last on a computer, such as a picture that sits above its text on a phone.
 
@@ -457,7 +457,7 @@ Use this when a column should come first on a phone but last on a computer, such
 
 Where the columns sit side by side, the column moves to the end. Where the row stacks, it goes back to its own place. **Normal** keeps the order you built.
 
-#### Docs Columns
+#### Docs columns
 
 For a help center or a manual: a menu of pages on the left, the text in the middle and a list of the page's headings on the right.
 
@@ -471,14 +471,14 @@ On a computer, both side columns stay on screen while a visitor scrolls the text
 
 > **Tip:** To start with every block in place, add the **Docs page, side menu and contents list** section. See [Add a Section](adding-components.md#add-a-section).
 
-#### Space Between and Before Columns
+#### Space between and before columns
 
 The **Columns layout** panel has more settings. The part after the next one explains **Last row**.
 
 - **Columns stack**, on the Element that holds your columns, sets where the columns stack in one column, one under the other. **On phones**, the default, stacks them on a phone. With **2 columns**, **3 columns** or **4 columns**, that is a screen narrower than 576px. With **Set widths**, it is a screen narrower than 768px. A tablet then shows them side by side. **On phones and tablets** stacks them on a screen narrower than 1024px, so a tablet shows one column, as a phone does. A laptop or a wider screen shows them side by side. With **On phones and tablets**, the **Space between rows on a phone** of that Element shows on a tablet too.
 - **Space between columns**, on the Element that holds your columns, sets the space between the columns. Choose **None**, **Small**, **Medium**, **Large**, **X-large** or **XX-large**. **Default** keeps the space the layout already has. Your theme can change each size, under **Exact sizes** in the theme editor.
 
-#### Place a Block in a Row
+#### Place a block in a row
 
 Any block inside an Element set to **Set widths** gets an **In a row** panel in its settings: a Box, an Image, a Counter, an Icon or any other block. The panel shows only inside such a row.
 
@@ -492,7 +492,7 @@ To center an **Icon** over a centered name, such as in a row of client logos, se
 
 > **Tip:** When you stack columns on tablets, open **Site design**, then **Sizes and shapes**, and set **Text size on a tablet** to **Phone size**. The theme editor's **Sizes and shapes** tab has the same slider. Headings and text then keep their phone size until the screen is 1024px wide, so a stacked tablet page does not get oversized headings.
 
-#### Last Row
+#### Last row
 
 When the last row of a grid is not full, its items grow to fill the row. With three cards two to a row, the third card spans the whole row, and two cards left in a row of four take half the row each. Full rows keep their widths.
 
@@ -505,7 +505,7 @@ The fill is on by default for columns of one width, for a group of cards or pict
 
 **Fill the row** turns the fill on again. In columns, cards and pictures, a last row fills only when its items can share the row evenly, so two cards left in a row of three keep their widths. Columns of different widths keep their widths too, as do a column with space before it and a Masonry group. The cards of the five blocks above always share a short last row. An event card that grows wider than two cards shows its picture beside its words. With **Keep card widths**, one or two events or page cards keep the width of one card.
 
-#### Card Grid
+#### Card grid
 
 For a gallery of cards, product listings, or a portfolio.
 
@@ -516,7 +516,7 @@ For a gallery of cards, product listings, or a portfolio.
 5. Set the columns to 2, 3, or 4 depending on how many cards you want per row.
 6. Set the **Gap** to add space between the cards (16 or 24 pixels works well).
 
-#### Masonry Cards
+#### Masonry cards
 
 Masonry suits cards or pictures of different heights, such as stories, recipes or photos. Each card goes into the shortest column, so the columns have no empty holes. The cards keep the order you put them in: the first ones sit along the top, from left to right.
 
@@ -529,7 +529,7 @@ A phone shows one column and a tablet shows two. With **4**, the fourth column s
 
 ---
 
-## Nesting: Putting Components Inside Other Components
+## Nesting: Putting components inside other components
 
 Nesting is when you place one component inside another. This is how you build complex layouts.
 
@@ -540,14 +540,14 @@ For example:
 
 You can nest components several levels deep. The structure works like a family tree -- each component can have children, and those children can have their own children.
 
-### How to Nest Components
+### How to nest components
 
 1. Drag a component from the **Add** panel.
 2. Drop it on top of (or inside) a blank box or section on your page.
 3. The box will highlight to show it is ready to receive the new component.
 4. Release to drop it inside.
 
-### Moving Components Between Blank Boxes
+### Moving components between blank boxes
 
 1. Click and hold the component you want to move.
 2. Drag it to a different box.
@@ -557,7 +557,7 @@ You can nest components several levels deep. The structure works like a family t
 
 ---
 
-## When to Use Sections vs. Blank Boxes
+## When to use sections vs. blank boxes
 
 | Use a Section When... | Use a Blank Box When... |
 |----------------------|------------------------|
@@ -570,11 +570,11 @@ You can nest components several levels deep. The structure works like a family t
 
 ---
 
-## Common Layout Patterns
+## Common layout patterns
 
 Here are some popular page layouts you can build with sections and blank boxes.
 
-### Hero Section
+### Hero section
 
 A large, eye-catching area at the top of your page.
 
@@ -584,7 +584,7 @@ A large, eye-catching area at the top of your page.
 4. Add generous padding (60-100 pixels top and bottom) to give it height.
 5. Set the box to Flex with centered alignment to center the content.
 
-### Features Grid
+### Features grid
 
 Showcase 3-6 features or services in a grid.
 
@@ -594,7 +594,7 @@ Showcase 3-6 features or services in a grid.
 4. Set the outer box to Grid with 3 columns.
 5. Add a gap of 24 pixels between the items.
 
-### Two-Column With Sidebar
+### Two-column with sidebar
 
 Content on the left, sidebar on the right.
 
@@ -604,7 +604,7 @@ Content on the left, sidebar on the right.
 4. Set the left box width to 70% and the right box width to 30%.
 5. Add your main content to the left box and sidebar content to the right.
 
-### Contact Section
+### Contact section
 
 A section with contact information and a call-to-action.
 
@@ -613,7 +613,7 @@ A section with contact information and a call-to-action.
 3. Inside, add a **Blank box** set to Flex.
 4. Add your contact information on one side and a button or form on the other.
 
-### Full-Width Image Banner
+### Full-width image banner
 
 A dramatic full-width image with text overlay.
 
@@ -625,7 +625,7 @@ A dramatic full-width image with text overlay.
 
 ---
 
-## Tips for Clean, Organized Page Structures
+## Tips for clean, organized page structures
 
 1. **Plan before you build.** Sketch out your page structure on paper first. Decide what sections you need and what content goes in each one.
 

@@ -70,7 +70,7 @@ This glossary explains common terms you will encounter while using WebNesting. I
 
 ---
 
-## Related Guides
+## Related guides
 
 - **[Welcome to WebNesting](welcome.md)** -- An introduction to the platform
 - **[Builder overview](../website-builder/builder-overview.md)**: Learn about the Canvas, the Add panel, and the Styles panel

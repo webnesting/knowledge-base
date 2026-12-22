@@ -41,7 +41,7 @@ Select **Download PDF** if you want to attach a copy to your request.
 
 ---
 
-## Ask Support
+## Ask support
 
 1. Select the **⋮** menu in the top bar, then **Talk to a Person…**. A message box opens, and your message goes to Support with the workspace you have open. Or email Support at support@webnesting.com.
 

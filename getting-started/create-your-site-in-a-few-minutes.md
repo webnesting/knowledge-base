@@ -6,7 +6,7 @@ When you pick **Answer a few questions**, WebNesting asks about your business an
 
 ---
 
-## Before You Start
+## Before you start
 
 1. Select **Sites** in the left icon rail, then **+ New Site**.
 2. In **Site Name**, type a name. Check **Site address** and **Site language**.
@@ -16,7 +16,7 @@ A logo file helps but you do not need one. You can make a logo in the steps belo
 
 ---
 
-## Answer the Questions
+## Answer the questions
 
 The top of each screen says which question you are on, such as "Question 3 of 6". Every question has **Skip**, and **Back** returns to the one before. The count can change by one after you pick a kind of site. The last question only shows for kinds of site that have suggestions.
 
@@ -31,7 +31,7 @@ The last screen says "That is all. Create your site when you are ready."
 
 ---
 
-## Make a Logo
+## Make a logo
 
 **Make One** opens a window called **Make a logo**. You see your logo change as you work.
 
@@ -45,7 +45,7 @@ WebNesting saves the logo and a small tab icon (the favicon) to your media libra
 
 ---
 
-## Create Your Site
+## Create your site
 
 Select **Create Site**. A progress list shows each step, ending with **Applying your look**. It takes about a minute.
 
@@ -53,7 +53,7 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 
 ---
 
-## What You Get
+## What you get
 
 - The header shows the same name, logo, colors and menu you saw in the preview.
 - Your logo's tab icon shows on the browser tab.
@@ -72,7 +72,7 @@ A step leaves the card when you finish it. Select **Not Now** to hide a step for
 
 ---
 
-## Change Your Mind Later
+## Change your mind later
 
 - Change the logo in **Site Settings**, under **Site Images**. See [Setting up your site](setting-up-your-site.md#after-setup-adding-your-logo-and-favicon).
 - Change colors and fonts any time in the builder.
@@ -80,7 +80,7 @@ A step leaves the card when you finish it. Select **Not Now** to hide a step for
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - [Setting up your site](setting-up-your-site.md) covers the other ways to start.
 - [Quick start guide](quick-start-guide.md) shows your first edits.

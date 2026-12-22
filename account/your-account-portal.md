@@ -6,7 +6,7 @@ Your account portal is where you manage personal account details and jump into y
 
 ---
 
-## The Account Portal Cards
+## The account portal cards
 
 When you open your account portal, you'll see six cards: **Profile**, **Security**, **Connected Apps**, **Your Data**, **Accessibility** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
 
@@ -38,11 +38,11 @@ See [Account security](../dashboard/account-security.md) for each step.
 
 > **Tip:** We recommend turning on two-factor authentication. It only takes a minute and makes your account much more secure.
 
-### Connected Apps
+### Connected apps
 
 Lists the AI tools you connected to WebNesting, such as Claude or Cursor, with the workspaces each one can reach and when it was last used. You can disconnect one app or all of them. See [Connecting an AI tool](../dashboard/connecting-ai-tools.md#disconnecting).
 
-### Your Data
+### Your data
 
 Download a copy of the data WebNesting holds about you: your profile, your sign-ins, your workspaces and their invoices, and the terms you agreed to. Select **Download My Data** and type your password. WebNesting emails you when the copy is ready. See [Requesting a copy of your data](requesting-your-data.md#get-a-copy-of-your-account-data).
 
@@ -69,7 +69,7 @@ Lists every workspace you belong to. Click a workspace to open it. From inside a
 
 ---
 
-## Updating Your Profile Information
+## Updating your profile information
 
 1. Go to your account portal.
 2. Click the **Profile** card.
@@ -78,7 +78,7 @@ Lists every workspace you belong to. Click a workspace to open it. From inside a
 
 ---
 
-## Account Portal vs. Workspace vs. Site Dashboard
+## Account portal vs. workspace vs. site dashboard
 
 These are three different places, and it's helpful to understand the difference.
 

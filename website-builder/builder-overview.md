@@ -21,13 +21,13 @@ If a workspace owner has let you view a site's pages without letting you change 
 
 ---
 
-## Tour of the Interface
+## Tour of the interface
 
 When the builder opens, you will see three main areas. Here is what each one does.
 
 ![The Website Builder interface showing the canvas, toolbar, and panel rail](../images/website-builder/builder-overview.png)
 
-### The Canvas (Center)
+### The canvas (center)
 
 The large area in the center of the screen is the **Canvas**. This is a live preview of your page, rendered with your real theme -- your fonts, your colors, dark mode and all -- so what you see is what your visitors get.
 
@@ -45,7 +45,7 @@ The builder opens ready to edit both your page **and** its shared header and foo
 
 **Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan.
 
-### The Top Toolbar
+### The top toolbar
 
 The toolbar along the top of the screen holds your main controls:
 
@@ -76,7 +76,7 @@ The toolbar always stays on one line. When the builder has less room, some tools
 
 Press **Esc** or tap outside **More** to close it.
 
-### The Panel Rail (Right)
+### The panel rail (right)
 
 Everything else lives in a single column of icon buttons down the **right** side of the screen. Each one opens a panel:
 
@@ -101,7 +101,7 @@ On a window narrower than 1200px, such as a tablet, the workspace menu on the fa
 
 ---
 
-## How the builder Works
+## How the builder works
 
 Building a page follows a simple pattern. Here is the basic workflow:
 
@@ -115,7 +115,7 @@ That is the entire process. Pick, place, edit, style, publish.
 
 ---
 
-## Switching Between Pages
+## Switching between pages
 
 You do not need to leave the builder to work on a different page.
 
@@ -131,18 +131,18 @@ You can also create a page without leaving the builder: use the **New page** but
 
 ---
 
-## Saving vs. Publishing
+## Saving vs. publishing
 
 There is an important difference between saving and publishing:
 
-### Saving (Draft)
+### Saving (draft)
 
 - When you click **Save draft**, your changes are stored safely but are **not visible to your website visitors**.
 - Think of it as saving a draft. You can come back later, make more changes, and save again as many times as you like.
 - The builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand. If you go to another page before that save, the builder saves first.
 - Drafts belong to the site, not to you personally -- teammates with builder access see the same draft, and can edit the same page alongside you.
 
-### Publishing (Live)
+### Publishing (live)
 
 - When you click **Publish**, your changes go live. **Your visitors will see the updated page** on your website.
 - Only publish when you are confident your page looks the way you want.
@@ -152,13 +152,13 @@ There is an important difference between saving and publishing:
 
 ---
 
-## Working With Teammates
+## Working with teammates
 
 You and your teammates can edit the same page at the same time. You will see each other's cursors, text selections, and typing live, and everyone's changes merge without anyone overwriting anyone else. Avatars in the top toolbar show who else is currently on the page.
 
 Undo only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
 
-### When an AI Tool Edits the Page
+### When an AI tool edits the page
 
 If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md), it can change a page while you have it open in the builder. You see its changes appear live, the same way you see a teammate's.
 
@@ -173,7 +173,7 @@ To revert or pause, you need permission to edit the page. If you can only view i
 
 ---
 
-## Next Steps
+## Next steps
 
 Now that you know your way around the builder, here are some good places to go next:
 

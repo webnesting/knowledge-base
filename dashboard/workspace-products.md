@@ -6,7 +6,7 @@ WebNesting's workspace includes optional products you can enable to add powerful
 
 ---
 
-## What Are Workspace Products?
+## What are workspace products?
 
 Each product is a complete set of tools for one kind of work. Use any one on its own, or any mix. You don't need a website to use Marketing, Helpdesk or Tasks.
 
@@ -14,7 +14,7 @@ Every workspace includes your contact list, media and team collaboration. When y
 
 ---
 
-## Available Products
+## Available products
 
 ### Websites
 
@@ -60,7 +60,7 @@ A private wiki for your team -- how-tos, runbooks, and onboarding notes that onl
 - **Always free** -- No plan to buy and no credits used
 - **Optional GitHub sync** -- Keep your docs in a GitHub repository and edit them in either place
 
-### API Access
+### API access
 
 Programmatic REST API access to your workspace for developers. When you enable API Access, you get:
 
@@ -75,7 +75,7 @@ Programmatic REST API access to your workspace for developers. When you enable A
 
 ---
 
-## Enabling a Product
+## Enabling a product
 
 **Settings** > **Products** is where you pick a plan for each website and product. Nothing changes on your account until you select **Review and Turn On**.
 
@@ -105,7 +105,7 @@ The page that lists your workspaces, headed **Grow your workspace**, also shows 
 
 ---
 
-## Understanding Product Pricing
+## Understanding product pricing
 
 Each product is a plan with a flat monthly price and an included amount that starts over on the 1st. Past the included amount, prepaid credits pay for the extra. Contacts, team members and API tokens are unlimited on every plan.
 
@@ -144,7 +144,7 @@ Starter, Growth or Pro, by the tickets your team answers each month. A ticket co
 
 Free, Starter, Growth or Pro, by the open tasks you have. **Free** costs $0, needs no card and has 1 project and 20 open tasks at once. Turn on Tasks and you start on Free, unless you pick a paid plan. At 20 open tasks, a new task is refused with a message that points to Starter. A second project is refused with a message that points to Starter too. An archived project still counts as your 1 project, and a deleted one does not. If you move from a paid plan to Free with more than 20 open tasks or more than 1 project, you keep them all, and you cannot add more until you are under the limit. Paid plans have unlimited projects. The tasks in a project count as open tasks.
 
-### API Access
+### API access
 
 An API plan sets your requests and data each month. Any workspace with a paid plan can make 5,000 API requests a month with no API plan, with 0.5 GB of data. Select **Turn on** under API Access; there is no charge. It turns off when your last paid plan ends. The Growth and Pro plans keep your audit log longer, and Pro has a higher rate limit. Each token can make 60 requests a minute, and all tokens in the workspace together can make 300. Pro raises these to 1,000 and 5,000. A request over the limit gets a 429 answer that says how many seconds to wait. That request does not count toward your monthly requests.
 
@@ -152,7 +152,7 @@ API calls stop when your API data goes past your plan and your credits cannot pa
 
 ---
 
-## Disabling a Product
+## Disabling a product
 
 If you no longer need a product with a paid plan:
 
@@ -193,7 +193,7 @@ Once a product is off, its row shows a banner with:
 
 ---
 
-## Who Can Manage Products?
+## Who can manage products?
 
 Only workspace members with **Settings** edit permission can turn products on or off. If you do not see the buttons, ask your workspace owner or an admin with settings access to make the change for you. Plans and prices show only to members who can see **Billing**.
 
@@ -215,7 +215,7 @@ Every charge a workspace agreed to is listed under **Approved charges** on the *
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - **[Modules and features](modules-and-features.md)**: Learn about site-level modules like Articles, Events, and E-Commerce.
 - **[Billing and usage](billing-and-usage.md)**: Understand how billing works and how to manage your costs.

@@ -6,7 +6,7 @@ Ready to build your first site? This guide walks you through creating a new webs
 
 ---
 
-## Where to Create a Site
+## Where to create a site
 
 Sites live inside a workspace. To create a new site:
 
@@ -34,7 +34,7 @@ If you cannot change billing in the workspace, the message asks you to get the w
 
 ---
 
-## The Site Creation Form
+## The site creation form
 
 The form has three parts: the site details, how you want to start, and the look.
 
@@ -64,7 +64,7 @@ Under **How do you want to start?** you pick **Start from a theme**, **Answer a 
 
 ---
 
-## What Happens After You Select Create Site
+## What happens after you select Create Site
 
 Once you select **Create Site** (**Create Website** in the popup):
 
@@ -87,7 +87,7 @@ You are not charged for a site that could not be created, and it does not count 
 
 ---
 
-## Your Site Is Ready
+## Your site is ready
 
 Select **Go to Sites**. Your new site is on the **Sites** page, which shows one card for each site with two buttons:
 
@@ -100,13 +100,13 @@ Select **Go to Sites**. Your new site is on the **Sites** page, which shows one 
 
 ---
 
-## Setting Up Your Site for the First Time
+## Setting up your site for the first time
 
 See [Setting up your site](../getting-started/setting-up-your-site.md) for each choice in the form and what to do after your site is ready: your logo, your favicon, your site name and your theme.
 
 ---
 
-## Managing Multiple Sites
+## Managing multiple sites
 
 You can create more than one website on WebNesting. Each site has its own admin dashboard, its own content, and its own web address. All sites within a workspace are listed under the workspace's **Sites** page.
 
@@ -114,6 +114,6 @@ To create another site, select **+ New Site** on the **Sites** page and follow t
 
 ---
 
-## Deleting a Site
+## Deleting a site
 
 You can delete a website that is not live and has no plan, in **Settings** > **Products**. See [Managing your websites](managing-your-websites.md#deleting-a-website).

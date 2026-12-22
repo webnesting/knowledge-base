@@ -13,7 +13,7 @@ This is different from the [Database tables](database-management.md) page inside
 
 ---
 
-## What You Will See
+## What you will see
 
 The list shows every table in your workspace:
 
@@ -31,7 +31,7 @@ Tables like **Contacts**, and the tables of each product you have on, such as **
 
 ---
 
-## Adding Your Own Fields to a Table
+## Adding your own fields to a table
 
 Say you want to record which trade show a contact came from, or how urgent a ticket is on your own scale. You do that by adding a field.
 
@@ -54,7 +54,7 @@ To remove a field, open the same **Columns** screen, click the field to open it 
 
 ---
 
-## Creating Your Own Table
+## Creating your own table
 
 When the information you want to keep does not belong on a contact, a ticket or a task, make a table for it -- a supplier list, a stock list, a register of equipment.
 
@@ -71,7 +71,7 @@ To change a table's name, description or group later, open the table and click *
 
 ---
 
-## Table Groups
+## Table groups
 
 Once you have a few tables of your own, groups keep the related ones together. A group is just a label -- it does not change what a table holds or who can see it.
 
@@ -90,13 +90,13 @@ Once you have a few tables of your own, groups keep the related ones together. A
 
 ---
 
-## Where Products Fit In
+## Where products fit in
 
 Marketing, Helpdesk, Tasks and Internal Docs are **products**, not groups. They are switched on and off under **Settings → Products**, and each brings its own tables with it. While a product is on, you will see its tables in the list here, with the product's name in the **Group** column. When a product is off, its tables and its group are not shown. You manage the products themselves on the Products page.
 
 ---
 
-## Common Questions
+## Common questions
 
 **Will adding a field slow anything down?**
 No. Fields you add are stored alongside the information already there.

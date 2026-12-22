@@ -6,7 +6,7 @@ Marketing automations let you create set-it-and-forget-it workflows that send em
 
 ---
 
-## What Are Marketing Automations?
+## What are marketing automations?
 
 An automation is a sequence of steps that runs automatically when a specific event occurs. You define a **trigger** (what starts the automation) and then add **steps** (what happens next). Once you activate the automation, it works in the background without any effort on your part.
 
@@ -20,7 +20,7 @@ Automations are part of the Marketing product in your workspace. You will find t
 
 ---
 
-## How Automations Work
+## How automations work
 
 Every automation follows the same pattern:
 
@@ -33,7 +33,7 @@ Each contact can only be in an automation once at a time. If the same trigger fi
 
 ---
 
-## Creating an Automation
+## Creating an automation
 
 To create a new automation:
 
@@ -52,11 +52,11 @@ Your automation starts in a **Paused** state. It will not run until you activate
 
 ---
 
-## Choosing a Trigger
+## Choosing a trigger
 
 The trigger is what kicks off the automation. When the trigger event happens, the associated contact enters the workflow. You choose one trigger per automation.
 
-### Available Triggers
+### Available triggers
 
 - **Form Submitted** -- Runs when a visitor submits a form on your website that sends its answers to Marketing. Choose one form, or keep "Any form" to run it for every such form. If you have more than one site, the list shows the site next to each form. Great for sending a thank-you email after someone fills out a contact form, registration form, or survey.
 
@@ -90,7 +90,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 ---
 
-## Adding Steps
+## Adding steps
 
 After choosing your trigger, you build out what happens by adding steps. Steps run in the order you add them, one after another.
 
@@ -98,7 +98,7 @@ After choosing your trigger, you build out what happens by adding steps. Steps r
 
 A line joins one step to the next. To join two steps yourself, drag from the dot under one step to the dot on top of the other. To remove a line, click it, then click **Remove Line** or press Delete.
 
-### Send Email
+### Send email
 
 Sends an email to the contact using one of your saved email templates.
 
@@ -135,23 +135,23 @@ A contact who matches the rules goes down **Yes**, and anyone else goes down **N
 
 Open the automation and find **Condition results** on the **Workflow** tab. It lists the latest 50 checks with the contact, the step and the answer.
 
-### Add Tag
+### Add tag
 
 Applies a tag to the contact. Use this to mark contacts who have reached a certain point in the automation, like "Completed Welcome Series" or "Engaged."
 
-### Remove Tag
+### Remove tag
 
 Removes a tag from the contact. Useful for cleaning up temporary tags or moving contacts between categories as they progress through the workflow.
 
-### Add to List
+### Add to list
 
 Adds the contact to a mailing list. For example, after someone completes a welcome series, you could add them to your main "Active Subscribers" list.
 
-### Remove from List
+### Remove from list
 
 Removes the contact from a mailing list. Useful when you want to move contacts from one list to another as part of the workflow.
 
-### Update Field
+### Update field
 
 Changes a value on the contact's profile. For example, you could update a custom field like "Onboarding Status" to "Complete" when a contact finishes a series of steps.
 
@@ -195,18 +195,18 @@ Open the automation and find **Webhook calls** on the **Workflow** tab. It lists
 
 ---
 
-## Using Conditions to Branch
+## Using conditions to branch
 
 Conditions are what make automations truly powerful. Instead of sending every contact down the same path, you can create branches that respond to each contact's behavior and profile.
 
-### How Branching Works
+### How branching works
 
 When a contact reaches a condition step, the automation checks whether the condition is true or false:
 
 - **If true** -- The contact follows the "yes" path and runs the steps you have placed there.
 - **If false** -- The contact follows the "no" path and runs those steps instead.
 
-### Example: Ask Contacts for Missing Details
+### Example: Ask contacts for missing details
 
 1. **Send Email**: send a welcome email.
 2. **Wait**: wait 2 days.
@@ -218,9 +218,9 @@ When a contact reaches a condition step, the automation checks whether the condi
 
 ---
 
-## Managing Automations
+## Managing automations
 
-### Activating an Automation
+### Activating an automation
 
 When you are ready for an automation to start running:
 
@@ -232,7 +232,7 @@ Contacts who triggered the event before the automation was activated will not be
 
 An automation with a **Send Email** step sends nothing until you save your **Company Name** and **Company Address** in **Marketing > Settings** (see [Send Email](#send-email)).
 
-### Starting an Automation by Hand
+### Starting an automation by hand
 
 An automation with the **Manual Enrollment** trigger runs only for the contacts you pick. Turn it on first.
 
@@ -242,7 +242,7 @@ An automation with the **Manual Enrollment** trigger runs only for the contacts 
 
 A message tells you how many contacts started. A contact who is already in that automation is skipped. A contact who is not subscribed to email marketing still enters, but waits at the first step and gets nothing until they are **Subscribed**, for up to 14 days (2 days for an abandoned cart or a date trigger). You can start up to 500 contacts at a time.
 
-### Pausing an Automation
+### Pausing an automation
 
 If you need to stop an automation temporarily:
 
@@ -252,7 +252,7 @@ If you need to stop an automation temporarily:
 
 Contacts who are already in the automation will remain where they are. They will not continue to the next step until you reactivate the automation.
 
-### People Who Stopped Part Way
+### People who stopped part way
 
 A person stops part way when the automation was paused, an email step has no template, a step failed three times, or a webhook did not answer. They stay stopped until you choose what happens to them.
 
@@ -262,11 +262,11 @@ While people wait, the automation page shows a notice with how many, at which st
 
 Each email still checks consent and your sending limits when its step runs. A person who unsubscribed in the meantime gets nothing, and the notice does not count them.
 
-### Duplicating an Automation
+### Duplicating an automation
 
 On the **Automations** page, open the menu on a row and click **Duplicate**. The copy has the same trigger and steps, with nobody in it. It is a draft, so it sends nothing until you turn it on.
 
-### Editing an Automation
+### Editing an automation
 
 You can edit an automation at any time -- add steps, remove steps, change the trigger, or update email templates. If the automation is active, consider pausing it first to avoid unexpected behavior while you make changes.
 
@@ -282,7 +282,7 @@ You can edit an automation at any time -- add steps, remove steps, change the tr
 
 ---
 
-## Viewing Enrollments
+## Viewing enrollments
 
 You can see how many contacts are in an automation and how many have finished.
 
@@ -300,17 +300,17 @@ A draft automation shows no summary until you turn it on.
 
 ---
 
-## Cross-Product Automations
+## Cross-product automations
 
 If your workspace has the **Helpdesk** or **Tasks** products enabled, you can create automations that respond to events from those products. This lets you connect your marketing, support, and project management workflows.
 
-### Helpdesk Triggers
+### Helpdesk triggers
 
 - **Ticket created** -- Automatically send a confirmation email when a customer submits a support request. You could also tag the contact as "Support Customer" for future reference.
 - **Ticket resolved** -- Send a satisfaction survey after a ticket is closed, or add the contact to a "Recent Support" list for follow-up.
 - **Ticket rated**: tag a contact who gave 1 or 2 stars so your team calls them, or thank a contact who gave 4 or 5 stars.
 
-### Tasks Triggers
+### Tasks triggers
 
 - **Task completed** -- Notify stakeholders when a task is finished, or trigger the next step in a multi-phase project. For example, when a "Design Review" task is completed, the automation could notify the client that their design is ready.
 
@@ -320,7 +320,7 @@ These triggers only appear when the corresponding product is enabled in your wor
 
 ---
 
-## While Marketing Is Turned Off
+## While Marketing is turned off
 
 Turning Marketing off from **Settings → Products** pauses everything it does in the background:
 
@@ -345,7 +345,7 @@ Your contacts, lists, tags, and templates are all kept, see [Workspace products]
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - **[Email marketing](../content-modules/email-marketing.md)**: Learn how to manage contacts, mailing lists, tags, and email campaigns.
 - **[Workspace products](workspace-products.md)**: Enable and manage workspace products like Marketing, Helpdesk, and Tasks.

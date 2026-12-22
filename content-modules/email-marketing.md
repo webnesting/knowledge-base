@@ -8,7 +8,7 @@ Email Marketing is a complete contact management and email marketing system. Use
 
 ---
 
-## What Email Marketing Is
+## What Email Marketing is
 
 Think of Email Marketing as your own built-in newsletter and contact management tool. Once you turn it on, you get everything you need to collect email addresses, organize your contacts into lists, and stay in touch with your audience -- without needing a separate service like Mailchimp or Constant Contact.
 
@@ -32,7 +32,7 @@ Some features need a bigger plan, or their own add-on for $21 a month. Condition
 
 ---
 
-## How to Enable Email Marketing
+## How to enable Email Marketing
 
 Before you can start collecting contacts, you need to turn the product on.
 
@@ -48,7 +48,7 @@ Once enabled, you will see a new **Marketing** section appear in your workspace 
 
 ---
 
-## Your Marketing Dashboard
+## Your Marketing dashboard
 
 After enabling the product, the envelope icon in your workspace sidebar opens **Marketing**:
 
@@ -78,11 +78,11 @@ Your contacts' **Companies**, **Lists**, **Tags** and **Custom Fields** are unde
 
 ---
 
-## Managing Contacts
+## Managing contacts
 
 Contacts are the heart of the Email Marketing module. Every person who signs up through your website, submits a form, or is imported from a spreadsheet becomes a contact in your database.
 
-### Viewing Your Contacts
+### Viewing your contacts
 
 1. Go to the **Contacts** section in your workspace sidebar.
 2. You will see a list of all your contacts with their name, company, tags, status, and the date they were created.
@@ -90,7 +90,7 @@ Contacts are the heart of the Email Marketing module. Every person who signs up 
 
 ![The Contacts list with names, companies, tags and status](../images/content-modules/email-marketing-contacts-list.png)
 
-### Email Status
+### Email status
 
 ![The right column of a contact, with the Email marketing setting under Can we contact them?](../images/content-modules/email-marketing-contact-panel.png)
 
@@ -103,7 +103,7 @@ Each contact has an email status. You see and change it under **Email marketing*
 
 More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them).
 
-### Creating a Contact Manually
+### Creating a contact manually
 
 1. Go to the **Contacts** section in your workspace sidebar.
 2. Click **+ Add Contact**.
@@ -118,12 +118,12 @@ More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them)
 
 > **Tip:** Choose **Yes, they agreed** only when the person asked to hear from you. Adding someone's address is not the same as them agreeing.
 
-### Editing a Contact
+### Editing a contact
 
 1. Click on any contact in your list to open their page.
 2. Change any field on the right side, or the **Email marketing** setting. Each change saves as soon as you make it.
 
-### Deleting a Contact
+### Deleting a contact
 
 1. Find the contact you want to remove in your contact list.
 2. Tick the box on its row, then click **Delete** in the bar that appears. You can tick several contacts to remove them together.
@@ -133,11 +133,11 @@ WebNesting moves a deleted contact to the trash. You can restore it there for 30
 
 ---
 
-## Mailing Lists
+## Mailing lists
 
 Lists help you organize your contacts into groups so you can target the right people with the right messages. For example, you might have a "Newsletter" list for general updates, a "Product Announcements" list for customers, and a "Workshop Attendees" list for people who have been to your events.
 
-### Creating a List
+### Creating a list
 
 1. Go to **Contacts → Lists**.
 2. Click **+ Add List**.
@@ -150,7 +150,7 @@ Lists help you organize your contacts into groups so you can target the right pe
 
 New lists are manual lists: you choose who is on them. A segment fills itself from its rules, and new segments can't be created from the Lists page yet.
 
-### How Contacts Get Added to Lists
+### How contacts get added to lists
 
 There are several ways contacts end up on a list:
 
@@ -159,7 +159,7 @@ There are several ways contacts end up on a list:
 - **CSV import** -- When importing contacts from a file, you can assign all imported contacts to a list.
 - **Manual** -- You can add contacts to lists one at a time from their contact page, in the **Lists** section on the right.
 
-### Viewing List Members
+### Viewing list members
 
 1. Click a list's row to open your contacts filtered to that list.
 2. The list shows how many contacts are on it (the **Contacts** column on the Lists page), including people you added by hand. Someone who unsubscribes from emails stays on the list and is still counted.
@@ -179,7 +179,7 @@ Tags are labels you can attach to contacts to categorize them in flexible ways. 
 
 Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follow Up Needed."
 
-### Creating a Tag
+### Creating a tag
 
 1. Go to **Contacts → Tags**.
 2. Click **+ Add Tag**.
@@ -188,7 +188,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
    - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot.
 4. Click **Create Tag**.
 
-### Using Tags
+### Using tags
 
 Tags are applied to contacts from the contact's page: pick a tag in **Add tag...** in the **Tags** section on the right. If your workspace has no tags yet, the section says so and links to the **Tags** page. Click the **×** on a tag to take it off the contact. The **Tags** page shows how many contacts have each tag.
 
@@ -196,13 +196,13 @@ Tags are applied to contacts from the contact's page: pick a tag in **Add tag...
 
 ---
 
-## Custom Fields
+## Custom fields
 
 Every contact has standard fields like name, email, and phone. Custom fields let you track additional information that is specific to your business.
 
 For example, a real estate agent might add a "Property Interest" field. A fitness studio might add a "Membership Level" field. A nonprofit might add a "Donation Tier" field.
 
-### Creating a Custom Field
+### Creating a custom field
 
 1. Go to **Contacts → Custom Fields**.
 2. Click **+ Add Field**.
@@ -215,7 +215,7 @@ For example, a real estate agent might add a "Property Interest" field. A fitnes
 
 To change or delete a field later, click its row (or press Enter on it) to open it.
 
-### How Custom Fields Work
+### How custom fields work
 
 Custom fields appear when you create or edit contacts. The data is stored on each contact record and can be used for filtering and organizing your contact list.
 
@@ -223,11 +223,11 @@ When you set up forms with the Forms module, you can map form fields to custom f
 
 ---
 
-## Collecting Signups on Your Website
+## Collecting signups on your website
 
 The Email Marketing product includes an **Email Signup** component that you can add to any page using the builder. This gives your visitors a simple, clean way to subscribe to your newsletter or mailing list.
 
-### Adding a Signup Form to a Page
+### Adding a signup form to a page
 
 1. Open the page where you want the signup form in the **Website Builder**.
 2. Open the **Add** panel from the rail on the right.
@@ -241,7 +241,7 @@ A signup joins only the list your component shows, and it starts that list's aut
 
 A spam check runs in the visitor's browser with each signup. If it fails, for example on a page that was open for more than 30 days, the form asks the visitor to reload the page and send again. With JavaScript turned off, a line on the form says it needs JavaScript.
 
-### Customizing the Signup Form
+### Customizing the signup form
 
 You can customize the signup form through the component settings in the builder:
 
@@ -257,7 +257,7 @@ Everything you change here previews live on the canvas as you type, so you can s
 
 ---
 
-## Campaigns and Templates
+## Campaigns and templates
 
 Campaigns are the emails you send. Templates are saved designs you can start a new email from. Both live under **Marketing** in your workspace sidebar -- **Campaigns** and **Templates**. You do not need a template: you can write one email and send it.
 
@@ -449,11 +449,11 @@ To send them to your team as well, open the Marketing settings page and find **C
 
 ---
 
-## Form Integration
+## Form integration
 
 If you have the **Forms** module enabled, a form on your site can add everyone who fills it in to your contacts. It is a setting you turn on for each form; it does not happen on its own.
 
-### Turning It On
+### Turning it on
 
 Two things must be set on the form. If either is missing, submissions are still saved under the form's **Submissions** tab, but no contact is created and no warning appears.
 
@@ -462,7 +462,7 @@ Two things must be set on the form. If either is missing, submissions are still 
 
 Then click **Save & Publish**.
 
-### How It Works
+### How it works
 
 When someone submits a form that has both settings:
 
@@ -473,7 +473,7 @@ When someone submits a form that has both settings:
 
 A contact created this way starts with an email status of **Pending**. Filling in a contact form is not the same as agreeing to receive marketing emails.
 
-### Mapping Form Fields to Contact Fields
+### Mapping form fields to contact fields
 
 Each form field has a **Marketing Field** setting that says which part of the contact the answer fills in:
 
@@ -496,11 +496,11 @@ A visitor on your French page sees the French words, gets the French confirmatio
 
 ---
 
-## Importing Contacts
+## Importing contacts
 
 If you have an existing email list or customer database, you can import contacts from a CSV (spreadsheet) file.
 
-### How to Import
+### How to import
 
 1. Go to **Contacts** and click **Import CSV**.
 
@@ -518,7 +518,7 @@ If you have an existing email list or customer database, you can import contacts
 
 After the import completes, you will see a summary showing how many contacts were created, updated, skipped, and if there were any errors (like invalid email addresses).
 
-### Preparing Your CSV File
+### Preparing your CSV file
 
 For the smoothest import experience:
 
@@ -530,11 +530,11 @@ For the smoothest import experience:
 
 ---
 
-## Unsubscribe Handling
+## Unsubscribe handling
 
 Every contact has the right to unsubscribe from your communications. The Email Marketing module handles this automatically.
 
-### How Unsubscribing Works
+### How unsubscribing works
 
 When a contact unsubscribes:
 
@@ -544,7 +544,7 @@ When a contact unsubscribes:
 4. If they provided a reason, that is saved too.
 5. A campaign that is still sending skips them, so they get no more of it.
 
-### The Unsubscribe Page
+### The unsubscribe page
 
 Your website automatically includes an unsubscribe page at a special URL. When contacts click an unsubscribe link in an email, they are taken to this page where they can confirm their unsubscription and optionally provide feedback about why they are leaving.
 
@@ -555,7 +555,7 @@ The unsubscribe page shows:
 - An **Unsubscribe from all communications** link, which opens an optional "Why are you unsubscribing?" box and an **Unsubscribe from Everything** button.
 - A confirmation message once they're done.
 
-### The Unsubscribe Button in the Inbox
+### The unsubscribe button in the inbox
 
 Every campaign, A/B test and automation email also tells the reader's email app how to unsubscribe. Gmail and Yahoo show an **Unsubscribe** link beside your name at the top of the email. One click there unsubscribes that person from all your marketing email, with no page to open and no sign-in. It does the same as the link at the bottom of the email. Receipts, password resets, Helpdesk replies and your own test emails do not carry it.
 
@@ -563,7 +563,7 @@ Every campaign, A/B test and automation email also tells the reader's email app 
 
 ---
 
-## Marketing Settings
+## Marketing settings
 
 Click **Settings** under the Marketing section. The page has four tabs:
 
@@ -578,7 +578,7 @@ Click **Settings** under the Marketing section. The page has four tabs:
 
 ---
 
-## Setting Up Your Sending Domain
+## Setting up your sending domain
 
 Marketing campaigns can be sent from one of two places:
 
@@ -627,11 +627,11 @@ Once you have a verified domain set up for marketing sending, you can also show 
 
 ---
 
-## Privacy and Compliance
+## Privacy and compliance
 
 The Email Marketing module includes features to help you comply with privacy laws like GDPR and CAN-SPAM.
 
-### Consent Tracking
+### Consent tracking
 
 When a contact signs up through your website, the system automatically records:
 
@@ -640,7 +640,7 @@ When a contact signs up through your website, the system automatically records:
 
 This information provides a record of consent that you can reference if needed.
 
-### CAN-SPAM Compliance
+### CAN-SPAM compliance
 
 The CAN-SPAM Act requires that marketing emails include:
 
@@ -650,7 +650,7 @@ The CAN-SPAM Act requires that marketing emails include:
 
 The Email Marketing module adds a working unsubscribe link to every email automatically, so your design does not need one. Fill in your company name and address in the Marketing Settings: until you do, campaigns and automation emails do not go out.
 
-### GDPR Compliance
+### GDPR compliance
 
 If you serve customers in the European Union, the General Data Protection Regulation (GDPR) requires explicit consent before sending marketing emails. Only mark a contact **Subscribed** when they have clearly agreed to hear from you, and use signup forms that say what people are signing up for. To get proof that each subscriber asked to hear from you, turn on **Ask new subscribers to confirm by email** in **Marketing > Settings > Sign-ups and limits**: new subscribers then confirm by clicking a link we email them, and we record when and from where they signed up.
 
@@ -658,27 +658,27 @@ If you serve customers in the European Union, the General Data Protection Regula
 
 ---
 
-## Tips for Building Your Email List
+## Tips for building your email list
 
 Here are some practical tips to help you grow your contact list and keep subscribers engaged.
 
-### Make Signing Up Easy
+### Make signing up easy
 
 Place your newsletter signup form where visitors will see it -- on your homepage, in the footer, or on a dedicated signup page. The fewer fields you ask for, the more signups you will get.
 
-### Offer Value
+### Offer value
 
 Give people a reason to subscribe. Mention what they will get: exclusive updates, tips, discounts, event invitations, or early access to new products.
 
-### Use Multiple Entry Points
+### Use multiple entry points
 
 Do not rely on just one signup form. Add the Email Signup component to several pages. If you have the Forms module, use contact forms and registration forms as another way to collect subscribers.
 
-### Keep Your Lists Clean
+### Keep your lists clean
 
 Periodically review your contact list. Remove contacts with invalid email addresses (bounced status) and respect unsubscribe requests promptly. A clean list leads to better deliverability and engagement.
 
-### Respect Your Subscribers
+### Respect your subscribers
 
 Only email people who have asked to hear from you. Send content that is relevant and valuable. Make it easy to unsubscribe. Building trust with your subscribers is more important than having a large list.
 

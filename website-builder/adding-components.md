@@ -6,7 +6,7 @@ Components are the building blocks of your website. Every piece of content on yo
 
 ---
 
-## What Are Components?
+## What are components?
 
 Think of components like pieces of furniture in a room. Each one serves a purpose and can be placed wherever you need it. A text component holds your words. An image component shows a picture. A button component gives visitors something to click.
 
@@ -14,7 +14,7 @@ You combine these components to create complete pages. A typical page might have
 
 ---
 
-## Start a New Page
+## Start a new page
 
 A new, empty page opens on a list of ready-made sections, right on the Canvas. This is the plain way to start any page.
 
@@ -30,7 +30,7 @@ The sections at the top of the list, under **Made for your site's design**, come
 
 ---
 
-## How to Add a Component
+## How to add a component
 
 1. Open the **Website Builder** for the page you want to edit.
 2. Click **Add** in the panel rail on the **right** side of the screen. You will see every available component, organized into groups. To find one fast, type a name or a plain word, such as "movie", in **Search components**. To add a whole designed section instead, see [Add a Section](#add-a-section).
@@ -49,7 +49,7 @@ The component will appear on your page immediately. You can now click on it to e
 
 ---
 
-## Find a Block: Search and Groups
+## Find a block: Search and groups
 
 ![The Add panel after a search for movie, showing one match: the Video block](../images/website-builder/adding-components-search.png)
 
@@ -61,7 +61,7 @@ When no component matches but your words fit a section, the panel shows **Lookin
 
 The blocks sit in groups by what you want to do. Select a group's name to open or close it. The first time you open the panel, **Layout** is open. After that the panel remembers which groups you opened. While you search, every group with a match opens by itself.
 
-## Add a Section
+## Add a section
 
 A section is a designed part of a page, such as a banner at the top or three customer reviews, made of several blocks. You choose one in the **Add section** window. The window fills the screen, so each section shows as a large live picture in your theme. Every picture is the same size and shows the top of its section. A long section is cut off at the bottom of its picture. On a phone, the filter rows are labeled **Show** and **Type**; slide a row sideways to see all of it.
 
@@ -97,7 +97,7 @@ Use **Show** at the top of the window to narrow the list to one source: **All**,
 
 Bold Deco has three sections of its own: a centered poster with the night of the show and two buttons, a wide photo above a timetable of the evening, and a tab for each night with a photo. Kiln has five for a studio or workshop: a tab for each class, a feature piece beside four more, four numbered steps from clay to finished pot beside a photo, a first-visit guide with a photo, steps and what to bring, and a visit card with a photo and opening hours. Midnight Slate has four for a design studio or portfolio: a project with a wide photo and a table of facts, a project index with a tab for each kind of place, a client brief with a photo and a large quote, and a payment schedule beside what the fee covers. Soft Elegant has none right now, so **Made for your site's design** stays empty on it. Every theme uses the **Ready-made** sections. Together, they make a whole page: a hero, what you offer, how you work, reviews, prices, questions and a closing call to action. They come with real photos, so a section looks finished when you add it. When you add one, its photos go into your media library under **Files**. Add the same section again and it uses the same files, so nothing is copied twice. To use your own picture, select the photo on your page and choose another from your media library. If the photos cannot be added, a message says so and the section is not added; try again. If you change to another theme, **Made for your site's design** shows that theme's sections, and the sections already on your pages stay and take the new theme's look.
 
-## Save Your Own Section
+## Save your own section
 
 When you have made a part of a page you like, save it as a section and add copies of it to other pages. It keeps its blocks, its words and its look.
 
@@ -126,7 +126,7 @@ You cannot save the page content area itself, or a part of the page that holds i
 
 Saving, renaming and deleting a section needs permission to edit the website builder. A synced section also needs the **Synced Sections** permission, and it wears a **Synced** badge. See [Synced sections](synced-sections.md#rename-or-delete-a-synced-section).
 
-## Component Categories
+## Component categories
 
 The **Add** panel groups blocks by what you want to do: Layout, Text, Media, Interactive, Marketing and Site modules. **Synced sections** holds the sections you keep in sync across pages, and **Header & Footer Widgets**, at the end, holds your own header and footer. Other sections are not in this panel. Add them from the **Add section** window, described above.
 
@@ -230,7 +230,7 @@ Your own synced sections. Build something once and use it across many pages. Dra
 
 ---
 
-## Accent Color
+## Accent color
 
 Some blocks have small colored parts: the line and number on a Card, the dots and numbers on a Timeline, the edge and label of a highlighted price plan, a Badge and the tile behind an Icon. These parts use your theme's primary color. You can give one part of your page a different color.
 
@@ -242,7 +242,7 @@ Every colored part inside that block takes the new color. **Theme** is the usual
 
 ---
 
-## Moving Components Around
+## Moving components around
 
 ![The small toolbar above a selected text element, with the drag, duplicate and delete buttons](../images/website-builder/adding-components-element-toolbar.png)
 
@@ -258,7 +258,7 @@ Your component will snap into place and the rest of the page will adjust automat
 
 ---
 
-## Nesting Components Inside Other Components
+## Nesting components inside other components
 
 Some components can hold other components inside them. These are called **containers**. Sections, containers, and other layout components all work this way.
 
@@ -282,7 +282,7 @@ Avoid nesting too many levels deep. Two or three levels (for example, Section > 
 
 ---
 
-## Deleting a Component
+## Deleting a component
 
 If you want to remove something from your page:
 
@@ -296,7 +296,7 @@ The component and its content will be removed from the page.
 
 ---
 
-## Duplicating a Component
+## Duplicating a component
 
 If you want a copy of something that already exists on your page:
 
@@ -310,7 +310,7 @@ The copy will appear right next to the original. You can then drag it to a diffe
 
 ---
 
-## Tips for Building Good Page Layouts
+## Tips for building good page layouts
 
 Here are some suggestions to help you create pages that look great and are easy for visitors to use.
 
@@ -323,7 +323,7 @@ Here are some suggestions to help you create pages that look great and are easy 
 
 ---
 
-## Next Steps
+## Next steps
 
 - **[Editing content](editing-content.md)**: Learn how to edit text, images, buttons, and other content you have added to your page
 - **[Builder overview](builder-overview.md)**: Go back to the interface overview to review the builder layout and controls

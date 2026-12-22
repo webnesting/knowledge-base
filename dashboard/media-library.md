@@ -6,11 +6,11 @@
 
 ---
 
-## See Your Storage on Your Dashboard
+## See your storage on your dashboard
 
 On your workspace home, click **Add Widget** and choose **Media Library**. It shows how many files you have, how much storage they use and a bar for each file type. **Open Media Library** opens **Files**. You need permission to see **Files**.
 
-## Where to Find Your Files
+## Where to find your files
 
 There are two ways to open **Files**:
 
@@ -33,7 +33,7 @@ The first list narrows the view to one kind of file: **Images**, **Missing Alt T
 
 ---
 
-## How Your Files Are Organized
+## How your files are organized
 
 Everything starts at **Root** — the top of your workspace's file tree. Inside it you'll see:
 
@@ -47,7 +47,7 @@ Managed folders can't be renamed or deleted (files land in them automatically), 
 
 ---
 
-## Uploading Files
+## Uploading files
 
 1. Open **Files** from the top bar.
 2. Navigate to the folder you want the files in (or stay at Root).
@@ -62,7 +62,7 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 
 ---
 
-## Working with Folders
+## Working with folders
 
 - **Create a folder:** Click the **+** next to "Folders" in the sidebar. The new folder is created wherever you're currently browsing.
 - **Rename a folder:** Hover over the folder in the sidebar and click the pencil. Everything inside moves with it.
@@ -72,7 +72,7 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 
 ---
 
-## Moving and Renaming Files
+## Moving and renaming files
 
 - **Drag and drop:** Drag any file onto a folder — either a folder tile in the main area or a folder in the sidebar tree. Select several files first to move them together.
 - **The Move button:** Click a file, then click **Move** in the detail panel and pick a destination from the folder list.
@@ -82,7 +82,7 @@ When you select more than one file, a bar appears above the grid with **Move to 
 
 ---
 
-## Viewing File Details
+## Viewing file details
 
 Click any file to open its detail panel, showing:
 
@@ -125,7 +125,7 @@ The point saves when you let go of the dot. An **Image**, **Slideshow** or **Gal
 
 ---
 
-## Private and Public Files
+## Private and public files
 
 Every file is either **public** or **private**:
 
@@ -138,7 +138,7 @@ A private file that arrived by email or a form can be of a type that Files does 
 
 ---
 
-## Virus Scanning
+## Virus scanning
 
 Every file is scanned for viruses, but the rules differ by where it came from:
 
@@ -159,7 +159,7 @@ When the scan finds malware in a public file, the file becomes private and stops
 
 ---
 
-## Deleting Files
+## Deleting files
 
 1. Click the file you want to delete.
 2. Click **Delete** in the detail panel and confirm.
@@ -170,7 +170,7 @@ If the file is attached to a Helpdesk ticket or a form submission, WebNesting ke
 
 ---
 
-## Supported File Types
+## Supported file types
 
 WebNesting supports a wide range of file types:
 
@@ -224,17 +224,17 @@ A feed or map file (`.rss`, `.atom`, `.kml`, `.gpx`) that Files accepts opens as
 
 ---
 
-## Tips for Optimizing Images for the Web
+## Tips for optimizing images for the web
 
 Large, unoptimized images are one of the most common reasons websites load slowly. Here are some simple ways to keep your site fast:
 
-### Upload the Largest Good Version
+### Upload the largest good version
 
 You don't need to resize pictures before you upload them. A few moments after an upload, WebNesting makes smaller copies of the picture, from 320 to 2560 pixels wide. Each visitor's browser then loads the copy that fits their screen, so a phone never downloads a picture made for a large monitor. Upload the sharpest version you have, up to 2560 pixels wide; a wider picture works too, and its copies stop at 2560.
 
 The first large picture in the first section of a page loads first. The pictures further down load when a visitor scrolls near them. Only one picture can load first, so setting **Load this picture first** to **Yes** on a picture further down the page does not change this.
 
-### Choose the Right Format
+### Choose the right format
 
 - **JPEG** -- Best for photographs and complex images with many colors.
 - **PNG** -- Best for graphics, logos, and images that need transparent backgrounds.
@@ -242,11 +242,11 @@ The first large picture in the first section of a page loads first. The pictures
 - **AVIF** -- The newest format, smaller again than WebP. You don't need to make AVIF files yourself: the copies WebNesting makes come in AVIF and WebP, and each browser loads the one it supports.
 - **SVG** -- Perfect for logos, icons, and simple graphics. For your safety, any scripts hidden inside an SVG are removed when you upload it — the image itself looks the same.
 
-### Compress Very Large Files
+### Compress very large files
 
 The copies WebNesting makes are already compressed. Only a file that is very large to upload (tens of megabytes) is worth shrinking first, with a free tool like TinyPNG or Squoosh.
 
-### Use Descriptive File Names
+### Use descriptive file names
 
 Instead of `image1.jpg`, name your file something meaningful like `homepage-hero-banner.jpg`. Easier to search for, better for your ranking.
 

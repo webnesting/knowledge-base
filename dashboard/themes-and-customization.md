@@ -6,7 +6,7 @@ Your site's theme controls its overall look and feel -- the colors, fonts, spaci
 
 ---
 
-## What Is a Theme?
+## What is a theme?
 
 A theme is a collection of visual styles applied to your entire site. It determines things like:
 
@@ -21,7 +21,7 @@ Think of a theme as your site's outfit. Your content stays the same, but the way
 
 ---
 
-## Available Themes
+## Available themes
 
 WebNesting includes several professionally designed themes. Each one offers a distinct look and feel.
 
@@ -71,7 +71,7 @@ A warm, bold look for a one-page personal site. Colored sections are deep auberg
 
 Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are made dark; the others, Marginalia included, are made light. Your site shows the mode its theme was made in until you pick one (see [Light and Dark Mode](#light-and-dark-mode)).
 
-## Where to Find Your Theme
+## Where to find your theme
 
 1. In the site menu, open **Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
@@ -95,7 +95,7 @@ Each card shows a small picture of your site in that theme, with your site's nam
 
 ---
 
-## Choosing a Theme for a New Site
+## Choosing a theme for a new site
 
 You pick your first look when you create a site, so your site opens already looking the way you want.
 
@@ -116,7 +116,7 @@ While your site is set up, the last step reads **Applying your look**. If a look
 
 ---
 
-## Switching to Another Theme
+## Switching to another theme
 
 1. Find the theme you want and click **Use This Theme**.
 2. Read the confirmation and click **Use This Theme** again.
@@ -129,7 +129,7 @@ Every card shows your own home page in that theme. To see a theme before you swi
 
 ---
 
-## Making a Theme Your Own
+## Making a theme your own
 
 You can change a theme's colors and shapes. Your changes go into your own version of the theme, so the built-in theme stays as it is.
 
@@ -221,7 +221,7 @@ Your uploaded fonts show under **Your fonts** at the top of both lists, and in t
 
 > **Tip:** Headings use your theme's heading font everywhere on your site. To give one heading a different font, select it in the builder and set its font in the Style panel.
 
-### Sizes and Shapes
+### Sizes and shapes
 
 Each slider moves through named steps:
 
@@ -253,7 +253,7 @@ Every text size on your site comes from one type scale: your text size, and step
 
 In the builder, a Hero section's **Space above and below** setting (**Small** to **X-large**) sets the space at the top and the bottom of the hero. Leave it empty to use your theme's hero space.
 
-#### Long Text
+#### Long text
 
 **Long text**, at the end of **Sizes and shapes**, sets how your blog articles and help articles read. It changes only that text, so a long read can be calmer than the rest of your pages. Every slider starts on your theme's own look, so nothing changes until you move one.
 
@@ -267,12 +267,12 @@ In the builder, a Hero section's **Space above and below** setting (**Small** to
 
 **Long text** is also in the builder: open **Site design**, then **Sizes and shapes**.
 
-### Previewing Your Changes
+### Previewing your changes
 
 - The preview beside the controls updates the moment you change a control: a color, a font, a slider or **Light Mode** / **Dark Mode**. It never reloads, so you keep your place on the page. Use **Computer** and **Phone** above it to see both sizes. On a phone or a narrow window, the preview is a short band at the top of the page that shows the top of your page. If the preview can't update, click **Try Again**. Your changes are kept.
 - Click **Preview on My Site** to open your real site in a new tab with your unsaved changes. Only you see this preview. Your visitors see your site as it is until you save.
 
-### Saving Your Changes
+### Saving your changes
 
 The buttons at the bottom of the editor depend on whether your site uses this theme:
 
@@ -283,7 +283,7 @@ Click **Cancel**, then **Discard Changes**, to throw away the changes you have n
 
 If you try to leave the editor with changes you have not saved, WebNesting asks first. Click **Keep Editing** to stay, or **Leave Without Saving** to go.
 
-### Renaming and Deleting Your Themes
+### Renaming and deleting your themes
 
 On the Theme page, open the **⋮** menu on one of your own themes:
 
@@ -292,7 +292,7 @@ On the Theme page, open the **⋮** menu on one of your own themes:
 
 You can also rename a theme from the **⋮** menu at the top of the editor.
 
-### Sharing a Theme
+### Sharing a theme
 
 You can save one of your own themes as a file, add a theme file to a site, or copy a theme to another site in your workspace. Your site keeps its current look until you click **Use This Theme**.
 
@@ -333,7 +333,7 @@ The copy is separate: changing one doesn't change the other. Its fonts come alon
 
 ---
 
-## Header and Footer Layouts
+## Header and footer layouts
 
 Pick the type of header at the top of every page, and the type of footer at the bottom. Your pages and menus stay the same; only their arrangement changes. Everything else about your header and footer is in the builder: click the header or footer on a page and open **Settings**. See [Layouts and structure](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show).
 
@@ -391,15 +391,15 @@ The announcement bar is a part of your header. See [Announcement Bar](../website
 
 ---
 
-## Back to Top and Page Fades
+## Back to top and page fades
 
 Two settings for your whole site sit on the **Theme** page, under your themes: **Back to top** and **Between pages**. To open them, go to **Site Settings**, then **Appearance**, then **Theme**. In the builder, the same two settings are in **Site design → Theme**.
 
-### Back to Top Button
+### Back to top button
 
 **Back to top** has one setting, **Show a Back to top button**. It saves the moment you click it, and a message says so. When it is on, a small arrow button shows in the corner of the page when a visitor, more than one screen down, starts to scroll back up. It fades away while the visitor reads down the page, so it never covers the words, and it comes back when they scroll up. At the end of the page it rides above your footer, so it never covers your footer's links. A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
 
-### Fade Between Pages
+### Fade between pages
 
 Below **Back to top**, **Between pages** has one setting, **Fade smoothly between pages**. It also saves the moment you click it. See [Smooth Page Changes](../website-builder/animations-and-interactions.md#smooth-page-changes).
 
@@ -407,13 +407,13 @@ Under it, your home page shows on a computer and on a phone. While the fade is o
 
 ---
 
-## Light and Dark Mode
+## Light and dark mode
 
 Your site can use light backgrounds, dark backgrounds, or the same mode as each visitor's phone or computer.
 
 In dark mode, a section with the theme color **Primary** or **Secondary** shows a deep tint of that color with the page's light text, so it does not outshine the rest of the page.
 
-### Picking a Mode
+### Picking a mode
 
 1. In the site menu, open **Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Color Mode**.
@@ -427,7 +427,7 @@ Under the choices, two pictures show your own home page in light mode and in dar
 
 ![The Color Mode page with Light, Dark and Match each visitor's device, and the site shown in light and in dark](../images/dashboard/themes-color-mode.png)
 
-### Letting Visitors Switch
+### Letting visitors switch
 
 You can give your visitors a sun and moon button, so each person picks light or dark for themselves. Their choice is remembered on their device.
 
@@ -438,7 +438,7 @@ The switch shows in your site's header, beside the menu. Visitors start in the m
 
 To show the switch somewhere else too, open the builder and add the **Light / dark switch** block: on a layout, so it shows on every page that uses it, or on one page. Then publish the page. Until you turn the switch on, the block shows nothing on your site. In the builder, it shows a note instead.
 
-### Colors for Each Mode
+### Colors for each mode
 
 Each theme comes with colors for both modes. Click **Show Light and Dark Colors** under **Colors for each mode** to see a light and a dark color for each of your six main colors.
 
@@ -458,7 +458,7 @@ An extra color with no color of its own in that mode reads **Same as light mode*
 
 ---
 
-## How Theme Changes Affect Your Existing Content
+## How theme changes affect your existing content
 
 Switching themes or changing your colors is safe. Here is what stays the same and what changes:
 
@@ -480,7 +480,7 @@ In short, your content is not touched. Only the way it looks changes.
 
 ---
 
-## Your Theme and Your Emails
+## Your theme and your emails
 
 If you use Marketing, your site's theme also styles your marketing emails. An email takes the colors, fonts, corner style, button style and logo of the site you pick under **Looks like** at the top of the email. The email then looks like your website.
 
@@ -493,15 +493,15 @@ To pick the site for an email, see [Emails look like your site](../content-modul
 
 ---
 
-## Tips for Choosing the Right Look
+## Tips for choosing the right look
 
 Here are some guidelines to help you pick a theme and colors that work well for your brand.
 
-### Match Your Brand
+### Match your brand
 
 If you already have brand colors (from a logo, business cards, or other materials), use them as your Primary color, Secondary color and Tertiary color. This keeps your online presence consistent with everything else.
 
-### Consider Your Audience
+### Consider your audience
 
 - **Professional services** (law firms, accounting, consulting): clean, classic themes like Default with blue or neutral tones convey trust and reliability.
 - **Creative businesses** (design studios, photographers, artists): dark mode or quiet colors help your work stand out.
@@ -509,7 +509,7 @@ If you already have brand colors (from a logo, business cards, or other material
 - **Wellness and lifestyle** (spas, yoga studios, coaches): green or earth-toned colors create a calm, inviting feel.
 - **Technology companies**: blue or cyan accents give a modern, cutting-edge impression.
 
-### Keep It Readable
+### Keep it readable
 
 The most important thing is that your visitors can easily read your content.
 
@@ -519,17 +519,17 @@ The most important thing is that your visitors can easily read your content.
 
 > **Tip:** If text feels hard to read on your site, try adjusting your text or background colors to increase the contrast between them.
 
-### Less Is More
+### Less is more
 
 You do not need very different colors for your Primary color and Secondary color. Colors that are related (like a dark blue and a slightly different blue) often look more polished than colors that clash. If you are unsure, start with a ready-made color set and adjust from there.
 
-### Try Before You Decide
+### Try before you decide
 
 There is no risk to experimenting. You can change your theme and colors as many times as you like. Try different combinations until your site feels right.
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - **[Site settings](site-settings.md)**: Learn how to update your site name, logo, favicon, and other settings.
 - **[Styling elements](../website-builder/styling-elements.md)**: Learn how to customize individual elements on your pages beyond the theme defaults.

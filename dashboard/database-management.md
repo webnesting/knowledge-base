@@ -8,7 +8,7 @@ This is different from the built-in content modules (like Articles or Events) th
 
 ---
 
-## When Would You Use This?
+## When would you use this?
 
 Most of the time, the built-in content modules will cover what you need. But sometimes your site requires a type of content that does not exist yet. Here are a few examples:
 
@@ -22,7 +22,7 @@ If you can imagine it as a spreadsheet with rows and columns, you can build it a
 
 ---
 
-## Viewing Your Tables
+## Viewing your tables
 
 1. Open your WebNesting dashboard.
 2. In the site menu, open **Settings** and click **Database Tables**.
@@ -36,11 +36,11 @@ Each table in the list shows its name, a short line about what it holds, and how
 
 ---
 
-## Creating a New Table
+## Creating a new table
 
 Setting up a new table is straightforward. You will give it a name and some basic information, then add the columns (fields) that define what kind of data it holds.
 
-### Step 1 -- Name Your Table
+### Step 1 -- Name your table
 
 1. Go to **Settings → Database Tables** in your site menu.
 2. Select **+ Create Table**.
@@ -59,11 +59,11 @@ After creating the table, you will be taken to the columns page where you can st
 
 ---
 
-## Adding Columns (Fields)
+## Adding columns (fields)
 
 Columns define what information each entry in your table contains. For example, a "Team Members" table might have columns for Name, Job Title, Email, Photo, and Bio.
 
-### How to Add a Column
+### How to add a column
 
 1. Open your table from the **Database Tables** list.
 2. You see the table's **Columns** page with all existing columns.
@@ -73,7 +73,7 @@ Columns define what information each entry in your table contains. For example, 
 
 ![The New Column form with the Display Name field circled in orange, and the Type, Default Value and checkbox settings below](../images/dashboard/database-management-new-column.png)
 
-### Column Settings
+### Column settings
 
 Each column has several settings you can configure:
 
@@ -88,7 +88,7 @@ Each column has several settings you can configure:
 - **Show in List** -- Check this box if you want this column's value to appear when browsing entries in a list view.
 - A Text, Long Text, Formatted Text or Markdown column can hold text in each of your site's languages. You do not turn this on. Pick a language in the **Language** switch to write that language's text.
 
-### Column Types Explained
+### Column types explained
 
 When adding a column, you choose the type of data it will hold. Here is what each type means in plain terms:
 
@@ -131,7 +131,7 @@ When adding a column, you choose the type of data it will hold. Here is what eac
 
 ---
 
-## Reordering Columns
+## Reordering columns
 
 Columns appear in the order you add them. To change the order:
 
@@ -142,11 +142,11 @@ The new order is saved at once.
 
 ---
 
-## Editing Table Structure
+## Editing table structure
 
 You can change your table's settings or modify its columns at any time.
 
-### Editing Table Settings
+### Editing table settings
 
 1. Go to **Settings → Database Tables** in your site menu.
 2. Click on the table you want to change. Its **Columns** page opens.
@@ -156,7 +156,7 @@ You can change your table's settings or modify its columns at any time.
 
 The parent table is chosen when you create a table and cannot be changed afterwards -- entries already filed under it would be left without a home. If you need a different arrangement, create the table again with the parent you want.
 
-### Editing Columns
+### Editing columns
 
 1. Go to **Settings → Database Tables** in your site menu.
 2. Click on the table you want to change.
@@ -166,7 +166,7 @@ The parent table is chosen when you create a table and cannot be changed afterwa
 
 If you change a column's field name, the values already saved move to the new name.
 
-### Deleting a Column
+### Deleting a column
 
 1. Open the columns page for your table.
 2. Click the column you want to remove. Its settings open.
@@ -177,7 +177,7 @@ If you later add a column with the same name, it starts empty: the deleted colum
 
 ---
 
-## Table Options
+## Table options
 
 Each table has additional options that control how its entries are displayed and organized. To access these options:
 
@@ -203,11 +203,11 @@ Click **Save Options** to apply your changes.
 
 ---
 
-## Setting Up Relationships Between Tables
+## Setting up relationships between tables
 
 Relationships let you link one table to another. For example, you might want each blog article to be connected to an author from your "Team Members" table, or each product to belong to a category.
 
-### How Relationships Work
+### How relationships work
 
 When you add a column with the type **Link to Another Record**, you are creating a link between two tables. There are two directions a link can go:
 
@@ -221,7 +221,7 @@ You can also choose whether the relationship allows one or many connections:
 - **This links to another record** + **Single** -- This entry belongs to one item in the other table.
 - **This links to another record** + **Multiple** -- This entry can belong to many items in the other table.
 
-### Adding a Relationship
+### Adding a relationship
 
 1. Open the columns page for your table.
 2. Add a new column or edit an existing one.
@@ -236,7 +236,7 @@ A column with **Other records link to this one** shows an inline form when editi
 
 ---
 
-## Deleting a Table
+## Deleting a table
 
 1. Go to **Settings → Database Tables** in your site menu.
 2. Find the table you want to delete.
@@ -264,7 +264,7 @@ The trash lists only tables you may delete, so built-in tables never show there.
 
 ---
 
-## How Database Tables Connect to Content Modules
+## How database tables connect to content modules
 
 Database tables and content modules work together. When you create a new table, it becomes available as a content type throughout your site. Here is what that means:
 

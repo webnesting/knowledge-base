@@ -6,7 +6,7 @@ All your hard work designing and building your site leads to this: getting it li
 
 ---
 
-## Saving vs. Publishing: What Is the Difference?
+## Saving vs. publishing: What is the difference?
 
 These two actions do very different things:
 
@@ -19,7 +19,7 @@ Think of it like writing a letter. Saving is like putting the letter in your des
 
 ![The top right of the builder with the Save draft and Publish buttons ringed, beside the Saved pill](../images/website-builder/save-publish.png)
 
-## How to Save Your Work
+## How to save your work
 
 You have three ways to save your work in the builder.
 
@@ -29,7 +29,7 @@ You have three ways to save your work in the builder.
 2. Select **Save draft** (the disk icon, left of **Publish**).
 3. The save pill beside it changes to **Saved**.
 
-### Option 2: Use a Keyboard Shortcut
+### Option 2: Use a keyboard shortcut
 
 This is the fastest way to save.
 
@@ -38,7 +38,7 @@ This is the fastest way to save.
 
 Your work saves instantly without needing to click anything.
 
-### Option 3: Auto-Save
+### Option 3: Auto-save
 
 WebNesting automatically saves your work as you go. About two and a half seconds after you stop editing, the builder saves your progress in the background. If you keep editing without pausing, it saves anyway at least every ten seconds. The save pill in the top toolbar shows the current state: **Unsaved**, **Saving…**, **Saved** or **Save failed**. If a change takes a moment to appear on the page, the pill says **Updating…** and your mouse pointer shows that the builder is working. You can keep editing while it finishes. When it says **Save failed**, the builder tries again on its own, and you can press the pill to try at once. When only your site design has changes that are not saved, the pill says so and opens **Site design**. Text you are still typing is saved too, so you do not need to click out of it first.
 
@@ -52,7 +52,7 @@ If your internet connection drops while editing, the builder will try to save yo
 
 ---
 
-## How to Publish Your Site
+## How to publish your site
 
 When you are happy with your changes and ready for visitors to see them, it is time to publish.
 
@@ -75,7 +75,7 @@ Publishing saves and promotes everything at once -- your page and its shared hea
 
 To have a page go live by itself at a later time, see [Schedule a page or a post to go live later](../content-modules/schedule-publishing.md).
 
-### What Happens When You Publish
+### What happens when you publish
 
 - Your saved draft becomes the current version of your site.
 - On a live site, anyone who visits your site's web address sees the updated content.
@@ -87,11 +87,11 @@ Before publishing, you can preview your site using the responsive preview contro
 
 ---
 
-## Undo and Redo
+## Undo and redo
 
 Made a mistake? No problem. The builder keeps a history of your recent actions so you can step backward and forward through your changes.
 
-### Undoing a Mistake
+### Undoing a mistake
 
 To undo your last action:
 - **On Windows:** Press **Ctrl + Z**
@@ -99,13 +99,13 @@ To undo your last action:
 
 Each time you press the shortcut, you go back one step. You can keep pressing it to undo multiple actions in a row.
 
-### Redoing Something You Undid
+### Redoing something you undid
 
 Changed your mind about undoing? You can redo to bring the change back:
 - **On Windows:** Press **Ctrl + Y** or **Ctrl + Shift + Z**
 - **On Mac:** Press **Cmd + Y** or **Cmd + Shift + Z**
 
-### How Much Can You Undo?
+### How much can you undo?
 
 The builder keeps your full editing history for the current session, so you can keep stepping back through the changes you have made since opening the page.
 
@@ -117,11 +117,11 @@ Rapid changes are grouped sensibly: typing a sentence or dragging a slider count
 
 ---
 
-## Keyboard Shortcuts
+## Keyboard shortcuts
 
 Keyboard shortcuts let you work faster by using key combinations instead of clicking buttons. Here are all the shortcuts available in the builder.
 
-### Essential Shortcuts
+### Essential shortcuts
 
 | Action | Windows | Mac |
 |--------|---------|-----|
@@ -132,7 +132,7 @@ Keyboard shortcuts let you work faster by using key combinations instead of clic
 
 Save and Publish work even while you are typing, so you never have to click away first.
 
-### Editing Shortcuts
+### Editing shortcuts
 
 | Action | Windows | Mac |
 |--------|---------|-----|
@@ -143,7 +143,7 @@ Save and Publish work even while you are typing, so you never have to click away
 | Delete | Delete or Backspace | Delete or Backspace |
 | Move up/down among siblings | Alt + ↑ / ↓ | Option + ↑ / ↓ |
 
-### Selection and Navigation Shortcuts
+### Selection and navigation shortcuts
 
 | Action | Windows | Mac |
 |--------|---------|-----|
@@ -152,7 +152,7 @@ Save and Publish work even while you are typing, so you never have to click away
 | Move selection to a sibling, parent, or child | Arrow keys | Arrow keys |
 | Zoom the canvas | Ctrl + scroll | Cmd + scroll |
 
-### How Copy, Cut, and Paste Work
+### How copy, cut, and paste work
 
 - **Copy** puts the currently selected element on the clipboard, ready to be pasted.
 - **Duplicate** makes a copy right away, without needing to paste.
@@ -164,13 +164,13 @@ Save and Publish work even while you are typing, so you never have to click away
 
 ---
 
-## Tips for a Good Publishing Workflow
+## Tips for a good publishing workflow
 
-### 1. Save Early, Save Often
+### 1. Save early, save often
 
 Do not wait until you are "finished" to save. Save after every meaningful change. This protects you from losing work and gives you a checkpoint to undo back to if something goes wrong.
 
-### 2. Review Before Publishing
+### 2. Review before publishing
 
 Before hitting publish, do a final check:
 
@@ -179,15 +179,15 @@ Before hitting publish, do a final check:
 - **Click your links.** Make sure every button and link goes to the right place.
 - **Check your images.** Make sure images load and look correct at all sizes.
 
-### 3. Publish When Ready, Not When Perfect
+### 3. Publish when ready, not when perfect
 
 Your site does not have to be perfect to publish. You can always make updates and publish again later. A live site that is good enough is better than a draft that never goes live.
 
-### 4. Use Drafts for Big Redesigns
+### 4. Use drafts for big redesigns
 
 If you are making major changes to a live page, consider working on a separate draft page first. Once the new design is ready, you can swap it in. This way, your visitors never see a half-finished page.
 
-### 5. Keep a Checklist
+### 5. Keep a checklist
 
 Before each publish, run through a quick mental checklist:
 
@@ -199,7 +199,7 @@ Before each publish, run through a quick mental checklist:
 
 ---
 
-## Common Questions
+## Common questions
 
 ### What if I publish and then notice a mistake?
 

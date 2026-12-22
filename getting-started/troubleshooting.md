@@ -6,18 +6,18 @@ Every website owner runs into the occasional hiccup. The good news is that most 
 
 ---
 
-## Can't Log In
+## Can't log in
 
 If you are having trouble signing in to your WebNesting dashboard, try these steps in order.
 
-### Wrong Password
+### Wrong password
 
 1. On the sign-in page, select **Forgot password?**.
 2. Enter the email address you used to create your account.
 3. Check your email for a password reset link. The page shows the same confirmation for every address, so if no email arrives, check that you entered the address you signed up with.
 4. Click the link and create a new password.
 
-### Account Not Verified
+### Account not verified
 
 When you first create your account, WebNesting sends a verification email. If you have not verified your account yet, you will not be able to log in.
 
@@ -30,14 +30,14 @@ When you first create your account, WebNesting sends a verification email. If yo
 
 Sign-up refuses throwaway addresses, such as those from Mailinator or Guerrilla Mail. If the form says it cannot use your address, sign up with one you keep.
 
-### Two-Factor Authentication Issues
+### Two-factor authentication issues
 
 If you have two-factor authentication enabled and your authentication app is not working:
 
 1. Try using one of the **recovery codes** you were given when you first set up two-factor authentication.
 2. If you have lost your recovery codes too, Support can give your account back after you prove that it is yours. See [If You Are Locked Out, or Somebody Took Your Account](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
 
-### Browser Cache Problems
+### Browser cache problems
 
 Sometimes your browser holds onto old login information that causes issues.
 
@@ -48,11 +48,11 @@ Sometimes your browser holds onto old login information that causes issues.
 
 ---
 
-## Changes Not Appearing on the Live Site
+## Changes not appearing on the live site
 
 You made updates, but your visitors are still seeing the old version of your site. Here is what to check.
 
-### Changes Not Published Yet
+### Changes not published yet
 
 In WebNesting, **saving** and **publishing** are two different things. Saving stores your work as a draft that only you can see. Publishing makes it live for your visitors.
 
@@ -61,7 +61,7 @@ In WebNesting, **saving** and **publishing** are two different things. Saving st
 
 Your changes should now be live. For more details, see [Saving and publishing](../website-builder/saving-and-publishing.md).
 
-### Your Browser Is Showing a Cached Version
+### Your browser is showing a cached version
 
 Your browser sometimes stores a copy of your site to load it faster. After publishing changes, you might need to tell your browser to fetch the latest version.
 
@@ -72,7 +72,7 @@ If changes are not appearing, try a hard refresh to clear your browser's cache:
    - **On Mac:** Hold **Cmd + Shift** and press **R**
 2. The page should reload with your latest published changes.
 
-### CDN Cache Is Still Updating
+### CDN cache is still updating
 
 Your site uses a content delivery network that stores copies of your pages in different locations around the world. Every time you publish a page or save something your visitors see (a blog post, a product, a site setting, your theme), we clear those copies, so your changes usually show everywhere within about 20 seconds.
 
@@ -91,18 +91,18 @@ If a page still looks out of date after a minute, you can clear it yourself. A n
 
 ---
 
-## Images Not Loading
+## Images not loading
 
 If images on your site appear broken or are not showing up, here are the most common causes.
 
-### File Is Too Large
+### File is too large
 
 Every site has a maximum file size for uploads. If your image exceeds that limit, it will not upload or display properly.
 
 1. Each file can be up to 100 MB. A larger file is stopped before it uploads, with the message "That file is larger than 100 MB."
 2. If your image is too large, resize it using an image editor before uploading it again.
 
-### Unsupported File Format
+### Unsupported file format
 
 Images work best as **JPG**, **PNG**, **GIF**, **SVG**, or **WebP**. Other formats, such as HEIC from some phones, may upload but not show in a browser.
 
@@ -110,7 +110,7 @@ Images work best as **JPG**, **PNG**, **GIF**, **SVG**, or **WebP**. Other forma
 2. If it is not one of the supported formats, convert it to JPG or PNG using any image editing tool or free online converter.
 3. Upload the converted image to your **Files**.
 
-### Image Was Deleted from Files
+### Image was deleted from Files
 
 If you (or a team member) deleted an image from **Files**, any page that used that image will show a broken image.
 
@@ -123,11 +123,11 @@ If you (or a team member) deleted an image from **Files**, any page that used th
 
 ---
 
-## Page Looks Broken on Mobile
+## Page looks broken on mobile
 
 Your page looks great on a computer but something is off on a phone or tablet. Here is how to fix it.
 
-### Responsive Styles Not Set
+### Responsive styles not set
 
 If you designed your page on a desktop view and did not check how it looks on smaller screens, some elements may not fit properly.
 
@@ -138,7 +138,7 @@ If you designed your page on a desktop view and did not check how it looks on sm
 
 For a full walkthrough, see [Responsive design](../website-builder/responsive-design.md).
 
-### Content Is Too Wide for the Screen
+### Content is too wide for the screen
 
 Images, containers, or other elements set to a fixed width may overflow on narrow screens.
 
@@ -147,7 +147,7 @@ Images, containers, or other elements set to a fixed width may overflow on narro
 3. In the **Styles** panel, change its width to a percentage (like 100%) instead of a fixed pixel value.
 4. Check that the element now fits within the screen at all sizes.
 
-### Always Preview at Every Screen Size
+### Always preview at every screen size
 
 The builder's responsive preview is the best way to catch mobile issues before they go live.
 
@@ -160,11 +160,11 @@ The builder's responsive preview is the best way to catch mobile issues before t
 
 ---
 
-## Can't Find a Module or Feature
+## Can't find a module or feature
 
 You are looking for a feature -- like a blog, events calendar, or online store -- but it does not appear in your dashboard.
 
-### Module Not Enabled
+### Module not enabled
 
 Many features in WebNesting are provided by modules that you need to turn on.
 
@@ -174,7 +174,7 @@ Many features in WebNesting are provided by modules that you need to turn on.
 4. Once enabled, the module's item will appear in your site menu, and its blocks will become available in the builder.
 For more details, see [Modules and features](../dashboard/modules-and-features.md).
 
-### Feature Requires a Different Module
+### Feature requires a different module
 
 Some features are part of a specific module. For example, product listings require the Store module, and blog posts require the Article module.
 
@@ -184,11 +184,11 @@ Some features are part of a specific module. For example, product listings requi
 
 ---
 
-## Custom Domain Not Working
+## Custom domain not working
 
 You have connected a custom domain to your site, but it is not loading properly.
 
-### DNS Changes Are Still Propagating
+### DNS changes are still propagating
 
 When you update your domain's DNS records, the changes can take time to spread across the internet. This is completely normal.
 
@@ -196,7 +196,7 @@ When you update your domain's DNS records, the changes can take time to spread a
 2. During this time, your site may work on some networks but not others.
 3. Be patient -- this is a one-time wait. Once DNS propagation is complete, your domain will work reliably.
 
-### DNS Records May Be Incorrect
+### DNS records may be incorrect
 
 If your domain is still not working after 48 hours, double-check that your DNS records are set up correctly.
 
@@ -207,7 +207,7 @@ If your domain is still not working after 48 hours, double-check that your DNS r
 
 Step-by-step guides: [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md), with a guide for GoDaddy, Namecheap, Cloudflare, Squarespace Domains, IONOS and Porkbun.
 
-### SSL Certificate Is Still Being Set Up
+### SSL certificate is still being set up
 
 After your DNS connects successfully, WebNesting automatically sets up an SSL certificate so your site loads securely. This process may take a few minutes.
 
@@ -219,11 +219,11 @@ After your DNS connects successfully, WebNesting automatically sets up an SSL ce
 
 ---
 
-## Accidentally Deleted Something
+## Accidentally deleted something
 
 We have all been there. Here is what you can do depending on the situation.
 
-### Just Happened in the builder
+### Just happened in the builder
 
 If you just deleted something and are still in the builder, undo it right away.
 
@@ -231,7 +231,7 @@ If you just deleted something and are still in the builder, undo it right away.
 2. The deleted element will reappear.
 3. You can press undo multiple times to go back several steps.
 
-### Already Saved or Published
+### Already saved or published
 
 If you saved or published after deleting something and can no longer undo it:
 
@@ -244,7 +244,7 @@ If you saved or published after deleting something and can no longer undo it:
 
 ---
 
-## "This Is Being Updated Right Now" Message
+## "This Is Being Updated Right Now" message
 
 We are restoring your site or workspace data from a backup, for example after you asked support to bring back deleted content. A restore takes a few minutes, and the message names the seconds left.
 
@@ -255,11 +255,11 @@ What you tried during the restore was not saved, so do it again after the wait. 
 
 ---
 
-## Builder Loading Slowly
+## Builder loading slowly
 
 The builder feels sluggish or takes a long time to load. Here is how to speed things up.
 
-### Use a Supported Browser
+### Use a supported browser
 
 The builder works best on the latest version of these browsers:
 
@@ -270,7 +270,7 @@ The builder works best on the latest version of these browsers:
 
 If you are using an older browser or one not listed here, updating or switching may solve the problem.
 
-### Optimize Your Images
+### Optimize your images
 
 Pages with many large images take longer to load in the builder.
 
@@ -280,7 +280,7 @@ Pages with many large images take longer to load in the builder.
 
 For more on managing images, see [Files](../dashboard/media-library.md).
 
-### Clear Your Browser Cache
+### Clear your browser cache
 
 Old cached files can sometimes slow things down.
 
@@ -288,7 +288,7 @@ Old cached files can sometimes slow things down.
 2. Close the browser completely.
 3. Reopen it and load the builder again.
 
-### Check Your Internet Connection
+### Check your internet connection
 
 A slow or unstable internet connection will affect how quickly the builder responds.
 
@@ -300,11 +300,11 @@ A slow or unstable internet connection will affect how quickly the builder respo
 
 ---
 
-## How to Contact Support
+## How to contact support
 
 If you have tried the steps in this guide and are still stuck, our support team is here to help.
 
-### What to Include in Your Support Request
+### What to include in your support request
 
 When reaching out, the more information you provide, the faster we can help.
 
@@ -313,7 +313,7 @@ When reaching out, the more information you provide, the faster we can help.
 3. **Screenshots** -- a picture is worth a thousand words. Capture what you see on your screen.
 4. **Steps you have already tried** -- let us know what you have done so far so we do not repeat the same troubleshooting.
 
-### How to Reach Us
+### How to reach us
 
 Select the **⋮** menu in the top bar, then **Talk to a Person…**, or email support@webnesting.com. A person sends the first answer within one business day. See [Getting help](../account/getting-help.md) for the hours and what to write.
 
@@ -321,7 +321,7 @@ Select the **⋮** menu in the top bar, then **Talk to a Person…**, or email s
 
 ---
 
-## Next Steps
+## Next steps
 
 Now that you know how to handle the most common issues, here are some guides that can help you avoid problems in the first place:
 

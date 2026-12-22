@@ -6,7 +6,7 @@ Sometimes you need to change a page's web address, or you want to point an old a
 
 ---
 
-## What Redirects Are and Why You Would Use Them
+## What redirects are and why you would use them
 
 A redirect is like a forwarding address for a web page. When someone visits the old address, they are automatically sent to the new one. This happens instantly and silently -- the visitor may not even notice.
 
@@ -20,7 +20,7 @@ Here are some common reasons to use redirects:
 
 ---
 
-## Viewing Existing Redirects
+## Viewing existing redirects
 
 You can see all the redirects currently set up on your site. On a free site that is not live yet, the page says "Works once your site is live." You can add and save redirects now, and they start working when you go live.
 
@@ -38,7 +38,7 @@ You can see all the redirects currently set up on your site. On a free site that
 
 ---
 
-## Creating a New Redirect
+## Creating a new redirect
 
 Setting up a new redirect takes just a minute.
 
@@ -48,7 +48,7 @@ Setting up a new redirect takes just a minute.
 
 ![The New Redirect form with an input path, an output page and the Type list ringed](../images/dashboard/url-redirects-new-redirect.png)
 
-### Setting the Input Path (Old Address)
+### Setting the input path (old address)
 
 This is the address you want to redirect away from -- the old or incorrect URL.
 
@@ -62,7 +62,7 @@ To cover a whole section at once, tick **Also match every address under this pat
 
 A rule for one exact address always wins over a rule that covers a whole section. Of two section rules, the more specific one wins.
 
-### Setting the Output (Where It Goes)
+### Setting the output (where it goes)
 
 This is where visitors will be sent when they visit the old address.
 
@@ -71,7 +71,7 @@ This is where visitors will be sent when they visit the old address.
    - **An external website:** Choose **External URL**, then enter the full web address, like `https://www.example.com/page`. The address must start with `https://` or `http://`, and it can be at most 255 characters long. WebNesting refuses an address such as `example.com/page` and tells you why.
    - **An address on this site:** Choose **An address on this site**, then type the path, like `/fr/menu`. Use it to send visitors to a page in one language, or to an address that is not a page. The path starts with `/` and keeps its own language prefix. This target needs a 301 or 302 redirect. WebNesting refuses a target that would loop back to the old address and asks you to choose another.
 
-### Choosing the Redirect Type
+### Choosing the redirect type
 
 WebNesting offers four types. Here is what each one means in plain terms:
 
@@ -87,7 +87,7 @@ WebNesting offers four types. Here is what each one means in plain terms:
 
 > **Note:** **Alias** works only for a page on your site. When you choose **External URL**, the type switches to **302 - Temporarily Moved**, and you can change it to **301 - Permanently Moved**.
 
-### Saving the Redirect
+### Saving the redirect
 
 1. After filling in all the fields, click **Create Redirect**.
 2. The redirect takes effect immediately and appears at the top of your redirects list.
@@ -96,7 +96,7 @@ WebNesting offers four types. Here is what each one means in plain terms:
 
 ---
 
-## Editing a Redirect
+## Editing a redirect
 
 You can change any redirect at any time.
 
@@ -113,7 +113,7 @@ The updated redirect takes effect immediately.
 
 ---
 
-## Deleting a Redirect
+## Deleting a redirect
 
 If a redirect is no longer needed, you can remove it.
 
@@ -128,9 +128,9 @@ Once deleted, visitors who go to the old source URL will no longer be redirected
 
 ---
 
-## Common Use Cases and Tips
+## Common use cases and tips
 
-### Renamed a Page
+### Renamed a page
 
 **Situation:** You changed your "About Us" page URL from `/about-us` to `/about`.
 
@@ -140,7 +140,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### Deleted a Page
+### Deleted a page
 
 **Situation:** You removed your "Promotions" page but do not want visitors to hit a dead end.
 
@@ -148,7 +148,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### Moved Content to a Different Website
+### Moved content to a different website
 
 **Situation:** Your blog now lives on a separate site at `https://blog.example.com`.
 
@@ -156,7 +156,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### Temporary Maintenance
+### Temporary maintenance
 
 **Situation:** You are redesigning your "Services" page and want to send visitors to a temporary "Coming Soon" page.
 
@@ -164,7 +164,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### Retired a Whole Section
+### Retired a whole section
 
 **Situation:** You closed your old help center. Every address under `/support` is gone, and you do not want search engines to keep them.
 
@@ -172,7 +172,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### Keeping a Short Address Alive
+### Keeping a short address alive
 
 **Situation:** You hand out `/welcome` on printed cards, but the real content lives on your homepage, and you want the short address to keep working without the URL changing when someone visits it.
 
@@ -180,7 +180,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ---
 
-### General Tips
+### General tips
 
 - **Use permanent redirects unless you have a specific reason not to.** Permanent redirects are better for search engine ranking and are the correct choice in the vast majority of cases.
 - **Do not create redirect chains.** A redirect chain is when URL A redirects to URL B, which redirects to URL C. This slows things down and can confuse search engines. Always point the source directly to the final destination.

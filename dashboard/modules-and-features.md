@@ -8,7 +8,7 @@ Your site starts with the basics: pages, media uploads, and user management. Whe
 
 ---
 
-## What Are Modules?
+## What are modules?
 
 A module is a feature pack that adds a whole new section to your website. For example, the Articles module gives you everything you need to run a blog. The E-Commerce module lets you sell products online.
 
@@ -16,7 +16,7 @@ Your site plan includes module slots, and each module you turn on takes some of 
 
 ---
 
-## Viewing Available Modules
+## Viewing available modules
 
 To see all the modules you can add to your site:
 
@@ -36,7 +36,7 @@ If you cannot see your workspace's billing, the page shows a card for each modul
 
 ---
 
-## The Language Module
+## The language module
 
 **Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
 
@@ -44,7 +44,7 @@ When you turn it off, your site shows one language. Addresses such as `/fr/about
 
 ---
 
-## The Micro Sites Module
+## The micro sites module
 
 **Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add micro sites in **Micro sites** in **Settings**. See [Micro sites](micro-sites.md).
 
@@ -52,7 +52,7 @@ When you turn it off, your site shows the main site only. Your micro sites and t
 
 ---
 
-## How to Enable a Module
+## How to enable a module
 
 1. Go to **Settings** > **Modules** in your site menu.
 2. Pick the module in the module list.
@@ -69,7 +69,7 @@ Once a module is enabled, new menu items will appear in your dashboard. For exam
 
 ---
 
-## How to Disable a Module
+## How to disable a module
 
 If you no longer need a module:
 
@@ -89,7 +89,7 @@ The module frees its slots at once. It moves to **Turned-Off Modules**, under th
 
 ---
 
-## Module Pricing
+## Module pricing
 
 Each paid Websites plan includes module slots: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. A module takes slots on the site that uses it. An extra slot costs $8 a month.
 
@@ -107,7 +107,7 @@ Here is how it works:
 
 ---
 
-## Available Modules
+## Available modules
 
 Here is a summary of each module you can add to your site.
 
@@ -122,7 +122,7 @@ What you get when you enable it:
 - **Article List** and **Article Detail** blocks in the website builder, to show your posts on your site
 - An article type for each post: **Article**, **News Article** or **Blog Posting**
 
-### E-Commerce (Store)
+### E-Commerce (store)
 
 **Cost:** 4 module slots
 
@@ -145,7 +145,7 @@ What you get when you enable it:
 - **Event List** and **Event Detail** blocks in the website builder
 - Tools for adding event details like dates, times, and descriptions
 
-### Event Showings and Ticketing
+### Event showings and ticketing
 
 When you enable the Events module, you also get support for event showings and ticketing. This lets you:
 
@@ -167,7 +167,7 @@ Events are laid out the way concert halls and venues show them, in your theme's 
 - A ticket with an on-sale date in the future shows **On sale** with that date until sales open. A ticket with no link shows **No ticket needed**, which suits a free event.
 - Each event's page uses the **Event** layout. The Event Detail block is already on it, so a new event's page shows its details with nothing more to add. Set the page's **Layout** to **Event** to use it.
 
-### Email Marketing (Workspace Product)
+### Email Marketing (workspace product)
 
 **Monthly cost:** $19, $59 or $99 a month, by the emails you send
 
@@ -269,7 +269,7 @@ The notice goes away when a message gets through.
 
 > **Tip:** When both Forms and Email Marketing are enabled, form submissions automatically flow into your marketing contacts. This is one of the easiest ways to grow your email list.
 
-### API Access (Workspace Product)
+### API access (workspace product)
 
 **Monthly cost:** Free, or $19, $49 or $129 a month by the requests and data you need
 
@@ -310,7 +310,7 @@ A few things worth knowing:
 
 ---
 
-## What Happens When You Enable a Module
+## What happens when you enable a module
 
 When you turn on a module, a few things happen right away:
 

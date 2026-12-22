@@ -6,7 +6,7 @@ WebNesting bills with plans and prepaid credits. You pick a plan for each part o
 
 ---
 
-## Understanding Your Bill
+## Understanding your bill
 
 Your bill has two kinds of charges:
 
@@ -17,7 +17,7 @@ You pay in advance. Nothing is billed after the month, unless your workspace has
 
 ---
 
-## What Is Included
+## What is included
 
 Each plan includes an amount that starts over on the 1st of every month. It is your **included amount**. The **Usage** page shows it as **Included This Month**: what you used, what is left, and **Past included amount** when you are past it. When nothing is left, the line says **Used up**. Credits you bought never add to "what is left". They only pay once the included amount is gone.
 
@@ -27,7 +27,7 @@ A member who cannot manage billing can ask to use **Go Live**. The people who ma
 
 ---
 
-## What Counts as Usage
+## What counts as usage
 
 ### Pages
 
@@ -97,7 +97,7 @@ Buying credits, moving to a bigger plan, or the 1st of the month lifts each limi
 
 ---
 
-## Module Pricing
+## Module pricing
 
 Each paid Websites plan includes module slots: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. A module takes slots on the site that uses it. An extra slot costs $8 a month.
 
@@ -114,13 +114,13 @@ Marketing, Helpdesk, Tasks and API are workspace plans, not site modules. See [W
 
 ---
 
-## How Billing Works
+## How billing works
 
-### Monthly Billing Cycle
+### Monthly billing cycle
 
 Your billing month is the calendar month. Every plan and add-on renews in one charge on the 1st, to your saved card. Bills are paid through your WebNesting account using a credit or debit card.
 
-### Pro-Rated Charges
+### Pro-rated charges
 
 You are never charged for time you did not use. A new plan or add-on is charged for the time left in the month, down to the second, and you get the matching share of what it includes.
 
@@ -132,17 +132,17 @@ You are never charged for time you did not use. A new plan or add-on is charged 
 
 If you turn a site module off, it becomes read-only and frees its slots. Nothing deletes its records on a timer. See [Modules and features](modules-and-features.md#how-to-disable-a-module). A workspace product gives you a choice when you turn it off: see [Workspace products](workspace-products.md#disabling-a-product).
 
-### Cancel a Plan and Where We Sell
+### Cancel a plan and where we sell
 
 To stop a Marketing, Helpdesk, Tasks or API plan, select **Cancel Plan** on its row under **Your Plans** on the **Billing** page. The plan runs to the end of the month you paid for. Until then, select **Keep Plan** to undo the cancel. See [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan). To end every plan, live website and trial at once, select **Cancel Everything** under **Your Plans**. See [Cancel everything](../account/usage-and-billing.md#cancel-everything).
 
 Paid plans, free trials and credits are for billing addresses in the United States for now. See [Where paid plans are available](../account/usage-and-billing.md#where-paid-plans-are-available).
 
-### Payment Processing
+### Payment processing
 
 The card fee is part of the price, so new invoices have no separate processing fee line. An older invoice that was sent with a processing fee still shows it, and you pay the total that invoice was sent with.
 
-### Late Payments
+### Late payments
 
 If your card does not pay on the 1st, everything keeps working for 7 days. We try the card again on days 1, 3, 5 and 7 and email you each time. You can pay the invoice yourself at any time. After day 7, your paid plans go on hold, your site shows a "not available" page and nothing is deleted. Paying the invoice brings everything back at once. An unpaid renewal invoice is cancelled on the next 1st, and picking a plan again on the site's plan card brings the site back. The details, and what a lapsed site shows, are in [Usage and billing](../account/usage-and-billing.md#if-a-renewal-payment-fails).
 
@@ -156,7 +156,7 @@ A pause deletes nothing. During a pause you can still sign in and work in your d
 
 ---
 
-## Viewing Your Billing
+## Viewing your billing
 
 To see your current and past bills:
 
@@ -272,23 +272,23 @@ You need permission to manage billing in the workspace to see the **Promotion co
 
 ---
 
-## Tips for Managing Costs
+## Tips for managing costs
 
-### Use What Your Plans Include
+### Use what your plans include
 
 Your included amounts start over on the 1st, and unused included amounts do not carry over. Credits do. Check **Included This Month** on the **Usage** page now and then to see whether a smaller or bigger plan would fit.
 
-### Only Turn On Add-ons You Need
+### Only turn on add-ons you need
 
 Each feature add-on and each extra module slot adds to your monthly bill. If you are not using one, turn it off.
 
 > **Note:** Turning off a module makes it read-only and frees its slots. Its records stay until you choose **Delete records**. Turn the module back on to work in it again. See [Modules and features](modules-and-features.md#how-to-disable-a-module).
 
-### Keep Website Bandwidth Low
+### Keep website bandwidth low
 
 To keep a site under its included bandwidth, keep your videos short and upload them at 1080 lines or fewer. Check **Files that sent the most** on the **Usage** page now and then. See [Website bandwidth](#website-bandwidth).
 
-### Manage Your Files
+### Manage your files
 
 Storage can fill up if you upload large files. To keep room in your pool:
 
@@ -296,13 +296,13 @@ Storage can fill up if you upload large files. To keep room in your pool:
 - Resize large images before uploading. Photos straight from a camera can be 5-10 MB each, but a web-optimized version at 200-500 KB looks just as good on screen.
 - Remove duplicate files.
 
-### Turn On Auto Top-Up
+### Turn on auto top-up
 
 With auto top-up, a site that uses all its bandwidth or a campaign that uses all its emails keeps going, because we add credits to your balance when it runs out. See [Credits](../account/usage-and-billing.md#credits).
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - **[Modules and features](modules-and-features.md)**: Learn more about each module and how to enable or disable them.
 - **[Files](media-library.md)**: Learn how to manage your uploaded files and keep storage under control.

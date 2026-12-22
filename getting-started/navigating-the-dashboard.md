@@ -8,13 +8,13 @@ This guide will walk you through every part of the site Dashboard so you always 
 
 ---
 
-## The Dashboard Home Screen
+## The dashboard home screen
 
 When you log in, the first thing you see is the Dashboard home screen. It shows a collection of **widgets** -- small panels that each display a different piece of useful information about your site.
 
 ![The Dashboard home screen with widgets](../images/getting-started/admin-dashboard.png)
 
-### What the Widgets Show
+### What the widgets show
 
 Here are the types of widgets you may see on your home screen:
 
@@ -27,7 +27,7 @@ Here are the types of widgets you may see on your home screen:
 
 Each widget shows only what your role allows. If your role does not include a widget's information, the widget shows a lock and a short message instead. A workspace admin can turn it on under **Roles**. In **Site Stats**, you see only the counts your role allows.
 
-### Customizing Your Dashboard
+### Customizing your dashboard
 
 You can personalize which widgets appear and how they are arranged:
 
@@ -41,7 +41,7 @@ You can personalize which widgets appear and how they are arranged:
 
 ---
 
-## The Top Toolbar
+## The top toolbar
 
 The toolbar runs across the top of every page. It holds the controls you reach for most.
 
@@ -67,13 +67,13 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 ---
 
-## The Left Sidebar Navigation
+## The left sidebar navigation
 
 The left sidebar is your main way to get around the Dashboard. It contains links to every section of your site management tools.
 
 The sidebar belongs to a workspace, so it only appears once you are inside one. Pages outside a workspace -- your home page listing all your workspaces, and your account pages -- use the full width with no sidebar. To reach your profile or security settings from anywhere, click your avatar (top right) and choose **Manage Account**.
 
-### How the Sidebar Works
+### How the sidebar works
 
 The sidebar has two parts: a narrow **icon rail** that is always visible, and a **panel** that opens beside it with the links for whichever area you are in.
 
@@ -83,7 +83,7 @@ The sidebar has two parts: a narrow **icon rail** that is always visible, and a 
 
 On phones and tablets, tap a rail icon to open its panel, then tap a link or tap outside the panel to close it.
 
-### What Is on the Rail
+### What is on the rail
 
 - **Home** -- Your dashboards: **Personal**, one group per team, then **Workspace**, and **All dashboards** for the **Reports** page. See [Dashboards and Reports](../dashboard/dashboards-and-reports.md). Recent activity is in **Settings** > **Activity Log**; your other workspaces open from the **WebNesting logo**.
 - **Sites** -- Every site in the workspace; expand one to reach that site's own menu
@@ -99,7 +99,7 @@ When you open a site from **Sites**, the panel changes to that site's own menu. 
 
 ---
 
-## Dashboard Sections at a Glance
+## Dashboard sections at a glance
 
 ### Pages
 
@@ -251,7 +251,7 @@ This section is mainly useful for troubleshooting if something does not seem rig
 
 ---
 
-## Switching Between Sections
+## Switching between sections
 
 Moving between sections is straightforward:
 
@@ -263,7 +263,7 @@ You can also navigate using any links within the page content. For example, clic
 
 ---
 
-## Quick Reference: Finding What You Need
+## Quick reference: Finding what you need
 
 | I want to... | Go to... |
 |--------------|----------|
@@ -285,7 +285,7 @@ You can also navigate using any links within the page content. For example, clic
 
 ---
 
-## Next Steps
+## Next steps
 
 Now that you know your way around the Dashboard, you are ready to start building. Here are some suggestions:
 

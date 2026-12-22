@@ -6,7 +6,7 @@ The Helpdesk gives your workspace a complete customer support system. Use it to 
 
 ---
 
-## What Is the Helpdesk?
+## What is the Helpdesk?
 
 Think of the Helpdesk as your team's support command center. When a customer needs help, a ticket is created. Your team can see all incoming requests in one place, assign them to the right people, and track every conversation until the issue is resolved.
 
@@ -20,7 +20,7 @@ Beyond ticket management, the Helpdesk includes a knowledge base where you can p
 
 ---
 
-## Your Helpdesk Inbox
+## Your Helpdesk inbox
 
 The inbox is the main view of the Helpdesk. It shows all your support tickets in one place, like a shared email inbox for your whole team.
 
@@ -59,7 +59,7 @@ When you open the Helpdesk, you land on **Open** so you see live work first.
 
 The number beside **Unclaimed** in the menu is how many there are across the workspace, and each of your teams further down the menu carries its own count too. That lets a team lead see just their own pile without changing any filters. Assigning a ticket to someone takes it out of the list straight away, and every count drops at the same time.
 
-### Saved Views
+### Saved views
 
 If you find yourself applying the same filters often, you can save them as a view for quick access. For example, you might create a saved view for "My Open Tickets" or "Urgent Unassigned Tickets." Click **Filters**, set them, then click **Save as View…**. Your saved views are in the side menu under **My tickets**, so you can switch between them with one click.
 
@@ -67,7 +67,7 @@ If you find yourself applying the same filters often, you can save them as a vie
 
 ---
 
-## Creating a Ticket
+## Creating a ticket
 
 There are several ways a ticket can be created:
 
@@ -75,7 +75,7 @@ There are several ways a ticket can be created:
 - **By email** -- When a customer emails one of your Helpdesk inboxes, a ticket opens in your list. See [Connecting Your Email](#connecting-your-email).
 - **From a form on your website** -- A form on a connected site can open a ticket each time someone fills it in. See [Turning a Form on Your Site Into a Ticket](#turning-a-form-on-your-site-into-a-ticket).
 
-### Ticket Fields
+### Ticket fields
 
 When you click **+ New Ticket**, you fill in:
 
@@ -96,11 +96,11 @@ When the ticket is open, set these in its sidebar:
 
 ---
 
-## Managing Tickets
+## Managing tickets
 
 Once a ticket is in the inbox, you and your team can manage it through its lifecycle.
 
-### Ticket Statuses
+### Ticket statuses
 
 Every ticket has a status that shows where it is in the support process:
 
@@ -112,7 +112,7 @@ Every ticket has a status that shows where it is in the support process:
 
 To change a ticket's status, open the ticket and select the new status from the status dropdown. Update the status as you make progress so your team always knows where things stand.
 
-### Customizing Statuses and Categories
+### Customizing statuses and categories
 
 Every status belongs to a **category**, and each category **counts as** one of three things: **Open** (still being worked on -- shows in the Open tab and your team's counts), **Done** (resolved), or **Closed** (finished without being resolved, like a duplicate). Tickets whose status counts as Done or Closed appear in the **Closed** tab.
 
@@ -127,7 +127,7 @@ If you also use Tasks, a category can be shared by both: tick **Also use in Task
 
 ![The Statuses tab with the ticket statuses above and their categories below](../images/dashboard/helpdesk-settings-statuses.png)
 
-### Setting Priority
+### Setting priority
 
 Priority tells your team how urgently a ticket needs attention:
 
@@ -138,7 +138,7 @@ Priority tells your team how urgently a ticket needs attention:
 
 You can set or change the priority when creating a ticket or at any time while managing it.
 
-### Assigning Tickets
+### Assigning tickets
 
 You can assign a ticket to a specific team member or to a team:
 
@@ -163,7 +163,7 @@ When a teammate has the same ticket open, their picture shows at the top of the 
 
 > **Tip:** Use watchers when a manager wants to keep an eye on a high-priority ticket, or when a team member from another department has related context.
 
-### Checking Who Sent an Email
+### Checking who sent an email
 
 Each customer email in a ticket has a small mark after the sender's name. It shows whether the sender's email server proved that the email came from the address it shows. Point at the mark, or move to it with the Tab key, to read the details.
 
@@ -182,7 +182,7 @@ The Helpdesk reads only the checks of the server that received the email for you
 
 Your team's replies and internal notes have no mark.
 
-### Reading a Customer's Email
+### Reading a customer's email
 
 A customer's email shows in the ticket with the layout and pictures the sender gave it.
 
@@ -200,7 +200,7 @@ If an email cannot be shown, you still see the start of its text and a **Downloa
 
 ---
 
-## Replying to Tickets
+## Replying to tickets
 
 Communication on a ticket happens through comments. There are two types:
 
@@ -208,7 +208,7 @@ Communication on a ticket happens through comments. There are two types:
 
 Replies are visible to the customer. Use these to respond to the customer's question, provide a solution, ask for more information, or share updates on progress.
 
-### Internal Notes
+### Internal notes
 
 Internal notes are visible only to your team. The customer never sees them. Use internal notes to discuss the issue with teammates, share background information, leave instructions for the next person who works on the ticket, or document your troubleshooting steps.
 
@@ -220,7 +220,7 @@ To copy a colleague or another person on a reply, click **CC** and type their em
 
 > **Important:** Double-check whether you are writing a reply or an internal note before sending. Replies are visible to the customer, so make sure internal discussions stay in internal notes.
 
-### When a Reply Was Not Sent
+### When a reply was not sent
 
 A reply can be saved in the conversation while its email does not leave. It then has a red **Not sent** label, and the reason is under it. For example, the workspace reached a sending limit, or the customer's address was not accepted.
 
@@ -238,7 +238,7 @@ A reply never leaves without a file you attached to it. When we cannot send one 
 - The file is not in your files any more. Delete the reply, write it again and attach the file.
 - We could not read the file. Click **Send Again** in a few minutes.
 
-### When a Customer's Reply Opens a New Ticket
+### When a customer's reply opens a new ticket
 
 An email to a ticket's reply address joins that ticket when it comes from the customer, from a person copied on the ticket, from someone who wrote on the ticket, or from a member of your workspace. Any other email to that address opens a new ticket, so a stranger never reads along on your customer's ticket. The same rule applies to an email that comes to your Helpdesk address or a connected mailbox and answers one of the ticket's emails. We keep the text and the files of the email in every case. A line in the new ticket's activity says why:
 
@@ -248,13 +248,13 @@ An email to a ticket's reply address joins that ticket when it comes from the cu
 
 An email that does not become a ticket at all, for example one with no sender address, gets a line in your workspace's activity log with its sender and subject.
 
-### Editing and Deleting Your Notes
+### Editing and deleting your notes
 
 To fix or remove an internal note you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. An edited note is marked **edited**, and anyone you newly @-mention while editing is notified. Deleting asks you to confirm and can't be undone.
 
 Once a reply is sent, you can't edit or delete it, so the ticket always matches what's in the customer's inbox. Messages from the customer can't be changed either. You can edit or delete your own notes, and your own replies that show **Not sent**.
 
-### Attaching Files to a Reply
+### Attaching files to a reply
 
 You can send files with a reply, just like in Gmail or Outlook:
 
@@ -271,11 +271,11 @@ A few things to know:
 - A reply you did not send stays on its own ticket. Open another ticket, or close this one, and your text and files are there when you come back. Select **Discard** above the box to remove them. A new ticket you did not finish is kept the same way.
 - Your text is kept until you close the browser tab. The browser asks first. A message with files is also saved as a **draft** in the conversation: send, edit (from its **⋮** menu), or discard it there. Only the person who wrote a draft can send or discard it, since it goes out under their name.
 
-### Ticket Files (Internal)
+### Ticket files (internal)
 
 The ticket sidebar has a **Files** section for attaching workspace files to the ticket itself — reference material, logs, screenshots for your team. These are internal only and are **never emailed** to the customer. Remove one anytime with the **×** next to it.
 
-### Link and Merge Tickets
+### Link and merge tickets
 
 Link tickets that belong together. Merge a duplicate into the ticket it repeats.
 
@@ -304,11 +304,11 @@ If you link two tickets a second time, or unlink tickets that are not linked, yo
 
 When a parent has open children, the box **Close the N child tickets too** appears under **Status**. Tick it before you close the parent.
 
-### Linked Tasks
+### Linked tasks
 
 If your workspace also has **Tasks**, you can turn a ticket into work for your team. Click **+ Create Linked Task** in the ticket, pick a project, and click **Create** -- the task is named after the ticket and linked to it. Linked tasks show in the ticket just like a task's subtasks: status, project, priority, assignee, and due date, which you can change right there, or tick the circle to complete the task. Click a task's name to open it.
 
-### Time on Tickets
+### Time on tickets
 
 The ticket sidebar has a **Time Tracked** section, so you can record how long a ticket took -- handy for billing support hours or seeing where your team's time goes.
 
@@ -319,17 +319,17 @@ You can change or delete only your own time; workspace admins can change anyone'
 
 ---
 
-## Using Teams
+## Using teams
 
 Teams let you organize your support staff into groups based on their specialties or responsibilities. For example, you might have a "Technical Support" team, a "Billing" team, and a "Sales" team.
 
-### Why Use Teams
+### Why use teams
 
 - **Route tickets to the right people** -- Assign tickets to a team so the right group sees them
 - **Shared responsibility** -- Any member of a team can pick up tickets assigned to that team
 - **Better organization** -- Filter your inbox by team to see only the tickets relevant to your group
 
-### Creating a Team
+### Creating a team
 
 1. In your workspace, open **Settings**, then **Teams**. Teams are shared by your whole workspace, so they are not in the Helpdesk settings.
 2. Click **+ Add Team**.
@@ -339,7 +339,7 @@ Teams let you organize your support staff into groups based on their specialties
 
 Once created, you can assign tickets to the team. Any member of that team can view and work on the assigned tickets.
 
-### Team Widgets on Your Dashboard
+### Team widgets on your dashboard
 
 Three widgets show a team's work on your workspace dashboard. Add them from **+ Add Widget**, then open the widget's settings and pick a **Team**. The list holds only the teams you can see, and **My team** is the default.
 
@@ -349,11 +349,11 @@ Three widgets show a team's work on your workspace dashboard. Add them from **+ 
 
 ---
 
-## SLA Policies
+## SLA policies
 
 SLA stands for Service Level Agreement. In the Helpdesk, SLA policies let you set goals for how quickly your team should respond to and resolve tickets. Think of them as response time targets that help you keep your support quality consistent.
 
-### What SLA Policies Track
+### What SLA policies track
 
 Each SLA policy defines two types of time targets:
 
@@ -362,7 +362,7 @@ Each SLA policy defines two types of time targets:
 
 The right side of a ticket shows the time that counts now. Until someone answers, it is **First Answer Due**. After the first answer, it is **Resolution Due**. A time that has passed is red.
 
-### Setting Up SLA Policies
+### Setting up SLA policies
 
 1. Go to the **SLA Policies** tab in the Helpdesk settings.
 2. Click **+ Add Policy**.
@@ -377,7 +377,7 @@ Your workspace starts with a **Default SLA** policy that already gives the most 
 
 You can also adjust per-priority targets directly from the policy list without opening the full form: click **Targets** next to any policy to expand its priority ladder inline, change the hours, then click **Save Targets**.
 
-### Business Hours
+### Business hours
 
 SLA targets can be counted in business hours rather than around the clock. This means if a ticket comes in at 5:00 PM on Friday and your office opens at 9:00 AM on Monday, the SLA clock does not count the weekend.
 
@@ -405,11 +405,11 @@ If you leave **Only count time while we're open** switched off, the SLA clock ru
 
 ---
 
-## Canned Responses
+## Canned responses
 
 Canned responses are pre-written replies you can save and reuse when responding to tickets. They save time on common questions and help your team give consistent answers.
 
-### Creating a Canned Response
+### Creating a canned response
 
 1. Go to the **Canned Responses** tab in the Helpdesk settings.
 2. Click **+ Add Response**.
@@ -417,7 +417,7 @@ Canned responses are pre-written replies you can save and reuse when responding 
 4. Write the response text in **Body**. Type `{{` anywhere in the body to insert a placeholder that fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language.
 5. Click **Save Response**.
 
-### Using a Canned Response
+### Using a canned response
 
 When replying to a ticket, open the **Canned Responses** menu below the reply box and pick a response. Type in the menu's search box to find one by its name or its shortcut. The response text goes into your reply with any placeholders already filled in from that ticket -- the customer's name, the ticket number, your name -- so what you see is what will be sent. You can still edit it before sending.
 
@@ -427,13 +427,13 @@ When replying to a ticket, open the **Canned Responses** menu below the reply bo
 
 ---
 
-## Knowledge Base
+## Knowledge base
 
 The knowledge base holds the help articles that answer common questions. When customers can find answers on their own, they do not need to submit a ticket.
 
 Knowledge base articles live on your websites. When Helpdesk is on, each of your sites gets a **Knowledge Base** module. Each article is a page of that site, so it has its own web address and can show in your site menus. An article page shows your site's header and footer, like your other pages, so visitors can get back to the rest of your site.
 
-### Writing an Article
+### Writing an article
 
 1. Open your site in the workspace, then click **Pages** in the site menu and choose **Knowledge Bases**.
 2. Click **+ New Knowledge Base**.
@@ -444,7 +444,7 @@ Knowledge base articles live on your websites. When Helpdesk is on, each of your
 
 The **Knowledge Base** list shows each article with its **Updated** date and **Status**.
 
-### Organizing Articles
+### Organizing articles
 
 Articles nest under other pages the way pages do. Use a parent page, such as a "Help Center" page, to group related articles.
 
@@ -452,11 +452,11 @@ Articles nest under other pages the way pages do. Use a parent page, such as a "
 
 ---
 
-## Site Connections
+## Site connections
 
 You can connect your websites to the Helpdesk. A connected site can send form submissions to your ticket list.
 
-### Connecting a Site
+### Connecting a site
 
 1. Click **Site Connections** in the Helpdesk menu.
 2. Click **Connect Site**.
@@ -466,7 +466,7 @@ You can connect your websites to the Helpdesk. A connected site can send form su
 
 The **Connected Sites** list shows each site with its **Active** and **Widget** status and the date it was **Connected**. A connected site can also turn a form into a ticket, as described below.
 
-### Turning a Form on Your Site Into a Ticket
+### Turning a form on your site into a ticket
 
 A form on your website -- a contact form, a support request form, a "get a quote" form -- can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
 
@@ -491,7 +491,7 @@ A contact made this way is not signed up for your marketing email. It counts tow
 
 ---
 
-## Connecting Your Email
+## Connecting your email
 
 There are **six options** for email in Helpdesk. Five of them bring your mail in, and Option 4 lets you send from your own domain. They range from "zero DNS, working in 30 seconds" to "fully branded on your own infrastructure." The wizard at **Settings → Email → + Add Inbox** walks you through whichever path fits.
 
@@ -571,7 +571,7 @@ The import window shows how many emails it could not read, as **not read**. Clic
 
 When available, the flow is identical to Gmail OAuth — pick **Outlook** as the inbound source (it covers Microsoft 365 too), authorize through Microsoft, and replies thread cleanly through your existing Outlook conversations.
 
-### Option 3: Your Own Subdomain
+### Option 3: Your own subdomain
 
 Best for: **you're setting up a brand-new branded support address, you don't want to give us OAuth into your main mailbox, and you want your apex domain (`example.com`) email completely untouched.**
 
@@ -612,7 +612,7 @@ Best for: **branded outbound replies + required for marketing campaigns from you
 
 This is the **strongest option for trust and deliverability**, but it does require DNS access.
 
-### Option 5: IMAP / SMTP (Other Providers)
+### Option 5: IMAP / SMTP (other providers)
 
 For Zoho, FastMail, ProtonMail (via Bridge), your own SMTP server, or any provider that supports IMAP. Also works for Gmail or Outlook if you'd rather use an app password than OAuth.
 
@@ -673,11 +673,11 @@ The BIMI section in the wizard tells you which tier you're currently at and what
 
 ---
 
-## Filtering Email
+## Filtering email
 
 Some email never needs a reply: newsletters, notices from a service you use, test messages and automatic replies. Email filters keep that mail out of your ticket list, so your team sees only the email that needs them. Filtered email waits in **Filtered** for 30 days, and one click brings any of it back.
 
-### Adding an Email Filter
+### Adding an email filter
 
 1. Click **Settings** in the Helpdesk menu.
 2. Open the **Email Filters** tab.
@@ -699,7 +699,7 @@ You can check these parts of an email:
 
 You can compare with **is**, **contains**, **starts with** or **ends with**. Upper and lower case are the same. A `*` matches any text, so `*.example.com` matches every address at a subdomain of example.com.
 
-### What a Filter Can Do
+### What a filter can do
 
 | Choice | What happens |
 |---|---|
@@ -709,23 +709,23 @@ You can compare with **is**, **contains**, **starts with** or **ends with**. Upp
 
 > **Warning:** You cannot restore a deleted email. That is why **Delete immediately** sits under **Advanced**. Use it only for mail you are sure nobody needs.
 
-### The Order of Your Filters
+### The order of your filters
 
 The Helpdesk checks each new email against your filters from the top of the list, and the first filter that matches decides. Drag a filter to change the order.
 
 A reply to an existing ticket is never filtered, so a customer who answers your team always reaches that ticket.
 
-### Test a Filter
+### Test a filter
 
 **Test a Filter**, below your filters, shows what would happen to an email before one arrives. Type a sender, an address it went to and a subject. The box tells you whether the email becomes a normal ticket, goes to Filtered, or is closed or deleted, and which filter decides. The test sends and saves nothing.
 
 While you edit a filter, the same test email tells you whether it matches the filter you are editing.
 
-### Never Filter
+### Never filter
 
 Mail from a sender on the **Never Filter** list always becomes a ticket, whatever your filters say. Add a customer or partner by address (name@example.com) or by domain (example.com). A domain also covers its subdomains.
 
-### Built-in Filters
+### Built-in filters
 
 The Helpdesk also catches common machine mail for you. Each built-in filter moves mail to Filtered and never deletes it. You can turn each one on or off.
 
@@ -739,7 +739,7 @@ The Helpdesk also catches common machine mail for you. Each built-in filter move
 
 The Helpdesk checks your own filters first, then the built-in ones.
 
-### The Filtered List
+### The filtered list
 
 Open **All** in the Helpdesk menu and click the **Filtered** tab. Each email shows its sender, its subject, the filter that caught it and when it arrived. Click an email to read all of it.
 
@@ -749,7 +749,7 @@ Open **All** in the Helpdesk menu and click the **Filtered** tab. Each email sho
 
 The Helpdesk deletes each filtered email 30 days after it was filtered, with its attached files and the saved copy of the email. Filtered email stays out of your ticket counts, the sidebar numbers, reports and SLA times.
 
-### Filter Sender From a Ticket
+### Filter sender from a ticket
 
 When a ticket does not belong in your list, open it and click **Filter Sender**. Then choose one:
 
@@ -763,7 +763,7 @@ If the sender has other open tickets, a checkbox offers to move those too, and s
 
 ---
 
-## Automatic Emails
+## Automatic emails
 
 Besides the replies your team writes, the Helpdesk sends a few emails on its own. You choose which ones in **Settings** in the Helpdesk menu, on the **Email** tab, under **Automatic emails to customers** and **Automatic emails to your team**. Each is a switch that saves as soon as you flip it, and each shows the exact wording your customers will get.
 
@@ -791,7 +791,7 @@ Your team is also notified inside the app either way, so turning a team email of
 
 **Your team's own replies ignore these switches.** Someone chose to send them, so turning an automatic email off never holds back a reply.
 
-### Turning Off Automatic Emails for One Person
+### Turning off automatic emails for one person
 
 Sometimes one contact shouldn't get automatic emails: a partner who emails you often, a shared mailbox, or someone who asked you to stop. Open their contact (**Contacts**, then click their name) and find **Can we contact them?** in the sidebar and set **Helpdesk automatic emails** to **Off**. They stop getting the confirmation and "resolved" emails; your team's replies still reach them.
 
@@ -799,11 +799,11 @@ Sometimes one contact shouldn't get automatic emails: a partner who emails you o
 
 ---
 
-## Customer Satisfaction
+## Customer satisfaction
 
 You can record how satisfied a customer was once a ticket is closed. This gives you feedback on how well your team handled the support request.
 
-### Recording a Satisfaction Rating
+### Recording a satisfaction rating
 
 1. Open a ticket whose status counts as closed.
 2. In the ticket sidebar, find **Customer Satisfaction**.
@@ -813,7 +813,7 @@ You can record how satisfied a customer was once a ticket is closed. This gives 
 
 The sidebar then shows the rating as **Satisfaction**, for example 4/5, with the comment under it. The Helpdesk does not email customers to ask for a rating.
 
-### Seeing Your Satisfaction Score
+### Seeing your satisfaction score
 
 The **Customer Satisfaction (CSAT)** widget adds up every rating on tickets closed in the period you choose. Add it to your workspace dashboard with **+ Add Widget**, then open its settings to pick the period (the last 7, 14, 30 or 90 days) and what it shows:
 
@@ -825,7 +825,7 @@ With no ratings in the period, the widget says so instead of showing a score.
 
 ---
 
-## Reports on Your Dashboard
+## Reports on your dashboard
 
 Three Helpdesk widgets give you reports. Add any of them from **+ Add Widget** on your workspace dashboard or your Helpdesk Overview, and use the widget's settings to choose the period.
 

@@ -6,11 +6,11 @@ Make your page feel alive when someone scrolls, without writing any code. This g
 
 ---
 
-## Entrance Effects
+## Entrance effects
 
 An entrance effect plays once when a block scrolls into view. The block waits out of sight, then fades, slides or zooms in as the visitor reaches it.
 
-### Add an Entrance Effect
+### Add an entrance effect
 
 1. Open your page in the builder.
 2. Click the block you want to animate: a heading, a picture, a card, a section.
@@ -30,7 +30,7 @@ A block can have one effect that plays as it scrolls into view. Its other effect
 
 > **Tip:** Every block has this setting, except blocks that are only wrappers a visitor never sees as one block, such as a Spacer.
 
-### The Effects
+### The effects
 
 | Effect | What visitors see |
 |---|---|
@@ -43,7 +43,7 @@ A block can have one effect that plays as it scrolls into view. Its other effect
 
 If you have made your own animation, it appears in the same list, after the built-in effects.
 
-### Fine-Tune the Effect
+### Fine-tune the effect
 
 An effect that plays **When it scrolls into view** shows these settings under it:
 
@@ -52,11 +52,11 @@ An effect that plays **When it scrolls into view** shows these settings under it
 - **Play only once**: on by default. Turn it off to play the effect again each time a visitor scrolls back to the block.
 - **One child after another**: for a block that holds other blocks, such as a section with three cards. The cards start one after the other, this many milliseconds apart, instead of all at once. Leave it at 0 to play them together.
 
-### One Screen Size Only
+### One screen size only
 
 To play an effect at one screen size only, pick that size in the screen size menu at the top of the builder, then add the effect in **Motion**. The size can be a computer, a tablet, a phone or a breakpoint you added yourself. The effect plays at that size and not at the others. When a visitor turns a tablet or resizes the window, the page switches to the effect of the new size at once, with no reload. In the builder, pick another device or type a width to see it switch.
 
-### Animate Word by Word
+### Animate word by word
 
 A heading can enter one word at a time, or one letter at a time.
 
@@ -66,15 +66,15 @@ A heading can enter one word at a time, or one letter at a time.
 
 Visitors see each word or letter play after the one before, once, as they scroll to the block. In the builder the text stays plain, so you can edit it. A screen reader still reads the text as one sentence, and visitors who ask for less motion see plain text with no movement. A link inside the text plays as one piece. **Letters** suits a short line, such as a title. A long paragraph reads better with **Words**.
 
-### Blocks at the Top of the Page
+### Blocks at the top of the page
 
 A block that is already on the screen when a visitor opens your page shows at once, with no effect. The page then loads without a gap at the top. Effects play for the blocks a visitor scrolls down to. In the builder, a block you pick an effect for plays right away so you can see it.
 
-### Visitors Who Ask for Less Motion
+### Visitors who ask for less motion
 
 Some visitors turn on **Reduce motion** in their phone or computer. For them, every block shows at once and nothing moves. They still see the whole page. This follows their device setting, so you do not need to turn it on.
 
-### Hover Effects
+### Hover effects
 
 An effect can play when a visitor points at a block, such as a card that pulses.
 
@@ -89,7 +89,7 @@ The effect also plays when a visitor moves to the block with the **Tab** key, so
 
 To play an effect all the time instead, such as a picture that keeps zooming in, pick **Always** under **When it plays**. If you set it to play **Forever**, the block gets the same small pause button as a loop, so a visitor can stop it.
 
-### On Click
+### On click
 
 An effect can play each time a visitor clicks a block, such as a button that pulses.
 
@@ -104,7 +104,7 @@ The effect also plays when a visitor moves to the block with the **Tab** key and
 
 In the builder, a click selects the block, so the effect does not play there. Open **Preview** to try it.
 
-### Make One Block Act on Another
+### Make one block act on another
 
 A rule makes something happen elsewhere on the page. For example: when a visitor clicks a button, a popup opens.
 
@@ -148,7 +148,7 @@ Some things to know:
 - A video with sound may not start on its own until the visitor has clicked somewhere on the page. This is a browser rule. A video set to **Play on its own** is muted, so it can start.
 - Rules on components inside a synced section run wherever the section shows: on a page, in your site's header or footer, and in a menu panel. A rule can act only on a component in the same synced section. When a page shows the same synced section twice, each copy's rules act on that copy.
 
-### Click Effects, Rules and Less Motion
+### Click effects, rules and less motion
 
 When a visitor asks their device for less motion, click effects show their end look at once, with no delay. **Scroll to it** jumps instead of gliding. Tabs and slideshows do not move on by themselves, and a video does not start by itself. Clicks still open popups, change tabs and play videos.
 
@@ -159,18 +159,18 @@ When a visitor asks their device for less motion, click effects show their end l
 
 ---
 
-## Your Own Animations
+## Your own animations
 
 You can design an animation of your own and use it anywhere a built-in effect goes. An animation of your own is called a **keyframe**. It belongs to the whole site, so every page can use it.
 
-### Make a Keyframe
+### Make a keyframe
 
 1. Click any block, then open the **Styles** panel and click **CSS**.
 2. Scroll down to **Keyframes** and click **New keyframe**.
 3. Type a name, such as `rise-soft`, and click **Create**. A name starts with a lower-case letter and uses letters, numbers and dashes.
 4. The new keyframe starts as a gentle fade up, so it already works. Change it the way you want.
 
-### Change How It Moves
+### Change how it moves
 
 A keyframe has stops along a track. **Start** is how the block looks when the animation begins, and **End** is how it looks when it ends.
 
@@ -182,7 +182,7 @@ A keyframe has stops along a track. **Start** is how the block looks when the an
 
 To take a stop away, select it and click **Remove stop**. Start and End always stay.
 
-### Use It
+### Use it
 
 In the **Styles** panel, open **Motion** in **Visual**, click **Add motion**, and pick your keyframe under **Effect**. Your keyframes show first, under **Your keyframes**, before the built-in effects. Then choose **When it plays**:
 
@@ -192,12 +192,12 @@ In the **Styles** panel, open **Motion** in **Visual**, click **Add motion**, an
 
 Click **Publish** to put it on your live site.
 
-### Rename or Delete It
+### Rename or delete it
 
 - **Rename:** click the pencil next to the keyframe and type the new name. Every block that uses it changes to the new name, so nothing stops playing.
 - **Delete:** click the bin. A warning lists the blocks that use it. If you delete it, those blocks stop animating. **Undo** in the toolbar brings it back.
 
-### Less Motion
+### Less motion
 
 If your own device asks for less motion, **Play** shows the End look for two seconds instead of moving. Visitors who ask for less motion see the End look too, with no movement.
 
@@ -211,7 +211,7 @@ An AI connected to your site through MCP can read your keyframes, change their s
 
 A loop keeps a block moving gently, with no start or end. Use it for a small touch, such as a picture that floats or a badge that pulses.
 
-### Keep a Block Moving
+### Keep a block moving
 
 1. Click the block, then open **Motion** in **Styles**.
 2. Under **Keep it moving**, pick **Float**, **Pulse** or **Spin**. Pick **None** to stop it.
@@ -226,7 +226,7 @@ A loop works with any effect you set above it. It is for decoration, so use it o
 
 Every loop has a small pause button in the top corner of its block, so a visitor can stop the movement. You can change how visitors stop it (see **Choose How Visitors Stop Motion** below). The button shows on top of the block and does not push anything aside. On a touch screen it is big enough for a finger (44 px). A very small block, such as a badge, is mostly covered by it, so put the loop on a larger block that holds the badge.
 
-### Add a Scrolling Logo Strip
+### Add a scrolling logo strip
 
 1. Click the block that holds the logos or words, such as a **Logo strip**.
 2. Open **Motion** in **Styles**.
@@ -239,7 +239,7 @@ The items scroll past one after another and start again with no gap. Each visito
 
 A screen reader reads each item once, and the Tab key reaches each link once.
 
-### Choose How Visitors Stop Motion
+### Choose how visitors stop motion
 
 Some people cannot read or think while something on the page moves. So motion that never ends has to give visitors a way to stop it. You choose how for one block, or for the whole page.
 
@@ -251,7 +251,7 @@ For one block, click a block with a loop, a marquee or an effect that plays **Fo
 
 A loop on a picture has no room for a pause button. The builder shows a warning, and **Stop it after 5 seconds** fixes it in one click. An effect that plays longer than 5 seconds shows a warning with **Make it end within 5 seconds**.
 
-### One Pause Button for the Whole Page
+### One pause button for the whole page
 
 Click an empty part of the page, open **Settings**, and find **Motion**.
 
@@ -261,27 +261,27 @@ Click an empty part of the page, open **Settings**, and find **Motion**.
 
 Like other page settings, these can apply to every page, to one layout or to one page.
 
-### Check Your Page
+### Check your page
 
 Open **Site audit** in the builder and click **Quick scan**. The **Accessibility** score counts four motion checks: motion that never ends, motion longer than 5 seconds, motion only a mouse can stop, and a video that plays by itself with no controls. Click a finding to select its block. The **Full report** runs the same checks.
 
-### See It in the builder
+### See it in the builder
 
 The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, next to the screen size menu. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
 
 ![The builder top bar with the Preview motion button ringed next to the screen size buttons](../images/website-builder/animations-preview-motion.png)
 
-### Visitors Who Ask for Less Motion
+### Visitors who ask for less motion
 
 Visitors who turn on **Reduce motion** on their device see a loop standing still, with no pause button, because nothing moves. A marquee shows all its items standing still, in as many rows as they need.
 
 ---
 
-## Scroll Effects
+## Scroll effects
 
 A scroll effect ties a block's look to the page scroll. The block fades, moves, turns or grows as a visitor scrolls past it, and goes back when they scroll up. You can link four styles: **Opacity**, **Move**, **Turn** and **Scale**.
 
-### Link a Style to the Scroll
+### Link a style to the scroll
 
 1. Click the block, then open **Styles**.
 2. Find the style. **Opacity** is in **Visibility**. **Move**, **Turn** and **Scale** are in **Transform**, under **Move, turn and scale on their own**.
@@ -294,7 +294,7 @@ The builder links the style with sensible values to start: **Opacity** from 0 to
 
 To unlink it, click the link button again. The block stays at its **From** value. **Undo** takes back a link or an unlink in one step.
 
-### Choose Where It Plays
+### Choose where it plays
 
 Under **Plays**, pick where on the screen the style changes:
 
@@ -308,7 +308,7 @@ Each linked style has its own **Plays**. To start and stop the whole effect at o
 
 To make the effect wait, set **Start when its top is** in the same place. It is how far up the screen the top of the block must be before the effect begins. **0%** is the standard: the effect starts as the block comes in at the bottom. At **40%**, it waits until the top of the block is 40% of the way up the screen. Use it for a block near the bottom of a short page, so the effect still has room to play.
 
-### Choose What Turn Turns Around
+### Choose what Turn turns around
 
 **Turn** has one more setting. Under **Turns around**, pick the direction the block turns:
 
@@ -326,21 +326,21 @@ For example, to make a screenshot tilt back and then stand up as the page scroll
 
 Scroll the page in the builder to see it. If you unlink **Turn**, it keeps its direction, and the field then reads as written by hand (see below).
 
-### A Value Written by Hand
+### A value written by hand
 
 If you typed a style's value by hand in a form the controls cannot read, you cannot click the link button. Clear the value first, then link it.
 
-### Visitors Who Ask for Less Motion
+### Visitors who ask for less motion
 
 Visitors who turn on **Reduce motion** on their device see each style at its **To** value, standing still. Make **To** the look you want the block to have when it is done.
 
 ---
 
-## Stick While Scrolling
+## Stick while scrolling
 
 A block can stay on screen while visitors scroll. A whole section can hold its content on screen for a few screens of scrolling, so what is inside can move with the scroll. This is the scrolling-story effect.
 
-### Stick a Block at the Top
+### Stick a block at the top
 
 1. Click the block, then open **Position** in **Styles**.
 2. Under **Sticky**, pick **Stick at the top**.
@@ -350,7 +350,7 @@ The block scrolls as normal until it reaches the top of the screen. Then it stay
 
 If you set **Position** for one screen size only, such as a computer, the block sticks at that size only.
 
-### Hold a Section for a Few Screens
+### Hold a section for a few screens
 
 1. Click the section, then open **Position** in **Styles**.
 2. Under **Sticky**, pick **Hold its content for 1 screen**, **1.5 screens**, **2 screens** or **3 screens**.
@@ -358,21 +358,21 @@ If you set **Position** for one screen size only, such as a computer, the block 
 
 The first block inside the section stays on screen while visitors scroll that far. Put the headline, picture and text you want to keep in view inside that first block. Only sections can do this, and it holds the section the same way at every screen size. To stop it, pick **Off**.
 
-### Move What Is Inside
+### Move what is inside
 
 While the section holds its content, link the look of a block inside it to the scroll. Follow [Link a Style to the Scroll](#link-a-style-to-the-scroll) for that block. Under **Plays**, the line says "Its section, Our story, holds its content while scrolling, so the section's scroll moves it." The section's scroll moves the block: it starts when the section begins to hold, and it ends when the section lets go.
 
-### Visitors Who Ask for Less Motion
+### Visitors who ask for less motion
 
 Visitors who turn on **Reduce motion** on their device see the section as normal content. It does not hold its content, and each linked style shows its **To** value. A block you set to **Stick at the top** still sticks.
 
 ---
 
-## Smooth Page Changes
+## Smooth page changes
 
 When a visitor clicks a link on your site, the next page can fade in over the last one. Without it, the screen can flash for a moment between pages. This setting is for your whole site, so it lives with your theme: on the **Theme** page in Site Settings, and in the builder's **Site design** panel.
 
-### Turn It On
+### Turn it on
 
 1. In the site menu, open **Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
@@ -383,7 +383,7 @@ When a visitor clicks a link on your site, the next page can fade in over the la
 
 To go back to normal page changes, turn the setting off. In the builder, the same setting is in **Site design → Theme**.
 
-### What Visitors See
+### What visitors see
 
 - **A short fade** from one page to the next, on browsers that support it, such as Chrome, Edge and Safari.
 - **A normal page change** in a browser that does not support it. Nothing breaks.

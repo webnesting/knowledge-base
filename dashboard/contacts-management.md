@@ -8,7 +8,7 @@ Contacts are your audience database in WebNesting. Every person who submits a fo
 
 ---
 
-## What Are Contacts?
+## What are contacts?
 
 Think of Contacts as your digital address book for everyone who interacts with your business. Each contact record stores a person's name, email address, phone number, and any other details you want to track. Contacts are the foundation that ties together your forms, email marketing, and Helpdesk features.
 
@@ -16,7 +16,7 @@ Contacts live at the workspace level, which means they are shared across all the
 
 ---
 
-## Adding Contacts
+## Adding contacts
 
 You can create contacts one at a time directly from your workspace dashboard.
 
@@ -43,11 +43,11 @@ You can create contacts one at a time directly from your workspace dashboard.
 
 ---
 
-## Importing Contacts
+## Importing contacts
 
 If you have an existing list of contacts in a spreadsheet, you can import them all at once using a CSV file.
 
-### How to Import
+### How to import
 
 ![The Import contacts window with the Choose CSV File button ringed in orange](../images/dashboard/contacts-management-import-csv.png)
 
@@ -63,7 +63,7 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 
 After the import finishes, you will see a summary showing how many contacts were created, updated, and skipped.
 
-### Preparing Your CSV File
+### Preparing your CSV file
 
 For the smoothest import experience:
 
@@ -76,7 +76,7 @@ For the smoothest import experience:
 
 ---
 
-## Contact Details
+## Contact details
 
 Click a contact in your list to open their page. It slides out over the list, so you keep your place. Use the arrows at the top to move to the previous or next contact in the list, and the link icon to copy a link to this contact.
 
@@ -87,7 +87,7 @@ The page has two parts:
 - **On the left:** who the person is (name, status, email, phone, company), a few numbers that sum them up, and tabs for their history and the records about them.
 - **On the right:** their details, which you can change in place, and the settings for how you may contact them.
 
-### At the Top
+### At the top
 
 Under the name you see the email address, the phone number and the company:
 
@@ -106,7 +106,7 @@ Below that, small boxes show the numbers that matter for this person, such as **
 - **Tickets** (if you use the Helpdesk) -- this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
 - **Tasks** (if you use Tasks) -- tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.
 
-### Changing Their Details
+### Changing their details
 
 The right side shows when the contact was added, how (form submission, CSV import, site signup, and so on) and their last activity. Under that are their details:
 
@@ -117,7 +117,7 @@ The right side shows when the contact was added, how (form submission, CSV impor
 
 Each change saves as soon as you make it. There is no separate Edit or Save button.
 
-### Can We Contact Them?
+### Can we contact them?
 
 This section holds the settings that decide what you may send this person.
 
@@ -138,7 +138,7 @@ When a contact marks one of your emails as spam, WebNesting sets them to **Unsub
 
 **Helpdesk automatic emails** (if you use the Helpdesk): set it to **Off** and that person stops getting the Helpdesk's automatic emails: the "we got your message" confirmation and the "your ticket is resolved" notice. Replies your team writes still reach them. The workspace-wide switches for these emails are in **Helpdesk > Settings > Email** (see [Helpdesk](helpdesk.md#automatic-emails)).
 
-### Sites This Person Belongs To
+### Sites this person belongs to
 
 When someone creates an account on one of your websites, they appear in your Contacts, and their page shows a **Sites** section: which sites they belong to, when they joined, when they last signed in, and whether they opted in to marketing email on each site. Site opt-ins are separate from the workspace-wide email marketing setting above -- a campaign sent to one site's audience reaches the people who opted in on that site.
 
@@ -147,7 +147,7 @@ When someone creates an account on one of your websites, they appear in your Con
 
 You can also filter your contact list by site. **Export CSV** always downloads exactly what the list is showing -- the same filters, search, and sort order -- and confirms what the file held ("Downloaded contacts.csv -- 23 contacts matching your filters"). The file includes each contact's email, name, phone, company, status, tags, sites, and when they were added -- in your own timezone (the one on your profile, or your workspace's), which the column heading names, for example **Created (America/New_York)**.
 
-### Merging Two Records of the Same Person
+### Merging two records of the same person
 
 Sometimes one person ends up as two contacts, for example after signing up with a second email address.
 
@@ -161,13 +161,13 @@ The kept contact gets the duplicate's tickets, campaign history, automations, no
 
 When a person can sign in to your website and the merge drops the address they use for that, WebNesting sends that address one email about the change. Links in older emails to the dropped address, such as a password reset or a sign-up link, stop working.
 
-### Downloading a Person's Data
+### Downloading a person's data
 
 Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes, tasks and Helpdesk tickets, for when they ask for a copy of it.
 
 The file holds only the tasks and Helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
 
-### Deleting a Contact
+### Deleting a contact
 
 1. Open the contact.
 2. At the bottom of the right side, click **Delete Contact**.
@@ -175,7 +175,7 @@ The file holds only the tasks and Helpdesk tickets you can open. Your role decid
 
 WebNesting moves a deleted contact to the trash. You can restore it there for 30 days. After 30 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
 
-### Erasing a Contact for Good
+### Erasing a contact for good
 
 Use **Erase for Good** when a person asks you to remove their data. You cannot undo it, and the contact does not go to the trash. You need permission to delete contacts.
 
@@ -202,7 +202,7 @@ If WebNesting cannot reach one of your sites, the note says the erase stopped, a
 
 ---
 
-## Seeing How Your Contacts Grow
+## Seeing how your contacts grow
 
 Add the **Contacts Growth** widget to your workspace dashboard with **+ Add Widget**. Open its settings to pick the period (the last 7, 14, 30 or 90 days) and what it shows:
 
@@ -214,7 +214,7 @@ The widget only appears for people who can view contacts.
 
 ---
 
-## Contact Lists
+## Contact lists
 
 Lists help you organize your contacts into groups. You can use lists to keep track of different audiences, target specific people with email campaigns, or simply stay organized.
 
@@ -222,7 +222,7 @@ Lists help you organize your contacts into groups. You can use lists to keep tra
 
 There are two types of lists:
 
-### Manual Lists
+### Manual lists
 
 A manual list is a straightforward group of contacts. You explicitly add and remove contacts from the list. A contact stays on a manual list until you remove them or they unsubscribe. A contact who unsubscribes (with the unsubscribe link, or by marking one of your emails as spam) still shows the list on their page, marked **Unsubscribed**, and campaigns to that list skip them.
 
@@ -237,7 +237,7 @@ A segment is a smart list that includes every contact who matches its rules. Nob
 
 New segments can't be created from the Lists page yet, so new lists are always manual. A segment with no rules shows "No conditions yet, so this segment has no contacts."
 
-### Creating a List
+### Creating a list
 
 1. Go to **Contacts → Lists**.
 2. Click **+ Add List**.
@@ -246,7 +246,7 @@ New segments can't be created from the Lists page yet, so new lists are always m
    - **Description** -- An internal note to help you remember what this list is for.
 4. Click **Create List**.
 
-### Finding, Opening and Copying a List
+### Finding, opening and copying a list
 
 Type in **Search lists** to find a list by name. Click the number in the **Contacts** column to see exactly those people.
 
@@ -264,7 +264,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
 
 ![The Tags page showing color-coded tags with contact counts, and the Add Tag button ringed in orange](../images/dashboard/contacts-management-tags.png)
 
-### Creating a Tag
+### Creating a tag
 
 1. Go to **Contacts → Tags**.
 2. Click **+ Add Tag**.
@@ -273,7 +273,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
    - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot when viewing your contact list.
 4. Click **Create Tag**.
 
-### Applying Tags to Contacts
+### Applying tags to contacts
 
 Tags are applied from the contact's page. Open a contact, click **Add tag...** in the **Tags** section on the right, and pick a tag. It is added at once. If your workspace has no tags yet, the section says so and links to the **Tags** page. To take a tag off, click the **×** on it. The tag stays in your workspace.
 
@@ -281,11 +281,11 @@ The **Lists** section works the same way: pick a list in **Add to a list...** to
 
 > **Tip:** Use tag colors strategically. For example, use red for urgent follow-ups, green for completed actions, and blue for informational labels. This makes scanning your contact list much faster.
 
-### Finding a Tag
+### Finding a tag
 
 Type in **Search tags** to find a tag by name. Click the number in the **Contacts** column to see everyone who has that tag.
 
-### Merging Tags
+### Merging tags
 
 If you end up with duplicate or overlapping tags (like "VIP" and "Vip"), you can combine them into one:
 
@@ -304,7 +304,7 @@ Companies let you associate contacts with the organizations they belong to. This
 
 ![The Companies page showing each company with domain, industry and contact count, and the Add Company button ringed in orange](../images/dashboard/contacts-management-companies.png)
 
-### Company Information
+### Company information
 
 Each company record can store:
 
@@ -316,14 +316,14 @@ Each company record can store:
 - **Website** -- The company's full website URL.
 - **Address** -- The company's physical address.
 
-### Creating a Company
+### Creating a company
 
 1. Go to the **Companies** area within your Contacts section.
 2. Click **+ Add Company**.
 3. Fill in the company details.
 4. Click **Create Company**. The new company opens, so you can add the rest of its details.
 
-### Linking Contacts to Companies
+### Linking contacts to companies
 
 When you create or edit a contact, you can select a company from the **Company** field. Multiple contacts can be linked to the same company, which makes it easy to see all the people you work with at a given organization.
 
@@ -331,13 +331,13 @@ When you create or edit a contact, you can select a company from the **Company**
 
 ---
 
-## Custom Fields
+## Custom fields
 
 Every contact has standard fields like name, email, and phone. Custom fields let you track additional information that is specific to your business.
 
 For example, a real estate agent might add a "Property Interest" field. A fitness studio might add a "Membership Level" field. A nonprofit might add a "Donation Tier" field.
 
-### Creating a Custom Field
+### Creating a custom field
 
 1. Go to **Contacts → Custom Fields**.
 2. Click **+ Add Field**.
@@ -350,7 +350,7 @@ For example, a real estate agent might add a "Property Interest" field. A fitnes
 
 To change or delete a field later, click its row (or press Enter on it) to open it.
 
-### How Custom Fields Work
+### How custom fields work
 
 Once created, custom fields appear whenever you create or edit a contact. The data is stored on each contact record and can be used for filtering and organizing your contact list.
 
@@ -358,7 +358,7 @@ Custom fields also work with form integrations -- you can map a form field to a 
 
 ---
 
-## How Contacts Connect to Other Features
+## How contacts connect to other features
 
 Contacts are not just a standalone address book. They connect to several other features in your workspace, creating a unified view of every person who interacts with your business.
 
@@ -385,7 +385,7 @@ If you have the Helpdesk product enabled, contacts are automatically linked to t
 
 ---
 
-## Searching and Filtering
+## Searching and filtering
 
 When your contact database grows, finding the right people is simple.
 
@@ -418,7 +418,7 @@ You can combine multiple filters to get exactly the view you need. For example, 
 
 ---
 
-## Lead Scores and Stages
+## Lead scores and stages
 
 Every contact has a lead score. The score goes up when the person engages with you, so it shows who is most interested.
 
@@ -459,11 +459,11 @@ A paid store order moves a contact to **Customer** only when that email address 
 
 ---
 
-## Contacts Overview
+## Contacts overview
 
 Click **Contacts** in the left bar, then **Overview**. You see your total contacts, how many were added lately next to the period before, a chart of new contacts per day, where they came from, recent contacts (when Marketing is on) and recent workspace activity. You can add, remove and resize widgets, or pick another dashboard with **⋯ → Use as Contacts Overview**. See [Dashboards and Reports](dashboards-and-reports.md).
 
-## Where to Go Next
+## Where to go next
 
 - **[Email marketing](../content-modules/email-marketing.md)**: Learn how to send email campaigns to your contacts.
 - **[Workspace products](workspace-products.md)**: Learn about enabling the Marketing, Helpdesk, and Tasks products.

@@ -10,7 +10,7 @@ The Activity Log shows recent actions taken in your site's dashboard, including 
 
 ---
 
-## What Activity Logs Track
+## What activity logs track
 
 Your activity log captures actions taken by you and your team members in the dashboard. This includes things like:
 
@@ -26,7 +26,7 @@ Each log entry includes what happened, who did it, and when it occurred. A chang
 
 ---
 
-## Viewing Your Site's Activity Log
+## Viewing your site's activity log
 
 To view your site's activity log:
 
@@ -40,11 +40,11 @@ The most recent activity appears at the top, so you can quickly see what has bee
 
 ---
 
-## Types of Logs Available
+## Types of logs available
 
 WebNesting tracks different types of activity across your site.
 
-### Site Activity
+### Site activity
 
 This is the main activity log that records content and configuration changes. It covers:
 
@@ -57,13 +57,13 @@ This is the main activity log that records content and configuration changes. It
 
 This is the log you will use most often.
 
-### Workspace Activity
+### Workspace activity
 
 The workspace has its own activity log. It shows workspace-level changes and the activity of all your sites in one place. See [Workspace Activity Log](#workspace-activity-log) below.
 
 ---
 
-## Searching and Filtering Logs
+## Searching and filtering logs
 
 The Activity Log widget on your dashboard shows the most recent entries. You can adjust how many entries are shown:
 
@@ -81,11 +81,11 @@ The Activity Log widget on your dashboard shows the most recent entries. You can
 
 ---
 
-## Workspace Activity Log
+## Workspace activity log
 
 If you manage multiple websites through a workspace, you have access to a workspace-level activity log that shows activity across all your sites and workspace-level changes in one place.
 
-### What the Workspace Activity Log Tracks
+### What the workspace activity log tracks
 
 The workspace activity log captures everything that happens at the workspace level, including:
 
@@ -101,7 +101,7 @@ The workspace activity log captures everything that happens at the workspace lev
 
 In addition to workspace-level events, the log also shows activity from all your individual sites, giving you a single view of everything happening across your workspace.
 
-### Viewing the Workspace Activity Log
+### Viewing the workspace activity log
 
 ![The workspace Activity Log page with the Event History list of time, event, source and resource, and the Filters button circled in orange](../images/dashboard/activity-logs-workspace-page.png)
 
@@ -117,7 +117,7 @@ The page is titled **Activity Log**, and its list is called **Event History**. E
 
 Click on any entry to expand it and see additional details about the action under **Technical details**. With the keyboard, press Tab until the entry's time is selected, then press Enter. Press Enter again to close it.
 
-### Filtering the Workspace Activity Log
+### Filtering the workspace activity log
 
 The workspace activity log includes several filters to help you find specific activity:
 
@@ -134,13 +134,13 @@ Filters apply the moment you pick them, so there is nothing to submit. If you us
 
 > **Tip:** Use the source filter to quickly see all changes made to a specific site, or set it to "Workspace" to see only workspace-level management activity.
 
-### Real-Time Updates
+### Real-time updates
 
 The workspace activity log updates in real time. When a team member makes a change anywhere in your workspace, the new entry appears automatically — you do not need to refresh the page.
 
 ---
 
-## Notification Bell
+## Notification bell
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
@@ -164,11 +164,11 @@ The button shows until you choose **Allow** or **Block**. If you chose **Block**
 
 ---
 
-## Why Logs Are Useful
+## Why logs are useful
 
 Activity logs serve several important purposes:
 
-### Tracking Changes
+### Tracking changes
 
 When you or a team member makes a change to your site, the log records exactly what was done and when. This is helpful if you ever need to review what changes were made to a particular page or setting.
 
@@ -180,13 +180,13 @@ If something on your site does not look right, the activity log can help you fig
 
 When multiple people manage your site, the activity log shows who made each change. This makes it easy to follow up with the right person if you have questions about a particular update.
 
-### Peace of Mind
+### Peace of mind
 
 Even if you manage your site alone, the activity log gives you a clear history of everything you have done. If you ever wonder "Did I publish that page?" or "When did I change that setting?", the log has the answer.
 
 ---
 
-## How Long Logs Are Kept
+## How long logs are kept
 
 WebNesting keeps each workspace and site activity log entry for 1 year, then deletes it.
 

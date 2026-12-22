@@ -8,7 +8,7 @@ The whole process takes about a minute. When it is done, your site has a name, a
 
 ---
 
-## Where to Start
+## Where to start
 
 You can create a site from two places. Both ask the same questions:
 
@@ -17,7 +17,7 @@ You can create a site from two places. Both ask the same questions:
 
 ---
 
-## Step 1: Name Your Site
+## Step 1: Name your site
 
 1. In **Site Name**, type the name you want (for example, "Sunny Day Bakery" or "Alex's Portfolio").
 2. Check **Site address**. WebNesting fills it in from the name, and it becomes your site's web address when you go live. You can change it before you create the site. Type lowercase letters, numbers and underscores. An underscore shows as a hyphen in the web address.
@@ -27,7 +27,7 @@ You can create a site from two places. Both ask the same questions:
 
 ---
 
-## Step 2: Choose How to Start
+## Step 2: Choose how to start
 
 Under **How do you want to start?**, pick one of these:
 
@@ -38,7 +38,7 @@ Under **How do you want to start?**, pick one of these:
 
 ---
 
-## Step 3: Pick a Look
+## Step 3: Pick a look
 
 If you chose **Start from a theme**, you see a list of looks. Each one is drawn with your own site name.
 
@@ -97,7 +97,7 @@ Click the look you like. If it is a theme with an example site, choose one:
 
 ---
 
-## Step 4: Create Your Site
+## Step 4: Create your site
 
 Select **Create Site** (or **Create Website** in the pop-up). A progress list shows each step. The last step is **Applying your look**, where your theme and example pages go on.
 
@@ -109,7 +109,7 @@ If setup takes longer than expected, the list says so and we tell our support te
 
 ---
 
-## Step 5: Make It Yours
+## Step 5: Make it yours
 
 If you chose **Start from a theme** or **Answer a few questions**, a **Make it yours** screen opens when the site is ready. It asks you to pick your site's colors, fonts and header. A live preview of your new home page sits beside the tabs. Use **Computer** and **Phone** above the preview to see both sizes.
 
@@ -128,7 +128,7 @@ Select **Done** to save your choices. Your site shows them right away. Select **
 
 ![The Color mode tab with the Light, Dark and Match each visitor's device choices](../images/getting-started/setting-up-your-site-make-it-yours-color-mode.png)
 
-### If Your Look Can't Be Applied
+### If your look can't be applied
 
 Now and then a look can't be applied. Your site is still created, and it opens on the Default look. You see a notice that says so, with a **Try again in Appearance** link.
 
@@ -140,11 +140,11 @@ To try again:
 
 ---
 
-## After Setup: Adding Your Logo and Favicon
+## After setup: Adding your logo and favicon
 
 Now that your site is set up, you will want to add your own logo and favicon (the small icon that appears in browser tabs).
 
-### Adding Your Logo
+### Adding your logo
 
 1. In the site menu, open **Settings** and click **Site Settings**.
 2. Under **Content**, click **Site Images**.
@@ -154,7 +154,7 @@ Now that your site is set up, you will want to add your own logo and favicon (th
 
 Your logo will appear in your site's header area, replacing the default text. A PNG or SVG with a transparent background works best.
 
-### Making a Logo
+### Making a logo
 
 You can also design a logo from your business name.
 
@@ -165,7 +165,7 @@ You can also design a logo from your business name.
 
 WebNesting saves the logo and a matching tab icon to your media library and fills in **Logo** and **Favicon**.
 
-### Adding a Favicon
+### Adding a favicon
 
 1. On the same **Site Images** page, look for the **Favicon** field.
 2. Upload a small square image (a simplified version of your logo works well).
@@ -177,7 +177,7 @@ WebNesting saves the logo and a matching tab icon to your media library and fill
 
 ---
 
-## Updating Your Site Name Later
+## Updating your site name later
 
 If you ever want to change your site name or business name, or your search engine details:
 
@@ -188,7 +188,7 @@ If you ever want to change your site name or business name, or your search engin
 
 ---
 
-## Changing Your Theme or Colors Later
+## Changing your theme or colors later
 
 You are not locked into your initial theme choice. To change your theme or colors at any time:
 
@@ -200,7 +200,7 @@ Your site shows the new look right away. To change colors and fonts, see [Themes
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 Your site is set up. Here are your next steps:
 

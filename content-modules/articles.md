@@ -6,7 +6,7 @@ The Articles module gives your website a full blog and news section. Use it to s
 
 ---
 
-## What the Articles Module Is
+## What the articles module is
 
 Think of the Articles module as your own built-in blogging tool. Once you turn it on, you get everything you need to write, organize, and publish blog posts or news articles -- all without leaving your WebNesting dashboard.
 
@@ -16,7 +16,7 @@ The Articles module is the **Blog** module. It takes **1 module slot** in the si
 
 ---
 
-## How to Enable the Articles Module
+## How to enable the articles module
 
 Before you can start writing articles, you need to turn on the Articles module.
 
@@ -34,7 +34,7 @@ Once enabled, **Articles** appears under **Pages** in your site menu. This is wh
 
 ---
 
-## Creating a New Article
+## Creating a new article
 
 Ready to write your first post? Here is how to create a new article.
 
@@ -46,7 +46,7 @@ Ready to write your first post? Here is how to create a new article.
 
 ![The New Article editor on its Article tab, with the Media image and the Preview text box](../images/content-modules/article-editor.png)
 
-### Setting the Title
+### Setting the title
 
 The title is the first thing your readers will see. It appears at the top of the article page and in any article lists on your site.
 
@@ -56,7 +56,7 @@ The title is the first thing your readers will see. It appears at the top of the
 
 ![The Page tab of the article editor with Title, Page URI and Layout](../images/content-modules/articles-page-settings.png)
 
-### Choosing the Article Type
+### Choosing the article type
 
 You can categorize your article by type. This helps organize your content and can affect how search engines understand your posts.
 
@@ -72,7 +72,7 @@ You can categorize your article by type. This helps organize your content and ca
 
 > **Tip:** If you are not sure which type to choose, "Article" works well as a general-purpose option.
 
-### Writing the Content
+### Writing the content
 
 Your article has two text areas for content:
 
@@ -88,7 +88,7 @@ Your article has two text areas for content:
 
 The text editor works like a simple word processor. Highlight text and use the toolbar buttons to format it.
 
-### Adding a Featured Image
+### Adding a featured image
 
 A featured image appears at the top of your article and in article lists. It is the main visual that represents your post.
 
@@ -99,14 +99,14 @@ A featured image appears at the top of your article and in article lists. It is 
 
 > **Tip:** Choose an eye-catching image that relates to your article's topic. Articles with images get more clicks and look more professional in lists.
 
-### Setting an Author
+### Setting an author
 
 You can credit any of your team members as the author of an article.
 
 1. On the **Article** tab, open the **Article Settings** group and find the **Author** dropdown.
 2. Choose the person from the list. It shows everyone on your team who has access to this website -- invite someone under **Team** first if the person you want is not listed.
 
-### Choosing a Category and Tags
+### Choosing a category and tags
 
 Categories and tags group posts by topic. A post has one category, such as "Recipes", and any number of tags, such as "Vegan" and "Quick".
 
@@ -139,7 +139,7 @@ Each category and each tag has its own page on your site. The page shows the nam
 
 > **Note:** When you turn off Tags (or Categories), its field leaves the post editor. WebNesting keeps your tags and their links to posts, read-only. Turn the module back on and each post shows its tags again. Deleting a tag takes it off every post.
 
-### Setting the Publish Status
+### Setting the publish status
 
 Every new article starts as a draft, which means only you can see it. When you are ready for the world to see it, you publish it.
 
@@ -161,7 +161,7 @@ To take a published article offline, choose **Unpublish** from the ⋮ menu at t
 
 ---
 
-## Editing an Existing Article
+## Editing an existing article
 
 Need to fix a typo or update your content? Editing is easy.
 
@@ -177,7 +177,7 @@ To add code from another service to one article, such as a booking widget, click
 
 ---
 
-## Viewing All Your Articles
+## Viewing all your articles
 
 Your article list gives you an overview of everything you have written.
 
@@ -189,7 +189,7 @@ The list groups articles by type, so you can quickly scan through different cate
 
 ---
 
-## Searching and Filtering Articles
+## Searching and filtering articles
 
 When you have many articles, finding a specific one is simple.
 
@@ -207,9 +207,9 @@ Use the **Search** bar at the very top of the dashboard and type a word from the
 
 ---
 
-## Deleting Articles and Restoring Deleted Ones
+## Deleting articles and restoring deleted ones
 
-### Deleting an Article
+### Deleting an article
 
 If you no longer need an article, you can delete it.
 
@@ -222,7 +222,7 @@ You can also choose **Delete** from the ⋮ menu at the top right of the editor.
 
 The article will be removed from your article list and will no longer appear on your website.
 
-### Restoring a Deleted Article
+### Restoring a deleted article
 
 Changed your mind? You can bring back deleted articles.
 
@@ -235,11 +235,11 @@ Changed your mind? You can bring back deleted articles.
 
 ---
 
-## Displaying Articles on Your Site
+## Displaying articles on your site
 
 Creating articles in your dashboard is just the first step. To show them to your visitors, you need to add article components to your pages using the builder.
 
-### Adding an Article List to a Page
+### Adding an article list to a page
 
 An Article List shows a collection of your articles on a page -- perfect for a blog page, news page, or homepage section.
 
@@ -255,7 +255,7 @@ An Article List shows a collection of your articles on a page -- perfect for a b
 
 Your visitors will see your articles as a row of cards, each with a preview. They can click **Read more** to read the full article.
 
-### Adding an Article Detail to a Page
+### Adding an article detail to a page
 
 An Article Detail component displays the full content of a single article. This is used on individual article pages -- the pages that open when a visitor clicks on an article from the list.
 
@@ -284,31 +284,31 @@ Your live site changes as soon as you click **Use for All**. A post already on t
 
 ---
 
-## Tips for Writing Engaging Blog Content
+## Tips for writing engaging blog content
 
 Here are some practical tips to help your articles connect with readers and attract more visitors to your site.
 
-### Write for Your Audience
+### Write for your audience
 
 Think about who will be reading your articles. Use language they understand and topics they care about. If you run a bakery, write about baking tips -- not technical jargon.
 
-### Use Clear, Descriptive Titles
+### Use clear, descriptive titles
 
 Your title is what makes someone decide to read your article or skip it. Make it specific and interesting. "How to Choose the Right Running Shoes for Your Feet" is more compelling than "Running Shoes."
 
-### Keep Paragraphs Short
+### Keep paragraphs short
 
 Long walls of text are hard to read on screens. Break your content into short paragraphs of two to three sentences. Use headings to organize different sections.
 
-### Add Images
+### Add images
 
 Articles with images are more engaging and easier to scan. Add relevant photos, diagrams, or graphics throughout your post.
 
-### Write Regularly
+### Write regularly
 
 Consistency matters more than frequency. Whether you publish once a week or once a month, stick to a schedule. Regular new content helps with search engine rankings and gives your visitors a reason to come back.
 
-### Include a Call to Action
+### Include a call to action
 
 At the end of each article, tell your readers what to do next. "Contact us to learn more," "Browse our products," or "Read our next article" -- give them a clear next step.
 

@@ -6,7 +6,7 @@ Once you have added components to your page, the next step is to fill them with 
 
 ---
 
-## How to Select a Component
+## How to select a component
 
 Before you can edit anything, you need to select it.
 
@@ -18,11 +18,11 @@ Once a component is selected, you can edit its content, move it, delete it, or s
 
 ---
 
-## Editing Text
+## Editing text
 
 Text blocks are the most common component on any page. Here is how to work with them.
 
-### Start Typing
+### Start typing
 
 1. Click on any text component on the Canvas.
 2. Click directly on the text itself. A text cursor will appear.
@@ -32,11 +32,11 @@ It works just like a word processor. You can select text by clicking and draggin
 
 ![The text editing toolbar with formatting options](../images/website-builder/text-toolbar.png)
 
-### The Text Editor Toolbar
+### The text editor toolbar
 
 When you click into a text area, a **formatting toolbar** will appear near the text. This toolbar gives you controls for formatting your content. Here is what each option does:
 
-#### Bold, Italic, Underline, and Strikethrough
+#### Bold, italic, underline, and strikethrough
 
 - **Bold** (the **Toggle bold** button) -- Makes selected text thicker and heavier. Use it to emphasize important words.
 - **Italic** -- Slants selected text. Use it for emphasis or for titles of books and articles.
@@ -51,7 +51,7 @@ To use any of these:
 2. Click the formatting button in the toolbar.
 3. To remove the formatting, select the text again and click the same button.
 
-#### Block Type (Paragraphs and Headings)
+#### Block type (paragraphs and headings)
 
 The **Block** dropdown lets you change the type of text block. Options include:
 
@@ -83,7 +83,7 @@ The last option, **Check list**, turns a bullet list into a list with a check ma
 
 Some themes add their own styles to the bottom of the **Block** dropdown, such as a small colored tag. Click into the text, open the dropdown and select one.
 
-#### Text Style (Styling Words)
+#### Text style (styling words)
 
 The **Text style** dropdown next to **Block** styles a few words. Select the words, open the dropdown and choose a style. Choose **No style** to take it off.
 
@@ -95,7 +95,7 @@ An email has no **Text style** dropdown, because email apps do not load your the
 
 > **Tip:** Use Heading 1 for your main page title, Heading 2 for major sections, and Heading 3 for subsections. This structure helps both visitors and search engines understand your content.
 
-#### Font Size
+#### Font size
 
 The **Size** dropdown lets you adjust how large or small your text appears:
 
@@ -111,7 +111,7 @@ To change the size:
 2. Open the **Size** dropdown.
 3. Choose the size you want.
 
-#### Text Alignment
+#### Text alignment
 
 These buttons control how your text lines up on the page:
 
@@ -174,7 +174,7 @@ You can increase or decrease the indentation of text:
 
 These are useful for creating visual hierarchy or nesting content within lists.
 
-#### Clear Formatting
+#### Clear formatting
 
 If your text has gotten messy with too many styles applied, you can start fresh:
 
@@ -182,11 +182,11 @@ If your text has gotten messy with too many styles applied, you can start fresh:
 2. Click **Clear formatting** in the toolbar.
 3. All bold, italic, underline, and other inline formatting will be removed, leaving you with plain text.
 
-#### More Tools
+#### More tools
 
 The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **Toggle HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
 
-### Showing a Visitor's Own Name
+### Showing a visitor's own name
 
 Type `{{` and a space in a text to pick a value. A value from the **user** group, such as `{{ user.first_name }}`, shows each signed-in visitor their own details. The page fills it in after it loads, so every visitor gets the same fast page.
 
@@ -196,13 +196,13 @@ The same works in a form field. Put the value in a field's starting text or its 
 
 Emails, titles in search results and site settings always show the word after `or`.
 
-### Pasting Content
+### Pasting content
 
 When pasting text from other applications like Microsoft Word or Google Docs, the builder will try to preserve basic formatting like bold, italic, and links. For best results, paste plain text and then apply formatting in the builder.
 
 You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
-### Tips for Writing Good Web Content
+### Tips for writing good web content
 
 - **Keep paragraphs short.** Two to three sentences per paragraph works well on the web. Long blocks of text are hard to read on screens.
 - **Use headings.** Break your content into sections with clear headings so visitors can scan the page quickly.
@@ -212,9 +212,9 @@ You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
 ---
 
-## Working with Images
+## Working with images
 
-### Selecting or Changing an Image
+### Selecting or changing an image
 
 1. Click the image on the canvas. A small toolbar appears above it.
 2. Click **Choose image(s)** (the picture icon) in that toolbar. The **media picker** opens and shows your files.
@@ -223,7 +223,7 @@ You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
 ![The Settings panel for a selected image, with the Choose image(s) button in its toolbar ringed](../images/website-builder/editing-content-image-settings.png)
 
-### Adding Alt Text
+### Adding alt text
 
 When you select an image, the settings panel has a **Picture description** section. Alt text is a short description of your image. Choose a picture and the cursor moves into the box, so you can type the description straight away.
 
@@ -242,7 +242,7 @@ If the picture only decorates the page, switch on **This image is decorative** i
 
 > **Tip:** Write alt text that describes what the image shows, not just what it is. "A smiling woman holding a coffee cup in a cafe" is better than "photo1.jpg".
 
-### Image Display Options
+### Image display options
 
 When you select an image, you may see display options that control how the image fills its container:
 
@@ -255,19 +255,19 @@ You can also control the **Object position** of the image within its container (
 
 ---
 
-## Working with Buttons
+## Working with buttons
 
 Buttons are one of the most important elements on your page. They guide visitors toward taking action -- like contacting you, buying a product, or learning more.
 
 ![The Settings panel for a selected button](../images/website-builder/editing-content-button-settings.png)
 
-### Setting Button Text
+### Setting button text
 
 1. Click on the button component to select it.
 2. Click directly on the button text.
 3. Type your new button label (for example: "Get Started", "Contact Us", "Learn More").
 
-### Setting the Link Destination
+### Setting the link destination
 
 Every button needs a destination -- the page or website visitors go to when they click it.
 
@@ -276,7 +276,7 @@ Every button needs a destination -- the page or website visitors go to when they
 3. Find the **Link** field.
 4. Enter the web address (URL) where you want the button to go (for example, https://www.example.com/contact or a page on your own site).
 
-### Styling Button Appearance
+### Styling button appearance
 
 When you select a button and open **Settings**, you will see several styling options:
 
@@ -302,11 +302,11 @@ When you select a button and open **Settings**, you will see several styling opt
 
 ---
 
-## Working with Accordions
+## Working with accordions
 
 Accordions are expandable sections that visitors can open and close by clicking. They are perfect for FAQs, detailed information, or any content you want to keep organized.
 
-### Adding Accordion Items
+### Adding accordion items
 
 When you add an accordion component, it starts with one item. To add more:
 
@@ -315,14 +315,14 @@ When you add an accordion component, it starts with one item. To add more:
 3. Click it to add a new accordion item.
 4. Repeat to add as many items as you need.
 
-### Setting Titles and Content
+### Setting titles and content
 
 Each accordion item has two parts -- a **title** (the part visitors see and click) and the **body** (the content that appears when the item is opened).
 
 1. Click on the accordion item title to edit it. Type your question or section heading.
 2. Click on the body area below the title to edit the content that appears when the item expands.
 
-### Accordion Settings
+### Accordion settings
 
 When you select an accordion group, you can adjust these options in the settings panel:
 
@@ -333,9 +333,9 @@ When you select an accordion group, you can adjust these options in the settings
 
 ---
 
-## Working with Slideshows
+## Working with slideshows
 
-### Adding Multiple Images
+### Adding multiple images
 
 1. Click on the slideshow component on the Canvas.
 2. The media picker will open. Select multiple images from your library, or upload new ones.
@@ -343,7 +343,7 @@ When you select an accordion group, you can adjust these options in the settings
 
 You can reorder images by dragging them into the order you prefer.
 
-### Slideshow Settings
+### Slideshow settings
 
 When you select a slideshow, you will find these options in the settings panel:
 
@@ -360,11 +360,11 @@ When you select a slideshow, you will find these options in the settings panel:
 
 ---
 
-## Working with Cards
+## Working with cards
 
 Cards are versatile components that combine an image, heading, description, and button into one neat block. They are great for showcasing services, team members, features, or products.
 
-### Setting Card Content
+### Setting card content
 
 Each card has several parts you can edit:
 
@@ -373,7 +373,7 @@ Each card has several parts you can edit:
 3. **Description** -- Click on the description text to write your content.
 4. **Button** -- Click on the button to edit its text and link (see the Working with Buttons section above).
 
-### Card Layout Options
+### Card layout options
 
 When you select a card, the settings panel gives you layout choices:
 
@@ -395,7 +395,7 @@ You can also control:
 - **Picture side**: **Picture on the right** puts the picture on the other side of the text. With the picture above the text, it goes below. Set it on a **Cards** group to move every picture.
 - **Object fit** and **Object position** (under **Media Object**) -- How the picture fills its space. **Cover** fills the space and trims the edges. **Contain** shows the whole picture and leaves space around it. **Object position** picks which part shows, or where the picture sits in its space.
 
-### Picture Captions
+### Picture captions
 
 A picture's caption is its description in **Files** (the media library). When a card's or an Image block's picture has one, open **Settings** and find **Caption** to choose where it goes:
 
@@ -413,9 +413,9 @@ To animate how a caption appears, select the card, open the **Styles** panel, pi
 
 ---
 
-## Working with Embedded Content
+## Working with embedded content
 
-### Adding Video
+### Adding video
 
 Use the **Video** component:
 
@@ -427,7 +427,7 @@ To put a video between two paragraphs of a text block, select **Insert video** i
 
 If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. That service can then set its own cookies on your visitors, and your cookie banner does not hold it back.
 
-### Adding Maps
+### Adding maps
 
 1. Add a **Map** from the **Media** group in the **Add** panel.
 2. In its settings, under **Place**, search for your town and pick it.
@@ -436,7 +436,7 @@ If a video must come from another service, add an **HTML** component and paste t
 
 The map loads from WebNesting. If you need a map from another service, add an **HTML** component and paste its embed code (see below).
 
-### Using the HTML Component
+### Using the HTML component
 
 The HTML component is a powerful tool for adding third-party content to your page. Any service that provides an embed code can be added using an HTML component.
 
@@ -484,7 +484,7 @@ In the code editor, **History** keeps the last 50 versions of the component's co
 
 > **Tip:** If an embedded element does not look right, check that you copied the complete embed code. Most embed codes start with `<iframe` or `<script` -- make sure you have the entire snippet.
 
-### Using the Markdown Block
+### Using the Markdown block
 
 The Markdown Block lets you write content using Markdown syntax -- a simple way to format text using plain characters.
 
@@ -506,7 +506,7 @@ Basic Markdown formatting:
 
 ---
 
-## Adding a Tooltip to a Block
+## Adding a tooltip to a block
 
 A tooltip is a short hint that appears when a visitor points at a block, or moves to it with the Tab key. You can add one to almost any block.
 
@@ -522,11 +522,11 @@ To remove the tooltip, clear **Tooltip text**.
 
 ---
 
-## Show, Hide or Swap an Element with Logic
+## Show, hide or swap an element with logic
 
 Logic decides who sees an element. A rule shows or hides it, and versions show each visitor a different copy of it. For example, each of your ads can link to the same page, and the visitors from each ad see that ad's headline.
 
-### Show or Hide an Element
+### Show or hide an element
 
 1. Select the element.
 2. In the Settings panel, open **Logic**. An element with no rule says **Always shown**.
@@ -542,7 +542,7 @@ Until a condition is complete, a line under it says what it still needs. The rul
 
 To remove the rule, click **Remove rule** under the conditions. The element is then always shown.
 
-### Group Conditions
+### Group conditions
 
 A group lets one rule mix "and" with "or". For example, a banner can show to signed-in visitors, or to visitors from ad C before the sale ends.
 
@@ -564,7 +564,7 @@ A rule can check:
 
 Text comparisons ignore capital letters, so **starts with** `ad_c` also matches `AD_C_video`.
 
-### Show a Different Version to Different Visitors
+### Show a different version to different visitors
 
 1. Select the element.
 2. In the Settings panel, open **Logic**, then click **Add version**. The builder copies the element and selects Version 2.
@@ -577,7 +577,7 @@ A visitor sees the first version whose rule matches. When no rule matches, the v
 
 The canvas shows one version at a time. To see every version in a list, select the **Versions** box that holds them. Each line says what decides that version. Click a version's eye icon to show it on the canvas, or its pencil icon to edit it. A rule on the **Versions** box shows or hides every version.
 
-### Check What a Visitor Sees
+### Check what a visitor sees
 
 The canvas shows every element so you can edit it. To see the page the way a visitor does:
 
@@ -609,7 +609,7 @@ Leave that choice empty and the list shows every post. On a page that has no cat
 
 ---
 
-## General Editing Tips
+## General editing tips
 
 - **Click to select, click again to edit.** The first click selects a component. Clicking on the text or content inside it lets you edit.
 - **Use Undo freely.** Made a mistake? Press Ctrl+Z (Windows) or Cmd+Z (Mac) to undo your last change. You can undo multiple times to step back through your changes.
@@ -618,7 +618,7 @@ Leave that choice empty and the list shows every post. On a page that has no cat
 
 ---
 
-## Next Steps
+## Next steps
 
 - **[Adding components](adding-components.md)**: Review the full list of components you can add to your pages
 - **[Builder overview](builder-overview.md)**: Go back to the interface overview to review the builder layout and tools

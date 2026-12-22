@@ -8,7 +8,7 @@ WebNesting lets you invite other people to help manage your website. You control
 
 ---
 
-## Where Team Management Lives
+## Where team management lives
 
 Team members, roles, and permissions are all managed **at the workspace level**, in one place, and apply across every site in that workspace.
 
@@ -18,7 +18,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ---
 
-## Inviting Team Members
+## Inviting team members
 
 1. Go to **Settings → Members & Permissions**.
 2. Click **+ Invite Member**.
@@ -35,7 +35,7 @@ The person receives an email with an invite link that is valid for 7 days. After
 
 ---
 
-## Viewing Your Current Team Members
+## Viewing your current team members
 
 1. Go to **Settings → Members & Permissions**.
 2. The **Members** list shows everyone who has access, along with their roles.
@@ -43,7 +43,7 @@ The person receives an email with an invite link that is valid for 7 days. After
 
 ---
 
-## Removing Team Members
+## Removing team members
 
 1. Go to **Settings → Members & Permissions**.
 2. Find the person you want to remove.
@@ -58,11 +58,11 @@ To cancel a pending invitation that has not been accepted yet, find it in the sa
 
 ---
 
-## Understanding Roles
+## Understanding roles
 
 Roles determine what a team member can do on your site. Each role comes with a set of permissions that control access to different areas.
 
-### Workspace Owner
+### Workspace owner
 
 The workspace owner has full, unrestricted access to everything. This is the person who created the workspace. Owner access cannot be limited or revoked, and the owner does not need a role assigned -- full access is always granted automatically.
 
@@ -73,7 +73,7 @@ What the owner can do:
 - Enable and disable modules
 - Everything else on the site
 
-### Built-in Roles
+### Built-in roles
 
 Every workspace starts with three built-in roles. They show with a **Built-in** label under **Roles** on the **Members & Permissions** page.
 
@@ -81,7 +81,7 @@ Every workspace starts with three built-in roles. They show with a **Built-in** 
 - **Member** -- Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
 - **Viewer** -- Read-only access to all workspace and site resources.
 
-### Custom Roles
+### Custom roles
 
 You can create your own roles with exactly the permissions you need. This is helpful when you want to give different team members different levels of access.
 
@@ -91,7 +91,7 @@ For example, you might create:
 
 ---
 
-## Creating Custom Roles
+## Creating custom roles
 
 To create a new role:
 
@@ -107,7 +107,7 @@ After creating the role, the permissions editor opens, where you set exactly wha
 
 ---
 
-## Setting Permissions for a Role
+## Setting permissions for a role
 
 Permissions control what actions a role can perform on each type of content on your site. Each content type (like Pages, Articles, Files, etc.) has five permission levels: **Browse**, **Read**, **Edit**, **Add** and **Delete**.
 
@@ -133,7 +133,7 @@ Allows the person to remove items. For example, Delete permission on Files lets 
 
 If someone turns off the page of an event or a product, WebNesting deletes that page, so they need Delete permission on Pages. Anyone with Edit permission on Events can remove the dates and tickets inside an event.
 
-### How to Set Permissions
+### How to set permissions
 
 1. Go to **Settings → Members & Permissions**.
 2. Under **Roles**, click **Edit Permissions** on the role you want to change. (**Edit Role** changes only its title and description.)
@@ -159,7 +159,7 @@ With every place picked, the role works across the whole site. You need at least
 
 ---
 
-## Assigning Roles to Team Members
+## Assigning roles to team members
 
 After you invite someone to your site, you can assign them one or more roles:
 
@@ -175,7 +175,7 @@ A team member can have multiple roles. Their permissions are combined -- they ge
 
 ---
 
-## Membership Levels
+## Membership levels
 
 Separately from the roles you create, every workspace member has one of three membership levels:
 
@@ -183,7 +183,7 @@ Separately from the roles you create, every workspace member has one of three me
 - **Admin** — Can manage workspace settings and most features. Access can be customized with permission roles.
 - **Member** — Standard team member. Access is controlled entirely by their assigned permission roles.
 
-### Accepting or Declining Invitations
+### Accepting or declining invitations
 
 When you receive a workspace invitation:
 - Click **Accept Invitation** in the email.
@@ -191,7 +191,7 @@ When you receive a workspace invitation:
 - **Already have an account?** Sign in instead. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
 - If you decline, the invitation is removed and you will not have access.
 
-### Pending Invitations
+### Pending invitations
 
 Workspace owners and admins can see all pending invitations in the Permissions page. From there, you can:
 - See which invitations are still waiting to be accepted
@@ -199,11 +199,11 @@ Workspace owners and admins can see all pending invitations in the Permissions p
 
 ---
 
-## Permission Matrix
+## Permission matrix
 
 The permission matrix gives you fine-grained control over what each role can do. Each row represents a feature area, and each column represents an action level.
 
-### Permission Levels
+### Permission levels
 
 | Level | What It Allows |
 |-------|---------------|
@@ -213,7 +213,7 @@ The permission matrix gives you fine-grained control over what each role can do.
 | Add | Create new items |
 | Delete | Remove items |
 
-### Editing Role Permissions
+### Editing role permissions
 
 1. Go to **Settings → Members & Permissions**.
 2. Under **Roles**, click **Edit Permissions** on the role you want to configure.
@@ -221,7 +221,7 @@ The permission matrix gives you fine-grained control over what each role can do.
 4. Check or uncheck boxes to grant or remove specific permissions.
 5. Click **Save Permissions** to apply changes.
 
-### Site-Specific Permissions
+### Site-specific permissions
 
 Permissions can be set at two levels:
 
@@ -232,7 +232,7 @@ When editing permissions for a role, use the **Site** list at the top right to s
 
 A person whose role is for one site only sees that site on the workspace home and in the **Sites** panel, and nothing else of the workspace.
 
-### Limit a Role to Micro Sites
+### Limit a role to micro sites
 
 When the site you pick has micro sites, a **Where this role can work** list shows under the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
 
@@ -285,11 +285,11 @@ A change to a permission takes effect the next time the person does something on
 
 ---
 
-## Member Permission Overrides
+## Member permission overrides
 
 Sometimes you need to give a specific person different access than their role allows. Permission overrides let you do this without creating a new role.
 
-### How Overrides Work
+### How overrides work
 
 Each permission for a member can be set to one of three states:
 
@@ -299,7 +299,7 @@ Each permission for a member can be set to one of three states:
 
 A member can open a site while at least one of their permissions on it is allowed. If you deny every permission their roles give on a site, the site drops off their Sites list and they cannot open it.
 
-### Setting Overrides for a Member
+### Setting overrides for a member
 
 1. Go to **Settings → Members & Permissions**.
 2. Find the team member in the members list.
@@ -316,7 +316,7 @@ Billing permission also decides who can agree to a charge. A member without it c
 
 ---
 
-## Roles Also Control AI Assistants
+## Roles also control AI assistants
 
 If someone on your team connects an AI assistant to your workspace, it signs in as **them** and works with **their** permissions -- never its own. It can only do what that person can do.
 
@@ -328,7 +328,7 @@ It also means your changes take effect straight away. If you untick a permission
 
 ---
 
-## Organizing Teams
+## Organizing teams
 
 Teams group teammates so work can be routed to the right people — a ticket or task assigned to a team shows up for everyone in it. Teams can sit inside other teams (for example, **Frontend** and **Backend** inside **Engineering**). Manage them from **Settings > Teams** in your workspace sidebar.
 
@@ -344,7 +344,7 @@ Every change saves right away. A team can't be placed inside itself or one of it
 
 ---
 
-## Tips for Managing Team Access Securely
+## Tips for managing team access securely
 
 Here are some best practices for keeping your site safe when working with a team:
 

@@ -6,7 +6,7 @@ Every element on your page -- text, images, buttons, sections -- can be customiz
 
 ---
 
-## What Is the Styles Panel?
+## What is the Styles panel?
 
 The **Styles** panel is the **Styles** panel, opened from the icon rail on the right side of the builder. It controls how things look -- colors, spacing, size, shadows, and more.
 
@@ -19,7 +19,7 @@ A style you set in one tab shows in the other. In a website's builder, the **Sit
 
 ---
 
-## How to Open the Styles Panel
+## How to open the Styles panel
 
 1. Open your page in the builder.
 2. Click on any element on your page (a heading, image, section, button, etc.).
@@ -31,7 +31,7 @@ A style you set in one tab shows in the other. In a website's builder, the **Sit
 
 ---
 
-## Choices From Your Theme
+## Choices from your theme
 
 On the **Visual** tab, the settings most people need have a row of one-tap choices above them. Each choice comes from your theme, so your pages stay consistent. When you change your theme, the elements you styled with these choices change with it.
 
@@ -57,7 +57,7 @@ On a **Spacer**, **Height** has steps 1 to 10 of your theme's spacing scale.
 
 The choices show in a website's builder. The email builder has none, because many email apps cannot show theme values.
 
-### What the Choices Show
+### What the choices show
 
 - A choice with a solid outline is the value set here.
 - A choice with a dashed outline is a value set somewhere else that applies here too: on the **Default** look while you style **Hover**, **Focus** or **Pressed**, or at another screen size.
@@ -78,7 +78,7 @@ When a setting shows a value from your theme, it says so. For example, a size pi
 
 ---
 
-## The Whole Page
+## The whole page
 
 The page itself has settings and styles, like any element. Use them for the page's background, its text color and anything else you want on the whole page.
 
@@ -97,7 +97,7 @@ The switch starts on the choice that matches **Page**, **Layout** or **Unlocked*
 
 When two places set the same thing, this page wins over the layout, and the layout wins over every page. A setting for one page still applies after you rename the page or its layout.
 
-### The Page Background
+### The page background
 
 Many themes give the page a background of their own: a soft glow at the top, a pattern or a paper texture. It runs behind every section, from the top of the page to the bottom. A section with its own background shows on top of it.
 
@@ -110,7 +110,7 @@ Your layers take the place of the theme's for the choice in **Applies to**. To u
 
 If this page or its layout sets its own background, a note says so when you edit **Every page**. A change there then shows on your other pages, but not on this one.
 
-### Behind the Page
+### Behind the page
 
 **Behind the page** is the area around your page. Its color shows only when **Styles** gives the page a width or space around it. To select it, open **Layers** and click **Behind the page** at the top. Its settings are:
 
@@ -129,7 +129,7 @@ Two notes show under **Applies to** when they apply:
 
 ---
 
-## Placing an Element Freely
+## Placing an element freely
 
 An element normally sits in the flow of its section. Free position puts it exactly where you want it.
 
@@ -170,7 +170,7 @@ Under the box's title, a line names the screen sizes the change applies to. The 
 
 ---
 
-## Fine-Tuning Values with Your Keyboard
+## Fine-tuning values with your keyboard
 
 Every number and text box in the **Styles** panel works like a design tool.
 
@@ -190,7 +190,7 @@ Each change is one step in your undo history. Press **Cmd+Z** (Ctrl+Z on Windows
 
 ---
 
-## States: Hover, Focus and Pressed
+## States: Hover, focus and pressed
 
 An element can look different while a visitor points at it, while it has focus, or while it is clicked. A button can turn darker on hover, or a form field can get a colored ring while someone types in it.
 
@@ -229,7 +229,7 @@ The **CSS** tab shows each look as its own block, such as the element's rule wit
 
 You can change the background color and text color of most elements.
 
-### Changing a Background Color
+### Changing a background color
 
 1. Select the element you want to change.
 2. In the **Styles** panel, find the **Background** section and its **Color** field.
@@ -237,20 +237,20 @@ You can change the background color and text color of most elements.
 4. A color picker will appear. Choose your color by clicking in the color area, or type in a specific color code.
 5. The change appears instantly on your page.
 
-### Changing Text Color
+### Changing text color
 
 1. Select the text element.
 2. In the **Styles** panel, find the **Typography** section.
 3. Click the color swatch next to **Color**.
 4. Pick your color from the color picker.
 
-### Using Your Theme's Colors
+### Using your theme's colors
 
 Next to each color swatch is a **Theme token** menu. It lists the colors your theme already has, each with a plain name such as **Primary color**, **Page background** or **Text on primary-color buttons**. The names sit in groups: **Main colors**, **Made from your main colors**, **Messages** and **Grays and neutrals**. Type in the search box to find one.
 
 Pick a theme color instead of a color code. When you change the theme's colors later, every element that uses a theme color changes with it. A color a theme adds later shows up in the menu on its own.
 
-### Color Contrast
+### Color contrast
 
 When choosing text colors, make sure your text is easy to read against its background. Dark text on a light background or light text on a dark background works best. Avoid putting light gray text on a white background, for example -- your visitors will struggle to read it.
 
@@ -262,7 +262,7 @@ When choosing text colors, make sure your text is easy to read against its backg
 
 An element's background can hold several images, gradients and colors, stacked on top of each other. In the **Styles** panel's **Background** section, they are the rows of the **Layers** list. The first layer is drawn on top. The **Color** field below the list paints under every layer.
 
-### Adding a Background Image
+### Adding a background image
 
 1. Select the element.
 2. In the **Background** section, click **Add a layer** and choose **Image**.
@@ -275,7 +275,7 @@ Once the layer has a file, a **Describe this picture** box shows under it. Type 
 
 A picture from **Files** loads a smaller copy on a phone or other small screen, so the page opens faster. WebNesting makes the smaller copies when you save or publish.
 
-### Adding a Gradient
+### Adding a gradient
 
 1. Click **Add a layer** and choose **Gradient**. It starts with your theme's primary and secondary colors.
 2. Under **Kind**, choose **Linear** (a straight blend), **Radial** (rings out from a center) or **Conic** (a sweep around a center).
@@ -285,13 +285,13 @@ A picture from **Files** loads a smaller copy on a phone or other small screen, 
 
 For a linear gradient, turn the **Direction** dial, or type the angle beside it. With the dial selected, the arrow keys turn it one degree at a time, and Shift jumps to the next 15 degrees. A conic gradient has a **Start** dial. A radial gradient has a **Shape** (circle or ellipse) and a **Size** (how far it reaches). Radial and conic gradients have a **Center**.
 
-### Adding a Color Layer
+### Adding a color layer
 
 Choose **Color** under **Add a layer**. A color layer covers every layer below it, so use a see-through color to tint an image under it.
 
 ![The Background section with a ring on the Add a layer button and its menu open, showing Gradient, Image and Color](../images/website-builder/styling-elements-background-layers.png)
 
-### Layer Options
+### Layer options
 
 Each image or gradient layer has its own settings:
 
@@ -305,7 +305,7 @@ Under **More layer options**:
 - **Starts at** and **Painted to** -- Whether the layer starts at, and is painted up to, the element's **Border**, **Padding** or **Content**. **Painted to: Text** shows the layer only through the element's text.
 - **Blend** -- How the layer mixes with the layers below it, such as **Multiply** or **Screen**.
 
-### Working With Several Layers
+### Working with several layers
 
 The layer rows work like the shadow rows (see [Working With Several Shadows](#working-with-several-shadows)): drag a row to change the order, or use **Move up** and **Move down** in its **⋮** menu. Click the eye icon to hide a layer without removing it. Use **Duplicate** and **Remove** in the **⋮** menu. Each change is one step, so one **Undo** puts it back.
 
@@ -313,11 +313,11 @@ A layer written by hand in a form the settings cannot show says **Custom**. It i
 
 ---
 
-## Text and Fonts
+## Text and fonts
 
 Select a text element and open the **Typography** section in the **Styles** panel. It holds the font, size, weight, spacing and decoration of the text.
 
-### Choosing Fonts
+### Choosing fonts
 
 **Font Family** is a list of fonts. A visitor's device shows the first font in the list that it has, so put the font you want first and the fallbacks after it.
 
@@ -329,32 +329,32 @@ Keep a **Last resort** kind at the end of the list, so a device without your fon
 
 A theme font, such as **Heading font**, follows your theme: when you change the theme's fonts, the text changes with it. To add a new font to your site, click **Add a font to your theme** under a theme font. It opens the **Fonts** tab of your theme in a new tab. A font you type by name shows only if your site loads it.
 
-### Size, Weight and Line Height
+### Size, weight and line height
 
 - **Font Size** and **Letter Spacing** have a slider and a box for an exact value.
 - **Font Weight** has a button for each common weight, from 300 (light) to 700 (bold). The arrow beside the buttons has the rest.
 - **Line Height** is the space each line of text takes. Type a plain number, such as 1.5, and the unit shows "–". A plain number grows with the text size, so it is usually the best choice. You can also pick px, em or rem from the unit menu.
 
-### Capitals and Decoration
+### Capitals and decoration
 
 - **Text Transform** changes the capitals: **Aa** capitalizes each word, **AA** makes all capitals and **aa** makes all small letters.
 - **Text Decoration** draws a line **Under**, **Over** or through (**Strike**) the text. Set the line's **Thickness**, **Style** (such as solid, dashed or wavy) and **Color**. For an underline, **Gap below the text** moves the line away from the letters.
 
-### Limiting Lines
+### Limiting lines
 
 **Limit Lines** cuts the text after a number of lines and ends it with "…". Use it for card text or summaries that must stay the same height. Clear the value to show all of the text again.
 
-### Line Breaks
+### Line breaks
 
 **Line breaks** sets how lines of text break. **Normal** breaks wherever the text runs out of room. **Even** makes the lines about the same length, which suits a heading. **No orphan** avoids a single word alone on the last line. The arrow at the end of the row adds **One line, never wrap** and **Stable while you type**.
 
-### More Text Options
+### More text options
 
 Less-used settings are under **More text options** at the end of the section. They include how the text wraps (**White Space**, **Word Break**, **Overflow Wrap** and **Hyphens**), **Vertical Align**, **Font Variant** (small capitals), **Direction** (left to right or right to left) and **Writing Mode** (across or down). When one of them is set, the row starts open. When the row is closed, it says how many are set.
 
 ---
 
-## Contain to Width, Form Fields, List and Content
+## Contain to width, form fields, list and content
 
 **Contain to width** lets the blocks inside an element change with the element's own width, not the screen's. Set **Children follow its size** to **Width**, and give it a **Name** if more than one container is nested. Then write an `@container` rule in the **Site stylesheet**.
 
@@ -372,12 +372,12 @@ To style a part added before or after a block, pick **::before** or **::after** 
 
 Spacing controls how much room an element has around and inside it. Think of it like the breathing room around your furniture in a room.
 
-### Two Types of Spacing
+### Two types of spacing
 
 - **Padding** is the space *inside* an element, between its edge and its content. Imagine the cushioning inside a picture frame -- it pushes the content away from the border.
 - **Margin** is the space *outside* an element, between it and the things around it. Imagine the gap between two picture frames hanging on a wall.
 
-### How to Adjust Spacing
+### How to adjust spacing
 
 1. Select the element you want to adjust.
 2. In the **Styles** panel, find the **Spacing** section.
@@ -387,7 +387,7 @@ Spacing controls how much room an element has around and inside it. Think of it 
 
 ![The Spacing section with a ring on the Space inside and Space around rows, each with the steps 0 to 5 and a menu arrow, above the margin and padding diagram](../images/website-builder/styling-elements-spacing-diagram.png)
 
-### Quick Preset Values
+### Quick preset values
 
 When you click a spacing value, a small editor opens with a slider, a number box and preset buttons: 0px, 4px, 8px, 16px, 24px and 32px. These let you quickly set common spacing amounts without typing.
 
@@ -401,7 +401,7 @@ When you click a spacing value, a small editor opens with a slider, a number box
 
 Size controls how wide and tall an element is.
 
-### Width and Height
+### Width and height
 
 1. Select the element.
 2. In the **Styles** panel, open the **Sizing** section. It has **Width** and **Height**, with **Min** and **Max** limits for each.
@@ -410,7 +410,7 @@ Size controls how wide and tall an element is.
 
 ![The Sizing section with the Width Unit button ringed and its menu open, showing %, px, rem, em, vw and dvw](../images/website-builder/styling-elements-size-units.png)
 
-### Understanding Units
+### Understanding units
 
 - **Pixels (px)** -- An exact, fixed size. Use pixels when you want something to be a specific size no matter what. For example, "200px" will always be 200 pixels wide.
 - **Percent (%)** -- A size relative to the parent container. If you set something to "50%", it will take up half of its parent's width. Great for flexible, responsive layouts.
@@ -418,7 +418,7 @@ Size controls how wide and tall an element is.
 - **vw** and **dvw**: a share of the screen's width. **100vw** is the full width of the screen.
 - **Auto**: the browser picks the size from the content. This is often the default and works well in most cases. Pick it with the **Keyword values** button next to the unit.
 
-### When to Use Each Unit
+### When to use each unit
 
 | Unit | Best For | Example |
 |------|----------|---------|
@@ -471,7 +471,7 @@ The filters apply from the top row down, so the order changes the result. The ro
 
 A **Drop shadow** filter follows the element's shape, such as the outline of a logo with a see-through background. **Other filter CSS, like url()** lets you type a filter yourself. A filter the settings cannot show says **Custom** and is kept exactly as written.
 
-### Frosted Glass (Behind It)
+### Frosted Glass (behind it)
 
 **Behind it**, below the filters, filters what shows through the element, not the element itself. Use it for frosted glass:
 
@@ -481,7 +481,7 @@ A **Drop shadow** filter follows the element's shape, such as the outline of a l
 
 The photo behind the card is now blurred, and the card's own text stays sharp. Behind it shows only through a see-through background.
 
-### Cutting to a Shape
+### Cutting to a shape
 
 **Clip to a shape**, in the **Clip & Mask** section, cuts the element to a shape. Pick a tile: **None**, **Inset**, **Circle**, **Ellipse**, **Triangle**, **Diamond**, **Arrow**, **Hexagon** or **Custom**. Each tile shows its shape.
 
@@ -509,7 +509,7 @@ Motion moves, turns and scales an element, animates a change such as a hover, an
 
 ![The Motion section of the Styles panel with a ring on the Add motion button, above the Keep it moving menu](../images/website-builder/styling-elements-motion.png)
 
-### Moving, Turning and Scaling (Transform)
+### Moving, turning and scaling (transform)
 
 **Steps, in order**, in the **Transform** section, moves, turns, scales or skews the element.
 
@@ -522,15 +522,15 @@ Each step starts where the one above it ends, so the order changes the result. A
 
 For a 3D look, add **Perspective** first: the steps after it are seen from that far away.
 
-### The Turn Point
+### The turn point
 
 **Turns around** sets the point the element turns and scales around. Pick one of the nine points on the grid, such as the top left corner, or type how far across (**X**) and down (**Y**). Until you pick one, the element turns around its center. With the grid selected, the arrow keys move between the points and Enter picks one.
 
-### Move, Turn and Scale on Their Own
+### Move, turn and scale on their own
 
 Open **Move, turn and scale on their own** at the end of the **Transform** section for three more settings: **Move**, **Turn** and **Scale**. They add to the steps above, and each one is easy to animate by itself. **3D view from** sets where a 3D element is seen from, and its **Depth** sets how deep its 3D steps look.
 
-### Animating a Change (Transition)
+### Animating a change (transition)
 
 **Animate changes**, in the **Transition** section, makes a change happen smoothly instead of at once. For example, a button can lift slowly when a visitor points at it:
 
@@ -544,7 +544,7 @@ Open **Move, turn and scale on their own** at the end of the **Transform** secti
 
 **Delay** waits before the change starts. Add more rows to animate more than one change.
 
-### Playing an Animation
+### Playing an animation
 
 The **Motion** section holds every effect on the element, such as a fade-in, one row each.
 
@@ -564,7 +564,7 @@ The **Motion** section holds every effect on the element, such as a fade-in, one
 
 Shadows add depth to your elements, making them look like they are lifted off the page. This is great for cards, buttons, and images.
 
-### Adding a Shadow
+### Adding a shadow
 
 1. Select the element.
 2. In the **Styles** panel, find the **Box Shadow** section (or **Text Shadow** for the shadow behind text).
@@ -577,7 +577,7 @@ Shadows add depth to your elements, making them look like they are lifted off th
    - **Side** -- **Outset** puts the shadow outside the element; **Inset** puts it inside.
    - **Color** -- The color of the shadow (usually a semi-transparent black or gray).
 
-### Working With Several Shadows
+### Working with several shadows
 
 An element can have several shadows. Each one is a row in the list, with a small picture of the shadow and a short description.
 
@@ -591,7 +591,7 @@ Each of these changes is one step, so one **Undo** puts it back.
 
 If a shadow was written by hand in a form the settings cannot show (for example, sizes in `rem`), its row says **Custom**. Click the row to edit its text directly. It is kept exactly as written.
 
-### Shadow Tips
+### Shadow tips
 
 - A subtle shadow (small offset, moderate blur, light color) looks professional. Try something like X: 0, Y: 2, Blur: 8 for a gentle lift effect.
 - Avoid very dark or very large shadows unless you want a dramatic effect.
@@ -599,11 +599,11 @@ If a shadow was written by hand in a form the settings cannot show (for example,
 
 ---
 
-## Display and Layout
+## Display and layout
 
 The Display and Layout controls determine how an element arranges the items inside it. This is how you put things side by side, stack them vertically, or create grids.
 
-### Display Options
+### Display options
 
 In the **Styles** panel, the **Layout** section shows display buttons:
 
@@ -612,7 +612,7 @@ In the **Styles** panel, the **Layout** section shows display buttons:
 - **Grid** -- Items inside the element are arranged in a structured grid of rows and columns. Perfect for image galleries, feature grids, and evenly spaced layouts.
 - **None** -- Hides the element completely.
 
-### Using Flex Layout
+### Using flex layout
 
 When you choose Flex, a gear icon appears. Click it to open additional layout options:
 
@@ -621,7 +621,7 @@ When you choose Flex, a gear icon appears. Click it to open additional layout op
 3. **Justify** -- Controls how items are spread out along the main direction (start, center, end, space between, etc.).
 4. **Align** -- Controls how items line up in the other direction (top, center, bottom, stretch).
 
-### Using Grid Layout
+### Using grid layout
 
 When you choose Grid, a gear icon appears with grid-specific options:
 
@@ -629,7 +629,7 @@ When you choose Grid, a gear icon appears with grid-specific options:
 2. Set the number of rows (optional).
 3. The items inside fill the grid one column each. On a Cards group, two columns put two cards side by side.
 
-### Gap (Spacing Between Items)
+### Gap (spacing between items)
 
 When using Flex or Grid, you can set the **Gap** -- the space between each item. This is different from margin because it only adds space between items, not around the outside.
 
@@ -647,7 +647,7 @@ On a phone, the space between side-by-side items in a grid row shrinks if it wou
 
 The Position controls determine where an element sits on the page.
 
-### Position Types
+### Position types
 
 Most of the time, you will not need to change an element's position. The **Position** field uses the CSS values:
 
@@ -680,17 +680,17 @@ Under the offsets, **Sticky** keeps an element on screen as visitors scroll. **S
 
 ---
 
-## Clearing and Resetting Styles
+## Clearing and resetting styles
 
 If you have made changes and want to start fresh, you can clear individual style properties.
 
-### Clearing a Single Property
+### Clearing a single property
 
 1. Find the property you want to reset in the **Styles** panel.
 2. Look for a clear button (an "x" icon) next to the property value.
 3. Click it to remove your custom value and return to the default.
 
-### Clearing Values from the Spacing Box
+### Clearing values from the spacing box
 
 1. Click on the value you want to clear in the visual spacing diagram.
 2. In the popover that appears, look for preset buttons.
@@ -700,11 +700,11 @@ If you have made changes and want to start fresh, you can clear individual style
 
 ---
 
-## Reusable Styles
+## Reusable styles
 
 A **Style** is a look you can put on more than one element. Change the Style once, and every element that uses it changes, on every page.
 
-### See What a Change Reaches
+### See what a change reaches
 
 At the top of the Styles panel, a line tells you who your next change reaches:
 
@@ -714,7 +714,7 @@ At the top of the Styles panel, a line tells you who your next change reaches:
 
 When an element has a Style, the builder opens it on that Style. An element with no Style opens on itself.
 
-### Make a Style
+### Make a style
 
 1. Select the element whose look you want to reuse.
 2. In the bar under the page, click the arrow on the left of the selected element's name.
@@ -723,7 +723,7 @@ When an element has a Style, the builder opens it on that Style. An element with
 
 The Style is now on the element, and the Styles panel edits it. Every change you make from now on is saved in the Style. A name can have up to 64 characters, and two Styles cannot have the same name.
 
-### Put a Style on Another Element
+### Put a style on another element
 
 1. Select the other element, on any page.
 2. Open the same menu in the bar under the page.
@@ -731,13 +731,13 @@ The Style is now on the element, and the Styles panel edits it. Every change you
 
 As you type a name in the **+ New style** field, the Styles you already have show above it, so you can add one instead of making a copy.
 
-### Choose What You Edit
+### Choose what you edit
 
 The menu lists the element's Styles under **On this element**, with a tick on the one you are editing. Click another Style to edit it instead. Under **By selector**, pick the element's own `#id` (only this element) or a selector for every element of its kind.
 
 To take a Style off an element, click **Remove** beside it. The Style stays on its other elements.
 
-### Rename, Delete and Restore
+### Rename, delete and restore
 
 Click **Styles** at the right end of the bar under the page to open your list of Styles. Each one says where it is used.
 
@@ -745,7 +745,7 @@ Click **Styles** at the right end of the bar under the page to open your list of
 - **Delete:** click the bin. The builder tells you where the Style is used before you confirm. The elements keep their other styles and lose this look.
 - **Restore:** open **Recently deleted** and click **Restore**. The look comes back on every element that still has the Style. If another Style took the name in the meantime, it comes back with a number, such as "Card Shadow (2)".
 
-### Make an Existing Class a Style
+### Make an existing class a style
 
 An AI assistant you connect to WebNesting can style your site with its own class names. Those show under **Classes that aren't Styles yet**. Click **Make it a Style**, check the name and click **Make Style**. Every element with that class now uses the Style, and you can rename it or put it on other elements.
 
@@ -753,7 +753,7 @@ An AI assistant you connect to WebNesting can style your site with its own class
 
 ---
 
-## One-Click Effects
+## One-click effects
 
 An **Effect** is a ready-made look you put on an element with one click. There are five:
 
@@ -763,7 +763,7 @@ An **Effect** is a ready-made look you put on an element with one click. There a
 - **Soft card:** rounded corners and a gentle shadow.
 - **Hover lift:** the element rises a little when someone points at it.
 
-### Put an Effect on an Element
+### Put an effect on an element
 
 1. Select the element.
 2. In the Styles panel, open **Effects** at the top. Each Effect shows a small picture on a sample card, in your theme, in light or dark. Effects are not shown while you style a part such as **::before**, because an Effect changes the whole element.
@@ -773,7 +773,7 @@ The row then says **Applied**, and the number beside **Effects** counts the Effe
 
 In a website's builder, **Hover lift** is not one of the pictures. It is the **Hover lift** setting at the top of the **Transition** section, and it gives the element the same lift.
 
-### An Effect Is a Style
+### An effect is a style
 
 When you apply an Effect, WebNesting makes a Style named for it, such as "Glass", and puts it on the element. The Styles panel then edits that Style. Click **Edit it in Styles** to change it: a change reaches every element that uses it. You can rename it and delete it like any other Style.
 
@@ -783,7 +783,7 @@ Apply the same Effect to another element, and it uses the same Style, so you nev
 
 ---
 
-## The CSS Tab: Any CSS for One Element
+## The CSS tab: Any CSS for one element
 
 The **CSS** tab at the top of the **Styles** panel shows the CSS of the element you selected, as rules you can type in. It takes any CSS: properties the **Styles** panel has no control for, your own variables such as `--brand: #0af`, browser-prefixed properties, fallbacks and `!important`. Nothing you type is dropped or changed.
 
@@ -791,13 +791,13 @@ The **CSS** tab at the top of the **Styles** panel shows the CSS of the element 
 
 Each rule shows as a block. The block's first lines say when it applies, for example `@media only screen and (max-width: 1023px) { /* MD ≤ */`. Each row is a property and its value. Clear a row's checkbox to turn it off and keep its value. Click **×** on a row to remove it.
 
-### Typing and Pasting CSS
+### Typing and pasting CSS
 
 - Type a property, then `:`, then its value. Type `;` to go to the next row. A `;` inside quote marks or brackets stays part of the value, so an image written into the CSS, such as `url("data:image/svg+xml;utf8,…")`, types as one value.
 - Paste several lines of CSS into a row, and the CSS tab splits them into rows. A rule for this element, such as `.card:hover { color: blue; }`, goes to its own block. A rule copied from a block, with its first lines, goes back to the same look, also for a part such as `.card:hover::before` or a list such as `.card:hover, .tile:hover`. After a paste, the block says what happened, for example "Added 3 rows. 1 piece went to Raw CSS."
 - A rule for a different element is not added. Paste it into the **Site stylesheet** instead (see [Your Own CSS](#your-own-css)).
 
-### Conditions and States
+### Conditions and states
 
 1. Click **Add a condition**.
 2. Choose the kind: **When a visitor asks for less motion** (see [Less Motion](#less-motion)), **@supports** (when the browser can do something), **@container** (when a parent is a certain size), **@media** (any other media query, such as print), **@layer**, **@scope**, **@starting-style**, or another rule typed in full.
@@ -811,7 +811,7 @@ Click **×** at the top of a block to remove the block and all its rows. The mai
 
 A property you set under a condition shows an **In CSS** badge on the **Visual** tab. Visual shows the value without conditions. Change the condition's value in the CSS tab.
 
-### Less Motion
+### Less motion
 
 Some visitors turn on **Reduce motion** on their device. Give them a different look with **When a visitor asks for less motion**. Click **Add a condition**, pick it, and click **Add condition**. Type the rows into the new block. Only visitors who asked for less motion see them.
 
@@ -821,19 +821,19 @@ Use it for a look, such as a different color or size. It cannot slow an animatio
 
 Some CSS does not fit in rows: the same property twice (a fallback such as `display: -webkit-box; display: flex;`), a nested rule such as `&:hover { … }`, or a comment. Click **+ Raw CSS** under a block and type it there. The raw CSS comes after the block's rows, as you typed it.
 
-### When CSS Is Not Saved
+### When CSS is not saved
 
 The CSS tab does not save CSS that would break the rest of your site. A brace, bracket, parenthesis, quote mark or comment that has no partner is not saved, and neither is the text `</style`. A message under the block says what is wrong, for example "Not saved: the closing brace "}" has no opening one." Your text stays in the field so you can fix it.
 
 ---
 
-## Your Own CSS
+## Your own CSS
 
 The **Styles** panel can do most things with its controls. For anything it cannot do yet, write your own CSS. In a website's builder, the top of the **Styles** panel has a **Site stylesheet** button (the page icon) beside **Visual** and **CSS**.
 
 ![The Styles panel on the Site stylesheet, with the Whole site, This layout and This page switch above the CSS editor](../images/website-builder/styler-stylesheet.png)
 
-### Where Your CSS Applies
+### Where your CSS applies
 
 Pick where the CSS applies with the switch at the top:
 
@@ -843,7 +843,7 @@ Pick where the CSS applies with the switch at the top:
 
 Your CSS comes after the **Styles** panel's own styles: first the whole site's, then the layout's, then the page's. So when two rules match the same element equally, the later one wins.
 
-### Writing and Publishing CSS
+### Writing and publishing CSS
 
 1. Open your page in the builder.
 2. Click **Styles**, then click **Site stylesheet** at the top.
@@ -855,7 +855,7 @@ What you type saves as a draft by itself. Visitors do not see it until you publi
 
 > **Tip:** Publishing a page puts the drafts of all three places live: the whole site's, the layout's and the page's. A draft you saved on another page goes live with it too.
 
-### What Is Removed
+### What is removed
 
 CSS that can load or run code is removed when it saves. This keeps your site safe. Under the editor, a yellow box lists each part removed and why. For example:
 
@@ -866,27 +866,27 @@ CSS that can load or run code is removed when it saves. This keeps your site saf
 
 Everything else stays exactly as you typed it.
 
-### Version History
+### Version history
 
 Click **History** under the editor to see earlier versions of that place's CSS, newest first. Click **Load into Editor** to put a version back in the editor. It saves as your draft, and it goes live when you publish.
 
-### Who Can Change It
+### Who can change it
 
 Only people with the **Custom Code** permission can change your CSS or publish it. Site owners and Admins have it. People who may only view it see the CSS read-only, with the line "Only people with the Custom Code permission can change this CSS. Ask your site owner." When they publish a page, their page changes go live, and your CSS drafts stay as they are. People without the permission see "Only people with the Custom Code permission can see your site's CSS." See [Team and permissions](../dashboard/team-and-permissions.md#builder-access).
 
-### Code That Also Runs on the Page
+### Code that also runs on the page
 
 When your site or the page also loads code from other services, a line under the editor says so, for example "This page also loads code from `www.googletagmanager.com`." Its links open **Code from Other Services** or the page's **Custom Code**, where that code is changed.
 
 ---
 
-## Breakpoint Indicators
+## Breakpoint indicators
 
 Some properties in the **Styles** panel show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). You will learn more about this in the Responsive Design guide.
 
 ---
 
-## Site Styles and Micro Site Roles
+## Site styles and micro site roles
 
 The styles you set in the **Styles** panel are saved for the whole site, so they can change pages in every [micro site](../dashboard/micro-sites.md). Only a person who can edit pages on the **Main site** can change them. A person whose role is [limited to micro sites](../dashboard/team-and-permissions.md#limit-a-role-to-micro-sites) without the main site sees the **Styles** panel as read-only, with the words "Only people who can edit pages on the main site can change the site styles. Ask your site owner."
 
@@ -896,7 +896,7 @@ When that person publishes a page while the site styles have changes nobody publ
 
 ---
 
-## Tips for Professional-Looking Design
+## Tips for professional-looking design
 
 1. **Be consistent.** Use the same colors, spacing, and fonts throughout your site. Consistency is the single biggest factor in making a site look professional.
 

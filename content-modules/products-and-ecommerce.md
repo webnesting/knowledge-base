@@ -6,7 +6,7 @@ The E-Commerce module turns your WebNesting website into an online store. You ca
 
 ---
 
-## What the E-Commerce Module Includes
+## What the E-Commerce module includes
 
 When you enable E-Commerce, you get two connected tools:
 
@@ -17,7 +17,7 @@ The **Add** panel in the builder also gets **Product List** and **Product Detail
 
 ---
 
-## How to Enable E-Commerce
+## How to enable E-Commerce
 
 Before you can start selling, you need to turn on the E-Commerce module.
 
@@ -35,11 +35,11 @@ The Store module takes **4 module slots** in the site's plan. Each paid Websites
 
 ---
 
-## Managing Products
+## Managing products
 
 Products are the items you are selling. Each product gets its own listing with all the details your customers need.
 
-### Creating a New Product
+### Creating a new product
 
 1. In the site menu, open **Store**, then select **Products**.
 2. Select **+ New Product** at the top of the page.
@@ -78,7 +78,7 @@ A photo of your product. This is what customers see when browsing your store.
 
 > **Tip:** Use clear, well-lit product photos. Show the product from its best angle. If possible, include multiple photos showing different views or the product in use.
 
-### Editing a Product
+### Editing a product
 
 1. In the site menu, open **Store**, then select **Products**.
 2. Find the product you want to update in the list.
@@ -86,7 +86,7 @@ A photo of your product. This is what customers see when browsing your store.
 4. Make your changes -- update the price, description, images, or any other field.
 5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
 
-### Organizing Products
+### Organizing products
 
 Your products appear in a list in your dashboard. You can browse through them and narrow the list to find what you need.
 
@@ -96,7 +96,7 @@ Your products appear in a list in your dashboard. You can browse through them an
 
 ![The Products list with a draft product on each row](../images/content-modules/products-list.png)
 
-### Product Status (Draft vs. Published)
+### Product status (draft vs. published)
 
 Like other content in WebNesting, products can be saved as drafts or published.
 
@@ -109,11 +109,11 @@ Use drafts when you are still working on a product listing. When it is ready, op
 
 ---
 
-## Managing Orders
+## Managing orders
 
 You can view and manage your orders from your dashboard, and add an order yourself with **+ New Order**.
 
-### Viewing Incoming Orders
+### Viewing incoming orders
 
 1. In the site menu, open **Store**, then select **Orders**.
 2. You will see a list of your orders.
@@ -121,7 +121,7 @@ You can view and manage your orders from your dashboard, and add an order yourse
 
 ![The Orders list with one order](../images/content-modules/store-orders-list.png)
 
-### Order Details
+### Order details
 
 ![The New Order form with Status set to Processing and Payment Status set to Paid](../images/content-modules/store-order-editor.png)
 
@@ -139,7 +139,7 @@ The orders list shows each order's Total, Payment Status and Refunded amount.
 
 Once online checkout is available (see "Taking Payments" below), Stripe changes the Payment Status by itself. The order reads **Paid** when the money arrives, which for a bank transfer can be a few days later. If you refund part of the payment in Stripe, the order reads **Partly refunded** and the **Refunded** field shows the amount. It reads **Refunded** after you refund the whole payment.
 
-### Order Status Tracking
+### Order status tracking
 
 Each order has a status that tells you where it is in the fulfillment process. A new order starts as **Pending**. These are the choices:
 
@@ -149,7 +149,7 @@ Each order has a status that tells you where it is in the fulfillment process. A
 - **Cancelled** -- The order was cancelled before it was fulfilled.
 - **Refunded** -- The customer got their money back.
 
-### Updating Order Status
+### Updating order status
 
 As you work through each order, update its status to keep things organized and to communicate progress:
 
@@ -162,13 +162,13 @@ Work through statuses in order: move from Pending to Processing when you start p
 
 > **Tip:** Check your orders regularly so none are left waiting. Getting back to customers quickly builds trust and keeps them coming back.
 
-### Payment Information
+### Payment information
 
 Each order has a **Payment Status** field. You set it yourself, because your site does not collect payments yet (see "Taking Payments" below).
 
 > **Tip:** Keep your own record of refunds and payment disputes in your payment service, and set the order's **Status** and **Payment Status** to match.
 
-### Communicating with Customers
+### Communicating with customers
 
 Good communication keeps customers happy and reduces support requests:
 
@@ -180,7 +180,7 @@ Good communication keeps customers happy and reduces support requests:
 
 ---
 
-## Taking Payments
+## Taking payments
 
 Product pages do not show a purchase button yet, and the dashboard has no place to enter payment keys. Visitors cannot pay through your site today.
 
@@ -188,11 +188,11 @@ Until online checkout is available, record each sale yourself as an order in **O
 
 ---
 
-## Displaying Products on Your Site
+## Displaying products on your site
 
 To show your products to visitors, you add product components to your pages using the builder.
 
-### Adding a Product List to a Page
+### Adding a product list to a page
 
 A Product List shows a collection of your products -- perfect for a "Shop" or "Products" page.
 
@@ -208,7 +208,7 @@ A Product List shows a collection of your products -- perfect for a "Shop" or "P
 
 Visitors will see your products laid out in a browsable format with titles, images, and key details.
 
-### Adding a Product Detail to a Page
+### Adding a product detail to a page
 
 A Product Detail component shows all the information for a single product. This is used on individual product pages -- the pages that open when a customer clicks on a product from the list.
 
@@ -230,33 +230,33 @@ Each product's own page tells Google the product's name, description, photos, SK
 
 ---
 
-## Tips for Running an Online Store
+## Tips for running an online store
 
-### Write Detailed Product Descriptions
+### Write detailed product descriptions
 
 Do not just list the basics. Tell customers why they should buy your product. What problem does it solve? What makes it different? Include dimensions, materials, care instructions, and anything else that helps customers make a decision.
 
-### Use High-Quality Product Photos
+### Use high-quality product photos
 
 Photos are the most important part of selling online. Customers cannot touch or try your products, so your images need to do the selling. Use clear, well-lit photos with a clean background. Show the product from multiple angles if possible.
 
-### Price Clearly
+### Price clearly
 
 Make sure your prices are accurate and easy to understand. If there are additional costs (like shipping), mention them in the product description so customers know the full price before they order.
 
-### Keep Inventory Up to Date
+### Keep inventory up to date
 
 If you track inventory, update it regularly. There is nothing more frustrating for a customer than ordering something that turns out to be out of stock.
 
-### Respond to Orders Quickly
+### Respond to orders quickly
 
 When an order comes in, process it as soon as you can. Fast fulfillment leads to happy customers, positive reviews, and repeat business.
 
-### Organize Your Products
+### Organize your products
 
 If you have many products, organize them with clear titles and descriptions so customers can find what they are looking for. Use the search feature in your dashboard to quickly locate specific products when you need to make updates.
 
-### Test the Customer Experience
+### Test the customer experience
 
 After setting up your store, visit your own website as if you were a customer. Browse the product list, click into a product detail page and check that the price and photos look right. Make sure everything looks right and works smoothly.
 

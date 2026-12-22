@@ -6,7 +6,7 @@ Search engine optimization (SEO) is one of the most powerful ways to bring visit
 
 ---
 
-## Check Your Page with Site Audit
+## Check your page with Site Audit
 
 The builder has a built-in **Site Audit** panel that checks the page you are working on and scores it in four categories: **Performance**, **Accessibility**, **Best Practices**, and **SEO**.
 
@@ -27,7 +27,7 @@ Running the audit before you publish is the quickest way to catch issues while y
 
 ---
 
-## What Is SEO and Why Does It Matter?
+## What is SEO and why does it matter?
 
 SEO is the practice of making your website easier for search engines to find, understand, and recommend to people. When someone searches for a topic related to your business, good SEO helps your site appear higher in the results -- which means more visitors and more potential customers.
 
@@ -37,11 +37,11 @@ It is important to know that SEO is a long-term strategy. You will not see resul
 
 ---
 
-## Writing Effective Page Titles
+## Writing effective page titles
 
 The page title is one of the most important things search engines look at. It appears in the browser tab and as the clickable headline in search results. A good title tells both visitors and search engines exactly what the page is about.
 
-### Tips for Strong Page Titles
+### Tips for strong page titles
 
 1. Keep your title under 60 characters. Anything longer may get cut off in search results.
 2. Include your main keyword or topic near the beginning of the title. For example, "Wedding Photography in Austin" is better than "Welcome to Our Site -- We Do Wedding Photography in Austin."
@@ -54,11 +54,11 @@ You can set the title for each page in the page properties panel. See **[Managin
 
 ---
 
-## Writing Good Meta Descriptions
+## Writing good meta descriptions
 
 The meta description is the short summary that appears below your page title in search results. It does not directly affect your ranking, but a well-written description can convince people to click on your link instead of someone else's.
 
-### Tips for Strong Meta Descriptions
+### Tips for strong meta descriptions
 
 1. Aim for 120 to 160 characters. Shorter descriptions may not give enough context, and longer ones get cut off.
 2. Summarize what the page is about in plain language. What will visitors find when they click through?
@@ -71,11 +71,11 @@ You can set meta descriptions in the page properties panel (see **[Managing page
 
 ---
 
-## Using Headings Properly
+## Using headings properly
 
 Headings are the titles and subtitles you add to your page content. They do more than just make text look bigger -- they help search engines understand the structure and topics of your page.
 
-### How to Use Headings Well
+### How to use headings well
 
 1. Use **Heading 1** for the main title of the page. There should be only one Heading 1 per page.
 2. Use **Heading 2** for major sections of the page. For example, if your page is about your services, each service category could be a Heading 2.
@@ -88,13 +88,13 @@ Think of headings like an outline. If someone only read your headings, they shou
 
 ---
 
-## Adding Alt Text to Every Image
+## Adding alt text to every image
 
 Alt text (short for "alternative text") is a brief description of an image. It is hidden from view on the page, but it serves two important purposes.
 
 First, alt text makes your site accessible. Visitors who use screen readers (assistive technology for people who cannot see the screen) rely on alt text to understand what an image shows. Second, search engines cannot "see" images the way people do. They read the alt text to understand what the image is about, which helps your images appear in search results.
 
-### How to Add Alt Text in WebNesting
+### How to add alt text in WebNesting
 
 1. Click on an image in the builder to select it.
 2. Find the **Alt** field in the image settings panel.
@@ -103,7 +103,7 @@ First, alt text makes your site accessible. Visitors who use screen readers (ass
 
 For detailed instructions, see **[Editing content](editing-content.md)**.
 
-### Tips for Writing Good Alt Text
+### Tips for writing good alt text
 
 1. Describe what is actually in the image. "A golden retriever playing fetch in a park" is much better than "dog" or "image1."
 2. Keep it concise -- one to two sentences at most.
@@ -114,11 +114,11 @@ For detailed instructions, see **[Editing content](editing-content.md)**.
 
 ---
 
-## Creating Clean URL Slugs
+## Creating clean URL slugs
 
 The URL slug is the part of your web address that comes after your domain name. For example, in `example.com/about-us`, the slug is `about-us`. Clean, descriptive URLs help search engines understand what a page is about and make your links easier for visitors to read and share.
 
-### Tips for Good URL Slugs
+### Tips for good URL slugs
 
 1. Keep slugs short and descriptive. Use `our-team` instead of `meet-the-amazing-people-who-work-at-our-company`.
 2. Use hyphens to separate words. Avoid spaces, underscores, or running words together.
@@ -131,11 +131,11 @@ You can set the URL slug for each page in the page properties panel. See **[Mana
 
 ---
 
-## Site Structure and Internal Linking
+## Site structure and internal linking
 
 The way your pages are organized matters. A clear, logical structure helps search engines crawl your site more effectively and helps visitors find what they are looking for.
 
-### Organize Pages in a Logical Hierarchy
+### Organize pages in a logical hierarchy
 
 Think of your site like a book. Your homepage is the cover, your main sections are chapters, and individual pages are pages within those chapters.
 
@@ -143,7 +143,7 @@ Think of your site like a book. Your homepage is the cover, your main sections a
 2. Keep your structure shallow -- most pages should be reachable within two or three clicks from the homepage.
 3. Make sure every important page is linked from your navigation menu.
 
-### Link Between Related Pages
+### Link between related pages
 
 Internal links are links from one page on your site to another page on your site. They help in two ways:
 
@@ -156,25 +156,25 @@ When you write content, look for natural opportunities to link to other relevant
 
 ---
 
-## Content Best Practices
+## Content best practices
 
 At the end of the day, the content on your pages is what search engines care about most. High-quality content that genuinely helps your visitors is the single best thing you can do for SEO.
 
-### Write Original, Helpful Content
+### Write original, helpful content
 
 Search engines reward websites that provide unique, valuable information. Write in your own voice about topics you know well. Do not copy content from other websites.
 
-### Update Content Regularly
+### Update content regularly
 
 Search engines notice when a site is actively maintained. Revisit your pages every few months to make sure the information is still accurate, and add new content when you have something to share.
 
-### Use Keywords Naturally
+### Use keywords naturally
 
 Keywords are the words and phrases people type into search engines. Include them in your content, but do so naturally. Write for your visitors first, search engines second.
 
 For example, if you run a bakery in Seattle, you might naturally use phrases like "fresh bread in Seattle" or "custom cakes for Seattle weddings." That is good. Repeating "Seattle bakery" in every sentence is not -- search engines recognize that as keyword stuffing and may penalize your site for it.
 
-### Keep Content Scannable
+### Keep content scannable
 
 1. Use short paragraphs (two to three sentences).
 2. Break up long pages with headings and subheadings.
@@ -185,7 +185,7 @@ For example, if you run a bakery in Seattle, you might naturally use phrases lik
 
 ---
 
-## Open Graph Tags for Social Media
+## Open Graph tags for social media
 
 WebNesting automatically generates Open Graph tags for social media sharing based on your page title, description, and featured image. To set the default sharing image, go to **Site Settings**, select **SEO Defaults** and use the **Image** field. A page can set its own **Share Image** in its page settings (see [Managing pages in the builder](page-management.md)). A page with no Share Image uses your default sharing image. If you have no default image either, a shared link shows text only. Open Graph tags control how your pages look when someone shares a link to your site on Facebook, LinkedIn, or other social platforms.
 
@@ -285,27 +285,27 @@ You set up Search Console on Google's website. To prove the site is yours, Googl
 
 ---
 
-## Common SEO Mistakes to Avoid
+## Common SEO mistakes to avoid
 
 Even with the best intentions, it is easy to make mistakes that hurt your search engine performance. Here are the most common ones to watch out for.
 
-### Accidentally Blocking Search Engines
+### Accidentally blocking search engines
 
 WebNesting has a setting that tells search engines not to index your site. This is useful while you are building, but if you forget to turn it off after launch, your site will not appear in search results at all. Check the search engine visibility setting in **[Site settings](../dashboard/site-settings.md)** to make sure your site is visible.
 
-### Duplicate Content
+### Duplicate content
 
 Having the same content on multiple pages confuses search engines. They do not know which page to show in results, so they may not show any of them. Give each page unique content and a unique title and description.
 
-### Missing Alt Text on Images
+### Missing alt text on images
 
 Images without alt text are invisible to search engines and inaccessible to visitors using screen readers. Take a few seconds to add a description to every meaningful image on your site.
 
-### Keyword Stuffing
+### Keyword stuffing
 
 Repeating the same keyword over and over does not help your ranking -- it hurts it. Search engines are sophisticated enough to understand your content without you forcing the same phrase into every sentence. Write naturally.
 
-### Ignoring Mobile Visitors
+### Ignoring mobile visitors
 
 More than half of all web traffic comes from phones and tablets. If your site is hard to use on a small screen, visitors will leave quickly, and search engines will notice. Make sure your site looks and works great on all devices. See **[Responsive design](responsive-design.md)** for help with this.
 
@@ -313,7 +313,7 @@ More than half of all web traffic comes from phones and tablets. If your site is
 
 ---
 
-## Next Steps
+## Next steps
 
 - **[Site settings](../dashboard/site-settings.md)**: Configure your site-wide SEO defaults, connect analytics, and check your search engine visibility
 - **[Managing pages in the builder](page-management.md)**: Set page titles, meta descriptions, and URL slugs for individual pages

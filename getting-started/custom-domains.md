@@ -8,7 +8,7 @@ A custom domain gives your website its own professional web address, like `www.e
 
 ---
 
-## What Is a Custom Domain?
+## What is a custom domain?
 
 When you put a site on the web with **Go Live**, it gets an address like `yoursite.webnesting.site`. A custom domain replaces that with a web address you own, such as `www.example.com` or `example.org`.
 
@@ -47,7 +47,7 @@ Using your own domain makes your site look more professional, builds trust with 
 
 ---
 
-## Before You Start
+## Before you start
 
 To connect a custom domain, you will need:
 
@@ -102,7 +102,7 @@ Still not working after 48 hours? Email Support at support@webnesting.com. Inclu
 
 ---
 
-## Related Guides
+## Related guides
 
 - **[Connect a domain from another registrar](connect-a-domain-from-another-registrar.md)**: Where to find DNS settings, what to add and what to leave alone
 - **[Website records and email records](dns-records-website-and-email.md)**: Which records do which job, and which to keep

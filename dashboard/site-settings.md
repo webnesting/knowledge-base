@@ -6,7 +6,7 @@ Site Settings is where you control the behind-the-scenes details of your website
 
 ---
 
-## Where to Find Site Settings
+## Where to find Site Settings
 
 1. Open your WebNesting dashboard.
 2. In the site menu, open **Settings** and click **Site Settings**.
@@ -20,7 +20,7 @@ Each page has its own **Save Changes** button. A **Settings** link at the top of
 
 ---
 
-## Site Timezone
+## Site timezone
 
 Your site's timezone decides which days this site counts in -- the days its analytics, form reports and published dates use -- and it is the clock your pages show dates and times in, like a post's publish date. To change it, open **Site Settings**, click **Site Configuration**, and scroll to the **Timezone** section.
 
@@ -31,7 +31,7 @@ Click **Save Changes** to apply it. Team members who haven't set a timezone on t
 
 ---
 
-## Clear Cache
+## Clear cache
 
 Your site updates by itself after each save, so you do not need to clear anything. Use **Clear Cache** only when a page still looks out of date.
 
@@ -103,7 +103,7 @@ To write pages in another language, see [Publishing Your Site in More Than One L
 
 ---
 
-## SEO Settings
+## SEO settings
 
 SEO stands for Search Engine Optimization. These settings help search engines like Google understand your site and display it correctly in search results.
 
@@ -137,7 +137,7 @@ This is the short summary that appears below your site's title in search engine 
 
 > **Tip:** Write a description between 120 and 160 characters. Include your most important keywords naturally -- do not stuff keywords in unnaturally.
 
-### Previewing How You Appear in Search
+### Previewing how you appear in search
 
 Under the Title, Description and Image fields, **How it looks in search results** shows your site the way it appears in a search engine's results -- the web address, the title as a blue link, and the description underneath. It updates as you type, with `{{ site.name }}` and `{{ page.title }}` already filled in with their real values.
 
@@ -159,7 +159,7 @@ To use a different picture for one page, open that page and choose a **Share Ima
 
 > **Tip:** Use an image that is at least 1200 x 630 pixels for the best results across all platforms.
 
-### Your Business in Search Results
+### Your business in search results
 
 Your homepage can tell search engines who you are, so Google can show your business name, logo and contact details beside your result. WebNesting builds this from settings you already have and the few fields below.
 
@@ -175,7 +175,7 @@ Your homepage can tell search engines who you are, so Google can show your busin
 
 Your business name is your **Site name** from Site Configuration. This information appears on your homepage only. Search engines decide whether and when to show it.
 
-### Hiding Your Site from Search Engines
+### Hiding your site from search engines
 
 If your site is not ready for the public yet (for example, if you are still building it), you can tell search engines not to list any of its pages.
 
@@ -191,7 +191,7 @@ While it is on, the setting shows a warning reminding you that the site is hidde
 
 > **Tip:** This is a request that search engines honor, not a lock. Most major search engines respect it, but it is not a guarantee, and pages already listed can take a while to drop out of results.
 
-### Sitemap Address Preferences
+### Sitemap address preferences
 
 A sitemap is a file that lists all the pages on your site (at `example.com/sitemap.xml`). Search engines use it to find and index your content more efficiently. WebNesting generates it for you automatically and keeps it up to date whenever you add, change, or remove pages.
 
@@ -216,7 +216,7 @@ Visitors see "not found" at that address while the setting is off, while **Searc
 
 > **Tip:** Open `example.com/llms.txt` in your browser to see what AI assistants read.
 
-### Choosing Which AI Crawlers May Read Your Site
+### Choosing which AI crawlers may read your site
 
 AI companies run robots, called crawlers, that read public websites to train their AI. All five crawlers below are allowed until you block them.
 
@@ -242,7 +242,7 @@ If the badge says **Needs attention**, Google could not check your site, and the
 
 **Google Business Profile** sits below it. It will fill in your business name, address, phone and opening hours from your Google listing. It shows **Coming soon** and has no button until Google approves WebNesting. Until then, type these details under **Your business in search results**.
 
-### Site Checks
+### Site checks
 
 WebNesting checks your pages for common problems, such as a picture with no description or a link to a page that is gone. The **Site checks** choice sets how strict those checks are.
 
@@ -275,7 +275,7 @@ Only the site owner or a site admin can change this choice. Other people see it 
 
 The **Keywords** box, under **Advanced**, takes comma-separated words that describe your site. Google and Bing ignore them today, so most sites leave it blank.
 
-### Extra Code for Every Page's Head
+### Extra code for every page's head
 
 Services such as Google Search Console, Pinterest and Bing give you a verification tag to prove the site is yours. It goes in **Code for every page's `<head>`**.
 
@@ -289,7 +289,7 @@ Only people with the **Custom Code** permission can change this field, because i
 
 ---
 
-## Cookie Banner
+## Cookie banner
 
 The **Cookie Banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. The same goes for Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
 
@@ -344,7 +344,7 @@ Your own pasted code can wait too. Change its opening tag to `<script type="text
 
 ---
 
-## Legal Policies
+## Legal policies
 
 The **Legal** card on the Site Settings page holds one page, **Policies**. You write your own terms of use, privacy policy, cookie policy and refund policy there. WebNesting does not write them for you, so all four boxes start empty. If you are unsure what a policy should say, ask a lawyer.
 
@@ -356,7 +356,7 @@ A policy shows on your site only where you place it. Add the **Legal text** comp
 
 ---
 
-## Google Settings
+## Google settings
 
 **Google Settings** (under **Connections** on the Settings page) adds Google's tracking code to your site. It has one section, **Visitor tracking**.
 
@@ -380,13 +380,13 @@ To see Google Analytics numbers inside WebNesting, connect Google Analytics unde
 
 Forms need no Google keys. Every form has a hidden trap field and a quick check that runs in the visitor's browser, with no Google service. A post that fails the check stays in **Submissions** as spam, so you can still find it.
 
-### WebNesting's Built-In Analytics
+### WebNesting's built-in analytics
 
 WebNesting also has its own privacy-friendly visitor stats -- no Google account needed. Turn on **Enable first-party analytics** in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
 
 ---
 
-## Code from Other Services
+## Code from other services
 
 **Code from Other Services** adds code that other services give you to your live site: a verification tag from Google Search Console, Pinterest or Bing, an analytics or ad pixel, or a chat or booking widget. To open it, go to **Site Settings**, find **Connections**, and click **Code from Other Services**.
 
@@ -452,7 +452,7 @@ Only people with the **Custom Code** permission can add or change this code. Sit
 
 ---
 
-## Security Policy
+## Security policy
 
 Your live site has a security policy. It says which scripts may run on your pages. Scripts you add in **Code from Other Services**, and the scripts WebNesting adds, are allowed. The policy does not allow code inside an HTML attribute, such as `onclick`, code that builds more code from text, or a script added to a page some other way.
 
@@ -510,11 +510,11 @@ Only people with the **Custom Code** permission can switch the mode. People who 
 
 ---
 
-## Social Media Profiles
+## Social media profiles
 
 Add your social media links so they can appear in your site's header, footer, or anywhere you use social media components.
 
-### Adding Your Social Media Links
+### Adding your social media links
 
 ![The Social Settings page with a box for each network and Add another network](../images/dashboard/site-settings-social.png)
 
@@ -523,7 +523,7 @@ Add your social media links so they can appear in your site's header, footer, or
 3. For each platform, enter your handle (like `@yourcompany`) or paste the link to your profile (like `https://www.instagram.com/yourcompany`). Either works.
 4. Save your changes.
 
-### Default Platforms
+### Default platforms
 
 WebNesting includes fields for the following social media platforms by default:
 
@@ -541,13 +541,13 @@ You can also add more platforms yourself — open **Add another network** at the
 
 ---
 
-## Site Images
+## Site images
 
 These are the key images that represent your brand across your website. They live on the **Site Images** page, under **Content** in Site Settings. Each image on the page says where it appears, and the pictures are shown two to a row.
 
 ![The Site Images page with Fallback image, Logo and Favicon, and Add your own image](../images/dashboard/site-settings-site-images.png)
 
-### Setting Your Logo
+### Setting your logo
 
 Your logo appears in your site's header and anywhere else your theme displays it.
 
@@ -566,7 +566,7 @@ The icons come from Lucide and the fonts from Google Fonts. Both are free for an
 
 > **Tip:** Upload your logo as a PNG file with a transparent background. This ensures it looks good on any background color. SVG format also works well for logos.
 
-### Setting Your Favicon
+### Setting your favicon
 
 A favicon is the tiny icon that appears in browser tabs next to your page title. It also shows up in bookmark lists and on mobile home screens.
 
@@ -576,7 +576,7 @@ A favicon is the tiny icon that appears in browser tabs next to your page title.
 
 > **Tip:** Favicons should be square and simple. A good size is 512 x 512 pixels. Complex images will be hard to see at such a small size, so use a simple icon or the first letter of your brand name.
 
-### Setting the Fallback Image
+### Setting the fallback image
 
 The **Fallback image** is used wherever something has no picture of its own -- an empty slideshow or gallery slot, for example.
 
@@ -590,11 +590,11 @@ You can also add your own named images here with **Add** at the bottom of the pa
 
 ---
 
-## Site Configuration
+## Site configuration
 
 These settings control foundational aspects of how your website works -- its name, description, business name, visibility, and web address. They live on the **Site Configuration** page, under **Your site** in Site Settings.
 
-### Launching Your Site (Visibility)
+### Launching your site (visibility)
 
 A new website starts in **Coming soon** mode: visitors see a "Coming Soon" page instead of your site, while you keep building. When you are ready for people to see it:
 
@@ -608,15 +608,15 @@ To take the site back down later, choose **Coming soon** and save. Either way, y
 
 While your site is in **Coming soon** mode, only your home address shows the Coming Soon page as a normal page. Any other address shows the same Coming Soon page, marked as "page not found", so search engines do not list those addresses. Your sitemap lists only your home address until you go live.
 
-### Business Name
+### Business name
 
 **Business name** appears in the copyright line at the bottom of every page ("Copyright © 2026 Your Business"). Leave it blank to use your Site Name instead. To show a different name in one footer, use **Name in the copyright line** in that footer's settings.
 
-### Choosing a Theme
+### Choosing a theme
 
 Your theme has its own page now. The **Design** section of Site Configuration links to it: click **Change your theme in Appearance → Theme**. You can also open it from Site Settings: under **Appearance**, click **Theme**. There you can switch themes and make a theme's colors your own (see [Themes and customization](themes-and-customization.md)). Under **Appearance**, **Color Mode** picks light or dark mode for your site and turns on a light / dark switch for your visitors (see [Light and Dark Mode](themes-and-customization.md#light-and-dark-mode)).
 
-### Secure (HTTPS) Addresses
+### Secure (HTTPS) addresses
 
 A secure address starts with `https://` instead of `http://`, and visitors see a lock icon in their browser.
 
@@ -627,7 +627,7 @@ A secure address starts with `https://` instead of `http://`, and visitors see a
 
 > **Tip:** Once your certificate is active, always redirect to https. It protects your visitors, builds trust, and is favored by search engines.
 
-### WWW Preferences
+### WWW preferences
 
 You can choose whether your site address starts with "www." or not.
 
@@ -663,13 +663,13 @@ To stop, turn the switch off and save. Your site stops offering the install. The
 
 The switch covers the whole site. A micro site uses the main site's choice.
 
-### Site Messages and HTML Blocks
+### Site messages and HTML blocks
 
 **Site Messages** (under **Content**) holds your maintenance message. Your header and footer words are on the header and footer themselves: click them in the builder and open **Settings** (see [Choosing what your header and footer show](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show)). **HTML Blocks** (under **Advanced**) holds named blocks of formatted text that your theme shows by name. Both keep your formatting: headings, bold and italic text, lists, tables, links, images and embedded videos or maps.
 
 Code does not run there. If you paste a script, or a tag with code inside it, WebNesting removes the code when you save, and your visitors never run it. To add code from another service, such as a chat widget or a tracking tag, use **Code from Other Services**.
 
-### Site Image Groups
+### Site image groups
 
 **Site Image Groups**, under **Advanced**, manages named collections of pictures that galleries and sliders on your pages can show.
 
@@ -681,7 +681,7 @@ Code does not run there. If you paste a script, or a tag with code inside it, We
 
 ---
 
-## Settings in a Micro Site
+## Settings in a micro site
 
 If your site has micro sites, pick one in the switch above the page, then open Settings. A micro site uses the main site's settings until you change one.
 
@@ -699,12 +699,12 @@ The Email page has a Sender name. A form notification comes from that name, so a
 
 Click **Save** to keep your changes. Saving in a micro site never changes the main site.
 
-## Custom Domain
+## Custom domain
 
 When you go live, your website is available on a WebNesting address. A custom domain is a web address you own, like `www.example.com`.
 
 You connect a domain from the **Domains** screen. To open it, select **Connect your own domain** under **Web address** on the **Site Configuration** page. **Site Configuration** also decides how the address is written (see **Secure (HTTPS) Addresses** and **WWW Preferences** above). The steps, and what to expect at your domain registrar, are in [Connecting a custom domain](../getting-started/custom-domains.md).
 
-## Sites Overview
+## Sites overview
 
 Click **Sites** in the left bar, then **Overview**. It shows visits, where visitors come from and which sources bring signups, form results, orders, site health and storage. With more than one site, each widget asks you to pick a site. A form or orders widget tells you when that site does not use forms or a store. Change the overview with **⋯ → Use as Sites Overview** on any dashboard. See [Dashboards and Reports](dashboards-and-reports.md).

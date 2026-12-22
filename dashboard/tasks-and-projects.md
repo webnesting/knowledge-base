@@ -6,7 +6,7 @@ WebNesting Tasks helps you and your team organize work, track progress, and stay
 
 ---
 
-## What Are Tasks and Projects?
+## What are tasks and projects?
 
 Tasks is a workspace product that adds project management tools to your workspace. Once enabled, you can create projects to organize related work, add tasks within those projects, assign them to team members, and track progress from start to finish.
 
@@ -20,7 +20,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 ---
 
-## Creating a Project
+## Creating a project
 
 Projects group related tasks together. For example, you might create a project for a website redesign, a marketing campaign, or a product launch.
 
@@ -38,7 +38,7 @@ Your new project appears in your project list, and you can start adding tasks ri
 
 To delete a project, open the **⋮** menu in the corner of its card, choose **Delete** and confirm.
 
-### Project Statuses
+### Project statuses
 
 Every project has one of three statuses:
 
@@ -46,7 +46,7 @@ Every project has one of three statuses:
 - **Completed** -- The project is finished. You can mark a project as completed when all work is done.
 - **Archived** -- The project is no longer active but you want to keep it for reference. Archived projects are hidden from your main project list but can be viewed when you need them. To archive a project, open the **⋮** menu in the corner of its card and choose **Archive**. A message then tells you it is in the Archived list. To bring one back, pick **Archived** in the status list at the top of Projects, open the **⋮** menu in the corner of its card and choose **Restore**. It moves back to Active. A completed project has **Restore** too.
 
-### Project Settings
+### Project settings
 
 Each project has its own settings page. Open the project and click the **gear icon** (**Project Settings**) at the top right, next to the view switcher. The page has four tabs:
 
@@ -57,7 +57,7 @@ Each project has its own settings page. Open the project and click the **gear ic
 
 ---
 
-## Adding Tasks
+## Adding tasks
 
 Tasks are the individual items of work within a project. Each task represents something that needs to get done.
 
@@ -69,17 +69,17 @@ To add a task:
 4. Optionally set additional details like priority, assignee, due date, and description.
 5. The task is created and appears in your project.
 
-### Personal Tasks
+### Personal tasks
 
 Not every task belongs to a project. You can also create tasks without assigning them to any project. These personal tasks appear in your **My Work** view and are useful for quick to-dos or items you want to track independently.
 
 ---
 
-## Task Views
+## Task views
 
 One of the most powerful features of Tasks is the ability to see your work in different ways. Each project offers four views (**List**, **Board**, **Timeline** and **Calendar**), and you can switch between them at any time with the view switcher at the top of the project.
 
-### Board View
+### Board view
 
 The Board view shows your tasks as cards arranged in columns by status -- similar to a Kanban board. Each column represents a status (like To Do, In Progress, or Done), and you drag tasks from one column to the next as work progresses.
 
@@ -91,7 +91,7 @@ This view is great for:
 - Quickly moving tasks between statuses with drag and drop
 - Identifying bottlenecks when one column has too many cards
 
-### List View
+### List view
 
 The List view shows your tasks in a table format with rows and columns. Each row is a task, and the columns show details like status, priority, assignee, and due date.
 
@@ -103,7 +103,7 @@ This view is great for:
 - Sorting and filtering tasks by different fields. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area or pressing Esc
 - Getting a detailed overview of all task information in one place
 
-### Timeline View
+### Timeline view
 
 The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date.
 
@@ -125,7 +125,7 @@ To set a limit, type a number in **Weekly hours** next to the person's name. A w
 
 A task with no estimate or no due date has no place on a week. The section says how many such tasks each person has. You see only the tasks you may open. On a project's own Timeline, the section lists the people who have open tasks in that project.
 
-### Calendar View
+### Calendar view
 
 The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next.
 
@@ -155,7 +155,7 @@ My Work is the best place to start your day. Open it to see everything on your p
 
 ---
 
-## Managing Tasks
+## Managing tasks
 
 Every task has several properties you can set to keep your work organized.
 
@@ -169,7 +169,7 @@ Each task has a status that shows where it is in your workflow -- for example **
 
 To change a task's status, click the status badge on the task and select a new status. You can also drag the task to a different column in the Board view.
 
-### Customizing Statuses and Categories
+### Customizing statuses and categories
 
 Every project has its own list of statuses, so one project can use "To Do / Designing / Review / Done" while another uses "Open / Waiting on Client / Done".
 
@@ -202,7 +202,7 @@ Priority tells your team how urgent a task is. There are four levels:
 - **Normal** -- Standard priority (the default)
 - **Low** -- Can wait, no rush
 
-### Assigning Tasks
+### Assigning tasks
 
 You can assign a task to any team member in your workspace. The assignee is the person responsible for completing the task. Assigned tasks appear in that person's My Work view.
 
@@ -210,19 +210,19 @@ To assign a task, open it and select a team member from the assignee field. You 
 
 ![A task open with the Assigned To field, status, priority and due date in the side panel](../images/dashboard/tasks-and-projects-task-detail.png)
 
-### Linking a Task to a Contact
+### Linking a task to a contact
 
 When a task is about a customer or another person in your Contacts, link them. Open the task and search for the person in the **Contact** field in the details sidebar. Their name then links to their contact page, and the task shows on that page under the **Tasks** tab. To start a task from the contact instead, open the contact, go to their **Tasks** tab and click **+ New Task**; the contact is already filled in.
 
 The **Contact** field shows only to teammates who can see Contacts.
 
-### Linking a Task to a GitHub Issue
+### Linking a task to a GitHub issue
 
 When a task tracks work in GitHub, link the issue. Open the task, find **GitHub Issue** in the details sidebar, paste the issue address (for example `https://github.com/your-team/your-project/issues/12`) and click **Link Issue**. The task then shows the issue address and whether the issue is **Open** or **Closed**.
 
 If the issue is private or WebNesting cannot find it, the task shows **Private or Not Found**. To show the state of a private issue, connect GitHub for that account in **Integrations**. Click **Unlink Issue** to remove the link. A pull request address shows **Private or Not Found** too.
 
-### Moving a Task to a Project
+### Moving a task to a project
 
 To move a task into a different project, open it and pick a project in the **Project** field in the details sidebar. The task's status switches to the new project's default status, and any team it inherited from its old project updates to match the new one.
 
@@ -232,11 +232,11 @@ A task has one date, its **Due Date**: when the task needs to be finished. It is
 
 A task with a due date shows in the Calendar view and the Timeline view.
 
-### Estimated Hours
+### Estimated hours
 
 You can set an estimated number of hours for a task to help with planning. This gives your team a sense of how much work is involved before they begin.
 
-### Completing and Reopening Tasks
+### Completing and reopening tasks
 
 When a task is finished, change its status to one that counts as Done to mark it as complete. If you need to revisit a completed task, you can reopen it by changing its status back to one that counts as Open, such as To Do or In Progress.
 
@@ -244,7 +244,7 @@ When a task is finished, change its status to one that counts as Done to mark it
 
 When a teammate has the same task open, their picture shows at the top of the task, next to the **Watch** button. A green dot means they are there now. Point at the picture to read their name. If more than three people have it open, the rest show as a number with a plus sign. If nobody else has it open, nothing shows, and you never see yourself. This helps two people avoid changing the same task at the same moment.
 
-### Deleting a Task
+### Deleting a task
 
 To remove a task entirely, open it and click **Delete Task** at the bottom of the details sidebar. You'll be asked to confirm — deleting a task also removes its subtasks, comments, and dependencies, and can't be undone. If you only want to hide a finished task, move it to a Done status instead.
 
@@ -306,7 +306,7 @@ Milestones appear on the Timeline view as markers, making it easy to see how you
 
 ---
 
-## Custom Fields
+## Custom fields
 
 Custom fields let you track extra details on tasks, like a budget, a client name, or a link to a design file. They appear in the details sidebar when you open a task.
 
@@ -319,11 +319,11 @@ To add a field, click **+ Add Field**, give it a display name, choose its type (
 
 ---
 
-## Time Tracking
+## Time tracking
 
 Time tracking lets your team log the hours they spend on tasks -- and on Helpdesk tickets, if you use the Helpdesk (see [Helpdesk](helpdesk.md)). This is useful for understanding how long work actually takes, billing clients for hours worked, or improving future estimates.
 
-### Logging Time
+### Logging time
 
 To log time on a task:
 
@@ -338,7 +338,7 @@ You can log several entries on the same task, one for each work session. Each en
 
 You can change or delete only the time **you** logged. Workspace admins can change anyone's -- useful for fixing a timesheet before invoicing.
 
-### Using the Timer
+### Using the timer
 
 Rather than working out the hours afterwards, let the timer count them:
 
@@ -352,7 +352,7 @@ You can run timers on several tasks and tickets at once; each one stops on its o
 
 Enter an **Estimate (hours)** under Time Tracked to say how long a task should take. The sidebar then shows the time logged against it (for example, "3.5h of 8h estimated") with a bar that turns amber and then red as you approach and pass the estimate. Estimates also appear in the **Est. Hours** column of the task list.
 
-### Time Report
+### Time report
 
 Open **Time Report** under **Reports** in the Tasks sidebar to see the hours your team logged.
 
@@ -382,7 +382,7 @@ Tags are shared across your workspace, so the same tag can be used in different 
 
 ---
 
-## Comments and Activity
+## Comments and activity
 
 Every task has a comment section where you and your team can discuss the work, share updates, ask questions, or leave notes.
 
@@ -392,7 +392,7 @@ To add a comment, open a task and scroll to the comments section. Type your mess
 
 To change or remove a comment you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. Editing opens the comment in place — make your change and click **Save**, and the comment is marked **edited** so everyone knows it changed. Deleting asks you to confirm first and can't be undone. You can only edit or delete your own comments; if you @-mention someone new while editing, they're notified.
 
-### Activity Log
+### Activity log
 
 Each task also has an activity log that automatically records every change made to the task -- who changed the status, when the priority was updated, when a subtask was added, and so on. The activity log gives you a complete history of the task without anyone needing to write it down.
 
@@ -400,7 +400,7 @@ Each task also has an activity log that automatically records every change made 
 
 ---
 
-## Cloning a Project
+## Cloning a project
 
 If you have a project structure you want to reuse -- for example, a recurring client onboarding process or a monthly reporting workflow -- you can clone an existing project.
 
@@ -429,7 +429,7 @@ Deleting a portfolio does not delete its projects. They stay in **All Projects**
 
 ---
 
-## Turning Tasks Off
+## Turning Tasks off
 
 If you turn Tasks off from **Settings → Products**, nobody on your team can open it any more, and your projects, tasks, comments and time entries are **permanently deleted after 30 days**: or right away if you choose **Delete now**. Turn Tasks back on before then to keep them. See [Workspace products](workspace-products.md#disabling-a-product) for the full turn-off flow, including **Download a copy**.
 
@@ -448,7 +448,7 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 
 ---
 
-## Where to Go Next
+## Where to go next
 
 - **[Workspace products](workspace-products.md)**: Learn how to enable Tasks and other workspace products, and understand pricing.
 - **[Team and permissions](team-and-permissions.md)**: Set up your team and control who can access and manage tasks.

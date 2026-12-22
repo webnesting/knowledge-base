@@ -8,11 +8,11 @@ The builder is where you design and edit your pages visually. But it is also whe
 
 ![The Pages panel in the builder, listing the site's pages and system pages, with the gear on a page's row ringed](../images/website-builder/pages-panel.png)
 
-## The Pages Panel
+## The pages panel
 
 The pages panel is your home base for navigating between pages while you work in the builder. It lives in the panel rail down the **right** side of the screen.
 
-### Opening the Pages Panel
+### Opening the pages panel
 
 1. Open the builder.
 2. Look at the column of icons down the right side. 
@@ -23,7 +23,7 @@ The panel shows your pages organized into groups. Your main site pages are under
 
 ---
 
-## How Many Pages a Site Can Have
+## How many pages a site can have
 
 Every site has unlimited pages, including a site you are still building and have not put live.
 
@@ -31,7 +31,7 @@ If the site's paid plan is not renewed, you cannot make a new page until you ren
 
 ---
 
-## Switching Between Pages
+## Switching between pages
 
 You can jump to any page on your site directly from the builder.
 
@@ -48,11 +48,11 @@ The page you are currently editing is highlighted in the list so you always know
 
 ---
 
-## Viewing the Page Hierarchy
+## Viewing the page hierarchy
 
 If your site has parent and child pages (for example, a "Services" page with sub-pages like "Web Design" and "Consulting"), the pages panel shows this structure visually.
 
-### Expanding Child Pages
+### Expanding child pages
 
 1. Open the **Pages** panel.
 2. Look for pages that have a small arrow button next to their name. These pages have child pages beneath them.
@@ -67,11 +67,11 @@ If you delete a page that has child pages, the child pages will move up to the t
 
 ---
 
-## Creating a New Page from the builder
+## Creating a new page from the builder
 
 You do not need to go back to the dashboard to add a page. You can create one right from within the builder.
 
-### Creating a Top-Level Page
+### Creating a top-level page
 
 1. Open the **Pages** panel.
 2. Click the **New page** button at the top of the panel.
@@ -81,7 +81,7 @@ You do not need to go back to the dashboard to add a page. You can create one ri
 
 ![The New page window with a title entered and the Create button ringed](../images/website-builder/page-management-new-page-dialog.png)
 
-### Creating a Child Page (Sub-Page)
+### Creating a child page (sub-page)
 
 1. Open the **Pages** panel.
 2. Find the page that you want to be the parent.
@@ -92,11 +92,11 @@ You do not need to go back to the dashboard to add a page. You can create one ri
 
 ---
 
-## Editing Page Properties
+## Editing page properties
 
 Each page has a set of properties that control its title, URL, layout, and other settings. You can edit these properties without leaving the builder.
 
-### How to Open Page Properties
+### How to open page properties
 
 1. Open the **Pages** panel.
 2. Find the page you want to edit.
@@ -105,7 +105,7 @@ Each page has a set of properties that control its title, URL, layout, and other
 
 ![The Page settings window with the Sub-Menu choices ringed, above the Navigation settings](../images/website-builder/page-management-page-settings.png)
 
-### Page Title
+### Page title
 
 The page title is the name that appears in browser tabs, search results, and your site's navigation menus. Keep it clear and descriptive.
 
@@ -114,7 +114,7 @@ The page title is the name that appears in browser tabs, search results, and you
 3. Type the new title.
 4. Save your changes.
 
-### Page URL (Slug)
+### Page URL (slug)
 
 The URL slug is the part of the web address that comes after your domain. For example, if your site is `example.com` and the slug is `about-us`, the full address will be `example.com/about-us`.
 
@@ -125,7 +125,7 @@ The URL slug is the part of the web address that comes after your domain. For ex
 
 > **Tip:** Keep URL slugs short, lowercase, and use hyphens instead of spaces. A slug like `our-services` is clearer and more search-friendly than `Our_Services_Page`.
 
-### Choosing a Layout
+### Choosing a layout
 
 Layouts control the overall structure of your page -- where the header appears, where the main content goes, and what the footer looks like. Every page is assigned a layout.
 
@@ -137,7 +137,7 @@ Layouts control the overall structure of your page -- where the header appears, 
 
 > **Tip:** If the layout you want does not exist yet, just type a new name into the Layout picker -- it will be created for you when you save.
 
-### Menu Visibility
+### Menu visibility
 
 You can control which navigation menus include a link to this page.
 
@@ -154,11 +154,11 @@ You can control which navigation menus include a link to this page.
 
 The **Sub-Menu** setting, just above **Menu Visibility**, has two choices: **Normal** and **Children**. **Children** shows this page's own pages in the header menu, on this page and every page under it.
 
-### Menu Link
+### Menu link
 
 A page can send visitors somewhere else. Enter an address in the **Menu Link** field, such as `https://shop.example.com` or `/sale`. Menus then link there, and visitors who open this page go there too. Leave the field empty for a normal page.
 
-### Page Icon
+### Page icon
 
 You can assign an icon image to a page. This icon may appear in navigation menus or other areas of your site depending on your theme. In a menu, a simple line icon in SVG format looks best. Use a square icon with no words in it: a menu shows it small, so a wide logo with its name becomes too small to read. An SVG drawn in "currentColor" takes the menu's text color, in light and dark mode.
 
@@ -167,7 +167,7 @@ You can assign an icon image to a page. This icon may appear in navigation menus
 3. Click **Add image** and select an image.
 4. Save your changes.
 
-### Menu Description
+### Menu description
 
 A menu description is one short line about the page, up to 80 characters, such as "See every visit, source and sale as it happens". It shows under the page's name in your header's drop-down or mega menu, next to its **Page Icon**.
 
@@ -178,7 +178,7 @@ A menu description is one short line about the page, up to 80 characters, such a
 
 To show it, click your header in the builder, open **Settings** and set **Page details** to **Icon and description** (see [Layouts and structure](layouts-and-structure.md)). The top items of a menu never show a description. On a site in more than one language, give each language its own menu description.
 
-### Lock Page
+### Lock page
 
 If you want to hide a page from visitors, you can lock it so only your team can see it.
 
@@ -191,11 +191,11 @@ A locked page shows only to team members who can use the builder on that site. S
 
 ---
 
-## Planning Your Site Navigation
+## Planning your site navigation
 
 Your site's navigation menus are built automatically from your pages. Understanding how this works helps you create a clear, organized site that visitors can navigate easily.
 
-### How Header Navigation Is Generated
+### How header navigation is generated
 
 The main navigation menu at the top of your site is generated from your pages list. Any page with the **Header** menu visibility checkbox turned on will appear in the header navigation.
 
@@ -205,7 +205,7 @@ The main navigation menu at the top of your site is generated from your pages li
 
 Pages appear in the navigation in the same order they appear in your pages list. To change the order of your navigation items, rearrange your pages in the dashboard.
 
-### Creating Dropdown Menus with Page Hierarchy
+### Creating dropdown menus with page hierarchy
 
 When you create child pages under a parent page, the child pages automatically appear as a dropdown menu under the parent in the header navigation.
 
@@ -217,7 +217,7 @@ For example, if you have a "Services" page with child pages "Web Design," "Brand
 
 > **Tip:** Keep dropdown menus to one or two levels deep. Deeply nested menus are hard to use, especially on mobile devices.
 
-### Footer Navigation Strategy
+### Footer navigation strategy
 
 Footer navigation serves a different purpose than header navigation. While the header holds your main pages, the footer is a good place for:
 
@@ -232,11 +232,11 @@ Use the **Footer**, **Footer Secondary**, and **Footer Important** menu visibili
 
 ---
 
-## Search Engine Optimization (SEO)
+## Search engine optimization (SEO)
 
 Each page has its own SEO settings that help search engines understand and display your page in search results. These settings are found in the page properties, in the **SEO** group.
 
-### Available SEO Fields
+### Available SEO fields
 
 - **Show on search engines**: Choose **Yes** to let search engines find and list this page, or **No** to hide it. A new page starts on **Yes**. A hidden page, or a page with a password, stays out of your sitemap and asks search engines not to list it. Visitors can still open it with its link.
 - **SEO Title**: The title in search results and browser tabs. Leave it empty and the page uses its own title followed by your site name, such as "Our Menu | Acme Bakery". The home page, and a page titled like your site, use the **Title** from your site's SEO defaults. The empty box shows the title the page will use.
@@ -258,7 +258,7 @@ Under these fields, the page editor shows **How it looks in Google** and **How i
 
 The builder has two editing modes. Most of the time you work in page mode, but it helps to know the difference.
 
-### Page Mode
+### Page mode
 
 This is the standard editing mode. When you open the builder or click on a page in the pages panel, you are in page mode. You see the full page with its layout, header, content area, and footer. You can add components, edit text, and style elements.
 
@@ -272,11 +272,11 @@ To return to page editing, select the link at the top left of the editor. It rea
 
 ---
 
-## Working with Page Layouts
+## Working with page layouts
 
 Layouts define the structural framework of your pages. They determine where the header, content area, footer, and any sidebars are placed.
 
-### What Layouts Are
+### What layouts are
 
 Think of a layout as a blueprint. While the page content (text, images, components) is different on every page, the layout defines the "skeleton" that holds that content. For example:
 
@@ -286,7 +286,7 @@ Think of a layout as a blueprint. While the page content (text, images, componen
 
 Your site can have as many layouts as you need. Different types of pages can use different layouts.
 
-### How to Change a Page's Layout
+### How to change a page's layout
 
 1. Open the **Pages** panel in the builder.
 2. Click the **gear icon** on the row of the page you want to change.
@@ -296,7 +296,7 @@ Your site can have as many layouts as you need. Different types of pages can use
 
 The page will reload with the new layout applied. Your content will be placed within the new layout structure.
 
-### How Layouts Define the Structure
+### How layouts define the structure
 
 Each layout controls which areas appear on the page:
 
@@ -310,7 +310,7 @@ When you edit a page in the builder, you are mainly working in the content area.
 
 ---
 
-## The Top Toolbar
+## The top toolbar
 
 The top toolbar runs across the top of the builder. The full tour of it is in the [Builder overview](builder-overview.md#the-top-toolbar). The parts that matter for pages:
 

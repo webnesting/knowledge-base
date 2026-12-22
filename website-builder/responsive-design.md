@@ -6,7 +6,7 @@ Your visitors will view your website on all kinds of screens -- large desktop mo
 
 ---
 
-## What Is Responsive Design?
+## What is responsive design?
 
 Imagine a newspaper that could magically rearrange itself to fit perfectly on a small phone screen, with the text still readable and the images properly sized. That is what responsive design does for your website.
 
@@ -16,7 +16,7 @@ WebNesting handles much of this automatically, but you also have full control to
 
 ---
 
-## The Device Views
+## The device views
 
 WebNesting lets you preview and customize your site at four device sizes. Each one is a breakpoint size (see [How Breakpoints Work](#how-breakpoints-work)):
 
@@ -29,7 +29,7 @@ WebNesting lets you preview and customize your site at four device sizes. Each o
 
 The fifth size, Large phones (SM, 576 to 767 pixels, also a phone held sideways), has no button: pick it in the breakpoint picker.
 
-### Switching Between Device Views
+### Switching between device views
 
 In the middle of the top toolbar you will find the device controls that resize your preview.
 
@@ -53,7 +53,7 @@ On a tablet or phone, the toolbar has less room. The device buttons become one b
 
 ---
 
-## How Breakpoints Work
+## How breakpoints work
 
 Breakpoints are the screen widths where your design changes. Think of them as thresholds: when the screen is wider than a breakpoint, one set of styles applies; when the screen is narrower, a different set kicks in.
 
@@ -69,7 +69,7 @@ Here are the exact screen widths for each size:
 
 ![The device buttons in the top toolbar, ringed as a group, beside the breakpoint picker and the width box](../images/website-builder/responsive-preview.png)
 
-### The Cascade Rule
+### The cascade rule
 
 Here is the most important thing to understand: **styles cascade from desktop down to smaller screens.**
 
@@ -94,7 +94,7 @@ Let us say you set a heading to 48 pixels on desktop. If you do nothing else, th
 
 ---
 
-## Adding Your Own Breakpoints
+## Adding your own breakpoints
 
 When a layout needs to change at a width the five built-in sizes don't cover, add a breakpoint of your own.
 
@@ -115,7 +115,7 @@ In the breakpoint picker, your breakpoints are listed under **Your breakpoints**
 - **≤ Up to** -- up to its Up to width and narrower.
 - **From–Up to** -- only between the two.
 
-### Changing or Deleting a Breakpoint
+### Changing or deleting a breakpoint
 
 Open **Manage breakpoints** again to see all your breakpoints, sorted by width.
 
@@ -132,25 +132,25 @@ Good to know:
 
 ---
 
-## Setting Different Styles for Different Devices
+## Setting different styles for different devices
 
 You can customize almost any style property for each device size.
 
-### Changing a Style for a Specific Device
+### Changing a style for a specific device
 
 1. Switch to the device view you want to customize (for example, mobile) using the device buttons.
 2. Select the element you want to change.
 3. In the **Styles** panel, change the property you want to adjust (font size, padding, width, etc.).
 4. The change will only apply to that device size and smaller.
 
-### Making Text Smaller on Mobile
+### Making text smaller on mobile
 
 1. Switch to the mobile view using the device buttons.
 2. Select your heading or text element.
 3. In the **Styles** panel, find the font size setting.
 4. Reduce the font size to something that fits comfortably on a small screen.
 
-### Stacking Columns on Narrow Screens
+### Stacking columns on narrow screens
 
 If you have items arranged side by side (using Flex), they might be too cramped on a phone. You can stack them vertically:
 
@@ -161,7 +161,7 @@ If you have items arranged side by side (using Flex), they might be too cramped 
 
 Now on phones, those items will stack on top of each other instead of being squeezed side by side.
 
-### Hiding or Showing Elements on Specific Devices
+### Hiding or showing elements on specific devices
 
 Sometimes you want an element to appear on desktop but not on mobile, or vice versa. For example, you might want a large decorative image on desktop that would just clutter the mobile view.
 
@@ -174,13 +174,13 @@ This hides the element on that device size without deleting it. It will still ap
 
 ---
 
-## The Breakpoint Indicator
+## The breakpoint indicator
 
 When you are working in the **Styles** panel, you may notice small colored badges or dots next to certain properties. These are **breakpoint indicators**. They tell you that a property has custom values set for specific device sizes.
 
 For example, if you see a badge on a font-size property, it means that font size has been customized for one or more breakpoints (like a different size on mobile).
 
-### What the Indicators Mean
+### What the indicators mean
 
 - A badge next to a property means custom styles exist for other device sizes.
 - You can click on a badge label to switch to that breakpoint and see (or edit) the custom value.
@@ -190,56 +190,56 @@ For example, if you see a badge on a font-size property, it means that font size
 
 ---
 
-## Previewing Your Site on Different Screen Sizes
+## Previewing your site on different screen sizes
 
 Beyond the device buttons in the builder, you should also preview your site in a real browser.
 
-### Using the Device Buttons
+### Using the device buttons
 
 1. Click through the different breakpoint sizes in the top toolbar.
 2. Watch how your content reflows as the preview gets narrower or wider.
 3. Pay attention to text readability, image sizing, and overall layout at each size.
 
-### Previewing in Your Browser
+### Previewing in your browser
 
 1. Publish your site or use the preview feature.
 2. Open your site in a web browser.
 3. Resize the browser window by dragging the edge to make it narrower and wider.
 4. Watch how your layout responds to different widths.
 
-### Testing on Real Devices
+### Testing on real devices
 
 Whenever possible, open your published site on an actual phone and tablet. What looks fine in a resized browser window might feel different when you are actually tapping and scrolling on a real device.
 
 ---
 
-## Tips for Mobile-Friendly Design
+## Tips for mobile-friendly design
 
-### Keep Text Readable
+### Keep text readable
 
 - Body text should be at least 16 pixels on mobile. Anything smaller is hard to read on a phone.
 - Headings can be smaller on mobile than on desktop, but they should still be clearly larger than the body text.
 - Limit the number of different font sizes you use. Two or three sizes (heading, subheading, body) is usually enough.
 
-### Make Buttons Large Enough to Tap
+### Make buttons large enough to tap
 
 On a phone, people use their fingers, not a mouse cursor. Buttons and links should be:
 - At least 44 pixels tall on mobile.
 - Wide enough that they are easy to tap without accidentally hitting something else.
 - Spaced apart so visitors do not accidentally tap the wrong one.
 
-### Handle Images Carefully
+### Handle images carefully
 
 - Set images to a maximum width of 100% so they never overflow the screen on narrow devices.
 - Avoid very wide images that would force horizontal scrolling on mobile.
 - Consider using smaller or cropped images on mobile to keep load times fast.
 
-### Simplify Navigation on Mobile
+### Simplify navigation on mobile
 
 - If your desktop navigation has many links, consider simplifying it on mobile.
 - Stack navigation links vertically on small screens instead of trying to fit them in a horizontal row.
 
-### Test, Test, Test
+### Test, test, test
 
 - Check your site at every breakpoint in the builder.
 - Open it on your own phone.
@@ -248,30 +248,30 @@ On a phone, people use their fingers, not a mouse cursor. Buttons and links shou
 
 ---
 
-## Common Responsive Patterns
+## Common responsive patterns
 
-### Pattern: Full-Width on Mobile, Contained on Desktop
+### Pattern: Full-width on mobile, contained on desktop
 
 On desktop, your content sits in a centered container with margins on each side. On mobile, it stretches to fill the full screen width, giving you more room for content.
 
 - Set the container's max-width to a specific pixel value (like 1200px) for desktop.
 - On mobile, set the width to 100% and remove max-width restrictions.
 
-### Pattern: Side-by-Side to Stacked
+### Pattern: Side-by-side to stacked
 
 Content that sits in two or three columns on desktop stacks into a single column on mobile.
 
 - Use Flex layout with Row direction on desktop.
 - Switch to Column direction on the mobile breakpoint.
 
-### Pattern: Larger Spacing on Desktop, Compact on Mobile
+### Pattern: Larger spacing on desktop, compact on mobile
 
 Desktop screens have more room, so you can use generous spacing. On mobile, reduce spacing to fit more content on screen.
 
 - Set larger padding and margins on desktop (like 60px section padding).
 - Reduce to smaller values on mobile (like 30px section padding).
 
-### Pattern: Different Text Sizes per Device
+### Pattern: Different text sizes per device
 
 Large, dramatic headlines on desktop, and more modest sizes on mobile.
 
@@ -281,7 +281,7 @@ Large, dramatic headlines on desktop, and more modest sizes on mobile.
 
 ---
 
-## Quick Reference: Responsive Design Workflow
+## Quick reference: Responsive design workflow
 
 1. **Design for desktop first.** Get your layout, colors, and content looking great on a large screen.
 2. **Switch to tablet view.** Check if anything looks too wide, too narrow, or out of place. Adjust as needed.
