@@ -146,6 +146,16 @@ The card fee is part of the price, so new invoices have no separate processing f
 
 If your card does not pay on the 1st, everything keeps working for 7 days. We try the card again on days 1, 3, 5 and 7 and email you each time. You can pay the invoice yourself at any time. After day 7, your paid plans go on hold, your site shows a "not available" page and nothing is deleted. Paying the invoice brings everything back at once. An unpaid renewal invoice is cancelled on the next 1st, and picking a plan again on the site's plan card brings the site back. The details, and what a lapsed site shows, are in [Usage and billing](../account/usage-and-billing.md#if-a-renewal-payment-fails).
 
+### When something is off because of a payment or a limit
+
+A red notice says what is off, why, and how to bring it back. You see it on **Home**, **Sites**, **Usage**, **Products** and **Billing**, and on the Dashboard of the site that is off. On the **Sites** page, that site is under **Off for Visitors**, not under **Active Sites**.
+
+- **An unpaid invoice.** Select **Pay Invoice**. Everything that invoice stopped comes back at once.
+- **A plan that was not paid before the next 1st.** That invoice is cancelled. Choose a plan again to bring the site back.
+- **Bandwidth used up.** Select **Buy Credits**, or move the site to a bigger plan. If you do nothing, the site comes back on the 1st.
+
+If you cannot pay for the workspace, the notice tells you to ask someone who manages billing.
+
 ### Paused sites and videos
 
 WebNesting can pause part of your workspace for billing. The **Billing** page always says what is paused and how to turn it back on.
@@ -170,7 +180,7 @@ To see your current and past bills:
 5. Past invoices are on **Invoice History**: select one to open it, or **Download PDF** for a copy. Anything outstanding appears in a banner at the top. **Pay Now** pays a single invoice on the spot.
 6. There is one invoice for each plan purchase or renewal and one for each credit purchase.
 
-To see how much you have used, open the **Usage** page. When your workspace has plans or credits, **Included This Month** shows each part of your plans, what you used and what is left, and your credit balance, with **Buy Credits**.
+To see how much you have used, open the **Usage** page. When your workspace has plans or credits, **Included This Month** shows each part of your plans (API requests and API data too), what you used and what is left, and your credit balance, with **Buy Credits**.
 
 ![Included This Month with a storage meter, the credits used this month and Buy Credits](../images/dashboard/billing-and-usage-included.png)
 
@@ -216,6 +226,8 @@ With two or more paid plans, you also get the multi-product discount: your highe
 
 ### Where you see it
 
+The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. If you have an Enterprise contract, it also says when the contract starts or ends. **Your Plans** names a free period or a discount beside the plan it is for.
+
 The **Usage** page has a **From WebNesting** section under **Usage This Period**. It lists what WebNesting gave your workspace for the month your date range ends in. For bonus units it shows how many you earned, used and have left, and when they end. WebNesting emails the workspace owner when something is given, and 7 days before it ends.
 
 The Usage page shows counts, never money.
@@ -234,7 +246,7 @@ The Usage page shows counts, never money.
 
 ### How a refund reaches you
 
-An approved refund goes back to the card that paid the invoice, or WebNesting can add it to your credit balance as prepaid credits. If you close your account before you use those credits, Support refunds what is left to the card that paid that invoice. Your bank can take a few days to show a card refund. The earlier invoice does not change: its summary shows the amount under **Refunded**, and a refund can never be more than the invoice came to.
+An approved refund goes back to the card that paid the invoice, or WebNesting can add it to your credit balance as prepaid credits. If you close your account before you use those credits, Support refunds what is left to the card that paid that invoice. Your bank can take a few days to show a card refund. The earlier invoice does not change. Open it to see each refund with its day and where the money went, and the **Total after refunds**. A refund can never be more than the invoice came to.
 
 - **A plan invoice refunded in full** ends those plans on the next 1st. You keep them until then. A live website whose plan ends goes offline on that 1st. To keep it live, pick a plan for it again before then.
 - **A credit purchase refunded** takes back the credits you have not spent first.

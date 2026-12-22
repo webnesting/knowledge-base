@@ -75,9 +75,9 @@ The page says why. The most common reasons:
 
 ## What happens after you ask
 
-1. Support sets your closing date. Unless you ask for another date, it is the last day you already paid for, or today.
+1. Support sets your closing date. Unless you ask for another date, it is the last day you already paid for, or today. WebNesting emails you that date and the day the data is deleted. Your workspace shows the same dates in a banner.
 2. Your plans end on that date. No new bill comes after it.
-3. You have 14 days after the closing date to change your mind. Email Support and they stop the closure.
+3. You have 14 days after the closing date to change your mind. Email Support and they stop the closure. You get an email that says the workspace stays open.
 4. After those 14 days, WebNesting deletes the workspace: its websites, domains, pages, files, contacts and every product's data.
 5. WebNesting emails you when the deletion is done.
 6. If you have no other workspace, the same email says your account is deleted too. If you still own or belong to another workspace, your account stays and you can still sign in.
@@ -99,6 +99,7 @@ WebNesting keeps a copy of your invoices and payments, because tax law requires 
 
 ## If something goes wrong
 
+- **WebNesting is closing your workspace and you did not ask.** The email gives the date and the address of Support. Write to Support before the day your data is deleted. A person looks at it and can stop the closure.
 - **You closed too early and want something back.** Email Support right away. A product's data is only kept for the first 30 days.
 - **You only want fewer charges.** Turn off the products and modules you do not use instead. See [Workspace products](../dashboard/workspace-products.md) and [Modules and features](../dashboard/modules-and-features.md).
 
