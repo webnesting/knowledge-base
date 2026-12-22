@@ -520,6 +520,8 @@ Replies sent from this address have a limit of 1,000 a month and 200 a day. See 
 
 ### Option 1: Connect Gmail (OAuth)
 
+> **Gmail may not be offered yet.** This option waits for Google's approval. If you don't see **Gmail** when you add an inbox, use Option 0 (WebNesting-hosted), Option 3 (your own subdomain) or Option 5 (IMAP with a Google app password). A Gmail inbox you have already connected keeps working.
+
 Best for teams already running on Google Workspace or personal Gmail with a `support@example.com` address you've been using for a while.
 
 1. Go to **Settings → Email** → click **+ Add Inbox**.
