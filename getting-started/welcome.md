@@ -73,7 +73,7 @@ The builder opens in its own view so you can focus entirely on designing your pa
 1. Open your browser and go to the WebNesting app.
 2. Enter your **email address** and **password**.
 
-![The WebNesting sign-in screen with Email and Password fields, the Forgot password link and the Sign in button](../images/getting-started/login-page.png)
+![The WebNesting sign-in screen with Continue with Google and Microsoft, the Email and Password fields, the Sign in button, and the passkey and email link choices](../images/getting-started/login-page.png)
 
 3. Select **Sign in**.
 4. If you have two-factor authentication turned on, enter the verification code from your authenticator app or email. You can set up two-factor authentication from the Security card in your account portal.

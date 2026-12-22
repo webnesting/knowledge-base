@@ -17,7 +17,7 @@ Welcome to WebNesting! Getting started takes just a few minutes. This guide walk
 
 3. Fill in the registration form:
 
-   ![The empty Create your account form with its name, email and password fields, the Terms checkbox, the other sign-up choices and the Create Account button](../images/account/creating-your-account-sign-up-form.png)
+   ![The empty Create your account form with Continue with Google and Microsoft, the name, email and password fields, the age and terms checkbox, the security check and the Create Account button](../images/account/creating-your-account-sign-up-form.png)
 
    - **First name** -- Your first name.
    - **Last name** -- Your last name.
