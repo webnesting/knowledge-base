@@ -377,9 +377,9 @@ Each card has several parts you can edit:
 
 When you select a card, the settings panel gives you layout choices:
 
-- **Automatic** (the default): The card goes by its own width. A wide card puts the picture beside the text, at a quarter of the card. A narrow card, such as one in a row of three, puts the picture above the text. Every picture is cut to the same shape, so the cards in a row line up. **Object fit** and **Object position** still change how a picture fills that shape.
+- **Automatic** (the default): The card goes by its own width. A wide card puts the picture beside the text, at a quarter of the card. A narrow card, such as one in a row of three, puts the picture above the text. Every picture is cut to the same shape, so the cards in a row line up. Beside the text, the picture is as tall as the card. **Object fit** and **Object position** still change how a picture fills that shape.
 - **No picture**: A card with only text and a button.
-- **Picture beside the text**: A quarter, half or three quarters of the card width is the picture, with the text beside it, however narrow the card is.
+- **Picture beside the text**: A quarter, half or three quarters of the card width is the picture, with the text beside it. When the text would have too little room, the picture goes above it.
 - **Picture above the text**: The picture takes the full width, with the text under it.
 - **Text over the picture**: The text sits on a see-through box over the picture.
 
