@@ -19,7 +19,7 @@ The pages panel is your home base for navigating between pages while you work in
 3. Click the **Pages** icon (it looks like a small document).
 4. The pages panel opens, showing a list of all your pages. Click the icon again to pin the panel open so it stays put while you work.
 
-The panel shows your pages organized into groups. Your main site pages are under **Pages**. Pages that belong to a module, such as blog articles, have their own groups. You will also see a **System Pages** group for the built-in pages every site needs (**Page Not Found** and **Coming Soon**). You can edit them, but you cannot delete them. Each row shows the page name. Pointing at it shows the whole name and then the page address, such as `Home · /index`. A long name ends in "…" in the row, so pointing at it is how you read the rest.
+The panel shows your pages organized into groups. Your main site pages are under **Pages**. Pages that belong to a module, such as blog articles, have their own groups. You will also see a **System Pages** group for the built-in pages every site needs (**Page Not Found** and **Coming Soon**). You can edit them, but you cannot delete them. Each row shows the page name. Pointing at it shows the whole name and then the page address, such as `Home · /` or, for a sub-page, `Team · /about/team`. A long name ends in "…" in the row, so pointing at it is how you read the rest.
 
 ---
 
@@ -122,6 +122,8 @@ The URL slug is the part of the web address that comes after your domain. For ex
 2. Find the **Page URI** field.
 3. Enter the slug you want.
 4. Save your changes.
+
+Type only the page's own part, with no slash. For a page under **About**, type `team`, and its full address is `example.com/about/team`. Letters, numbers, dots and hyphens stay as you type them. A space or another mark becomes a hyphen, and a note after you save tells you the new slug. A few addresses, such as `sitemap.xml` and `robots.txt`, belong to your site itself, so no page can take them.
 
 > **Tip:** Keep URL slugs short, lowercase, and use hyphens instead of spaces. A slug like `our-services` is clearer and more search-friendly than `Our_Services_Page`.
 
