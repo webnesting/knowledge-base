@@ -144,7 +144,7 @@ If you want to update your password, you can do so from your account security pa
 1. Sign in to your account.
 2. Select your avatar (top right), then **Manage Account**, then the **Security** card. The **Change Password** section is at the top.
 
-![The My Account page with the Profile, Security and Workspaces cards](../images/dashboard/account-security-my-account.png)
+![The My Account page with the Profile, Security, Connected Apps, Your Data, Accessibility and Workspaces cards](../images/dashboard/account-security-my-account.png)
 
 3. Enter your password in **Current Password**, then your new password in **New Password**.
 4. Enter the new password again in **Confirm New Password**.

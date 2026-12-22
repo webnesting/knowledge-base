@@ -10,7 +10,7 @@ Your account portal is where you manage personal account details and jump into y
 
 When you open your account portal, you'll see six cards: **Profile**, **Security**, **Connected Apps**, **Your Data**, **Accessibility** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
 
-![The My Account page with the Profile, Security, Connected Apps and Workspaces cards](../images/account/your-account-portal-cards.png)
+![The My Account page with the Profile, Security, Connected Apps, Your Data, Accessibility and Workspaces cards](../images/account/your-account-portal-cards.png)
 
 ### Profile
 
