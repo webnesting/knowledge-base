@@ -1,6 +1,6 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-18 2:30am
+**Last verified:** 2026-12-22 11:48am
 
 The Website Builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
@@ -314,7 +314,7 @@ When you edit a page in the builder, you are mainly working in the content area.
 
 The top toolbar runs across the top of the builder. The full tour of it is in the [Builder overview](builder-overview.md#the-top-toolbar). The parts that matter for pages:
 
-- **Page**, **Layout** and **Unlocked** -- Choose whether you edit the page, its shared layout (the header and footer), or everything at once.
+- **Page**, **Layout** and **Unlocked** -- Choose whether you edit the page, its shared layout (the header and footer), or everything at once. The part you do not edit is dimmed and locked. The content area, where each page shows its own blocks, cannot be deleted from a layout.
 - **Undo** and **Redo**.
 - **Mobile**, **Tablet**, **Laptop**, **Desktop** and **Auto** -- Preview the page at different screen widths. Click one to resize the editing area and see how your page adapts.
 - **Saved** pill -- Shows whether your changes are saved. It reads **Unsaved** or **Saving…** while a save is due or running.

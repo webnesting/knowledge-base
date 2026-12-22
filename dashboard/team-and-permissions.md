@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-19 11:52am
+**Last verified:** 2026-12-22 11:23am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -230,6 +230,8 @@ Permissions can be set at two levels:
 
 When editing permissions for a role, use the **Site** list at the top right to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
 
+A person whose role is for one site only sees that site on the workspace home and in the **Sites** panel, and nothing else of the workspace.
+
 ### Limit a Role to Micro Sites
 
 When the site you pick has micro sites, a **Where this role can work** list shows under the **Site** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
@@ -241,7 +243,7 @@ When the site you pick has micro sites, a **Where this role can work** list show
 
 A role with every place picked has no limit, and every role starts that way. Save needs at least one place picked. To stop a role working on the site, untick its permissions on that site.
 
-A person with a limited role sees only the allowed micro sites in the switch above each CMS page. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
+A person with a limited role sees only the allowed micro sites in the switch above each CMS page. With one allowed place there is nothing to pick, so its name stands there as text. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
 
 The **Site** list tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
 
