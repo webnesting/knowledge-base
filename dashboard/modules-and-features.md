@@ -218,6 +218,12 @@ A form that still gets junk can ask for a bot check. Open the form, go to Settin
 
 The form tells the visitor before it sends when something is too long or too large. If you set a lower limit on a field, yours applies.
 
+**Copy a field.** Click the copy icon on the field's row. The copy appears right below with the same settings. Change its label, then save the form.
+
+**Preview a form.** Open the form and click **Preview Form**. Choose **Desktop** or **Phone**. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
+
+**Open a form on a date.** Open the form, go to **Settings** and set **Opening Date**. Until then, visitors read "This form is not open yet." The form opens by itself, and a page can take about a minute to show it. Leave the date empty to open the form now. The opening date must be before the **Close Date**.
+
 **When a form gets many messages.** A form sends you at most 20 emails an hour. After that, each address on the form's email notifications gets one summary email an hour, with the number of new messages and a link to them. Every message is still saved under **Submissions**.
 
 **What the automatic reply says.** The automatic reply tells the visitor you got their message. It repeats their answers only where your own reply text names them. We cut such an answer to 100 characters and leave out any web address in it, so nobody can use your form to send their own message to someone else.
