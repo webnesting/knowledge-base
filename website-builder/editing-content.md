@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-17 10:09pm
+**Last verified:** 2026-12-22 1:14pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the Website Builder.
 
@@ -184,7 +184,7 @@ If your text has gotten messy with too many styles applied, you can start fresh:
 
 #### More Tools
 
-The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **Toggle HTML view**, which switches the block between the formatted text and its HTML. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
+The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **Toggle HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
 
 ### Showing a Visitor's Own Name
 
@@ -423,7 +423,7 @@ Use the **Video** component:
 2. In its settings, under **Video file**, pick a video from **My media**, or upload one there. A video can be up to 100 MB.
 3. Pick a **Shape**. Under **More options**, pick a **Cover image** if you want one.
 
-To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar and type the address of a video file, such as one that ends in `.mp4`. The address of a YouTube or Vimeo page does not work there.
+To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image**. The address of a YouTube or Vimeo page does not work there.
 
 If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. That service can then set its own cookies on your visitors, and your cookie banner does not hold it back.
 
@@ -489,7 +489,7 @@ In the code editor, **History** keeps the last 50 versions of the component's co
 The Markdown Block lets you write content using Markdown syntax -- a simple way to format text using plain characters.
 
 1. Add a **Markdown Block** from the **Text** group in the **Add** panel.
-2. Type or paste your Markdown-formatted content.
+2. Type or paste your Markdown-formatted content. When you select the block again, you see the Markdown you wrote.
 
 Markdown is useful when you have pre-written content in Markdown format (for example, from a README file or documentation tool) and want to paste it directly into your page without reformatting.
 

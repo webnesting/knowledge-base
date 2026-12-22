@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-20 1:31pm
+**Last verified:** 2026-12-22 1:14pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -275,7 +275,7 @@ To change the layout, switch to your main language.
 
 ### Publish all languages
 
-A publish sends every language of the page live. The publish warning says **This publishes all languages.** A language that has no version yet shows the main language text.
+A publish sends every language of the page live. The window names the languages: **This publishes every language: English, French and German.** In the builder it also names the languages this page has no version in yet. Visitors read your main language there.
 
 ### Write a page in another language with your own AI assistant
 

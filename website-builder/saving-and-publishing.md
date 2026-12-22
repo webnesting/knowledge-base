@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-12-18 9:20pm
+**Last verified:** 2026-12-22 1:14pm
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -40,7 +40,9 @@ Your work saves instantly without needing to click anything.
 
 ### Option 3: Auto-Save
 
-WebNesting automatically saves your work as you go. About two and a half seconds after you stop editing, the builder saves your progress in the background. If you keep editing without pausing, it saves anyway at least every ten seconds. The save pill in the top toolbar shows the current state: **Unsaved**, **Saving…**, **Saved** or **Save failed**. If a change takes a moment to appear on the page, the pill says **Updating…** and your mouse pointer shows that the builder is working. You can keep editing while it finishes.
+WebNesting automatically saves your work as you go. About two and a half seconds after you stop editing, the builder saves your progress in the background. If you keep editing without pausing, it saves anyway at least every ten seconds. The save pill in the top toolbar shows the current state: **Unsaved**, **Saving…**, **Saved** or **Save failed**. If a change takes a moment to appear on the page, the pill says **Updating…** and your mouse pointer shows that the builder is working. You can keep editing while it finishes. When it says **Save failed**, the builder tries again on its own, and you can press the pill to try at once. When only your site design has changes that are not saved, the pill says so and opens **Site design**. Text you are still typing is saved too, so you do not need to click out of it first.
+
+If someone deletes the page while you have it open, the builder tells you that your changes can't be saved. Leave the tab open, open **Pages** in another tab, choose the status **Trashed** and restore the page. Then save again.
 
 Auto-save is a safety net. It protects you from losing work if your internet connection drops or if you accidentally close the browser. But you should still save manually before important milestones, just to be safe.
 
