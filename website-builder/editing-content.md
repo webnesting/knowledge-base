@@ -147,14 +147,16 @@ Links let visitors click on text to go to another page or website.
 **To add a link:**
 
 1. Select the text you want to turn into a link (click and drag across it).
-2. Click **Insert link** in the toolbar.
-3. Enter a web address (URL) when asked.
-4. Type or paste the address (for example, https://www.example.com).
-5. Confirm it. The selected text is now a clickable link.
+2. Click **Insert link** in the toolbar, or press Ctrl+K (Cmd+K on Mac).
+3. Type or paste the **Address**: a web address (example.com), a page of your site (/contact), or an email address.
+4. To open the link in a new browser tab, turn on **Open in a new tab**.
+5. Click **Save link**.
+
+**To change a link:** click in the linked text, then click **Insert link**. The window shows the link you have now.
 
 **To remove a link:**
 
-1. Select the linked text.
+1. Click in the linked text.
 2. Click **Remove link** in the toolbar.
 
 #### Blockquotes
@@ -163,7 +165,8 @@ A blockquote is a styled block of text that stands out from the rest of the cont
 
 1. Click into the text you want to format as a blockquote.
 2. Click **Block quote** in the toolbar.
-3. To remove the blockquote formatting, click the button again.
+3. Press Enter for a new line in the quote. To leave the quote, press Enter on an empty line at its end.
+4. To remove the blockquote formatting, click the button again.
 
 #### Indentation
 
@@ -180,11 +183,11 @@ If your text has gotten messy with too many styles applied, you can start fresh:
 
 1. Select the text you want to clean up.
 2. Click **Clear formatting** in the toolbar.
-3. All bold, italic, underline, and other inline formatting will be removed, leaving you with plain text.
+3. Each line you selected becomes a normal paragraph. Bold, italic, colors, sizes and heading styles are removed. Links and lists stay.
 
 #### More tools
 
-The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **Toggle HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
+The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
 
 ### Showing a visitor's own name
 
@@ -198,7 +201,7 @@ Emails, titles in search results and site settings always show the word after `o
 
 ### Pasting content
 
-When pasting text from other applications like Microsoft Word or Google Docs, the builder will try to preserve basic formatting like bold, italic, and links. For best results, paste plain text and then apply formatting in the builder.
+Text you paste from Microsoft Word, Google Docs or another website keeps its headings, bold, italics, links, lists, tables and pictures. Its fonts, colors and sizes are left out, so the text matches your site.
 
 You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
