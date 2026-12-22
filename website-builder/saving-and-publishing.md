@@ -48,7 +48,7 @@ You can keep editing while it finishes. When it says **Save failed**, the builde
 
 Text you are still typing is saved too, so you do not need to click out of it first.
 
-If someone deletes the page while you have it open, the builder tells you that your changes can't be saved. Leave the tab open, open **Pages** in another tab, choose the status **Trashed** and restore the page. Then save again.
+If someone deletes the page while you have it open, the builder tells you that your changes can't be saved. Leave the tab open, open **Pages** in another tab, choose the status **Trash** and restore the page. Then save again.
 
 Auto-save is a safety net. It protects you from losing work if your internet connection drops or if you accidentally close the browser. But you should still save manually before important milestones, just to be safe.
 

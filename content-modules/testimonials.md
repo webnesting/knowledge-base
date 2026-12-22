@@ -38,7 +38,7 @@ Drag a testimonial by the handle at the left of its row. The list keeps the orde
 
 ## Deleting and restoring
 
-Open the menu at the end of a row, choose **Delete**, and confirm. The testimonial moves to the trash and leaves your site. To bring it back, click **Filters**, set the status to **Trashed**, open the row menu and choose **Restore**.
+Open the menu at the end of a row, choose **Delete**, and confirm. The testimonial moves to the trash and leaves your site. To bring it back, click **Filters**, set the status to **Trash**, open the row menu and choose **Restore**.
 
 ## Showing your testimonials on a page
 

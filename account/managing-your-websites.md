@@ -27,7 +27,7 @@ To take a live site offline, open the **⋮** menu in the top corner of its card
 
 ![The Sites page with a card for each site and the Manage Site button highlighted](../images/getting-started/sites-list-manage-site.png)
 
-Select **Filters** at the top right. Pick a status (**Active**, **Provisioning** or **Failed**) to narrow the list.
+Select **Filters** at the top right. Pick a status (**Active**, **Building free**, **Provisioning** or **Failed**) to narrow the list.
 
 ![The Sites page with the + New Site button and the Filters button at the top right](../images/account/managing-your-websites-new-site-button.png)
 

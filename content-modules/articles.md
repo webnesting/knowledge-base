@@ -171,7 +171,7 @@ Need to fix a typo or update your content? Editing is easy.
 4. Make your changes to any field -- title, content, image, or type.
 5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
 
-The article list shows **Draft**, **Published** or **Unpublished Changes** for each article. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
+The article list shows **Draft**, **Published** or **Unpublished Changes** for each article, and the editor shows the same mark. **Unpublished Changes** also means a design you saved in the builder and did not publish. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
 
 To add code from another service to one article, such as a booking widget, click **Edit Custom Code** in the **Custom Code** group on the article's **Page** tab, after **SEO**. It needs the **Custom Code** permission, and the code runs on that article only. See [Custom Code for One Page](../dashboard/managing-pages.md#custom-code-for-one-page).
 
@@ -200,7 +200,7 @@ Use the **Search** bar at the very top of the dashboard and type a word from the
 ### Filtering
 
 1. In the **Article** list, select **Filters** at the top right.
-2. Next to **Status**, choose **Published**, **Draft** or **Trashed**.
+2. Next to **Status**, choose **Published**, **Draft** or **Trash**.
 3. The list updates as you pick. Select **Clear** to see every article again.
 
 ![The Filters panel with the Status setting](../images/content-modules/articles-filters.png)
@@ -226,7 +226,7 @@ The article will be removed from your article list and will no longer appear on 
 
 Changed your mind? You can bring back deleted articles.
 
-1. In the **Article** list, select **Filters** and set **Status** to **Trashed**. The page title changes to **Article — Trash**.
+1. In the **Article** list, select **Filters** and set **Status** to **Trash**. The page title changes to **Article — Trash**.
 2. Find the article you want to recover.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The article returns to your article list.

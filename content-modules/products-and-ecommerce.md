@@ -91,7 +91,7 @@ A photo of your product. This is what customers see when browsing your store.
 Your products appear in a list in your dashboard. You can browse through them and narrow the list to find what you need.
 
 1. In the site menu, open **Store**, then select **Products**.
-2. Select **Filters** at the top right and set **Status** to **Published**, **Draft** or **Trashed**.
+2. Select **Filters** at the top right and set **Status** to **Published**, **Draft** or **Trash**.
 3. Scroll through the list to browse all your products. The **Search** bar at the top of the dashboard also finds a product by name.
 
 ![The Products list with a draft product on each row](../images/content-modules/products-list.png)

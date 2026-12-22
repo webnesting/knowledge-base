@@ -258,9 +258,9 @@ Tables that are part of built-in modules cannot be deleted.
 
 A column you deleted on its own, before you deleted the table, stays deleted.
 
-To remove a table for good, open its **⋮** menu in the trash and choose **Permanently Delete**. You confirm with **Delete Forever**. The table, its columns and every record in it are gone, and you cannot undo it. If the table has sub-tables, delete those first.
+To remove a table for good, open its **⋮** menu in the trash and choose **Permanently Delete**. You confirm with **Permanently Delete**. The table, its columns and every record in it are gone, and you cannot undo it. If the table has sub-tables, delete those first.
 
-A table stays in the trash for 30 days. After that, WebNesting deletes it for good, with its columns and records. Each table in the trash shows the date, for example "Deleted for good on 18 Jan 2027". Restore the table before that date to keep it.
+A table stays in the trash for 30 days. After that, WebNesting deletes it for good, with its columns and records. Each table in the trash shows the date, for example "Permanently deleted on 18 Jan 2027". Restore the table before that date to keep it.
 
 A table in the trash keeps its name. To use the name again, restore the table or delete it permanently.
 

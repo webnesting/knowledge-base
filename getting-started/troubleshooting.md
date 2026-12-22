@@ -235,7 +235,7 @@ If you just deleted something and are still in the builder, undo it right away.
 
 If you saved or published after deleting something and can no longer undo it:
 
-1. If you deleted a page, article, event or other item, open its list in the site menu, select **Filters**, and set **Status** to **Trashed**. Open the ⋮ menu on its row and choose **Restore**.
+1. If you deleted a page, article, event or other item, open its list in the site menu, select **Filters**, and set **Status** to **Trash**. Open the ⋮ menu on its row and choose **Restore**.
 2. If it is not there, contact our support team as soon as possible (see [How to Contact Support](#how-to-contact-support) below).
 3. Let us know your site URL and what was deleted.
 4. We can check our backups and help you restore the content.

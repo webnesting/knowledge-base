@@ -117,7 +117,7 @@ This is where you manage all the pages on your website.
 - **Edit page settings** -- Change a page's title, **Page URI**, menu visibility, and SEO information
 - **Design your pages** -- Open the **Website Builder** from the bottom of the site menu, then pick any page from its Pages panel
 - **Delete pages** -- Remove pages you no longer need
-- **View deleted pages** -- Use **Filters** to show the **Trashed** pages you have deleted, with the option to restore them
+- **View deleted pages** -- Use **Filters** and the status **Trash** to show the pages you have deleted, with the option to restore them
 
 > **Tip:** Every page has its own SEO settings for title and description. Filling these in for each page helps search engines understand what each page is about.
 

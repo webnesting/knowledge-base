@@ -203,10 +203,10 @@ Type a word from the page title into the **Search** bar at the very top of the d
 ### Filtering
 
 1. In the **Pages** list, click **Filters** at the top right.
-2. Next to **Status**, choose **Published**, **Draft** or **Trashed**.
+2. Next to **Status**, choose **Published**, **Draft** or **Trash**.
 3. The list updates as you pick. Click **Clear** to see every page again.
 
-![The Filters panel with the Status choices Any status, Published, Draft and Trashed](../images/dashboard/managing-pages-filters.png)
+![The Filters panel with the Status choices Any status, Published, Draft and Trash](../images/dashboard/managing-pages-filters.png)
 
 The **View** choice under **Status** narrows the list to the pages in one menu, such as **Header menu** or **Footer menu**.
 
@@ -324,7 +324,7 @@ Their web address is fixed as well. When you open one of these pages, the **Page
 
 Accidentally deleted a page? You may be able to bring it back.
 
-1. In the **Pages** list, click **Filters** and set **Status** to **Trashed**. The page title changes to **Pages — Trash**. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Pages — Trash" is the page title exactly as the app shows it -->
+1. In the **Pages** list, click **Filters** and set **Status** to **Trash**. The page title changes to **Pages — Trash**. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Pages — Trash" is the page title exactly as the app shows it -->
 2. Find the page you want to restore.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The page returns to your page list.
@@ -333,7 +333,7 @@ A child page keeps its web address while its parent is in the Trash. For example
 
 To remove a page from the Trash for good, choose **Permanently Delete** in the same menu instead. This cannot be undone.
 
-A page stays in the Trash for 30 days. After that, WebNesting deletes it for good. Each page in the Trash shows the date, for example "Deleted for good on 18 Jan 2027". Restore the page before that date to keep it. Articles, events and every other kind of entry in a Trash follow the same 30 days.
+A page stays in the Trash for 30 days. After that, WebNesting deletes it permanently. Each page in the Trash shows the date, for example "Permanently deleted on 18 Jan 2027". Restore the page before that date to keep it. Articles, events and every other kind of entry in a Trash follow the same 30 days.
 
 > **Tip:** If you are unsure about deleting a page, switch it to draft status instead. Visitors no longer see it, and it stays in your normal page list with no end date.
 

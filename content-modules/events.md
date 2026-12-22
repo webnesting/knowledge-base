@@ -221,7 +221,7 @@ To rename or delete a category, select **View All Event Categories** under the e
 
 ### Restoring a deleted event
 
-1. In the **Events** list, select **Filters** and set **Status** to **Trashed**.
+1. In the **Events** list, select **Filters** and set **Status** to **Trash**.
 2. Find the event you want to recover.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The event returns to your event list.

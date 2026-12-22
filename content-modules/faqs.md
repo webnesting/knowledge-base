@@ -42,7 +42,7 @@ Open the menu at the end of a row and choose **Delete**. A box asks you to confi
 To bring it back:
 
 1. Click **Filters** at the top of the list.
-2. Set **Status** to **Trashed**.
+2. Set **Status** to **Trash**.
 3. Open the menu at the end of the question's row and choose **Restore**.
 
 ## Showing your questions on a page

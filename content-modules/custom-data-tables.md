@@ -267,7 +267,7 @@ Repeat this for each item you want to add. The entries list shows the columns yo
 
 ### Restoring a deleted entry
 
-1. In your table's list, select **Filters** and set **Status** to **Trashed**.
+1. In your table's list, select **Filters** and set **Status** to **Trash**.
 2. Find the entry you want to recover.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The entry returns to your list.
