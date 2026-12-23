@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-12-22 1:14pm
+**Last verified:** 2026-12-23 8:10am
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -84,6 +84,18 @@ If the report does not go, the box unticks and says "We couldn't send that. Try 
 Publishing saves and promotes everything at once -- your page and its shared header/footer are published together. You can also publish from an item's edit page, or from a list, one item or many at once. The saved design goes live with the item. If your role does not let you edit that design, the item goes live, the design stays a draft, and a message tells you.
 
 To have a page go live by itself at a later time, see [Schedule a page or a post to go live later](../content-modules/schedule-publishing.md).
+
+### When other pages have saved style changes
+
+All pages of your site share one set of styles. When you publish one page, saved style changes of your other pages go live too. If there are any, a window tells you before anything goes live:
+
+- It names the pages, up to five, and says how many more there are. A header, a footer, a layout or a synced section is named too.
+- It tells you when a style that every page can use has changed. Custom CSS for the whole site or for the page's layout counts too.
+- Select **Publish** to put them all live, or **Cancel** to change nothing.
+
+If you see "We could not check if this also publishes saved style changes of other pages.", you can still publish. To check first, select **Cancel** and try again.
+
+No window opens when a page goes live at a time you set. Saved style changes of other pages can go live then too, so finish them first.
 
 ### What happens when you publish
 
