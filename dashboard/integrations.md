@@ -1,6 +1,6 @@
 # Integrations
 
-**Last verified:** 2026-12-22 1:00pm
+**Last verified:** 2026-12-23 1:55am
 
 Integrations connect WebNesting to the other tools you already use — your Google or Microsoft account for email and analytics, and GitHub for content. Everything lives on one page: **Settings** > **Integrations** in your workspace (the **⋮** menu in the top bar also opens **Workspace Settings**). You can also reach the same page from a site's settings, where it shows just the connections that power that site.
 
@@ -25,7 +25,7 @@ Each connection shows which products it powers, when it was last used, and wheth
 1. Open **Settings** > **Integrations** in your workspace.
 2. Find the app under **Browse apps** and click it. A panel opens showing exactly what the app will be able to access, in plain English.
 
-   ![The Integrations page with the Google, Microsoft and GitHub cards under Browse apps](../images/dashboard/integrations-browse-apps.png)
+   ![The Integrations page with the Google, Microsoft and GitHub cards under Browse apps, and Microsoft marked Not yet available](../images/dashboard/integrations-browse-apps.png)
 
 3. Click **Connect Google** or **Connect GitHub**, at the top right of the panel. You'll be taken to the provider to approve. For Google that is the familiar account-consent screen (Microsoft will work the same way when it is available). For GitHub it is the app-install screen, which takes about 30 seconds (see below).
 4. You land back on the Integrations page with your new connection ready to set up.
@@ -57,7 +57,9 @@ Once connected, open the connection's **Content Sync** feature to choose what ea
 
 Each row picks a repository, a branch, and optionally a folder within the repository. One GitHub connection can power several destinations.
 
-Syncing runs both ways automatically: push a Markdown file to your repository and the matching article updates within seconds — even while you're reading it — and saving an article in WebNesting commits the change back to your repository. Synced articles show a **Synced from GitHub · last synced …** line at the top so you can always see how fresh the content is.
+Syncing runs both ways automatically: push a Markdown file to your repository and the matching article updates within seconds — even while you're reading it — and saving an article in WebNesting commits the change back to your repository. Synced articles show a **Synced from GitHub · last synced …** line at the top so you can always see how fresh the content is. On a Knowledge Base article the line is over the form where you edit it, and it reminds you that a save also changes the file in your repository.
+
+**Pictures in Knowledge Base articles.** Put the picture file in the folder that you sync, and link to it from the article. WebNesting copies it to your site's **Files**, in the **Guide pictures** folder, and your visitors load it from there. The copy is public, like the article, and it counts toward your storage. When you change the picture in GitHub, the article shows the new one after the next sync. When you delete the picture in GitHub or disconnect the repository, the article shows the picture's description instead, and the file in **Files** becomes private. If you also use a file from **Guide pictures** on a page of your own, it goes from that page too when the picture changes or is removed. For your own pages, upload the picture to **Files** yourself.
 
 Each synced Knowledge Base article also gets a search description: the short summary search engines show under its title, and the line under its card in a list of pages. It comes from the first paragraph of the article. To choose it yourself, add a `description:` line to the top of the file. If you type a description in the page's SEO settings, a sync keeps it.
 

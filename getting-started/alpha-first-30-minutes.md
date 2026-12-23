@@ -13,7 +13,7 @@ You are done when you can tick all six boxes.
 1. **Sign up and verify your email.** Create your account, open the email we send you, and click the link. You land in your workspace.
    *Done when:* you see your workspace home and no error messages. More in [Creating your account](../account/creating-your-account.md).
 
-2. **Create a site.** Select **Sites** in the left rail, then **Create site**. Type a site name and select **Create Site**.
+2. **Create a site.** Select **Sites** in the left rail, then **Create Site**. Type a site name and select **Create Site**.
    *Done when:* your new site appears in the **Sites** list under **Building free**.
 
 3. **Pick a look.** Under **Pick a look** on the same form, choose a theme before you create the site. If the theme comes with an example site, keep it on. You can change the look later under **Appearance**.

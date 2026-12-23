@@ -1,6 +1,6 @@
 # Synced sections
 
-**Last verified:** 2026-12-22 11:08am
+**Last verified:** 2026-12-23 1:20am
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 
@@ -192,7 +192,7 @@ A list on your page can show only the entries of the person who is signed in. A 
 
 Form submissions, orders and payments are private, so a page never lists them for everyone. When you pick form submissions, the condition is there already, and you can't save the list without it.
 
-A form submission belongs to a visitor only when WebNesting can link it to a contact. In the form, turn on **Create Contact** and link the form's email field to the contact's email. The list then shows the entries that were sent with the visitor's own email address.
+A form submission belongs to a visitor only when WebNesting can link it to a contact. In the form, turn on **Create a Contact** and link the form's email field to the contact's email. The list then shows the entries that were sent with the visitor's own email address.
 
 A visitor who is not signed in sees no entries. WebNesting loads the page fresh for each visitor, so one visitor never sees another visitor's entries. In the builder and in the data preview, you see every entry that your role lets you open. A list that your role does not cover stays empty there and says why.
 

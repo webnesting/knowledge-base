@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:55am
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -142,7 +142,7 @@ Lists help you organize your contacts into groups so you can target the right pe
 1. Go to **Contacts → Lists**.
 2. Click **+ Add List**.
 3. Fill in the list details:
-   - **Title** (required) -- A name for the list, like "Monthly Newsletter" or "VIP Customers."
+   - **Name** (required) -- A name for the list, like "Monthly Newsletter" or "VIP Customers."
    - **Description** -- An internal description to help you remember what this list is for.
 4. Click **Create List**.
 
@@ -296,6 +296,7 @@ Every email takes its look from one of your sites. Under **Looks like**, pick th
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
 - Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are grayed out when you choose a picture for an email.
+- WebNesting stores most pictures as WebP, which some email apps, such as Outlook on Windows, cannot show. So an email uses a JPEG or PNG copy of each picture. A see-through picture stays see-through, and an animated GIF stays animated.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
 - In the builder's **Styles** panel, **Brand colors** lists your site's colors so you can use them on any block.
@@ -419,6 +420,8 @@ You can show or hide part of an email depending on the recipient -- for example,
 
 A rule can read the contact's name, email and phone, their **Tags** and **Lists**, their **Status** and their **Source**. For a tag or a list, pick it from the menu. A rule with nothing picked shows the block to nobody, so content meant for a few never goes to everyone. A list that builds itself from rules (a segment) is not in the menu.
 
+If your plan does not have conditional content, the **Conditional** block has a lock in the **Add** panel. The rest of your email still saves.
+
 The preview and a test email have no real contact behind them. A block that asks for a tag or a list does not show there.
 
 > **Tip:** Send yourself a test before sending to a real list. It is the fastest way to catch a broken link or an image that did not load.
@@ -467,13 +470,13 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 
 ### Who gets campaign notices
 
-WebNesting emails you when a campaign is paused, when a campaign did not send, and when automation emails are waiting for allowance. You always get these emails.
+WebNesting sends an email when a campaign is paused, when a campaign did not send, and when automation emails are waiting for allowance. The workspace owner always gets these emails. Anyone else, an Admin too, gets them only as a member of a Team that the owner picked.
 
 You get a notice when an automation stops. An email step with no template (deleted or empty) stops it. So does a step that fails three times. WebNesting tries a failed step again after 5 minutes and after 30 minutes. The automation pauses at that step, so no email is skipped. You get one notice a day for each automation.
 
 If you press **Send** again while a campaign is sending, the page says "This campaign is already sending." Your contacts get the email once. A campaign that stops part way finishes by itself within the hour. The emails that did not leave are marked failed and are not sent later. Their share of your allowance comes back.
 
-To send them to your team as well, open the Marketing settings page and find **Campaign Notices**. Pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. If you pick no Team, only you get them.
+To send them to your team as well, the owner can open the Marketing settings page and find **Campaign Notices**. There, pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. With no Team picked, only the owner gets them.
 
 ---
 
@@ -486,9 +489,9 @@ If you have the **Forms** module enabled, a form on your site can add everyone w
 Two things must be set on the form. If either is missing, submissions are still saved under the form's **Submissions** tab, but no contact is created and no warning appears.
 
 1. **Tell the form which field is the email address.** Open the form, open its email field, and set **Marketing Field** to **Email**.
-2. **Turn on Create Contact.** Open the form's **Routing** tab and tick **Create Contact**. The Routing tab only appears once the form has been created, so click **Create** first on a new form.
+2. **Turn on Create a Contact.** Open the form's **Routing** tab and tick **Create a Contact**. The Routing tab only appears once the form has been created, so click **Create Draft** first on a new form.
 
-Then click **Save & Publish**.
+Then click **Publish Changes** (**Publish** on a form that is not live yet).
 
 ### How it works
 
@@ -577,11 +580,14 @@ When a contact unsubscribes:
 Your website automatically includes an unsubscribe page at a special URL. When contacts click an unsubscribe link in an email, they are taken to this page where they can confirm their unsubscription and optionally provide feedback about why they are leaving.
 
 The unsubscribe page shows:
-- Their email address.
+- Your name, your logo and a link to your website, so they know whose email it is.
+- Part of their email address.
 - Each of the mailing lists they are on, with a checkbox, so they can stay on some lists and leave others (or re-join one they left), and a **Save Preferences** button. Your other lists are never shown, and nobody can add themselves to a list from this page.
   A person who leaves a list here gets no more of a campaign to that list that is still sending, unless they are still on another list the campaign goes to.
 - An **Unsubscribe from all communications** link, which opens an optional "Why are you unsubscribing?" box and an **Unsubscribe from Everything** button.
 - A confirmation message once they're done.
+
+A person who stopped all email sees that on this page, with the advice to contact you if they want it back. A link that a mail program cut short opens a page that says what to do.
 
 ### The unsubscribe button in the inbox
 
@@ -597,12 +603,12 @@ Click **Settings** under the Marketing section. The page has four tabs:
 
 - **Senders**: the addresses your campaigns and automations are sent from. Click **+ Add Sender** to set one up. With no sender yet, the tab shows **Set up sending in 3 steps**: pick your domain, add the DNS records (each has a copy button and a line on what it does), then let WebNesting check them. Once a sender name is set, the card says **Sending is set up** instead and offers **Add Your Own Domain**. It's the same setup as **Workspace Settings > Email**, so a sender you add in either place shows up in both. See [Setting Up Your Sending Domain](#setting-up-your-sending-domain) below.
 - **Email Footer**: your **Company Name**, **Company Address** and an optional **Sender Name**. The **Sender Name** is the name your subscribers see in the From line; leave it empty to use the Company Name. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless the email has a **From Name** of its own in the **From** row of **Ready to send**. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
-- **Email merge fields**: **Campaign Fields** are extra details you can fill in on every campaign. **Per-Recipient Fields** are details recorded for each person a campaign goes to. Click **Add Field** to create one; fields save as soon as you create them.
-- **Sign-ups and limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
+- **Email merge fields**: a link to your contacts' custom fields. Add a field there, fill it in on your contacts, and your emails can print it for each person. See [Custom fields](#custom-fields).
+- **Sign-Ups and Limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
 
   The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty to set no limit of your own. It's handy to spread a big campaign over several days. Under it you see how many marketing emails you can send today. New senders start small, so that mailbox providers learn to trust them. The number grows after each day you send at least half of it. With your own verified domain you start at 500 a day, then 1,000, 2,000, 5,000 and 10,000. From the shared `webnesting.email` address you start at 50 a day, then 100, and then 200 with your replies included. It goes back to the start when you change your sending domain, or after your sending was paused for bounces or spam complaints. It also goes down one step for each 30 days without a marketing email. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
 
-![The Sign-ups and limits tab with the confirm-by-email checkbox and the Daily Sending Limit](../images/content-modules/email-marketing-settings-signups.png)
+![The Sign-Ups and Limits tab with the confirm-by-email checkbox and the Daily Sending Limit](../images/content-modules/email-marketing-settings-signups.png)
 
 ---
 
@@ -680,7 +686,7 @@ The Email Marketing module adds a working unsubscribe link to every email automa
 
 ### GDPR compliance
 
-If you serve customers in the European Union, the General Data Protection Regulation (GDPR) requires explicit consent before sending marketing emails. Only mark a contact **Subscribed** when they have clearly agreed to hear from you, and use signup forms that say what people are signing up for. To get proof that each subscriber asked to hear from you, turn on **Ask new subscribers to confirm by email** in **Marketing > Settings > Sign-ups and limits**: new subscribers then confirm by clicking a link we email them, and we record when and from where they signed up.
+If you serve customers in the European Union, the General Data Protection Regulation (GDPR) requires explicit consent before sending marketing emails. Only mark a contact **Subscribed** when they have clearly agreed to hear from you, and use signup forms that say what people are signing up for. To get proof that each subscriber asked to hear from you, turn on **Ask new subscribers to confirm by email** in **Marketing > Settings > Sign-Ups and Limits**: new subscribers then confirm by clicking a link we email them, and we record when and from where they signed up.
 
 > **Tip:** While WebNesting provides tools to help with compliance, you are responsible for ensuring your email marketing practices meet the legal requirements in your jurisdiction. Consult a legal professional if you are unsure about your obligations.
 

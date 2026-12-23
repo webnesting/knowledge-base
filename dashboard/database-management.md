@@ -1,8 +1,8 @@
 # Database tables
 
-**Last verified:** 2026-12-22 11:08am
+**Last verified:** 2026-12-23 1:20am
 
-The **Database Tables** section (in your site menu, under **Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
+The **Database Tables** section (in your site menu, under **Site Settings**) is where you define the structure of your own custom content types. Think of it as creating a spreadsheet -- you choose what columns it has, what kind of information each column holds, and how different tables relate to each other.
 
 This is different from the built-in content modules (like Articles or Events) that come ready to use. Database Tables lets you create something entirely new that is specific to your needs.
 
@@ -25,12 +25,12 @@ If you can imagine it as a spreadsheet with rows and columns, you can build it a
 ## Viewing your tables
 
 1. Open your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Database Tables**.
+2. In the site menu, open **Site Settings** and click **Database Tables**.
 3. You will see the **Database Tables** list. It shows the tables you created and the tables that came with your site.
 
 Each table in the list shows its name, a short line about what it holds, and how many columns it has. Click a table, or its **Columns** button, to see its columns.
 
-![The Database Tables page listing the site's tables with their descriptions and column counts, and the Create Table button circled in orange](../images/dashboard/database-management-table-list.png)
+![The Database Tables page listing the site's tables with their descriptions and column counts, and the New Table button circled in orange](../images/dashboard/database-management-table-list.png)
 
 > **Tip:** If you do not see **Database Tables** in your menu, you may need to ask your site administrator to grant you permission.
 
@@ -42,8 +42,8 @@ Setting up a new table is straightforward. You will give it a name and some basi
 
 ### Step 1 -- Name your table
 
-1. Go to **Settings → Database Tables** in your site menu.
-2. Select **+ Create Table**.
+1. Go to **Site Settings → Database Tables** in your site menu.
+2. Select **+ New Table**.
 3. Fill in the following:
    - **Display Name**: a friendly name for your table. This is what you will see in menus and lists. For example, "Team Members" or "Client Projects."
    - **Description** -- A short note about what this table is for. This is optional but helpful if you have many tables.
@@ -148,7 +148,7 @@ You can change your table's settings or modify its columns at any time.
 
 ### Editing table settings
 
-1. Go to **Settings → Database Tables** in your site menu.
+1. Go to **Site Settings → Database Tables** in your site menu.
 2. Click on the table you want to change. Its **Columns** page opens.
 3. Click **Edit Table**. (You can also open the **⋮** menu on the table's row and choose **Table Settings**.)
 4. Update the display name or description.
@@ -158,7 +158,7 @@ The parent table is chosen when you create a table and cannot be changed afterwa
 
 ### Editing columns
 
-1. Go to **Settings → Database Tables** in your site menu.
+1. Go to **Site Settings → Database Tables** in your site menu.
 2. Click on the table you want to change.
 3. Click the column you want to change. Its settings open.
 4. Change its display name, field name, type, default value, required, unique, or list visibility.
@@ -242,7 +242,7 @@ A column with **This links to another record** shows a dropdown selector where y
 
 ## Deleting a table
 
-1. Go to **Settings → Database Tables** in your site menu.
+1. Go to **Site Settings → Database Tables** in your site menu.
 2. Find the table you want to delete.
 3. Open the **⋮** menu on the table's row, choose **Delete**, then click **Delete** to confirm.
 4. The table, its columns and its entries no longer show anywhere on your site or dashboard. The table moves to the trash.
@@ -251,8 +251,8 @@ Tables that are part of built-in modules cannot be deleted.
 
 ### Bringing a deleted table back
 
-1. Go to **Settings → Database Tables** in your site menu.
-2. Open the filters. Under **Show**, choose **Trash**. The page title changes to **Database Tables — Trash**, and the **+ Create Table** button does not show there. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Database Tables — Trash" is the page title exactly as the app shows it -->
+1. Go to **Site Settings → Database Tables** in your site menu.
+2. Open the filters. Under **Show**, choose **Trash**. The page title changes to **Database Tables — Trash**, and the **+ New Table** button does not show there. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Database Tables — Trash" is the page title exactly as the app shows it -->
 3. Find the table, open its **⋮** menu, and choose **Restore**.
 4. The table returns with the columns that were deleted with it. Each role and member gets back the access they had. A message says "Table restored".
 

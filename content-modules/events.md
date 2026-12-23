@@ -1,6 +1,6 @@
 # Events
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-23 1:20am
 
 The Events module lets you create and manage event listings on your website. Whether you host workshops, classes, concerts, conferences, or community meetups, this module gives you the tools to promote your events and share all the important details with your visitors.
 
@@ -10,7 +10,7 @@ The Events module lets you create and manage event listings on your website. Whe
 
 The Events module is an event management system built right into your website. When you turn it on, you can create event listings that include everything your visitors need to know -- the event title, description, dates and times, images, and even ticket information.
 
-Events appear on your website just like any other page, but with all the extra details that make event pages useful: dates, times, and links to tickets. Past events are automatically sorted below upcoming events in your event listings. Visitors will see upcoming events first.
+Events appear on your website just like any other page, but with all the extra details that make event pages useful: dates, times, and links to tickets. Event listings show the next date first. Past events come after the upcoming ones, with the latest first. Visitors will see upcoming events first.
 
 The Events module takes **1 module slot** in the site's plan. Each paid Websites plan includes slots: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. An extra slot costs $8 a month. Every site has unlimited pages, so event pages never cost extra. See [Module slots and feature add-ons](../account/usage-and-billing.md#module-slots-and-feature-add-ons).
 
@@ -21,7 +21,7 @@ The Events module takes **1 module slot** in the site's plan. Each paid Websites
 Before you can start creating events, you need to turn on the module.
 
 1. Log in to your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Modules**.
+2. In the site menu, open **Site Settings** and click **Modules**.
 3. Find **Event** in the list of available modules and click **Turn on**.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
@@ -39,12 +39,12 @@ Here is how to create an event listing for your website.
 1. In the site menu, select **Events**.
 2. Select **+ New Event** at the top of the page.
 3. The event editor opens with four tabs: **Event**, **Primary Ticket**, **Page** and **Content**. Most of what you fill in is on the **Event** tab.
-4. To give the event its own page on your site, open the **Page** tab and turn on **Enable page for this record**. Fill in **Title**, **Page URI** and **Layout** (choose **Event**).
-5. Select **Create**.
+4. To give the event its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in **Title**, **Page URI** and **Layout** (choose **Event**).
+5. Select **Create & Publish** to show the event on your site, or **Create Draft** to keep it private for now.
 
-![The Page tab with Enable page for this record, Title, Page URI and Layout set to Event](../images/content-modules/events-page-tab.png)
+![The Page tab with Give this record its own page, Title, Page URI and Layout set to Event](../images/content-modules/events-page-tab.png)
 
-![The event editor with showings and ticket configuration](../images/content-modules/event-editor.png)
+![The Event tab of the event editor, with the title, tagline, categories, showings and description](../images/content-modules/event-editor.png)
 
 ### Event title
 
@@ -210,7 +210,7 @@ To rename or delete a category, select **View All Event Categories** under the e
 2. Find the event you want to update in the list.
 3. Click on the event to open it in the editor.
 4. Make your changes to any field -- title, description, showings, tickets, or image.
-5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
+5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 ### Deleting an event
 

@@ -1,6 +1,6 @@
 # FAQs
 
-**Last verified:** 2026-12-08 7:04pm
+**Last verified:** 2026-12-23 1:20am
 
 FAQs hold the questions your visitors ask most, with your answers. You write each question once, and every FAQ list on your site shows it.
 
@@ -17,7 +17,7 @@ The first time you open it, the list is empty. It says **No questions yet** and 
 3. Type the **Question** the way a visitor would ask it.
 4. Write the **Answer**. You can add bold text, links and lists. The box grows as you type.
 5. Pick a **Group** if you want one. The box reads **No group** until you pick one.
-6. Click **Create & Publish** to show the question on your site, or **Create** to keep it private for now.
+6. Click **Create & Publish** to show the question on your site, or **Create Draft** to keep it private for now.
 
 A draft shows nowhere on your live site until you publish it.
 

@@ -1,6 +1,6 @@
 # Quick start guide
 
-**Last verified:** 2026-12-05 11:25pm
+**Last verified:** 2026-12-23 1:20am
 
 Welcome to WebNesting! This guide will get you up and running in about 10 minutes. Follow these steps to set up your site, make your first edits, and publish your changes.
 
@@ -63,12 +63,12 @@ The form also lets you choose which menus show the page, such as **Header** and 
 
 ## Step 5: Add your logo and favicon
 
-1. In the site menu on the left, open **Settings**, then **Site Settings**.
+1. In the site menu on the left, open **Site Settings**, then **Site Settings**.
 2. Under **Content**, select **Site Images**.
 3. Upload your **Logo** and **Favicon** (the small icon that appears in browser tabs) by selecting each image area and choosing a file. To change one later, click the picture and choose a new file.
 4. Select **Save Changes**.
 
-![The Site Images page with a Logo, a Favicon and the Save Changes button](../images/getting-started/quick-start-site-images.png)
+![The Site Images page with the Logo and Favicon boxes, and the Save Changes button ringed](../images/getting-started/quick-start-site-images.png)
 
 > **Tip:** For the best results, use a logo image with a transparent background. Favicons should be a simple square image, at least 512 x 512 pixels.
 
@@ -76,7 +76,7 @@ The form also lets you choose which menus show the page, such as **Header** and 
 
 ## Step 6: Set up SEO basics
 
-1. From the site menu, open **Settings** > **Site Settings**.
+1. From the site menu, open **Site Settings** > **Site Settings**.
 2. Under **Your site**, select **SEO Defaults**.
 3. Fill in the **Title** field with your site name or brand name. This appears in search engine results. The field already holds a starter title that adds each page's title after your site name. You can keep it.
 4. Write a short **Description** that tells people what your site is about. The limit is 155 characters.
@@ -122,12 +122,12 @@ Until you publish, your changes are saved as drafts that only you can see. This 
 
 You have set up your site, made your first edits, and published your changes. Here are some things to explore next:
 
-- **Explore modules** -- Turn on content modules like Articles, Events, or a Store under **Settings** > **Modules** in your site menu. These give your site powerful built-in features.
+- **Explore modules** -- Turn on content modules like Articles, Events, or a Store under **Site Settings** > **Modules** in your site menu. These give your site powerful built-in features.
 - **Check your analytics** -- Once your site has some visitors, open the **Analytics** widget on your site's dashboard to see how your site is performing.
 - **Invite your team** -- Select **Settings** at the bottom of the left icon rail, then **Members & Permissions**, to add team members and control what they can access.
 - **Add more pages** -- Build out your site with additional pages. Use the pages panel in the builder to create and organize them.
 - **Customize your design** -- Open the **Styles** panel in the builder to fine-tune your colors, fonts, spacing, and more.
-- **Set up redirects** -- If you are replacing an old site, use **Settings** > **URLs and Redirects** to point old URLs to your new pages.
-- **Configure social links** -- Open **Settings** > **Site Settings**, then **Social Settings** under **Connections**, to add links to your social media profiles.
+- **Set up redirects** -- If you are replacing an old site, use **Site Settings** > **URLs and Redirects** to point old URLs to your new pages.
+- **Configure social links** -- Open **Site Settings** > **Site Settings**, then **Social Settings** under **Connections**, to add links to your social media profiles.
 
 For detailed guidance on any of these topics, check the other guides in our help center. You are off to a great start!

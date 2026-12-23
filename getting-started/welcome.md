@@ -1,6 +1,6 @@
 # Welcome to WebNesting
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:55am
 
 Thanks for choosing WebNesting! This guide will help you get comfortable with the platform and show you everything you need to know to start building your website.
 
@@ -93,7 +93,7 @@ If you have forgotten your password, select **Forgot password?** on the sign-in 
 
 You set up a new site in one short form. It takes about a minute:
 
-1. **Name it.** Enter a **Site Name**. WebNesting fills in a web address for you.
+1. **Name it.** Enter a **Site name**. WebNesting fills in a web address for you.
 2. **Choose how to start.** Pick **Start from a theme** (the quickest way), **Answer a few questions** or **Build it with your AI**.
 3. **Pick a look.** Choose a theme. Some come with an example site, some with starter pages (**Business**, **Help center**, **Personal** or **Portfolio**), and some give you just colors and fonts with an empty home page.
 4. **Create it.** Select **Create Site** and watch the progress list until it says **Complete!**.

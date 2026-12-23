@@ -1,6 +1,6 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-22 2:52pm
+**Last verified:** 2026-12-23 1:20am
 
 Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from -- all from your dashboard.
 
@@ -14,7 +14,7 @@ WebNesting gives you two ways to track your website traffic:
 
 2. **Google Analytics integration** -- If you already use Google Analytics, you can connect it to your dashboard and see that data alongside your WebNesting analytics.
 
-![The Analytics widget on a dashboard, showing a traffic chart for the WebNesting Demo site](../images/dashboard/analytics-traffic-chart.png)
+![The Analytics widget on a dashboard, showing a traffic chart for all sites](../images/dashboard/analytics-traffic-chart.png)
 
 ---
 
@@ -26,13 +26,13 @@ WebNesting includes a privacy-friendly analytics system that tracks your visitor
 
 Built-in analytics are enabled by default for all sites. To check or change this setting:
 
-1. In the site menu, open **Settings** > **Site Settings**, then **Site Configuration**.
+1. In the site menu, open **Site Settings** > **Site Settings**, then **Site Configuration**.
 2. Find **Analytics** and the **Enable first-party analytics** switch.
 3. Make sure it is turned on, then select **Save Changes** if you changed it.
 
-![The Analytics switch in Site Configuration, turned on, with the Timezone setting below it](../images/dashboard/analytics-enable-switch.png)
+![The Enable first-party analytics switch in Site Configuration, turned on](../images/dashboard/analytics-enable-switch.png)
 
-The **Site timezone** list below it sets the days your analytics, form reports and published dates count in. It uses your workspace timezone unless you pick another.
+The **Site time zone** list under **Time Zone**, on the same page, sets the days your analytics, form reports and published dates count in. It uses your workspace timezone unless you pick another.
 
 That is it. Once enabled, WebNesting automatically starts collecting visitor data. Data typically appears within a few hours of enabling analytics.
 
@@ -45,13 +45,13 @@ Your analytics dashboard shows key numbers about your website's performance. To 
 1. Go to your **Dashboard** in the admin area.
 2. Find the **Analytics** widget. If there is none, select **+ Add Widget** and choose **Analytics**. It opens on **Overview**.
 
-![The Add a widget window with Analytics, Conversions, Form Submissions and Form Analytics in the list](../images/dashboard/analytics-add-widget.png)
+![The Add a widget window with a search box and the first widgets in the list, from Site Stats to E-commerce Overview](../images/dashboard/analytics-add-widget.png)
 
 3. Select the view button at the top of the widget to switch between **Overview**, **Traffic Chart**, **Top Pages**, **Traffic Sources**, **Devices**, **Geography** and **Real-Time**.
 
 ![The view menu of the Analytics widget open, listing the seven views](../images/dashboard/analytics-view-menu.png)
 
-4. Use the date range setting to view different time periods (last 7 days, 30 days, 90 days, or 12 months).
+4. Select the calendar button at the top of the widget to pick the dates: last 7 days, 30 days, 90 days or 12 months. The line under the numbers says which dates they are for and when they were last updated. All views update together, about every five minutes.
 
 Here is what each metric means:
 
@@ -73,7 +73,9 @@ The Traffic Chart widget shows your traffic as a visual graph over time. This ma
 
 1. In the **Analytics** widget, switch the view to **Traffic Chart**.
 2. The chart shows pageviews, visitors, average duration and bounce rate. Select the filter icon (**Metrics**) at the top of the widget to pick which numbers to show, such as visitors, new users or sessions.
-3. Adjust the date range to zoom in on a specific time period or zoom out to see long-term trends.
+3. Select the calendar button to look at a shorter or a longer time.
+
+Numbers with different units have their own scale, for example visitors on the left and percent on the right. Point at a day to read every number for that day.
 
 > **Tip:** Look for patterns in your traffic. Do you get more visitors on certain days of the week? Does traffic spike after you publish new content? These patterns can help you plan when to post new content.
 
@@ -84,6 +86,8 @@ The Top Pages widget shows which pages on your site get the most visits.
 1. In the **Analytics** widget, switch the view to **Top Pages**.
 2. You will see a list of your most-visited pages, ranked by number of pageviews.
 3. Each page shows its pageviews, unique visitors, average time spent on the page, and bounce rate.
+
+A page is one line, also when visitors come through a link with [tags](#tag-your-links-to-see-where-visitors-come-from) or an ad. The tags count in **Traffic Sources**.
 
 This helps you understand what content your visitors find most interesting.
 
@@ -104,7 +108,7 @@ The widget groups your visits by type, with the share of all visits for each:
 
 Under each type, you see each source by name and its number of visits, for example **facebook · social** or **google · search**. A **Campaigns** list at the bottom shows the visits for each campaign name you put on your links.
 
-If your site has a form, each channel, source and campaign also shows its **Signups** and its **Rate**. The rate is the signups divided by the visits. A dash means the signups came from visits the widget has no count for. These are the same sources you see on your form's **Analytics** page.
+If your site has a form, each channel, source and campaign also shows its **Signups** and its **Rate**. The rate is the signups divided by the visits. A dash means there are more signups than visits, so there is no share to show. One person can sign up more than once in a visit, and a visitor who blocks tracking is not counted as a visit. These are the same sources you see on your form's **Analytics** page.
 
 ### Tag your links to see where visitors come from
 
@@ -160,7 +164,7 @@ The widget shows **Views**, **Signups** and **Conversion**. Views and conversion
 
 ### See how each form converts
 
-The **Conversions** widget lists every form on your site as a goal. You set up nothing. Each form shows its signups in the last 30 days and the share of your visits that signed up. Goals you set up yourself also stay in the list.
+The **Conversions** widget lists every form on your site as a goal. You set up nothing. Each form shows its signups in the last 30 days and the share of your visits that signed up. A dash in place of the share means there are more signups than visits. Goals you set up yourself also stay in the list.
 
 ### See your store orders
 
@@ -195,7 +199,7 @@ The Real-Time Visitors widget shows who is on your site right now.
 
 1. In the **Analytics** widget, switch the view to **Real-Time**.
 2. You will see a count of currently active visitors.
-3. The widget updates automatically and shows live pageview activity, including which pages are being viewed and what devices visitors are using.
+3. The widget updates by itself, live or every 30 seconds, and shows pageview activity, including which pages are being viewed and what devices visitors are using.
 
 > **Tip:** Real-time data is great for checking the immediate impact of a new social media post or email campaign. Share a link and watch the visitors arrive.
 
@@ -210,10 +214,10 @@ If you use Google Analytics, you can connect it to your WebNesting dashboard to 
 Connecting a Google account adds it to your workspace's integrations, so only the workspace owner and people whose role can add integrations (the Admin role, by default) can do it. Everyone else sees "Ask a workspace admin to connect Google Analytics." in the widget settings instead of the button.
 
 1. On your dashboard, look for the **Analytics** widget. If it is not on your dashboard yet, select **+ Add Widget** and choose **Analytics**.
-2. Open the widget's settings by selecting its settings icon (the gear icon).
+2. Open the widget's settings by selecting its settings icon (the gear icon). If the window has a **Site** list, pick one website there: Google Analytics reads one website at a time.
 3. Click the **Connect Google Analytics** button. The **Data Source** list above it switches the widget between **Internal Analytics** and Google Analytics.
 
-![The Analytics Settings window with the Data Source list and the Connect Google Analytics button](../images/dashboard/analytics-widget-settings.png)
+![The settings window of the traffic widget with the Site, Data Source and Date range lists](../images/dashboard/analytics-widget-settings.png)
 
 4. A window will open asking you to sign in to your Google account and grant permission. Follow the prompts to authorize the connection.
 5. Once connected, select which Google Analytics property you want to display.

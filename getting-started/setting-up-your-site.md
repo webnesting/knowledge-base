@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-19 12:55pm
+**Last verified:** 2026-12-23 1:55am
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -12,18 +12,18 @@ The whole process takes about a minute. When it is done, your site has a name, a
 
 You can create a site from two places. Both ask the same questions:
 
-- **Sites** in your workspace: select **Sites** in the left icon rail, then **Create site**. You can also select **+ New Site** on the **Sites** page. Everything is on one page.
+- **Sites** in your workspace: select **Sites** in the left icon rail, then **Create Site**. You can also select **+ New Site** on the **Sites** page. Everything is on one page.
 - Your home page: click **Create a website**. A pop-up asks one question per screen. If you belong to more than one workspace, it first asks which workspace the site goes in.
 
 ---
 
 ## Step 1: Name your site
 
-1. In **Site Name**, type the name you want (for example, "Sunny Day Bakery" or "Alex's Portfolio").
+1. In **Site name**, type the name you want (for example, "Sunny Day Bakery" or "Alex's Portfolio").
 2. Check **Site address**. WebNesting fills it in from the name, and it becomes your site's web address when you go live. You can change it before you create the site. Type lowercase letters, numbers and underscores. An underscore shows as a hyphen in the web address.
 3. Check **Site language**. It is the language your site is written in. WebNesting picks it from your browser. Choose another language if your site uses one. You can change it later in **Site Settings**, under **Site Configuration**.
 
-![The Create Site page with the Site Name filled in, the Site address field, and the three ways to start](../images/getting-started/setting-up-your-site-name.png)
+![The Create Site page with the Site name filled in, the Site address field, and the three ways to start](../images/getting-started/setting-up-your-site-name.png)
 
 ---
 
@@ -60,7 +60,7 @@ The list comes in this order:
    - If you use **Answer a few questions**, some kinds of business start with a full example site; the list is under [Example sites for ten kinds of business](#example-sites-for-ten-kinds-of-business). Sample cards for people show pictures with no faces. Replace them with your own photos.
 3. **Themes with just a look**: colors and fonts only. Your site starts with one empty home page.
 
-![The Pick a look list with Kiln selected, next to the Business and Personal starter pages](../images/getting-started/setting-up-your-site-pick-a-look.png)
+![The Pick a look list with Bold Deco selected, next to Calling Card, Good Proof and Kiln](../images/getting-started/setting-up-your-site-pick-a-look.png)
 
 ### When a starter turns something on
 
@@ -88,7 +88,7 @@ If you chose **Answer a few questions** and picked one of the ten kinds of busin
 - **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
 - **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no license or title, so add your own credentials and the notices your profession requires.
 
-- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. The look screen shows the same looks as "Something else", and your site starts from the look you pick.
+- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. Your site starts with the look you pick and the pages you checked. The home page shows your site's name and one line. Each other page has its title and its place in the menu, and is empty for your own words.
 
 The names, prices and photos are examples. Replace them with your own. The pages you uncheck on the pages screen are left out.
 
@@ -111,7 +111,7 @@ Click the look you like. If it is a theme with an example site, choose one:
 
 Select **Create Site** (or **Create Website** in the pop-up). A progress list shows each step. The last step is **Applying your look**, where your theme and example pages go on.
 
-![The progress list while WebNesting creates the site, one line for each step](../images/getting-started/setting-up-your-site-progress.png)
+![The progress list while WebNesting creates the site, with the first three of six steps done](../images/getting-started/setting-up-your-site-progress.png)
 
 When every step is done, the list says **Complete!** and your site is ready to open. Select **Go to Sites** to return to your list, then select **Manage Site** on the site's card.
 
@@ -129,7 +129,7 @@ The screen has four tabs:
 
 - **Colors**: set your **Primary color**, or choose a ready-made color set such as **Ocean Breeze**, **Monochrome**, **Arctic** or **Sunset Warm**.
 - **Fonts**: choose a pair of fonts that work well together.
-- **Header**: choose a layout (**Logo left**, **Logo centered**, **Logo above menu** or **Logo and menu button**). Turn on **Glass header** for a see-through header.
+- **Header**: choose a layout (**Logo left**, **Menu split around the logo**, **Logo above menu** or **Logo and menu button**). Turn on **Glass header** for a see-through header.
 - **Color mode**: choose **Light**, **Dark**, or **Match each visitor's device**.
 
 ![The Header tab with the four header layouts and the Glass header switch](../images/getting-started/setting-up-your-site-make-it-yours-header.png)
@@ -144,7 +144,7 @@ Now and then a look can't be applied. Your site is still created, and it opens o
 
 To try again:
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
 3. In the notice at the top, select **Try Again**.
 
@@ -156,7 +156,7 @@ Now that your site is set up, you will want to add your own logo and favicon (th
 
 ### Adding your logo
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Content**, click **Site Images**.
 3. Find the **Logo** field.
 4. Select the **Logo** area, then choose your logo image from your files or upload a new one.
@@ -181,7 +181,7 @@ WebNesting saves the logo and a matching tab icon to your media library and fill
 2. Upload a small square image (a simplified version of your logo works well).
 3. Select **Save Changes**.
 
-![The Site Images page with a Logo, a Favicon and the Save Changes button](../images/getting-started/quick-start-site-images.png)
+![The Site Images page with the Logo and Favicon boxes, and the Save Changes button ringed](../images/getting-started/quick-start-site-images.png)
 
 > **Tip:** Favicons look best as square images, at least 512 by 512 pixels. Simple icons with bold shapes work better than detailed images because they display very small in the browser tab.
 
@@ -191,7 +191,7 @@ WebNesting saves the logo and a matching tab icon to your media library and fill
 
 If you ever want to change your site name or business name, or your search engine details:
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Your site**, click **Site Configuration** for site name and business name, or **SEO Defaults** for SEO title and description.
 3. Update the fields as needed.
 4. Save your changes.
@@ -202,7 +202,7 @@ If you ever want to change your site name or business name, or your search engin
 
 You are not locked into your initial theme choice. To change your theme or colors at any time:
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
 3. Find the theme you want and click **Use This Theme**.
 

@@ -1,6 +1,6 @@
 # Managing your websites
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:20am
 
 The **Sites** page inside a workspace is where you manage all your sites. This guide covers everything you need to know about viewing, opening, editing, and deleting your websites.
 
@@ -19,11 +19,11 @@ You'll see one card for every website in that workspace. Each card shows:
 - **When it was last updated**: for example, "Updated Oct 27, 2026".
 - **View Site** and **Manage Site** buttons for a live site.
 
-A site that is built but not live yet sits in its own **Building free** group. Its card has **Preview**, **Manage Site** and **Go Live**. **Preview** shows the whole site to you only, under a bar that says the site is not live yet. **Go Live** asks you to pick a plan and confirm the price. A site goes live only with a billing address in the United States for now: see [Where paid plans are available](usage-and-billing.md#where-paid-plans-are-available). **Active Sites** lists the sites that are live now.
+A site that is built but not live yet sits in its own **Building free** group. Its card has **Preview**, **Manage Site** and **Go Live**. **Preview** shows the whole site to you only, under a bar that says the site is not live yet. **Go Live** asks you to pick a plan and confirm the price. A site goes live only with a billing address in the United States for now: see [Where paid plans are available](usage-and-billing.md#where-paid-plans-are-available). **Active Sites** lists the sites that are live now. A site that shows your Coming Soon page until it goes offline sits under **Showing Your Coming Soon Page**.
 
 A building-free site also has a **Share** button. It makes a link, good for 30 days, that lets anyone see the site before it is live. Choose **Copy Link** when the link appears, because the page shows it only once. A site can have 5 links at a time, and **Turn Off** ends a link at once. Anyone who opens a link that is turned off or past its 30 days sees a page that says so and asks them to get a new link from you.
 
-To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. Until then the card says "Live until" with the date, and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
+To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. Until then the card says "Live until" with the date (or that visitors see your Coming Soon page, if you chose that), and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
 
 ![The Sites page with a card for each site and the Manage Site button highlighted](../images/getting-started/sites-list-manage-site.png)
 
@@ -61,7 +61,7 @@ This is exactly what your visitors see when they come to your site.
 
 ## Editing site details
 
-Open the site with **Manage Site**, then open **Settings** > **Site Settings**. **Site Configuration** holds the site's name, web address, visibility and timezone. **SEO Defaults** holds the title and description search engines show. See [Site settings](../dashboard/site-settings.md).
+Open the site with **Manage Site**, then open **Site Settings** > **Site Settings**. **Site Configuration** holds the site's name, web address, visibility and timezone. **SEO Defaults** holds the title and description search engines show. See [Site settings](../dashboard/site-settings.md).
 
 ---
 
@@ -77,7 +77,7 @@ You can delete a website that is not live and has no plan or add-on. You need pe
 
 A live website has no **Delete Website** button: take it offline first. A website with a plan or add-on: cancel the plan first. The **Sites** page has no delete button.
 
-**Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in **Files**, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Settings** > **Modules**.
+**Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in **Files**, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Site Settings** > **Modules**.
 
 > **Tip:** If you're unsure, keep the site. You can ask Support to remove it later. To give a site to someone else, see [Moving a site to someone else](moving-a-site-to-someone-else.md). To close a whole workspace, see [Closing your workspace or account](closing-your-account.md).
 
@@ -90,7 +90,7 @@ You can create as many websites as you need within a workspace. Each one has its
 To create a new site:
 
 1. Open the workspace and select **Sites** in the left icon rail.
-2. Select **+ New Site** (or **Create site** in the side menu).
+2. Select **+ New Site** (or **Create Site** in the side menu).
 3. Follow the steps in the creation form.
 
 ---

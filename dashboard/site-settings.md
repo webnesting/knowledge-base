@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-22 10:25pm
+**Last verified:** 2026-12-23 1:55am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -9,23 +9,23 @@ Site Settings is where you control the behind-the-scenes details of your website
 ## Where to find Site Settings
 
 1. Open your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Site Settings**.
+2. In the site menu, open **Site Settings** and click **Site Settings**.
 3. The page groups its settings in cards: **Your site**, **Legal**, **Appearance**, **Content**, **Connections** and **Advanced**. Click a card to open that page.
 
-![The site menu with Settings open and Site Settings ringed](../images/dashboard/site-settings-site-menu.png)
+![The site menu with Site Settings open and Site Settings ringed](../images/dashboard/site-settings-site-menu.png)
 
-![The Site Settings page with its cards for Site Configuration, SEO Defaults, Languages, Theme and more](../images/dashboard/site-settings.png)
+![The Site Settings page with its cards for Site Configuration, SEO Defaults, Policies, Theme and more](../images/dashboard/site-settings.png)
 
-Each page has its own **Save Changes** button. A **Settings** link at the top of each page takes you back to this list.
+Each page has its own **Save Changes** button. A **Site Settings** link at the top of each page takes you back to this list.
 
 ---
 
 ## Site timezone
 
-Your site's timezone decides which days this site counts in -- the days its analytics, form reports and published dates use -- and it is the clock your pages show dates and times in, like a post's publish date. To change it, open **Site Settings**, click **Site Configuration**, and scroll to the **Timezone** section.
+Your site's timezone decides which days this site counts in -- the days its analytics, form reports and published dates use -- and it is the clock your pages show dates and times in, like a post's publish date. To change it, open **Site Settings**, click **Site Configuration**, and scroll to the **Time Zone** section.
 
-- **Use workspace timezone** (the default for every new site) -- the site follows your workspace's timezone, and changes with it.
-- **A specific timezone** -- pick one when this site serves customers somewhere else, for example a client's site in another country.
+- **Use the workspace time zone** (the default for every new site) -- the site follows your workspace's timezone, and changes with it.
+- **A specific time zone** -- pick one when this site serves customers somewhere else, for example a client's site in another country.
 
 Click **Save Changes** to apply it. Team members who haven't set a timezone on their own profile also see this site's times in it.
 
@@ -52,15 +52,15 @@ Your site can be written in one language or in several. Any language can be the 
 
 **Site language**
 
-The **Site language** is the language your site is written in. You choose it when you create the site. Open **Site Settings**, then **General**, to see it. Browsers, screen readers and search engines read your pages in this language. While your site has one language, you can change it there. With more languages, use **Make Main Language** on the Languages list (see below).
+The **Site language** is the language your site is written in. You choose it when you create the site. Open **Site Settings**, then **Site Configuration**, to see it. Browsers, screen readers and search engines read your pages in this language. While your site has one language, you can change it there. With more languages, use **Make Main Language** on the Languages list (see below).
 
 **More languages**
 
-To add more languages, turn on the **Language** module. It is off by default. It takes no module slot. Your plan sets how many extra languages a site can have; see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). Open **Settings**, then **Modules**, and turn on **Language**.
+To add more languages, turn on the **Language** module. It is off by default. It takes no module slot. Your plan sets how many extra languages a site can have; see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). Open **Site Settings**, then **Modules**, and turn on **Language**.
 
 Then open **Languages** in the site menu. The list shows each language, with a **Main language** column. Click **+ New Language**, pick a language, and click **Create**. Each language other than the main one gets its own address, like `/fr`. The **Language** switch at the top then lists every language.
 
-![The Languages list with English as the main language, and German and French added](../images/dashboard/site-settings-languages.png)
+![The Languages list with English as the main language, and Spanish added](../images/dashboard/site-settings-languages.png)
 
 If the module is off, your site has one language. Adding a language then says **Turn on Languages to add more languages.**
 
@@ -77,7 +77,7 @@ Each language you add gets its own address. Your main language stays at the root
 
 1. Open **Languages** in the site menu.
 2. On the language you want, click **Make Main Language**.
-3. Read the count. If texts are missing, click **Show what is missing** to see the pages that miss them, or click **Close**.
+3. Read the count. If texts are missing, the window lists where they are: pages, the header and footer, forms, settings. Click a place to open it, or click **Close**.
 4. Write the missing texts in that language, then click **Make Main Language** again.
 5. Read what changes, then click **Make Main Language** to confirm.
 
@@ -148,7 +148,7 @@ This is the short summary that appears below your site's title in search engine 
 
 Under the Title, Description and Image fields, **How it looks in search results** shows your site the way it appears in a search engine's results -- the web address, the title as a blue link, and the description underneath. It updates as you type, with `{{ site.name }}` and `{{ page.title }}` already filled in with their real values.
 
-- Use **Preview for** to see a different page. The title changes with each page's name wherever you used `{{ page.title }}`.
+- Use **Preview for** to see a different page. Type a part of its name to find it. The title changes with each page's name wherever you used `{{ page.title }}`.
 - If a page has its own SEO title or description, the preview shows that instead, and says so -- the defaults only apply to pages without their own.
 - Titles longer than 60 characters and descriptions longer than 155 are cut off with "…", as search results usually do.
 
@@ -162,7 +162,7 @@ When someone shares a link to your site on social media (Facebook, LinkedIn, X, 
 2. Click to choose an image from **Files**, or upload a new one.
 3. Save your changes.
 
-To use a different picture for one page, open that page and choose a **Share Image** in its **SEO** group. A page with no Share Image shows the default image above. If you set no default image, a shared link shows text only.
+To use a different picture for one page, open that page and choose a **Share Image** in its **SEO** group. An article, event or product page with no Share Image shows its own picture. Every other page shows the default image above. If you set no default image, a shared link shows text only.
 
 > **Tip:** Use an image that is at least 1200 x 630 pixels for the best results across all platforms.
 
@@ -198,9 +198,9 @@ If your site is not ready for the public yet (for example, if you are still buil
 2. Click the **Hide my whole site** card. Because this affects every page, WebNesting asks you to confirm before it takes effect.
 3. Save your changes.
 
-While it is on, the setting shows a warning reminding you that the site is hidden, and your site tells search engines not to index it in two ways: its `robots.txt` file blocks everything, and every page carries a "noindex" instruction. Visitors can still open the site by typing its address.
+While it is on, the setting shows a warning reminding you that the site is hidden, and every page of your site carries a "noindex" instruction. Search engines read it on their next visit and take the page out of their results. That can take some weeks. Your `robots.txt` file asks AI crawlers to stay away and closes your files. Visitors can still open the site by typing its address.
 
-![The Search engines choice with List my site and Hide my whole site ringed, above the Advanced sitemap and extra code settings](../images/dashboard/site-settings-hide-from-search.png)
+![The Search engines choice with List my site and Hide my whole site ringed, above the AI search settings](../images/dashboard/site-settings-hide-from-search.png)
 
 **Important:** Remember to switch this back to **List my site** when your site is ready to launch. If you leave it on, people will not be able to find your site through Google or other search engines.
 
@@ -240,7 +240,7 @@ AI companies run robots, called crawlers, that read public websites to train the
 3. Block Google's AI products (Gemini and Vertex AI) stops Google-Extended. This does not change how your site appears in Google Search.
 4. Save your changes.
 
-Your site's `robots.txt` file then asks each blocked crawler to stay away from the whole site. A crawler follows this file by choice, so the file works as a request. While **Search engine listing** is set to **Hide my whole site**, every crawler is kept out and these switches have no effect.
+Your site's `robots.txt` file then asks each blocked crawler to stay away from the whole site. A crawler follows this file by choice, so the file works as a request. While **Search engine listing** is set to **Hide my whole site**, every AI crawler in this list is asked to stay away, and these switches have no effect.
 
 ### Connecting Google Search Console
 
@@ -327,7 +327,7 @@ Under **How it looks to visitors**, the page shows the banner your visitors see,
 
 ### Customize the banner
 
-Click **Customize the banner** to change the banner message, the button words, the privacy page link and the banner position. The message can include a link. The Reject button always looks the same as the Accept button. The privacy link defaults to `/privacy`. The banner sits as a bar along the bottom or as a card in the corner. Your theme sets its colors and fonts.
+Click **Customize the banner** to change the banner message, the button words, the privacy page link and the banner position. The message can include a link. The Reject button always looks the same as the Accept button. Under **Privacy page link**, choose the page the **Privacy policy** link opens. With nothing chosen, the link opens your page at `/privacy` or `/privacy-policy`. If your site has no such page, the banner shows no link and the preview tells you. The banner sits as a bar along the bottom or as a card in the corner. Your theme sets its colors and fonts.
 
 ### What your visitors see
 
@@ -337,7 +337,7 @@ A visitor who has not chosen yet sees the banner at the bottom of the page. It s
 - A visitor anywhere else gets a notice. Analytics and Marketing run, and the visitor can click **Reject non-essential** to stop them. If you picked **with no banner for anyone else**, this visitor sees no notice and uses the footer links instead. That includes a visitor whose browser sends Global Privacy Control: their Marketing stays off.
 - **Manage preferences** opens one switch for Analytics and one for Marketing, each with a sentence about what it does. Necessary cookies stay on because the site needs them.
 - The banner stays away on later visits. It comes back a year after the visitor chose, after you click **Ask everyone again**, or after the visitor clears their browser data. When the banner comes back, whatever a visitor turned off before stays off until they choose.
-- Every page has a **Cookie settings** link in the footer. It opens the choices so a visitor can change their mind. A page with no footer gets a small **Cookie settings** button in the bottom corner.
+- Every page has a **Cookie settings** link in the footer. It opens the choices so a visitor can change their mind. A page with no footer shows the link at the end of the page.
 - A visitor using the keyboard stays inside the choices until they close them. The **Escape** key closes them.
 
 ### Your privacy choices
@@ -379,14 +379,14 @@ A policy shows on your site only where you place it. Add the **Legal text** comp
 
 **Google Settings** (under **Connections** on the Settings page) adds Google's tracking code to your site. It has one section, **Visitor tracking**.
 
-![The Google Settings page with Visitor tracking](../images/dashboard/site-settings-google.png)
+![The Google Settings page with the Google Analytics ID and Google Tag Manager container boxes, and the switch to wait for the visitor](../images/dashboard/site-settings-google.png)
 
 ### Google Analytics and Tag Manager (Visitor tracking)
 
 On a free site that is not live yet, this section says "Works once your site is live." Save your IDs now, and tracking starts when you go live.
 
 - **Google Analytics ID** -- your GA4 measurement ID, from Google Analytics → **Admin** → **Data streams**. Type the part after `G-`; the box already shows the `G-`. WebNesting adds Google's tracking code to every page.
-- **Google Tag Manager container** -- your container ID, shown next to the container's name in Tag Manager. Type the part after `GTM-`. Click **Check** to ask Google whether that container exists and is published -- an unpublished container does nothing on your site.
+- **Google Tag Manager container** -- your container ID, shown next to the container's name in Tag Manager. Type the part after `GTM-`. Click **Check** to ask Google whether that container exists and is published, and read the answer under the box -- an unpublished container does nothing on your site.
 - **Wait for the visitor before starting Google's tracking** -- makes your pages load faster. Google's tracking starts when the visitor scrolls, taps or presses a key, or after 10 seconds. Google does not count someone who leaves sooner. WebNesting's own analytics still does, while it is on.
 
 If you set a Tag Manager container, the Google Analytics ID is not used: add Google Analytics inside Tag Manager instead, so your visitors aren't counted twice.
@@ -539,7 +539,7 @@ Add your social media links so they can appear in your site's header, footer, or
 
 1. Go to **Site Settings** and open the **Connections** section, then click **Social Settings**.
 2. You will see fields for each supported platform.
-3. For each platform, enter your handle (like `@yourcompany`) or paste the link to your profile (like `https://www.instagram.com/yourcompany`). Either works.
+3. For each platform, enter your handle (like `@yourcompany`) or paste the link to your profile (like `https://www.instagram.com/yourcompany`). Either works. Other text is refused, so your site never shows a link that leads nowhere.
 4. Save your changes.
 
 ### Default platforms
@@ -623,13 +623,13 @@ A new website starts in **Coming soon** mode: visitors see a "Coming Soon" page 
 
 ![The Visibility choice on Site Configuration with the Live and Coming soon cards ringed](../images/dashboard/site-settings-visibility.png)
 
-To take the site back down later, choose **Coming soon** and save. Either way, you always see your real site while you are signed in -- open it in a private browser window to see what visitors see.
+To take the site back down later, choose **Coming soon** and save. You still see your real site: click your site's name at the top of the dashboard, or **View Site**. This lasts one hour, then click it again. Open your address in a private browser window to see what visitors see.
 
 While your site is in **Coming soon** mode, only your home address shows the Coming Soon page as a normal page. Any other address shows the same Coming Soon page, marked as "page not found", so search engines do not list those addresses. Your sitemap lists only your home address until you go live.
 
 ### Business name
 
-**Business name** appears in the copyright line at the bottom of every page ("Copyright © 2026 Your Business"). Leave it blank to use your Site Name instead. To show a different name in one footer, use **Name in the copyright line** in that footer's settings.
+**Business name** appears in the copyright line at the bottom of every page ("Copyright © 2026 Your Business"). Leave it blank to use your **Site name** instead. To show a different name in one footer, use **Name in the copyright line** in that footer's settings.
 
 ### Choosing a theme
 
@@ -694,7 +694,7 @@ Code does not run there. If you paste a script, or a tag with code inside it, We
 
 ### All Settings (power-user view)
 
-**All Settings**, under **Advanced**, lists every raw setting on your site in one place. Values there are saved exactly as typed, with no checks, except that code in site messages and HTML blocks is removed -- so if a setting has its own page (SEO Defaults, Site Images, Social, Google), edit it there instead. Use All Settings for the custom values you have added yourself -- the **Add your own setting** form at the bottom of the page is where you add them.
+**All Settings**, under **Advanced**, lists every raw setting on your site in one place. Values there are saved as typed. Two kinds are not: a wrong tracking ID or social link is refused, and code in site messages and HTML blocks is removed -- so if a setting has its own page (SEO Defaults, Site Images, Social, Google), edit it there instead. Use All Settings for the custom values you have added yourself -- the **Add your own setting** form at the bottom of the page is where you add them.
 
 > **Tip:** After making changes to any settings, visit your live site in a new browser tab to confirm everything looks the way you expect.
 

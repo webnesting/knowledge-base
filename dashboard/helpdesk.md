@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-22 10:25pm
+**Last verified:** 2026-12-23 1:20am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -42,26 +42,26 @@ The columns are:
 
 Under each ticket title, small gray text shows the first lines of the customer's email. A ticket that did not come from email has no text there.
 
-The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back.
+The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Due**, **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back.
 
 You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, assignee, team or date. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
 
 Above the list, quick tabs let you switch what you're looking at with one click:
 
 - **Open** -- Tickets still being worked
-- **Unclaimed** -- Open tickets routed to a team that no one has picked up yet
+- **Unclaimed** -- Open tickets that no one has picked up yet
 - **Closed** -- Resolved tickets
 - **All** -- Every ticket, regardless of status
 
 When you open the Helpdesk, you land on **Open** so you see live work first.
 
-**Unclaimed** is worth a daily look. A ticket lands there when three things are true at the same time: it is still **open**, it has been **routed to a team**, and **no one person** is assigned to it. A ticket that is already assigned to someone has an owner, and a ticket with no team was never routed anywhere -- it is the gap between those two that goes quiet, because "the team" is not a person who replies.
+**Unclaimed** is worth a daily look. A ticket is there when it is still **open** and **no one person** is assigned to it, with a team or without one. These tickets go quiet easily, because "the team" is not a person who replies.
 
 The number beside **Unclaimed** in the menu is how many there are across the workspace, and each of your teams further down the menu carries its own count too. That lets a team lead see just their own pile without changing any filters. Assigning a ticket to someone takes it out of the list straight away, and every count drops at the same time.
 
 ### Saved views
 
-If you find yourself applying the same filters often, you can save them as a view for quick access. For example, you might create a saved view for "My Open Tickets" or "Urgent Unassigned Tickets." Click **Filters**, set them, then click **Save as View…**. Your saved views are in the side menu under **My tickets**, so you can switch between them with one click.
+If you find yourself applying the same filters often, you can save them as a view for quick access. For example, you might create a saved view for "My Open Tickets" or "Urgent Unassigned Tickets." Click **Filters**, set them, then click **Save as View…**. Your saved views are in the side menu under **My tickets**, so you can switch between them with one click. A view also keeps the tab you saved it on, such as **Open** or **Closed**.
 
 > **Tip:** Start your day by checking the inbox for any new or unassigned tickets. This helps you stay on top of incoming requests and make sure nothing falls through the cracks.
 
@@ -120,7 +120,8 @@ Open **Settings** in the Helpdesk menu, then the **Statuses** tab, to change the
 
 - **Add a status** -- click **+ Add Status**, name it (for example "Waiting on Customer"), pick its **Category**, and choose a color.
 - **Reorder statuses** -- drag a status up or down by the handle at the start of its row. Statuses show in this order everywhere: the status menu on a ticket, the ticket list, and the **Tickets by Status** dashboard widget.
-- **Edit a status** -- open the menu on its row and choose **Edit**. Moving a status into a category that counts differently moves every ticket in it too.
+- **Edit a status** -- open the menu on its row and choose **Edit**. Moving a status into a category that counts differently moves every ticket in it too. Two statuses can't have the same name.
+- **Delete a status** -- open the menu on its row and choose **Delete**. If tickets still have it, pick the status they go to first. The default status can't be deleted.
 - **Categories** -- click **+ Add Category** to create one, give it a color, and choose what it **counts as**. Rename, recolor, or change an existing one from the menu on its row. A category that still has statuses can't be deleted. Drag categories by their handle to reorder the list.
 
 If you also use Tasks, a category can be shared by both: tick **Also use in Tasks**. Shared categories show a **Tasks** label, and changes to them apply in both places.
@@ -147,9 +148,13 @@ You can assign a ticket to a specific team member or to a team:
 
 To assign a ticket, open it and use the **Assigned To** and **Teams** fields in the sidebar.
 
+A teammate who is away shows **OOO** beside their name, with their last day away. If they named a person who covers for them, the ticket says so under **Assigned To**, and you can assign the ticket to that person with one click. Tasks do the same. You set your own time away in your account menu, under **Set Out of Office**.
+
 ### Tags
 
 Tags are labels you can attach to tickets to categorize and organize them. For example, you might use tags like "Billing," "Bug Report," "Feature Request," or "Account Issue."
+
+You make them in the Helpdesk **Settings**, on the **Tags** tab. Contacts, tickets and tasks share one set of tags, so a tag you make here can also go on a contact or a task. From the same tab you rename, merge or delete a tag. Before it deletes one, the Helpdesk tells you when contacts, tickets and tasks can all have it.
 
 Tags make it easy to spot patterns. Add the **Tags** column to the ticket list to see them. If you notice many tickets tagged "Billing," you might want to update your billing help articles in the knowledge base.
 
@@ -192,7 +197,7 @@ When the customer's email program quoted earlier messages below the reply, the H
 
 Every email and attachment gets a virus check when it arrives. While the check runs, you see the start of the email's text and a note, and the full email appears when the check is done. An email with a threat is quarantined. You can read the start of its text, but you cannot open or download it. A picture in the email that is quarantined or still being checked is listed by name above the email.
 
-Your workspace takes in up to 2 GB of files a day from incoming email and form visitors together. After that, emails still become tickets, but their files are not kept until the next day. The ticket's activity says so, and the workspace owner gets one email that day. Ask the customer to send the files again.
+Your workspace takes in up to 2 GB of files a day from incoming email and form visitors together. After that, emails still become tickets, but their files are not kept until the next day. The ticket's activity says so, and everyone who manages billing gets one email that day. Ask the customer to send the files again.
 
 The ticket's activity also names a file we could not keep for another reason, for example an empty file. When we cannot finish the virus check of an email after a week of tries, the email stays locked, and the ticket's activity says so. If it had files, ask the customer to send them again.
 
@@ -314,6 +319,8 @@ When a parent has open children, the box **Close the N child tickets too** appea
 
 If your workspace also has **Tasks**, you can turn a ticket into work for your team. Click **+ Create Linked Task** in the ticket, pick a project, and click **Create** -- the task is named after the ticket and linked to it. Linked tasks show in the ticket just like a task's subtasks: status, project, priority, assignee, and due date, which you can change right there, or tick the circle to complete the task. Click a task's name to open it.
 
+If the task is there already, click **Link Existing Task** and find it by name. A task belongs to one ticket: the list says when another ticket has it. To undo a link, open the menu on the task's row and choose **Remove Link**. The task itself stays.
+
 ### Time on tickets
 
 The ticket sidebar has a **Time Tracked** section, so you can record how long a ticket took -- handy for billing support hours or seeing where your team's time goes.
@@ -381,7 +388,9 @@ Your workspace starts with a **Default SLA** policy that already gives the most 
 
 ![The SLA Policies tab with the Default SLA policy and its Targets button](../images/dashboard/helpdesk-settings-sla-policies.png)
 
-You can also adjust per-priority targets directly from the policy list without opening the full form: click **Targets** next to any policy to expand its priority ladder inline, change the hours, then click **Save Targets**.
+You can also adjust per-priority targets directly from the policy list without opening the full form: click **Targets** next to any policy to expand its priority ladder inline, change the hours, then click **Save Targets**. The first reply can't have more time than the resolution.
+
+New tickets use the policy marked **Default**. To change which one that is, open the **⋮** menu of another policy and choose **Make Default**. Tickets that are open already keep the times they have.
 
 ### Business hours
 
@@ -392,14 +401,14 @@ SLA targets can be counted in business hours rather than around the clock. This 
 1. Go to the **Business Hours** tab in the Helpdesk settings.
 2. Click **+ Add Schedule**.
 3. Under **What should we call these hours?**, name your schedule (e.g. "Standard support hours").
-4. Under **Which time zone are these hours in?**, pick the time zone these hours are in -- the times you enter are read in that zone, wherever your customers happen to be. **Use workspace timezone** (the default) follows your workspace's timezone, so the hours move with it if you change it.
+4. Under **Which time zone are these hours in?**, pick the time zone these hours are in -- the times you enter are read in that zone, wherever your customers happen to be. **Use the workspace time zone** (the default) follows your workspace's timezone, so the hours move with it if you change it.
 5. Under **When is your team open?**, toggle each day on or off and set the opening and closing times.
 6. Under **Days you're closed**, add any holidays — they pause the clock the same way a weekend does.
 7. Save the schedule.
 
 As you edit, a note under the week shows what your hours mean in practice — for example, *"A ticket arriving Friday at 5:00 PM is due Monday at 1:00 PM."* The same note appears on the SLA policy form, so you can see the effect of a target before you save it.
 
-A schedule an SLA policy is using cannot be deleted. Its row shows **In use**, its **⋮** menu has no **Delete**, and hovering **In use** names the policies you need to point elsewhere first.
+A schedule cannot be deleted while an SLA policy counts its time with it. Its row shows **In use**, its **⋮** menu has no **Delete**, and hovering **In use** names the policies you need to point elsewhere first.
 
 #### Connecting a schedule to an SLA policy
 
@@ -419,8 +428,8 @@ Canned responses are pre-written replies you can save and reuse when responding 
 
 1. Go to the **Canned Responses** tab in the Helpdesk settings.
 2. Click **+ Add Response**.
-3. Give it a **Title** and a **Shortcut** (a short keyword, such as /thanks, that helps you find the response quickly when you search the Canned Responses menu). You can also set a **Category**.
-4. Write the response text in **Body**. Type `{{` anywhere in the body to insert a placeholder that fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language.
+3. Give it a **Title** and a **Shortcut** (a short keyword, such as /thanks, that helps you find the response quickly when you search the Canned Responses menu). Each shortcut belongs to one response. You can also set a **Category**.
+4. Write the response text in **Body**. To add a placeholder, click **Insert Field** below the text and pick one, or type `{{` in the text. A placeholder fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language. A placeholder that doesn't exist, such as a misspelled one, is named when you save, so a customer never sees it.
 5. Click **Save Response**.
 
 ### Using a canned response
@@ -441,14 +450,17 @@ Knowledge base articles live on your websites. When Helpdesk is on, each of your
 
 ### Writing an article
 
-1. Open your site in the workspace, then click **Pages** in the site menu and choose **Knowledge Bases**.
-2. Click **+ New Knowledge Base**.
-3. On the **Page** tab, give the article a **Title**. You can also set its **Page URI**, **Layout**, menu visibility and SEO settings.
-4. Open the **Content** tab and write the article.
-5. Open the **Settings** tab to set the **Author** and a **Featured Image** if you want them.
-6. Click **Create**.
+1. Open your site in the workspace, then click **Pages** in the site menu and choose **Knowledge Base**.
+2. Click **+ New Article**.
+3. Write the article in **Content**. You can also set the **Author** and a **Featured Image**.
+4. Open the **Page** tab and give the article a **Title**. The **Page URI**, the last part of its web address, fills itself in. You can also set the **Layout**, menu visibility and SEO settings there.
+5. Click **Create Draft** to finish it later, or **Create & Publish** to put it on your site now.
 
-The **Knowledge Base** list shows each article with its **Updated** date and **Status**.
+The page of an article shows its title, its author, its featured image and its text. That is true for every layout you pick, so an article never loses its text when you change its layout.
+
+After you create the article, its **Content** tab opens the page in the website builder. Use it to add sections around the article.
+
+The **Knowledge Base** list shows each article with its **Updated** date and **Status**. When you change a published article or its page, the status says **Unpublished Changes** until you publish again.
 
 ### Organizing articles
 
@@ -467,10 +479,10 @@ You can connect your websites to the Helpdesk. A connected site can send form su
 1. Click **Site Connections** in the Helpdesk menu.
 2. Click **Connect Site**.
 3. Under **Site**, select the website you want to connect.
-4. Tick **Active**. Tick **Widget Enabled** to turn the widget on for that site.
+4. Tick **Active**.
 5. Save your settings.
 
-The **Connected Sites** list shows each site with its **Active** and **Widget** status and the date it was **Connected**. A connected site can also turn a form into a ticket, as described below.
+The **Connected Sites** list shows each site with its **Active** status and the date it was **Connected**. A connected site can also turn a form into a ticket, as described below.
 
 ### Disconnecting a Site
 
@@ -478,7 +490,7 @@ The **Connected Sites** list shows each site with its **Active** and **Widget** 
 2. Click the **⋮** menu on the site's row, then **Disconnect**.
 3. Click **Disconnect** again to confirm.
 
-The site leaves the list and its widget switches off. Its tickets stay. A form that makes tickets still does: switch that off on the form's **Routing** tab. To bring the site back, click **Connect Site** and pick it again.
+The site leaves the list. Its tickets stay. A form that makes tickets still does: switch that off on the form's **Routing** tab. To bring the site back, click **Connect Site** and pick it again.
 
 ### Turning a form on your site into a ticket
 
@@ -486,14 +498,14 @@ A form on your website -- a contact form, a support request form, a "get a quote
 
 This is set per form, and it is off until you switch it on. Turning it on for your contact form does not affect your newsletter signup.
 
-![The Routing tab of a form, with the Create Helpdesk Ticket option ringed below Create Contact](../images/dashboard/form-workspace-routing.png)
+![The Routing tab of a form, with the Create a Helpdesk Ticket option ringed below Create a Contact](../images/dashboard/form-workspace-routing.png)
 
 1. In the site menu, open **Forms** and click **Forms**.
-2. Open the form you want (or click **+ New Form** and then **Create** -- the Routing tab only appears once a form has been created).
+2. Open the form you want (or click **+ New Form** and then **Create Draft** -- the Routing tab only appears once a form has been created).
 3. Open the **Routing** tab.
-4. Switch on **Create Helpdesk Ticket**.
+4. Switch on **Create a Helpdesk Ticket**.
 5. Two more options appear: **Assign to Team**, so the ticket lands with the right group, and **Priority**, which sets how urgently it starts. Leaving both alone sends it to your default queue at normal priority.
-6. Click **Save & Publish**.
+6. Click **Publish Changes** (**Publish** on a form that is not live yet).
 
 Seeing **Assign to Team** and **Priority** after the save is your confirmation -- those two only show while the switch is on.
 
@@ -501,7 +513,7 @@ Seeing **Assign to Team** and **Priority** after the save is your confirmation -
 
 A contact made this way is not signed up for your marketing email. It counts toward your workspace contacts, like a contact from an email ticket.
 
-> **Tip:** The switch above it, **Create Contact**, is separate and can be used at the same time. It adds the person who submitted the form to your workspace contacts and signs them up for your marketing email (once they confirm, if you ask new subscribers to confirm by email), and lets you add them to a list or apply a tag. With both switches on, the ticket uses that same contact. For that to work, one of your form's fields needs its **Marketing Field** set to **Email**, so WebNesting knows which box holds the email address.
+> **Tip:** The switch above it, **Create a Contact**, is separate and can be used at the same time. It adds the person who submitted the form to your workspace contacts and signs them up for your marketing email (once they confirm, if you ask new subscribers to confirm by email), and lets you add them to a list or apply a tag. With both switches on, the ticket uses that same contact. For that to work, one of your form's fields needs its **Marketing Field** set to **Email**, so WebNesting knows which box holds the email address.
 
 ---
 
@@ -513,11 +525,11 @@ There are **six options** for email in Helpdesk. Five of them bring your mail in
 
 ### Which path do I pick?
 
-Use this table to match your situation to a setup option. You can always change later, or use different options for different inboxes (e.g. Helpdesk via forwarding + marketing via your own domain).
+Use this table to match your situation to a setup option. You can use different options for different inboxes (e.g. Helpdesk via forwarding + marketing via your own domain). You cannot change later how mail arrives in an inbox. For another way, add another inbox. Your tickets stay.
 
 | Your situation | Recommended option | Why |
 |---|---|---|
-| **I just want to try Helpdesk in 30 seconds** | Option 0: Forwarding | No DNS, no accounts. Customers email a `@webnesting.email` address we provide. Easy to switch later. |
+| **I just want to try Helpdesk in 30 seconds** | Option 0: Forwarding | No DNS, no accounts. Customers email a `@webnesting.email` address we provide. For your own domain later, add another inbox. Your tickets stay. |
 | **I already have a support address, in Gmail or anywhere else** | Option 0: Forwarding | Forward its mail to the address we give you. Your `support@example.com` stays the address customers write to. |
 | **I want WebNesting to read my Google Workspace inbox itself** | Option 1: Gmail OAuth (when available) | Tickets are read from your inbox and replies thread cleanly. |
 | **I already use Microsoft 365 / Outlook for support** | Option 2: Outlook OAuth (when available) | Same as Gmail but for Microsoft. |
@@ -529,7 +541,7 @@ Use this table to match your situation to a setup option. You can always change 
 
 ### Option 0: Forwarding (fastest)
 
-The default. Every workspace already has a hosted address we manage, `support@yourworkspace.webnesting.email`, and tickets sent to it arrive at once. **No DNS changes, no account connections, no setup time.** Customers reply to that address, and their replies thread back into the original ticket. **Settings → Email** shows your exact address. Before you add your first inbox, that page shows **+ Add My First Inbox** in place of **+ Add Inbox**.
+The default. Every workspace already has a hosted address we manage, `support@yourworkspace.webnesting.email`, and tickets sent to it arrive at once. **No DNS changes, no account connections, no setup time.** Customers reply to that address, and their replies thread back into the original ticket. **Settings → Email** shows your exact address. Before you add your first inbox, that page shows **+ Add My First Inbox** in place of **+ Add Inbox**. To use the address you already have, select **Set Up This Address** there. It opens the settings of that inbox, where you choose its name, its signature and its automatic reply.
 
 On the form this choice is called **Forwarding**, and it is picked for you.
 
@@ -739,7 +751,7 @@ A reply to an existing ticket is never filtered, so a customer who answers your 
 
 ### Test a filter
 
-**Test a Filter**, below your filters, shows what would happen to an email before one arrives. Type a sender, an address it went to and a subject. The box tells you whether the email becomes a normal ticket, goes to Filtered, or is closed or deleted, and which filter decides. The test sends and saves nothing.
+**Test a Filter**, below your filters, shows what would happen to an email before one arrives. Type a sender, an address it went to and a subject. The box tells you whether the email becomes a normal ticket, goes to Filtered, or is closed or deleted, and which filter decides. The test sends and saves nothing. Under **Kind of email** you can choose an out-of-office reply, a newsletter or a notice that an email was not delivered, to see what happens to mail that no person wrote.
 
 While you edit a filter, the same test email tells you whether it matches the filter you are editing.
 
@@ -768,6 +780,8 @@ Open **All** in the Helpdesk menu and click the **Filtered** tab. Each email sho
 - **Restore** turns the email into a normal open ticket. Notifications, the automatic reply and automations run then, as if the email had just arrived.
 - **Always Allow Sender** adds the sender to Never Filter and restores the email.
 - **Delete Forever** deletes the email now, with its attached files and the saved copy of the email.
+
+A ticket in Filtered can only be read. To answer it, edit it, link it, merge it or add a task to it, restore it first. If a teammate moves a ticket to Filtered while you type a reply, your reply is kept. It is back in the box when the ticket is restored.
 
 The Helpdesk deletes each filtered email 30 days after it was filtered, with its attached files and the saved copy of the email. Filtered email stays out of your ticket counts, the sidebar numbers, reports and SLA times.
 
@@ -807,7 +821,7 @@ Your team is also notified inside the app either way, so turning a team email of
 
 **Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
 
-**When automatic emails come back.** If too many automatic emails from one inbox go to addresses that do not work, or get marked as spam, we pause the automatic emails of that inbox and email the workspace owner. New tickets still open. To start them again, open **Settings**, then **Email**, look at your latest tickets for made-up addresses, and click **Turn Back On** beside the inbox. An inbox connected to Gmail or Outlook is never paused this way.
+**When automatic emails come back.** If too many automatic emails from one inbox go to addresses that do not work, or get marked as spam, we pause the automatic emails of that inbox and email everyone who manages billing. New tickets still open. To start them again, open **Settings**, then **Email**, look at your latest tickets for made-up addresses, and click **Turn Back On** beside the inbox. An inbox connected to Gmail or Outlook is never paused this way.
 
 **When an automatic email could not be sent.** The ticket says so, with the reason. Open the ticket and look for the line in its activity. The customer did not get the email, so write a reply if they need to know.
 

@@ -1,6 +1,6 @@
 # Accessibility guide
 
-**Last verified:** 2026-12-19 8:21pm
+**Last verified:** 2026-12-22 4:02pm
 
 Accessibility means making sure everyone can use your website, regardless of how they browse the web. Some visitors use screen readers, some navigate with a keyboard instead of a mouse, and some have difficulty seeing certain colors. This guide explains what accessibility is, why it matters, and how you can make your WebNesting site welcoming to all visitors.
 
@@ -19,7 +19,7 @@ The builder has a built-in **Site Audit** panel that checks the page you are wor
 
 ![The four scores after a quick scan, each 100, with one SEO note listed under them](../images/website-builder/accessibility-audit-results.png)
 
-Select **Full report** for a slower test of your published page, the way a visitor loads it. The full report also saves your changes and checks your saved draft for text that is hard to read over a picture. It lists each one under Accessibility with the line "Checked saved draft at" and the time. Select a finding to jump to that text. If the check is busy, the report tells you how many minutes to wait. The rest of the report still shows.
+Select **Full report** for a slower test of your published page, the way a visitor loads it. The full report also saves your changes and checks your saved draft for text that is hard to read over a picture. It lists each one under Accessibility with the line "Checked saved draft at" and the time. Select a finding to jump to that text. If the check is busy, the report tells you how many minutes to wait. The rest of the report still shows. You have 10 full reports an hour, and each publish uses one.
 
 Running the audit before you publish is the quickest way to catch issues while you can still do something about them, rather than discovering them later.
 

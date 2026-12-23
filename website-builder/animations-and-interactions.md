@@ -1,6 +1,6 @@
 # Animations and interactions
 
-**Last verified:** 2026-12-08 2:41pm
+**Last verified:** 2026-12-23 1:20am
 
 Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the builder. Every effect on a block lives in one place: **Motion**, in the **Styles** panel.
 
@@ -48,7 +48,7 @@ If you have made your own animation, it appears in the same list, after the buil
 An effect that plays **When it scrolls into view** shows these settings under it:
 
 - **Delay**: how long the block waits before it starts, in milliseconds. 1000 is one second, and the most you can set is 5000.
-- **Start when it is ... of the way up the screen**: how much of the block must be on screen before it plays. **20% (standard)** works for most blocks. Pick **50%** for a tall block that should play when half of it shows.
+- **Start when this much of it is on screen**: how much of the block must be on screen before it plays. **20% (standard)** works for most blocks. Pick **50%** for a tall block that should play when half of it shows.
 - **Play only once**: on by default. Turn it off to play the effect again each time a visitor scrolls back to the block.
 - **One child after another**: for a block that holds other blocks, such as a section with three cards. The cards start one after the other, this many milliseconds apart, instead of all at once. Leave it at 0 to play them together.
 
@@ -235,7 +235,7 @@ Every loop has a small pause button in the top corner of its block, so a visitor
 5. Pick a **Direction**: **Left** or **Right**.
 6. Click **Publish**.
 
-The items scroll past one after another and start again with no gap. Each visitor sees a pause button on the strip, so they can stop it at any time. The strip also stops while a visitor points at it or moves through it with the keyboard. To keep it moving when someone points at it, turn off **Pause when a visitor points at it**. The pause button stays.
+The items scroll past one after another and start again with no gap. Each visitor sees a pause button at the end of the strip, next to the items, so they can stop it at any time. The strip also stops while a visitor points at it or moves through it with the keyboard. To keep it moving when someone points at it, turn off **Pause when a visitor points at it**. The pause button stays.
 
 A screen reader reads each item once, and the Tab key reaches each link once.
 
@@ -267,7 +267,7 @@ Open **Site audit** in the builder and click **Quick scan**. The **Accessibility
 
 ### See it in the builder
 
-The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, next to the screen size menu. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
+The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, next to the screen size menu. In a narrow window it is in the **...** menu, under **View**. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
 
 ![The builder top bar with the Preview motion button ringed next to the screen size buttons](../images/website-builder/animations-preview-motion.png)
 
@@ -310,7 +310,7 @@ To make the effect wait, set **Start when its top is** in the same place. It is 
 
 ### Choose what Turn turns around
 
-**Turn** has one more setting. Under **Turns around**, pick the direction the block turns:
+**Turn** has one more setting. Under **Turn axis**, pick the direction the block turns:
 
 - **Z, spin flat like a dial**: the block spins in place, like a clock hand. This is the standard choice, so your **Turn** links keep working as they did.
 - **X, tilt forward or back**: the top of the block tips toward or away from the visitor.
@@ -320,7 +320,7 @@ For example, to make a screenshot tilt back and then stand up as the page scroll
 
 1. Click the picture, then open **Styles** and **Transform**.
 2. Open **Move, turn and scale on their own** and click the link button next to **Turn**.
-3. Under **Turns around**, pick **X, tilt forward or back**.
+3. Under **Turn axis**, pick **X, tilt forward or back**.
 4. Set **From** to 24 and **To** to 0. The picture starts tilted and ends standing flat.
 5. Under **Plays**, pick **As it comes onto the screen**.
 
@@ -346,7 +346,7 @@ A block can stay on screen while visitors scroll. A whole section can hold its c
 2. Under **Sticky**, pick **Stick at the top**.
 3. Click **Publish**.
 
-The block scrolls as normal until it reaches the top of the screen. Then it stays there while the block around it scrolls past. A heading above a long article is a good use. To stop it, pick **Off**.
+The block scrolls as normal until it reaches the top of the screen, or your header when that stays in view. Then it stays there while the block around it scrolls past. A heading above a long article is a good use. To stop it, pick **Off**.
 
 If you set **Position** for one screen size only, such as a computer, the block sticks at that size only.
 
@@ -356,7 +356,7 @@ If you set **Position** for one screen size only, such as a computer, the block 
 2. Under **Sticky**, pick **Hold its content for 1 screen**, **1.5 screens**, **2 screens** or **3 screens**.
 3. Click **Publish**.
 
-The first block inside the section stays on screen while visitors scroll that far. Put the headline, picture and text you want to keep in view inside that first block. Only sections can do this, and it holds the section the same way at every screen size. To stop it, pick **Off**.
+The first block inside the section stays on screen, under your header, while visitors scroll that far. Put the headline, picture and text you want to keep in view inside that first block. Only sections can do this, and it holds the section the same way at every screen size. To stop it, pick **Off**.
 
 ### Move what is inside
 
@@ -374,7 +374,7 @@ When a visitor clicks a link on your site, the next page can fade in over the la
 
 ### Turn it on
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
 3. Scroll past your themes to **Between pages**.
 4. Turn on **Fade smoothly between pages**. It saves at once, and a message says so. You do not need to publish. Visitors see the fade within a few seconds.

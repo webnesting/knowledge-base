@@ -1,6 +1,6 @@
 # Micro sites
 
-**Last verified:** 2026-12-20 1:58am
+**Last verified:** 2026-12-23 1:20am
 
 A micro site is a small site inside your main site. It has its own address and its own home page. Use one for a campaign or a branch office. This guide shows how to add, change and remove micro sites.
 
@@ -10,7 +10,7 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 
 ## Add a micro site
 
-1. Open **Settings**, then **Micro sites**.
+1. Open **Site Settings**, then **Micro sites**.
 2. Select **New Micro Site**.
 3. Type a **Name**. The **Address** fills in from the name. You can change it. A line under the box shows the full web address.
 4. If your site has its own domain, you can type a **Subdomain**.
@@ -30,7 +30,7 @@ If a save says "Another address change is in progress for this site. Try again i
 
 ## Change the address
 
-You can change the **Address** at any time. Redirects that point to the old address then point to the new address.
+You can change the **Address** at any time. Each old address then sends visitors to the same page at the new address, and your redirects follow.
 
 An address has 2 to 40 lowercase letters, numbers or dashes, like `business`. It cannot match a language code such as `fr` or `pt-br`, even for a language your site does not use yet. It also cannot match the address of a main site page, or a word your site already uses, such as `main` or `all`.
 
@@ -69,8 +69,8 @@ When you rename or move the main site page, its micro site address changes with 
 
 1. Select the row menu, then **Remove**. The menu at the top of the micro site's page has **Remove** too. A box asks "Remove" with the micro site's name.
 2. Pick what happens to its pages and entries:
-   - **Keep its pages and entries.** They move to the main site. If the main site already has a page with the same address, the moved page gets -2 at the end of its address.
-   - **Delete its pages and entries.** They go to the trash.
+   - **Keep its pages and entries.** They move to the main site. The home page keeps the micro site's address, such as `/business`, and each old address sends visitors to its page. If the main site already has a page with the same address, the moved page gets -2 at the end of its address.
+   - **Delete its pages and entries.** They go to the trash, and the micro site's address and every address under it show Page Not Found. Redirects of your main site that lead there show it too, until you restore the micro site.
 3. Select **Remove**. The button works after you pick one of the two choices.
 
 Either way, the micro site's theme files are removed. Its settings, redirects and saved sections go too, along with its **Hidden here** choices. Restoring its pages and entries does not bring them back.
@@ -108,7 +108,7 @@ Use the row menu to change what the micro site shows:
   - A rich text field such as an FAQ answer shows it the same way, under the editor, with **Show All** for a long text.
   - Select the button to go back to the main site's version.
 - **Hide Here** hides the entry in this micro site, and the row says **Hidden here**. The main site keeps the entry. **Show Here** brings it back.
-- **Go Back to Main Site** drops your changes, and the micro site uses the main entry again. A changed entry has no **Delete**, so use this to remove your version.
+- **Go Back to Main Site** asks first, then moves your changed version to the Trash, and the micro site uses the main entry again. **Undo** in the message brings your version back. A changed entry has no **Delete**, so use this to remove your version.
 - **Edit in Main Site** opens the main site entry in the main site. A change there shows on the main site and in every micro site. Publish the entry or take it offline in the main site too.
 
 An entry you add while a micro site is picked says **Only here**, and the main site never shows it.
@@ -131,7 +131,7 @@ Pages and forms do not share this way. To show a main site page, use **Add a Mai
 
 A micro site uses the main site's settings until you change one. See [Settings in a micro site](site-settings.md#settings-in-a-micro-site). Settings that apply to the whole site, such as site status, are read only here.
 
-With a micro site picked, open **Settings**, then **Appearance**, then **Theme**, and choose a theme. The micro site gets its own look, including its own header, footer and announcement bar. The main site keeps its theme.
+With a micro site picked, open **Site Settings**, then **Appearance**, then **Theme**, and choose a theme. The micro site gets its own look, including its own header, footer and announcement bar. The main site keeps its theme.
 
 A micro site with no theme of its own shows "Same as main site" on the Theme page. Change its colors or fonts under Color Mode or in the theme editor, and the micro site gets its own copy when you save. The main site stays as it is. Click "Use the Main Site's Theme" to put the micro site back on the main theme.
 

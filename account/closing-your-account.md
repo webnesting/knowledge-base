@@ -24,7 +24,7 @@ Closing removes your sites, pages, files and contact data. Do these first.
 
 3. **Save form submissions.** Open each form's **Submissions** tab and export the list.
 4. **Save your files.** Open **Files** in the top bar and download what you want to keep.
-5. **Save a product's data.** For Marketing, Helpdesk or Tasks, turn the product off, then select **Download a copy** on its card. WebNesting emails you a link that works for 7 days. See [Workspace products](../dashboard/workspace-products.md#disabling-a-product).
+5. **Save a product's data.** For Marketing, Helpdesk or Tasks, turn the product off, then select **Download a copy** on its card. WebNesting emails the workspace owner a link that works for 7 days. See [Workspace products](../dashboard/workspace-products.md#disabling-a-product).
 6. **Tell your team.** Everyone in the workspace loses access.
 
 > **Warning:** You have 14 days after the closing date to change your mind. After that, WebNesting deletes the workspace, and nobody can bring it back. If you are not sure, keep the workspace. A workspace with nothing turned on costs nothing beyond what you use.

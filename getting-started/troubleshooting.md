@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-19 12:48pm
+**Last verified:** 2026-12-23 1:20am
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -168,7 +168,7 @@ You are looking for a feature -- like a blog, events calendar, or online store -
 
 Many features in WebNesting are provided by modules that you need to turn on.
 
-1. Open your site menu, open **Settings**, and select **Modules**.
+1. Open your site menu, open **Site Settings**, and select **Modules**.
 2. Browse the list of available modules.
 3. Find the one you need and select **Turn on**, then **Enable**.
 4. Once enabled, the module's item will appear in your site menu, and its blocks will become available in the builder.

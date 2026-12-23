@@ -1,6 +1,6 @@
 # Site checks
 
-**Last verified:** 2026-12-18 10:10pm
+**Last verified:** 2026-12-22 4:02pm
 
 Site checks look at a page each time you save it. They find problems that hurt visitors or search ranking, such as a missing page title or a picture with no description. You choose how strict they are. At one end they say nothing. At the other they hold back a page that has a problem.
 
@@ -20,7 +20,7 @@ Open **Site Settings**, then **SEO Defaults**, then **Site checks**. Pick one le
 
 | Level | When you save | When you publish |
 |---|---|---|
-| Off | No dot, except for accessibility problems. | Never warns you and never stops you. |
+| Off | No dot, unless the checks found an accessibility problem. | Never warns you and never stops you. |
 | Standard (the default) | The dot shows what the checks found. | Serious problems show a warning. You may publish anyway. |
 | Strict | The dot shows what the checks found. | A problem the checks count stops the publish until you fix it. |
 
@@ -30,7 +30,7 @@ At Standard, these are serious problems:
 
 - The page has no title or no main heading.
 - A picture has no description (alt text).
-- A link points to a page that does not exist.
+- A link points to a page that does not exist. The list names the link's words, and each such link counts.
 - A page is hidden from search in one place and visible in another.
 
 Strict also stops the publish for the smaller problems the checks find. A note marked as information never stops a publish at any level.
@@ -47,11 +47,11 @@ After each save, a dot shows at the top of the builder.
 | Amber | The checks found small problems. |
 | Red | The checks found a serious problem. |
 | Checking... | The checks are still running. This takes a few seconds. |
-| Gray | The checks could not run this time. Save again in a moment. |
+| Gray | The checks could not run this time. Save again in a moment: they then run again, also when you changed nothing. |
 
-A count sits next to the dot. Select the dot to open **Site Audit**. The group **Checks on your saved page** lists each problem and says "Checked saved draft at" with the time.
+A count sits next to the dot. Select the dot to open **Site Audit**. The group **Checks on your saved page** lists each problem, the most serious first, and says "Checked saved draft at" with the time.
 
-Site Audit also shows how fast the page loaded after your last publish, under "Speed after your last publish". It says "Speed not checked" when no measurement exists.
+Site Audit also shows how fast the page loaded after your last publish, under "Speed after your last publish". When no measurement exists, it says why and what to do. Each publish and each **Full report** uses one of your 10 speed checks an hour. When none are left, it says at what time you can run the Full report again.
 
 ---
 
@@ -59,11 +59,11 @@ Site Audit also shows how fast the page loaded after your last publish, under "S
 
 1. Select the dot to open **Site Audit**.
 2. Find the problem under **Checks on your saved page**.
-3. Select **Show on page**. The builder points at the part of the page the problem is about.
+3. Select **Show on page**. The builder points at the part of the page the problem is about. When that part is in the header, the footer or a synced section, a message says so.
 4. Change the page to fix it, then save.
 5. Check the dot. It updates a few seconds after the save.
 
-Each problem says what is wrong and how to fix it. Many take one edit, such as adding a title or describing a picture.
+Each problem says what is wrong and how to fix it. Many take one edit, such as adding a title or describing a picture. To describe a picture, select it and fill in **Alt text**, or switch on **This image is decorative** when it only adds looks.
 
 ---
 
@@ -114,7 +114,7 @@ To connect an assistant, see [Connecting AI tools](../dashboard/connecting-ai-to
 |---|---|
 | A gray dot | Save again. If it stays gray, wait a minute and try once more. |
 | Checking... for a long time | Reload the page, then save again. |
-| A problem you cannot find on the page | Select **Show on page**. If it points at nothing, report the check. |
+| A problem you cannot find on the page | Select **Show on page**. If a message says it is not on the page itself, look in the header, the footer or a synced section. Otherwise, report the check. |
 | You cannot change the level | Ask the site owner, a site admin or the workspace owner. |
 | A publish keeps stopping at Strict | Fix the listed problems. If a check is wrong, report it and ask a site admin to lower the level. |
 

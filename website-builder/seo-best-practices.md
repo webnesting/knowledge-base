@@ -196,7 +196,7 @@ WebNesting automatically generates Open Graph tags for social media sharing base
 A shared link shows one picture. WebNesting picks it in this order and uses the first one it finds:
 
 1. The page's own **Share Image**, set in the **SEO** group of the page settings.
-2. For an article, the article's own picture.
+2. For an article, an event or a product, its own picture.
 3. A picture made for the page, if your site makes share pictures.
 4. The **Image** from **SEO Defaults**.
 

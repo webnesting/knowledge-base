@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:55am
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -69,6 +69,10 @@ To add a task:
 4. Optionally set additional details like priority, assignee, due date, and description.
 5. The task is created and appears in your project.
 
+You can add a task from **All Tasks** too, and pick its project in the **Project** field.
+
+To rename a task, open it and change its **Title**. The new name is saved when you leave the field or press Enter.
+
 ### Personal tasks
 
 Not every task belongs to a project. You can also create tasks without assigning them to any project. These personal tasks appear in your **My Work** view and are useful for quick to-dos or items you want to track independently.
@@ -81,7 +85,7 @@ One of the most powerful features of Tasks is the ability to see your work in di
 
 ### Board view
 
-The Board view shows your tasks as cards arranged in columns by status -- similar to a Kanban board. Each column represents a status (like To Do, In Progress, or Done), and you drag tasks from one column to the next as work progresses.
+The Board view shows your tasks as cards arranged in columns by status -- similar to a Kanban board. Each column represents a status (like To Do, In Progress, or Done), and you drag tasks from one column to the next as work progresses. On a project's board you also choose the order inside a column: drop a card above another one, and it stays there for everyone.
 
 ![The Board view with a column for each status](../images/dashboard/tasks-and-projects-board-view.png)
 
@@ -102,14 +106,15 @@ This view is great for:
 - Scanning through a large number of tasks quickly
 - Sorting and filtering tasks by different fields. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area or pressing Esc
 - Getting a detailed overview of all task information in one place
+- Changing several tasks at once. Tick them, and a bar offers to change their status, priority, person or teams, or to delete them. A status belongs to a project, so pick tasks of one project to change it
 
 ### Timeline view
 
-The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date.
+The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date. A task that also has a start date is a bar from its start date to its due date (see [Dates](#dates)). Point at a bar to read its dates.
 
 Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray when it counts as Closed. The legend under the timeline shows every color.
 
-![The Timeline view with task bars, milestones and the color legend](../images/dashboard/tasks-and-projects-timeline-view.png)
+![The Timeline view with tasks on their due dates, a milestone, the color legend and the unscheduled tasks](../images/dashboard/tasks-and-projects-timeline-view.png)
 
 This view is great for:
 
@@ -119,7 +124,7 @@ This view is great for:
 
 #### Capacity above the Timeline
 
-Above the timeline, the **Capacity** section shows each person's load week by week. A week's bar adds the hours the person logged to the hours still planned in that week. Planned hours come from the estimate of each open task assigned to them, minus the time already logged on it. WebNesting spreads that estimate over the working days up to the due date.
+Above the timeline, the **Capacity** section shows each person's load week by week. A week's bar adds the hours the person logged to the hours still planned in that week. Planned hours come from the estimate of each open task assigned to them, minus the time already logged on it. They count in the week of the task's due date. Planned hours of an overdue task count in this week. If a task also has a start date, WebNesting spreads its planned hours over the working days from that date, or from today if that is later, to the due date.
 
 To set a limit, type a number in **Weekly hours** next to the person's name. A week over that number shows **Over by** and the extra hours. Empty the field to remove the limit. Without a limit, the bar shows hours only.
 
@@ -127,7 +132,7 @@ A task with no estimate or no due date has no place on a week. The section says 
 
 ### Calendar view
 
-The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next.
+The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next. The dot has the color of the task's status, and a late task or milestone is red. A day with more than three tasks says how many more there are, such as **+4 more**: click it to see them all.
 
 ![The Calendar view for one month with tasks and milestones on their dates](../images/dashboard/tasks-and-projects-calendar-view.png)
 
@@ -189,6 +194,8 @@ The steps below work the same in both places.
 
 **To change a status**, open the menu on its row and choose **Edit**. If you move a status into a category that counts differently, every task in that status moves with it -- for example, moving "Waiting for Feedback" into a category that counts as Closed closes those tasks.
 
+**To delete a status**, open the menu on its row and choose **Delete**. If tasks still have it, pick the status they go to first. The default status can't be deleted, and two statuses in one list can't have the same name.
+
 **Categories** are shared across your whole workspace, so they are edited only in **Tasks > Settings > Global Statuses**, listed below your statuses. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as** -- Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder the list.
 
 If you also use the Helpdesk, a category can be shared by both: tick **Also use in Helpdesk** when you create or edit it. Shared categories show a **Helpdesk** label, and changes to them apply in both places.
@@ -228,9 +235,11 @@ To move a task into a different project, open it and pick a project in the **Pro
 
 ### Dates
 
-A task has one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished.
+On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished.
 
 A task with a due date shows in the Calendar view and the Timeline view.
+
+The task page has no field for a start date. Only an [AI tool you connect](connecting-ai-tools.md) or a script that uses the API can give a task a start date.
 
 ### Estimated hours
 
@@ -374,9 +383,9 @@ Add the **Time Report** widget from **+ Add Widget** to see the same hours witho
 
 Tags let you organize and categorize tasks across projects. You might use tags like "Design," "Bug Fix," "Client Request," or "Quick Win" to group related tasks together regardless of which project they belong to.
 
-To add a tag to a task, open the task and pick it in the **Tags** field. A task can have more than one tag. The field shows once your workspace has a tag. You make new tags under **Contacts** > **Tags**.
+To add a tag to a task, open the task and pick it in the **Tags** field. A task can have more than one tag. The field shows once your workspace has a tag. You make new tags under **Tasks** > **Settings**, on the **Tags** tab.
 
-Tags are shared across your workspace, so the same tag can be used in different projects. This makes it easy to find all tasks related to a specific topic, no matter where they live.
+Tags are shared across your workspace, so the same tag can be used in different projects, and on contacts and tickets too. This makes it easy to find all tasks related to a specific topic, no matter where they live.
 
 > **Tip:** Keep your tags consistent. Agree with your team on a set of standard tags so everyone uses the same ones. This makes filtering and searching much more effective.
 

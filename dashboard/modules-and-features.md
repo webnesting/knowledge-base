@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-22 2:52pm
+**Last verified:** 2026-12-23 1:20am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -21,10 +21,10 @@ Your site plan includes module slots, and each module you turn on takes some of 
 To see all the modules you can add to your site:
 
 1. Log in to your dashboard.
-2. In the site menu on the left, open **Settings** and select **Modules**.
+2. In the site menu on the left, open **Site Settings** and select **Modules**.
 3. The page shows **This Site's Plan and Modules**: the same plan and module choices as **Settings** > **Products**, for this site only.
 
-![The site menu with Settings open and Modules ringed](../images/dashboard/modules-site-menu.png)
+![The site menu with Site Settings open and Modules ringed](../images/dashboard/modules-site-menu.png)
 
 On the left you pick this site's plan and its modules. The module list is searchable, and each module shows how many slots it takes. The list holds every module your site can use, free ones included, such as **Language** and **Accounts**. **Module slots** shows how many slots the plan includes and how many your picked modules use.
 
@@ -32,13 +32,15 @@ On the right is your whole bill for the month: every site and product in your wo
 
 On a paid plan, a checkbox in the site's section shows a "Powered by WebNesting" link in your site's footer and takes 5% off the site's plan. The link shows at once, and the 5% starts with your next bill. More: [Save 5% with a "Powered by WebNesting" link](../account/usage-and-billing.md#save-5-with-a-powered-by-webnesting-link).
 
-If you cannot see your workspace's billing, the page shows a card for each module instead, with its **Off** or **On** state, how many slots it takes and a switch.
+If you cannot see your workspace's billing, the page shows a card for each module instead, with its **Off** or **On** state, how many slots it takes and a switch. Only people who manage billing can change the plan or the "Powered by WebNesting" link. The page says so.
+
+You see a switch only for a module that you can turn on or off. When your role cannot do that, the page shows the modules with no switch and says who to ask: an owner or admin of the site. The right for it is **Database Tables** in the role's site permissions: **Add** turns modules on, and **Delete** turns them off.
 
 ---
 
 ## The language module
 
-**Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
+**Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review and Turn On**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
 
 When you turn it off, your site shows one language. Addresses such as `/fr/about` show "page not found". Your text in the other languages stays stored, and comes back when you turn the module on again.
 
@@ -46,7 +48,7 @@ When you turn it off, your site shows one language. Addresses such as `/fr/about
 
 ## The micro sites module
 
-**Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Settings**, then **Modules**, and select **Review and Turn On**. Then add micro sites in **Micro sites** in **Settings**. See [Micro sites](micro-sites.md).
+**Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review and Turn On**. Then add micro sites in **Micro sites** in **Site Settings**. See [Micro sites](micro-sites.md).
 
 When you turn it off, your site shows the main site only. Your micro sites and their content stay stored, and come back when you turn the module on again.
 
@@ -54,7 +56,7 @@ When you turn it off, your site shows the main site only. Your micro sites and t
 
 ## How to enable a module
 
-1. Go to **Settings** > **Modules** in your site menu.
+1. Go to **Site Settings** > **Modules** in your site menu.
 2. Pick the module in the module list.
 3. Select **Review and Turn On**.
 4. Check the price in the window, then confirm.
@@ -73,16 +75,16 @@ Once a module is enabled, new menu items will appear in your dashboard. For exam
 
 If you no longer need a module:
 
-1. Go to **Settings → Modules** in your site menu.
+1. Go to **Site Settings → Modules** in your site menu.
 2. Remove the module from the module list.
 3. Select **Review and Turn On**, then confirm in the window that opens.
 
-A module that is off is **read-only**. Its records stay, and nothing deletes them on a timer. The module's list shows **Turned off: read-only**. You can still read every entry, here and on your published site. You cannot add, edit or delete entries. A form and a store checkout on your site stop taking new entries.
+A module that is off is **read-only**. Its records stay, and nothing deletes them on a timer. The module's list shows **Turned off: read-only**. You can still read every entry, here and on your published site. You cannot add, edit or delete entries. The builder shows an entry's page to look at, with a note and **Turn back on**. A form and a store checkout on your site stop taking new entries.
 
 The module frees its slots at once. It moves to **Turned-Off Modules**, under the calculator on the Modules page, which offers three actions:
 
 - **Turn back on** makes the module work again, with everything where you left it. It needs free slots, as it did the first time.
-- **Download a copy** emails you a link to a copy of the module's content and its pages. The link works for 7 days.
+- **Download a copy** emails the workspace owner a link to a copy of the module's content and its pages. The link works for 7 days.
 - **Delete records** deletes the content for good. You type your site's name first, because this cannot be undone.
 
 > **Note:** A capability like Accounts stores no content, so it has nothing to keep or delete.
@@ -181,7 +183,7 @@ What you get when you enable it:
 
 **Starter includes 6,000 emails a month, Growth 35,000 and Pro 65,000.** The emails start over on the 1st. When they are used up, prepaid credits pay for more, at $1.50 per 1,000 emails. Contacts are unlimited on every plan. See [Usage and billing](../account/usage-and-billing.md).
 
-> **Tip:** If you also have the Forms module enabled on your site, a form can add everyone who fills it in to your workspace contacts once you turn on **Create Contact** for that form, no manual data entry needed. See the [Email marketing](../content-modules/email-marketing.md) and [Workspace products](workspace-products.md) for details.
+> **Tip:** If you also have the Forms module enabled on your site, a form can add everyone who fills it in to your workspace contacts once you turn on **Create a Contact** for that form, no manual data entry needed. See the [Email marketing](../content-modules/email-marketing.md) and [Workspace products](workspace-products.md) for details.
 
 ### Forms
 
@@ -192,9 +194,9 @@ The Forms module lets you build custom forms for your website, such as contact f
 What you get when you enable it:
 - A **Forms** section in your site menu for building and managing forms
 - A **Form** block in the **Site modules** group of the website builder for adding forms to any page
-- Submission tracking with filtering and status management. On a form's **Submissions** tab, click **Export CSV** to download the answers (newest first, with the labels your visitors saw) for Excel or Google Sheets
+- Submission tracking with filtering and status management. On a form's **Submissions** tab, click **Export CSV** to download the answers (newest first, with the labels your visitors saw) for Excel or Google Sheets. The file also shows where each visitor came from, the names of the files they sent, and a link to each submission
 - Email notifications when forms are submitted, and an automatic reply to the person who filled in the form (up to 100 automatic replies a day per site; over that, the submission is still saved and you still get your own email)
-- Built-in form templates to get started quickly
+- Built-in form templates to get started quickly. In **Forms**, click **Start From a Template** and pick one. The new form opens as a draft, so nobody sees it until you publish it
 - **Rich Text** questions, where the visitor can bold text and make lists, and **Cropped Picture** questions, where the visitor crops their picture to the square, wide or tall shape you chose
 - A **Repeating Group** question, which asks the same small set of questions for each guest or item. Visitors click **Add another** to add a row, and can remove a row or move it up or down. You name the questions and set the fewest and most rows. The Submissions tab and the CSV file list each row as "1. Guest name: Ada; Meal: Fish".
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
@@ -202,7 +204,7 @@ What you get when you enable it:
 
 **Send people to a form with an answer already chosen.** Add the question's field name and the answer to the page address, such as `yoursite.com/contact?class=sunday-morning`. It works for questions with a list of choices. The visitor can still change the answer.
 
-**Let visitors finish a form later.** Turn on **Save & Resume** in the form. The visitor's browser then keeps the answers while they type. When they come back in the same browser, the answers are there, with a **Clear** button. Files, passwords and signatures are not kept.
+**Let visitors finish a form later.** Turn on **Save & Resume** in the form. The visitor's browser then keeps the answers while they type. When they come back in the same browser, the answers are there, with a **Start Over** button that empties the form. Files, passwords and signatures are not kept.
 
 **Read an entry.** Open an entry to see its answers first, then where the visitor came from. You can change its **Status**. The answers stay as the visitor sent them.
 
@@ -222,11 +224,21 @@ A form that still gets junk can ask for a bot check. Open the form, go to Settin
 
 The form tells the visitor before it sends when something is too long or too large. If you set a lower limit on a field, yours applies.
 
-**Copy a field.** Click the copy icon on the field's row. The copy appears right below with the same settings. Change its label, then save the form.
+**Copy a form.** In **Forms**, open the menu at the end of the form's row and click **Duplicate**. The copy has the same fields, settings and notifications. It is a draft, and the submissions stay with the first form.
+
+**Use a form as a template.** Open the form, open the **More actions** menu and click **Save as Template**. To rename or delete the template, point at the **Sites** icon on the left (on a phone, tap it), then open **Forms > Templates** in the site's menu.
+
+**See the submissions of all your forms.** In **Forms**, click **See all submissions**. Each row shows who wrote, the first answers, the form and the time. Use the filters to see one form, or only new ones.
+
+**Copy a field.** Open the menu (three dots) on the field's row and click **Duplicate**. The copy appears right below with the same settings. Change its label, then save the form.
 
 **Preview a form.** Open the form and click **Preview Form**. Choose **Desktop** or **Phone**. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
 
 **Open a form on a date.** Open the form, go to **Settings** and set **Opening Date**. Until then, visitors read "This form is not open yet." The form opens by itself, and a page can take about a minute to show it. Leave the date empty to open the form now. The opening date must be before the **Close Date**.
+
+**Close a form.** Set **Close Date** or **Max Submissions** in **Settings**, or set the **Status** to **Paused** or **Closed**. Visitors then read that the form is closed, in place of its questions. A form that closes by itself can take about a minute to say so.
+
+**Ask for a code or number in one form.** Add the rule **Pattern** to the question, and type an example that fits in **Placeholder**. A visitor who types something else reads your example. Your rules are checked before the form is sent.
 
 **Only for people with an account.** Open the form, go to **Settings** and set **Require Login** to **Yes**. Visitors who are not signed in on your site read "Please sign in to use this form." with a link to your sign-in page. Embedded on another website, such a form always asks to sign in.
 
@@ -234,13 +246,36 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **What the automatic reply says.** The automatic reply tells the visitor you got their message. It repeats their answers only where your own reply text names them. We cut such an answer to 100 characters and leave out any web address in it, so nobody can use your form to send their own message to someone else.
 
-**Files from visitors, per day.** Your workspace takes in up to 2 GB of files a day from form visitors and incoming Helpdesk email together. After that you still get every message, but its files are not kept until the next day. The visitor reads "Your files did not come through. Please send them another way." The workspace owner gets one email that day.
+**Files from visitors, per day.** Your workspace takes in up to 2 GB of files a day from form visitors and incoming Helpdesk email together. After that you still get every message, but its files are not kept until the next day. The visitor reads "Your files did not come through. Please send them another way." Everyone who manages billing gets one email that day.
 
-**When automatic replies come back.** Someone can type made-up addresses into your form. If too many of its automatic replies go to addresses that do not work, or get marked as spam, we pause that form's automatic reply and email the workspace owner. The form still works and you get every message. To start the replies again:
+**When automatic replies come back.** Someone can type made-up addresses into your form. If too many of its automatic replies go to addresses that do not work, or get marked as spam, we pause that form's automatic reply and email everyone who manages billing. The form still works and you get every message. To start the replies again:
 
 1. Open the form.
 2. Read the message that says the automatic reply is paused, and look at your latest submissions for made-up addresses.
 3. Click **Turn Back On**.
+
+**Settings of a field.** A field shows only the settings that fit its **Field Type**. A list of choices has **Options**, a divider has almost nothing. Three groups are folded until you need them:
+
+- **Default and Rules** holds the value a field starts with and the rules for an answer.
+- **When It Shows** holds conditions. With no conditions, the field always shows. For a question with choices, you pick the answer from a list.
+- **Contacts** says which contact detail the answer fills.
+
+**Page Number** shows when the **Form Type** is **Multi-Page**.
+
+**Order your choices.** Under **Options**, open the menu (three dots) of a choice and click **Move Up** or **Move Down**. Visitors see the choices in that order. **What people see** is the text on the form. **Stored answer** is what exports and webhooks hold. Leave it empty to store the words.
+
+**The button of a popup form.** When the **Form Type** is **Popup** or **Slide-In**, type the words for the button in **Opening Button Text**, in **Settings**. With no words, the button uses the text of the send button.
+
+**Email yourself and reply to visitors.** On the **Notifications** tab, click **+ Add Notification** and choose the **Type**:
+
+- **Admin Email** tells you and your team about each new submission. Type the addresses in **To Addresses**, with commas between them.
+- **Respondent Email** answers the visitor. **Email Field** is the question that holds their address.
+
+To send your submissions to another system, use the **Webhook URL** under **Integrations**.
+
+**Where a visitor goes after sending.** Type the address of a page in **Success Redirect URL**. On a site with more than one language, type it in your main language, such as `/thank-you`. A visitor who fills in the form in Spanish goes to the Spanish page. If that page has no Spanish version, the visitor goes to the address you typed. An address of another website never changes.
+
+**A value we cannot use.** **Success Redirect URL**, **Webhook URL**, **Max Submissions** and **To Addresses** are checked as you type. A wrong value turns red with the reason, and the form is not saved until you correct it.
 
 **Rules you set on a field.** Every rule you set on a field, such as the choices, a minimum or maximum, a pattern or a time, is checked when the visitor sends the form. A visitor who sends a wrong answer sees the problem next to that field, in the language of the form. A rule that cannot be read is skipped, so it never breaks the form. When you save a field with a rule that cannot be read, the editor tells you why.
 
@@ -254,18 +289,18 @@ The form tells the visitor before it sends when something is too long or too lar
 
 For a **Matrix Grid**, type each question under **Rows** and each answer under **Columns**. A grid needs at least one row and two columns. When the field is required, the visitor must answer every row.
 
-For a **Phone with Country** field, type a two-letter country code in **Default Value**, such as `GB` or `US`, to choose the country the list starts on. Visitors type the number the way they dial it at home, and we add the country code. A number we cannot dial is refused, and the visitor sees why next to the field.
+For a **Phone with Country** field, type a two-letter country code in **Default Value** (in **Default and Rules**), such as `GB` or `US`, to choose the country the list starts on. Visitors type the number the way they dial it at home, and we add the country code. A number we cannot dial is refused, and the visitor sees why next to the field.
 
-**Versions of a form (A/B test).** The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
+**Versions of a form (A/B test).** The form's page shows the views, the submissions and the rate of each version, and names the best one. When you know enough, click **End Test**: every visitor then gets the best version. **Test Again** starts over. The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
 
-**Messages kept as spam.** A message that fails the spam check is kept under **Spam** on the **Submissions** tab. A real message can land there too, for example when the visitor has JavaScript turned off or sends a page that was open for more than 30 days. If it is real, select it and click **Not Spam**. You can do this for one message or for many. The message then counts as a normal one: it makes the contact and the ticket, and you get your email. The visitor gets no automatic reply.
+**Messages kept as spam.** A message that fails the spam check is kept under **Spam** on the **Submissions** tab. A real message can land there too, for example when the visitor has JavaScript turned off or sends a page that was open for more than 30 days. If it is real, select it and click **Not Spam**. You can do this for one message or for many. The message then counts as a normal one: it makes the contact and the ticket, and you get your email. The line after your click says how many contacts and tickets it makes. The visitor gets no automatic reply.
 
 Spam is deleted 30 days after it arrived or was last changed. To keep a message, open it and change its status. Each day a form keeps up to 200 spam messages, and your workspace keeps up to 10 MB of spam. We count spam over that and do not keep it, and the **Spam** list says how many messages that was in the last 30 days. A message you mark as spam or delete does not count toward the form's maximum number of submissions.
 
-**When your webhook fails.** If a message cannot reach your webhook after every try, we email the workspace owner. The form's page shows a notice with the day it failed. The form still works and you still get every message. To clear the notice:
+**When your webhook fails.** If a message cannot reach your webhook after every try, we email everyone who manages billing. The form's page shows a notice with the day it failed. The form still works and you still get every message. To clear the notice:
 
 1. Open the form and check the **Webhook URL**.
-2. Click **Test Webhook**.
+2. Click **Test Webhook** below the address. If you changed the address, save the form first. When the test fails, the message says why, such as "No server has this address."
 
 The notice goes away when a message gets through.
 
@@ -284,6 +319,14 @@ What you can do with it:
 - **Read content** -- Pull pages, articles, products, events, and other content from your sites into external applications.
 - **Write content** -- Create or update content from external tools, such as syncing product information from an inventory system.
 - **Integrate with other platforms** -- Connect WebNesting to CRM systems, marketing tools, custom mobile apps, or other business software.
+
+A token works on the sites you choose when you make it. It acts as the person who made it, so it can do only what that person's role allows on those sites.
+
+**Changing, publishing, deleting or restoring records.** A script must say which records it means: one record, or a filter. If it names none, or the filter has a mistake, it gets an error and nothing changes.
+
+**Deleting everything of one type.** A script can do this, but only when it asks for it in exact words. The API Reference shows how. The answer says how many records were deleted, how many are left and why, and whether you can restore them. A large delete can take more than one request; the answer says when to send it again.
+
+> **Warning:** Not every deleted record can be restored. Pages, articles and most other records go to the Trash for 30 days. A few types, such as languages, have no Trash and are deleted for good at once. A script can also choose to delete for good.
 
 Common use cases:
 

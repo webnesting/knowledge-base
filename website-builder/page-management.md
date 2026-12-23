@@ -1,6 +1,6 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-22 11:48am
+**Last verified:** 2026-12-22 10:12pm
 
 The builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
@@ -19,7 +19,15 @@ The pages panel is your home base for navigating between pages while you work in
 3. Click the **Pages** icon (it looks like a small document).
 4. The pages panel opens, showing a list of all your pages. Click the icon again to pin the panel open so it stays put while you work.
 
-The panel shows your pages organized into groups. Your main site pages are under **Pages**. Pages that belong to a module, such as blog articles, have their own groups. You will also see a **System Pages** group for the built-in pages every site needs (**Page Not Found** and **Coming Soon**). You can edit them, but you cannot delete them. Each row shows the page name. Pointing at it shows the whole name and then the page address, such as `Home · /` or, for a sub-page, `Team · /about/team`. A long name ends in "…" in the row, so pointing at it is how you read the rest.
+The panel shows your pages organized into groups. Your main site pages are under **Pages**. Pages that belong to a module, such as **Articles** or **Events**, have their own groups. You will also see a **System Pages** group for the built-in pages every site needs (**Page Not Found** and **Coming Soon**). You can edit them, but you cannot delete them. Each row shows the page name. Pointing at it shows the whole name and then the page address, such as `Home · /` or, for a sub-page, `Team · /about/team`. A long name ends in "…" in the row, so pointing at it is how you read the rest.
+
+A page can show a mark after its name:
+
+- A house: this is your home page.
+- An eye with a line through it: this page is hidden from search engines. Its **Show on search engines** setting is No, or the page is locked.
+- **Draft**: this page was never published, so visitors cannot see it.
+
+To find a page, type part of its name or address in **Search pages** at the top of the panel.
 
 ---
 
@@ -42,7 +50,7 @@ You can jump to any page on your site directly from the builder.
 
 Before it opens the other page, the builder saves your changes on the page you were on, including text you are still typing. If that save fails, it asks **Leave without saving?**. Choose **Keep Editing** to stay on your page.
 
-The page you are currently editing is highlighted in the list so you always know which one you are working on.
+The page you are currently editing is highlighted in the list so you always know which one you are working on. If it is a sub-page, the pages above it are open in the list.
 
 > **Tip:** In Canvas View you can skip switching altogether -- add several pages as frames and edit them side by side on one canvas.
 
@@ -62,8 +70,6 @@ If your site has parent and child pages (for example, a "Services" page with sub
 Child pages are indented beneath their parent, making it easy to see how your site is organized. You can expand multiple levels to see deeply nested pages.
 
 If you delete a page that has child pages, the child pages will move up to the top level of your page hierarchy.
-
-> **Tip:** If a page has a lot of child pages, they load on demand when you expand the parent. This keeps the pages panel fast and responsive even on large sites.
 
 ---
 
@@ -85,8 +91,8 @@ You do not need to go back to the dashboard to add a page. You can create one ri
 
 1. Open the **Pages** panel.
 2. Find the page that you want to be the parent.
-3. Point at the page's row and click **New sub-page under** that page (the arrow icon at the end of the row).
-4. A form will appear with the parent page already selected.
+3. Point at the page's row and click **New sub-page under** that page (the arrow icon at the end of the row). On a phone or tablet, the icon always shows.
+4. A form opens. Its heading names the parent page, and a line under it shows how the new address will start.
 5. Fill in the page details and select **Create**.
 6. The new child page will appear nested under the parent in the list.
 
@@ -137,7 +143,7 @@ Layouts control the overall structure of your page -- where the header appears, 
 4. Select the layout you want. As you pick, the page behind the window previews under the new layout so you can see the change before committing.
 5. Click **Save** to make it real, or **Cancel** to put everything back exactly as it was.
 
-> **Tip:** If the layout you want does not exist yet, just type a new name into the Layout picker -- it will be created for you when you save.
+> **Tip:** If the layout you want does not exist yet, just type a new name into the Layout picker -- it will be created for you when you save. A new layout is empty: its pages have no header, menu or footer until you add them. To add them, open the page in the builder and choose **Layout** at the top.
 
 ### Menu visibility
 
@@ -243,9 +249,9 @@ Each page has its own SEO settings that help search engines understand and displ
 - **Show on search engines**: Choose **Yes** to let search engines find and list this page, or **No** to hide it. A new page starts on **Yes**. A hidden page, or a page with a password, stays out of your sitemap and asks search engines not to list it. Visitors can still open it with its link.
 - **SEO Title**: The title in search results and browser tabs. Leave it empty and the page uses its own title followed by your site name, such as "Our Menu | Acme Bakery". The home page, and a page titled like your site, use the **Title** from your site's SEO defaults. The empty box shows the title the page will use.
 - **SEO Author**: The name search engines read as this page's author, such as the writer of an article. Most pages leave it empty.
-- **SEO Description**: A short summary of the page that appears below the title in search results. Keep it under 160 characters for best results. Leave it empty and the page uses the first paragraph of its text, cut to about 155 characters at a whole word. A page with no paragraph uses the **Description** from your site's SEO defaults. The empty box shows the description the page will use.
+- **SEO Description**: A short summary of the page that appears below the title in search results. Keep it under 160 characters for best results. Leave it empty and an article, event or product page uses its own text. Every other page uses the first paragraph of its text, cut to about 155 characters at a whole word. A page with no paragraph uses the **Description** from your site's SEO defaults. The empty box shows the description the page will use.
 - **SEO Keywords**: Comma-separated words about the page. Google and Bing ignore them today, so most pages leave this blank.
-- **Share Image**: The picture shown when someone shares this page on social media. Leave it empty and links use the image from your site's SEO defaults. If you have no default image either, a shared link shows text only.
+- **Share Image**: The picture shown when someone shares this page on social media. Leave it empty and an article, event or product page uses its own picture. Every other page uses the image from your site's SEO defaults. If you have no default image either, a shared link shows text only.
 - **Search result link (canonical)**: Leave it empty for most pages. When this page repeats another page, add that page's full address and search engines list that page instead. See [Setting a canonical link](seo-best-practices.md#setting-a-canonical-link).
 
 Under these fields, the page editor shows **How it looks in Google** and **How it looks when shared**. Both update as you type.

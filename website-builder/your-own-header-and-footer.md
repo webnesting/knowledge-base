@@ -16,11 +16,13 @@ The quickest start is a copy of the header you have now.
 
 You get a new header named after your site, for example "Acme header". It holds **Site logo**, **Site menu** and **Menu button** components laid out like your current layout. It opens in the builder and you can change anything in it. Your site keeps showing your layout until you publish the header with **Publish & Set as Header**.
 
-Select your footer instead to make your own footer. The copy keeps everything your footer layout shows: your logo and footer text, your social links, your footer details, your footer menus and their titles, your copyright line and your extra footer text. The social links, footer details, copyright line, extra footer text, text under the logo and button are **Site details** components. The social links still change when you change them in **Site Settings**. The footer details, extra text, text under the logo and button keep the words you typed in the footer's **Settings**. The copyright line always shows this year.
+Select your footer instead to make your own footer. The copy keeps everything your footer layout shows: your logo and footer text, your social links, your footer details, your footer menus and their titles, your copyright line, your extra footer text, your locations, your award logos and your legal text. The social links, footer details, copyright line, extra footer text, text under the logo, button, locations, award logos and legal text are **Site details** components. The social links still change when you change them in **Site Settings**. The footer details, extra text, text under the logo and button keep the words you typed in the footer's **Settings**. The copyright line always shows this year.
 
 A **Site details** component can also show your business info: phone, email, address, opening hours and year founded. Pick the one you want in the component's **Show** list. Each one reads what you entered in **Site Settings**, and it stays off the page while that setting is empty. The opening hours list highlights today's row for each visitor.
 
 The copy keeps what you set on your header or footer. A part you turned on is in the copy, and a part you turned off is not. The parts are the button, the social links, the top bar, and the language or light and dark switch. The logo choice, the menus you picked and how many menu levels show carry over too. The words (site name, button, top bar text) stay in your header's **Settings**, so they stay the same.
+
+**If your pages use more than one layout:** each layout keeps its own header and footer **Settings**. Your own header shows on every page, but its button, texts, locations and award logos come from the **Settings** of the page's layout. Open a page with the other layout, select its header, and type them there too. Text you type into a component inside your own header is the same on every page.
 
 You need permission to make synced sections to make your own header or footer. **Publish & Set as Header** also needs permission to edit Site Settings.
 
@@ -37,7 +39,7 @@ To pick another layout:
 To work on your own header, use **Make It My Own**, or **Edit Header** on a header of your own. The header opens right on your page:
 
 - A blue ring marks the header, and the rest of the page is dimmed with the note "Locked while you edit the header". Clicks on the page do nothing until you close the header.
-- Select a component in the header to change it in **Settings** and **Styles**. Drag new components from **Add** into the header.
+- Select a component in the header to change it in **Settings** and **Styles**. Drag new components from **Add** into the header. **Add** lists only components that fit in a header.
 - **Layers** lists only the header's components.
 - The top bar's **Publish** and edit-mode switch are off while the header is open. The header's own toolbar has **Publish & Set as Header** (or **Publish**, once it is your header) and **Close**. **Close** keeps your changes as a draft that visitors do not see.
 
@@ -61,7 +63,7 @@ Your header is published and every page shows it at the top, in one step. If som
 
 You can also ask an AI tool that you connect to WebNesting to build a header or footer and set it for you.
 
-Something must be published before a header or footer can be used. An empty one is refused, so your pages never show an empty header.
+Something must be published before a header or footer can be used. An empty one is not published, so your pages never show an empty header.
 
 ## See and change your own header in Site Settings
 

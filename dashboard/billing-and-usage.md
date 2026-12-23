@@ -54,7 +54,7 @@ Website bandwidth is the data one site sends to its visitors: its pages, picture
 - **Past the included bandwidth,** each extra GB is paid from your credits.
 - **With an Enterprise contract,** the first 10 GB of website bandwidth each month are free across your workspace. Each GB past that is billed after the month. A workspace on plans does not get these 10 GB.
 
-**Emails about a site's bandwidth.** The workspace owner gets an email for each of these, once for each site and month:
+**Emails about a site's bandwidth.** Everyone who manages billing gets an email for each of these, once for each site and month:
 
 | Email | When |
 |---|---|
@@ -160,7 +160,7 @@ If you cannot pay for the workspace, the notice tells you to ask someone who man
 
 WebNesting can pause part of your workspace for billing. The **Billing** page always says what is paused and how to turn it back on.
 
-- **Your videos, for a review.** WebNesting can pause your videos while it reviews your workspace. Your sites stay on. The Billing page then says "Video playback on your sites is paused while we review this workspace." Add a payment method with **Add Payment Method**, and the videos come back within a few minutes.
+- **Your videos, for a review.** WebNesting can pause your videos while it reviews your workspace. Your sites stay on. The Billing page then says "Video playback on your sites is paused while we review this workspace." Add a payment method with **Add Payment Method**, and the videos come back within a few minutes. If you already have a saved card, contact Support or add another payment method.
 
 A pause deletes nothing. During a pause you can still sign in and work in your dashboard. Each paused video shows a pause badge in **Files**. A site held at its bandwidth limit is a different stop: its pages do not open, but its files stay as they are, see [Website bandwidth](#website-bandwidth).
 
@@ -207,7 +207,7 @@ WebNesting can also set your own price for one plan, such as Marketing Growth, o
 
 ### Complimentary
 
-WebNesting can make your whole account complimentary for a period. During a complimentary month, your limits are not applied and nothing is drawn from your credits. Your plans still renew on the 1st: the invoice lists each plan and a **Complimentary account** line that takes it to $0, and nothing is charged to your card.
+WebNesting can make your whole account complimentary for a period. During a complimentary month, your limits are not applied and nothing is drawn from your credits. Your plans still renew on the 1st: the invoice lists each plan and a **Complimentary account** line that takes it to $0, and nothing is charged to your card. While your account is also complimentary next month, **Settings** > **Products** shows $0.00 for your plans, whatever you pick. The **Cost Calculator** shows the list prices, with a line that says nothing is charged for these plans.
 
 WebNesting can also make one product complimentary, such as Marketing, from a date. Your plan invoice then shows a **Complimentary Marketing** line for the days it covers, and you pay only for the rest.
 
@@ -220,15 +220,15 @@ With two or more paid plans, you also get the multi-product discount: your highe
 ### Credits from WebNesting
 
 - **Product credit** is a dollar amount for one product, such as $20 for Marketing. It pays that product's plan on your next invoices until it is used up or ends. It pays only for that product.
-- **Account credit** from WebNesting is added to your credit balance as prepaid credits. It works like credits you buy: it pays for use past your plans and it never expires. You see it on the **Billing** page with your balance, and the workspace owner gets an email that says how many credits were added.
+- **Account credit** from WebNesting is added to your credit balance as prepaid credits. It works like credits you buy: it pays for use past your plans and it never expires. You see it on the **Billing** page with your balance, and everyone who manages billing gets an email that says how many credits were added.
 
 **Given for days you already paid for.** WebNesting can give something from a date in the past, such as a complimentary period from the 16th. If you already paid a plan invoice for those days, the part you paid for them is added to your credit balance as prepaid credits. Nothing goes back to your card. If that plan invoice is not paid yet, its total goes down instead. If WebNesting then ends it early, the credits for the days it no longer covers come off your balance, as a line that starts "Ended early". Credits you already spent are not taken back.
 
 ### Where you see it
 
-The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. If you have an Enterprise contract, it also says when the contract starts or ends. **Your Plans** names a free period or a discount beside the plan it is for.
+The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. **Your unused days** is money you paid for an add-on that a bigger plan now includes; it comes off your next bill. When a bill used a part of a credit, its line says how much is left. A credit that is used up leaves the list. If you have an Enterprise contract, it also says when the contract starts or ends, which plans it includes and which of your products it does not. **Your Plans** names a free period or a discount beside the plan it is for.
 
-The **Usage** page has a **From WebNesting** section under **Usage This Period**. It lists what WebNesting gave your workspace for the month your date range ends in. For bonus units it shows how many you earned, used and have left, and when they end. WebNesting emails the workspace owner when something is given, and 7 days before it ends.
+The **Usage** page has a **From WebNesting** section under **Usage This Period**. It lists what WebNesting gave your workspace for the month your date range ends in. For bonus units it shows how many you earned, used and have left, and when they end. WebNesting emails everyone who manages billing when something is given, and 7 days before it ends.
 
 The Usage page shows counts, never money.
 
@@ -262,10 +262,12 @@ To use a code on a workspace you already have:
 
 1. Open the workspace, then **Settings** → **Plans & Billing**.
 2. On the **Billing** page, find **Promotion code** and click **Have a code?**
-![The Promotion code section with the Code box and Check code button](../images/dashboard/billing-and-usage-promotion-code.png)
+![The Promotion code section with the Code box and Check Code button](../images/dashboard/billing-and-usage-promotion-code.png)
 
-3. Type the code and click **Check code**. You see what the code gives you, for example "5,000 bonus Marketing emails a month for 3 months". Nothing is applied yet.
-4. Click **Apply to this workspace**. To try another code, click **Use a different code**.
+3. Type the code and click **Check Code**. You see what the code gives you, for example "5,000 bonus Marketing emails a month for 3 months". Nothing is applied yet.
+4. Click **Apply to This Workspace**. To try another code, click **Use a Different Code**.
+
+The code stays named under **Promotion code** while it gives you something, and your next renewal names it beside its discount.
 
 After you apply it, bonus units show on your **Usage** page. If the offer is a discount, it shows as its own line on your next plan invoice, after any discount from WebNesting. If the offer is account credit, it is added to your credit balance at once. When two offers apply to the same plan, you get the better one, unless the offer says it adds to others.
 

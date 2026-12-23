@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-12-21 12:50pm
+**Last verified:** 2026-12-23 1:20am
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -85,7 +85,7 @@ Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are m
 
 ## Where to find your theme
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
 
 ### Loud Paper
@@ -338,7 +338,7 @@ The theme joins **Your themes**. Nothing is added until you click **Add to This 
 
 - **A theme made from a theme your site doesn't have.** We keep its colors and fonts on top of Default, so it looks the same.
 - **A font that wasn't in the file.** A similar Google font stands in until you upload that font yourself.
-- **Settings WebNesting doesn't have yet.** We leave them out and name them.
+- **Settings WebNesting doesn't use.** We leave them out and name them.
 - **Ready-made sections.** A theme can come with its own sections. The upload says how many come with it, and they show in the builder's **Add section** window, under **Made for your site's design**, while that theme is on your site. Some sections use named Styles. When you add one on a site that has none of them, the site gets those Styles first. If one section doesn't work, we leave it out and name it. The rest still come in.
 - **A name your site already has.** The theme gets a number, such as "Bakery (2)". You can type another name.
 
@@ -358,15 +358,15 @@ The copy is separate: changing one doesn't change the other. Its fonts come alon
 
 Pick the type of header at the top of every page, and the type of footer at the bottom. Your pages and menus stay the same; only their arrangement changes. Everything else about your header and footer is in the builder: click the header or footer on a page and open **Settings**. See [Layouts and structure](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show).
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Header & Footer**.
 3. Under **Header**, find **Layout** and click one. Each one is drawn with your own site name and menu:
 
    - **Logo left** -- your logo on the left, your menu on the right.
-   - **Logo centered** -- your logo in the middle, with your menu split on both sides.
+   - **Menu split around the logo** -- your logo in the middle, with your menu split on both sides.
    - **Logo above menu** -- your logo on top, your menu in a row under it.
    - **Logo and menu button** -- your logo and a menu button. The menu opens in a side panel.
-   - **Menu on both sides** -- your menu on the left, your logo in the middle, your buttons on the right.
+   - **Menu left, logo centered** -- your menu on the left, your logo in the middle, your buttons on the right.
    - **Menu in the middle** -- your logo on the left, your menu in the middle, your button on the right.
    - **Three rows**: small links across the top, then your menu, your logo in the middle and your buttons, then a row of your shop categories. It suits an online store.
 ![The header Layout choices, each drawn with the site name, and the Glass header switch](../images/dashboard/themes-header-layouts.png)
@@ -390,7 +390,7 @@ On phones and small tablets, your menu sits behind a menu button. Visitors can o
 
 Some themes come with extra page backgrounds. Each one is a made design or picture, such as a screen of printed dots or a soft wash of ink. They stay quiet behind your text. A few move very slowly. Movement is an option, and you never have to use it.
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Header & Footer**.
 3. Under **Page background**, click one:
 
@@ -410,7 +410,7 @@ A page layout can have its own header or footer. This page then names those layo
 
 > **Tip:** If your header menu has no pages yet, the page says so and links to **Pages**, where you add pages to the header menu.
 
-You can also make your own header or footer. While it is in use, this page shows **Your own header** in place of the layout choices, with **Edit Header** and **Go Back to a Standard Layout**. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
+You can also make your own header or footer. While it is in use, this page shows **Your own header** in place of the layout choices, with **Edit on My Home Page** and **Go Back to a Standard Layout**. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
 
 The announcement bar is a part of your header. See [Announcement Bar](../website-builder/layouts-and-structure.md#announcement-bar).
 
@@ -442,9 +442,11 @@ Your site can use light backgrounds, dark backgrounds, or the same mode as each 
 
 In dark mode, a section with the theme color **Primary** or **Secondary** shows a deep tint of that color with the page's light text, so it does not outshine the rest of the page.
 
+When you change a color, the sections, buttons, alerts and code blocks that use it change too. The words on them turn lighter or darker when they need to, so people can still read them. A color you set yourself always stays.
+
 ### Picking a mode
 
-1. In the site menu, open **Settings** and click **Site Settings**.
+1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Color Mode**.
 3. Under **How your site looks**, pick one:
    - **Light** -- light backgrounds and dark text, for every visitor.

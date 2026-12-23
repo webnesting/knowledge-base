@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 4:02pm
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -47,7 +47,7 @@ To set an exact value instead, use the setting under the choices.
 Where the choices are:
 
 - **Typography**: **Font Family** (**Body font** or **Heading font**), **Font Size** (from **Small** to **XL**, with more sizes in the menu at the end of the row) and **Color** (your theme's brand colors and [extra colors](../dashboard/themes-and-customization.md#extra-colors), each by its name, then its page and text colors). For the weight, use the **Font Weight** buttons.
-- **Background**: **Color**, with the same colors from your theme. If the element has a photo behind it, **Overlay** under the layers puts a dark tint over the photo, so light text on top is easier to read. Click **Add overlay**, then pick **Light**, **Medium** or **Strong**. If your text is dark, click **Make the words light**: they stay light in dark mode too. **Remove overlay** takes the tint away.
+- **Background**: **Color**, with the same colors from your theme. If the element has a photo behind it, **Overlay** under the layers puts a dark tint over the photo, so light text on top is easier to read. Click **Add overlay**, then pick **Light**, **Medium** or **Strong**. If your text is dark, click **Make the words light**: the text stays light in dark mode too. On a section or a box, this sets **Theme color** to **Dark** in **Settings**, so the small labels, buttons and links inside turn light with the text. To go back, clear **Theme color**. On one screen size, or on a single text, only the plain text turns light, and the panel says so. **Remove overlay** takes the tint away.
 - **Spacing**: **Space inside** (the room between the element's edge and its content) and **Space around** (the room between the element and its neighbors), above the spacing diagram. Each sets all four sides. The numbers are the steps of your theme's spacing scale, from **0** (none) to **10**. The line under the row says the step's size, for example "Step 4 of 10 · 22px". Steps 6 to 10 are in the menu at the end of the row.
 - **Border**: **Corners** has **None**, **Subtle**, **Rounded**, **Extra round** or **Pill**.
 - **Box Shadow**: **None**, **Soft**, **Medium** or **Strong**.
@@ -180,7 +180,7 @@ Every number and text box in the **Styles** panel works like a design tool.
 - **Press the up or down arrow** to nudge a number by one step (for example 1px, or 0.1 for rem).
 - **Hold Shift** with the arrows for bigger steps (ten times as big), or **hold Alt** (Option on a Mac) for smaller steps (a tenth of a step).
 - **Scroll with the mouse wheel** over a box you are typing in to nudge it the same way. Hold Shift for bigger steps.
-- **Drag** a spacing value in the Spacing diagram, or a margin or padding handle on the page, to change it with your mouse. Hold Shift or Alt while you drag for bigger or finer steps. Press Esc while you drag to cancel.
+- **Drag** a spacing value in the Spacing diagram, or a margin or padding handle on the page, to change it with your mouse. The handles on the page are for a mouse; on a touch screen or with the keyboard, use the boxes in the panel. Hold Shift or Alt while you drag for bigger or finer steps. Press Esc while you drag to cancel.
 
 Each change is one step in your undo history. Press **Cmd+Z** (Ctrl+Z on Windows) once to undo the whole change, however you made it.
 
@@ -246,7 +246,7 @@ You can change the background color and text color of most elements.
 
 ### Using your theme's colors
 
-Next to each color swatch is a **Theme token** menu. It lists the colors your theme already has, each with a plain name such as **Primary color**, **Page background** or **Text on primary-color buttons**. The names sit in groups: **Main colors**, **Made from your main colors**, **Messages** and **Grays and neutrals**. Type in the search box to find one.
+Next to each color swatch is a **Theme color** menu. It lists the colors your theme already has, each with a plain name such as **Primary color**, **Page background** or **Text on primary-color buttons**. The names sit in groups: **Main colors**, **Made from your main colors**, **Messages** and **Grays and neutrals**. Type in the search box to find one.
 
 Pick a theme color instead of a color code. When you change the theme's colors later, every element that uses a theme color changes with it. A color a theme adds later shows up in the menu on its own.
 
@@ -674,7 +674,7 @@ Select a button to set the offsets for that place. The button for the place in u
 
 ### Sticky
 
-Under the offsets, **Sticky** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, then stay there while the section around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
+Under the offsets, **Sticky** keeps an element on screen as visitors scroll. **Stick at the top** makes the element scroll normally until it reaches the top of the screen, or your header when that stays in view, then stay there while the section around it scrolls past. It is great for section headers that should remain visible. On a section, **Hold its content for 1, 1.5, 2 or 3 screens** keeps the section's first block on screen for that long. See [Stick While Scrolling](animations-and-interactions.md#stick-while-scrolling).
 
 ![The Position section with a ring on the Sticky menu, set to Off](../images/website-builder/styling-elements-position.png)
 
@@ -800,7 +800,7 @@ Each rule shows as a block. The block's first lines say when it applies, for exa
 ### Conditions and states
 
 1. Click **Add a condition**.
-2. Choose the kind: **When a visitor asks for less motion** (see [Less Motion](#less-motion)), **@supports** (when the browser can do something), **@container** (when a parent is a certain size), **@media** (any other media query, such as print), **@layer**, **@scope**, **@starting-style**, or another rule typed in full.
+2. Choose the kind: **When a visitor asks for less motion** (see [Less Motion](#less-motion)), **When the browser can do something**, **When a parent is a certain size**, **Any other media query** (such as print), **In a cascade layer**, **Only inside a part of the page**, **The look it animates in from**, or **Another @rule, typed in full**. Behind most kinds stands the CSS word for it, such as **@supports**.
 3. Type the condition. The field shows an example. **When a visitor asks for less motion** needs no typing.
 4. To use it at one screen size only, pick that breakpoint first and keep **Only at** checked.
 5. Click **Add condition**. Type the rows into the new block.
@@ -857,7 +857,7 @@ What you type saves as a draft by itself. Visitors do not see it until you publi
 
 ### What is removed
 
-CSS that can load or run code is removed when it saves. This keeps your site safe. Under the editor, a yellow box lists each part removed and why. For example:
+CSS that can load or run code is removed when it saves. This keeps your site safe. Under the editor, a list with a warning sign names each part removed and why. For example:
 
 - `@import` -- it loads another style sheet from outside this field.
 - `</style>` -- it would end the style sheet early and let what follows run as page code.

@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-12-22 1:14pm
+**Last verified:** 2026-12-22 11:11pm
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
@@ -24,7 +24,7 @@ A new, empty page opens on a list of ready-made sections, right on the Canvas. T
 
 ![The ready-made section list on an empty page, with Show all 23 sections ringed](../images/website-builder/adding-components-start-new-page.png)
 
-To see them all, choose **Show all**. The **Add section** window opens (see [Add a Section](#add-a-section)). To start with an empty page and single blocks, choose **Build from blocks**. To take a section back, press the **Undo** arrow at the top of the builder.
+To see them all, choose **Show all**. The **Add section** window opens (see [Add a Section](#add-a-section)). To start with an empty page and single components, choose **Build from components**. To take a section back, press the **Undo** arrow at the top of the builder.
 
 The sections at the top of the list, under **Made for your site's design**, come with your site's theme. **More sections** take their colors and fonts from your theme too.
 
@@ -162,7 +162,7 @@ If the save does not work, the window keeps the name and type you entered. Try a
 
 A saved section is a copy. Changing it on one page never changes the other pages, and never changes the saved section. To keep one section the same everywhere you use it, choose **Keep in sync everywhere** in the **Save as section** window. That makes a [synced section](synced-sections.md). Its card says "Edits show on every page that uses it." The **Copy** card, which is the default, says "Each insert is its own copy. Changing one never changes the others."
 
-You cannot save the page content area itself, or a part of the page that holds it: the menu item is off and says "Pick a section on your page. The page content area cannot be saved." A section with an **HTML** block in it cannot be saved either, because an HTML block holds code.
+You cannot save the page content area itself, or a part of the page that holds it: the menu item is off and says "Pick a section on your page. The page content area cannot be saved." A section with an **HTML component** that has code in it can only be kept in sync: **Copy** is off and says "A copy can't hold the code of an HTML component." When you may not make a synced section, the menu item is off and gives the same reason.
 
 **Rename or delete a saved section:** in the **Add section** window, choose **Saved by you** and open the **⋮** menu in the top right corner of its picture.
 
@@ -230,12 +230,12 @@ Written content.
   - **Shape** is **Theme** (your theme's own corners), **Square**, **Rounded** or **Pill** (fully round ends).
   - **Hero** is the size for the main button at the top of a page: a tall, wide button with a large label.
   - Each size in the list is bigger than the one before it, also on a phone, where **Hero** is a little lower and narrower so two buttons can sit side by side.
-  - Under **Settings**, **Width** **Auto** keeps every button as wide as its words, on a phone too: two buttons stay side by side while they fit and drop to a second line only when they do not. **Full** fills the column.
+  - Under **Settings**, **Button width** **Auto** keeps every button as wide as its words, on a phone too: two buttons stay side by side while they fit and drop to a second line only when they do not. **Full** fills the column.
   - A button is always as tall as its own label, also in a column that is taller than its content. The weight of the label comes from your theme.
 - **Pricing table**: A row of plan cards. It starts with three plans.
   - For each one, type the **Plan name**, the **Price** (shown just as you type it, such as "$29" or "Free"; it can also hold a variable, as text can: type `{{` and a space, then pick one from the list), what it is **Per** (such as "per month"), and the features under **What is included** (use **Add feature** for more).
   - Change the button under **Buttons**. The button fills the width of the plan.
-  - To make it only as wide as its label, set **Width** to **Auto** under **Buttons**, then pick where it sits with **Alignment**.
+  - To make it only as wide as its label, set **Button width** to **Auto** under **Buttons**, then pick where it sits with **Alignment**.
   - Turn on **Highlight this plan** to raise one plan above the others with a colored edge.
   - A highlighted plan can show a short **Label** on its top edge, such as "Most popular". Leave it empty for no label.
   - To change how every plan looks, select the whole Pricing table and open **Pricing plans** in **Settings**.
@@ -369,29 +369,30 @@ Visual content.
   - A value you keep is used as written and does not follow later layout changes. Clear the box to go back to automatic.
 - **Frame** (Image and Video, in **Settings** under **Shape**): **None** shows the picture or video as it is. **Screen** puts it in a device-style frame with a thin border and a soft shadow. **Screen with glow** adds a soft glow in your accent color behind the frame. The glow never makes the page wider on a phone.
 - **Slideshow** -- A rotating set of images that transitions between slides.
-- **Video**: A video from your files. Under **Video file**, pick a video from **My media** or upload one there, then pick a shape.
+- **Video**: A video from your files. Under **Video file**, pick a video from **My Media** or upload one there, then pick a shape.
   - A link to YouTube or Vimeo does not play. If the component still has an old link, your page shows no video there.
   - The settings panel shows the address, so you can find that video, upload it and pick it.
   - Under **More options** you can add a cover image, round the corners, set a **Frame**, and set whether it plays on its own, repeats, shows the player controls, and where it starts.
   - A visitor who prefers less motion never sees it play on its own.
   - When **Play on its own** is on, **Only while on screen** pauses the video once it scrolls out of view and plays it again when it returns.
   - A visitor who pauses it stays in charge: it does not restart.
-  - Turn off **Show the player controls** and the video shows one small pause button instead.
-- **Video background**: A looping video behind your headline, text and buttons, such as at the top of a page.
-  - Add it, then drop a heading, text or a button inside it. Under **Video file**, pick a video from **My media**.
+  - Turn off **Show the player controls** and the video shows one small pause button while it plays. Before it plays, the cover has one play button.
+  - A 1:1 or 9:16 video stops at about the height of a computer screen and sits in the middle of its column.
+- **Video background**: A looping video behind your headline, text and buttons, such as at the top of a page. It fills the width of the page. Change that under **Width**.
+  - Add it, then drop a heading, text or a button inside it. Under **Video file**, pick a video from **My Media**.
   - A link to YouTube or Vimeo does not play here either.
   - Pick a **Cover image**: it shows while the video loads, if the video cannot play, and for every visitor who prefers less motion.
   - Choose the **Height**, then the **Color over the video** (**Dark**, **Light**, **Primary** or **Secondary**) and **How strong** it is, from 0 to 100, so your text stays easy to read.
   - The text turns light or dark to match the color.
   - Under **More options**, **Keep in view** says which part of the video stays on screen when it is cropped on a narrow screen: 0 is the left edge (or the top) and 100 is the right edge (or the bottom).
   - A number that is not a whole number from 0 to 100 is not accepted: the field tells you what to type.
-  - The video has no sound and no controls, so a visitor cannot turn sound on.
+  - The video has no sound. A small pause button in the bottom corner lets a visitor stop it. You choose the corner, or one button for the whole page, under **Pause buttons** in the page's settings.
   - Keyboard users and screen readers skip it, and your text and buttons stay clickable above it.
   - A visitor who prefers less motion is never sent the video and sees the cover image.
   - In the editor the video never plays: you see the cover image. It is in the **Media** group of the **Add** panel.
 - **Embed a page**: Shows another page of your own site inside a frame, such as a pricing page, so you build it once and show it in more than one place. Under **Page address**, type the address of a page on your site, starting with a single `/` (for example `/pricing`). The field refuses a link to another website and tells you what to type. Set the **Height** in pixels, from 50 to 4000. A number outside that range changes to the nearest one, and the field says so. **Load when on screen** is on by default, so the page in the frame loads when a visitor scrolls near it and a page with several frames opens quickly. Turn it off to load the frame with the rest of the page. Turn on **Fit the page** to make the frame as tall as the page inside it, so the frame has no scroll bar of its own. The **Height** then holds the space until the page loads. It also stays the height of a page with a part that is as tall as the screen, because such a part has no height of its own. Under **More options**, **Title for screen readers** names the frame for visitors who use a screen reader. In the editor the frame is a box with the page's name and address, and the page itself does not load. It is in the **Media** group of the **Add** panel.
 - **Animation (Lottie)**: A light animation that plays on your page, such as an animated icon or a check mark.
-  - Pick a `.json` or `.lottie` animation file from **My media**. Upload it there first if it is not there yet.
+  - Pick a `.json` or `.lottie` animation file from **My Media**. Upload it there first if it is not there yet.
   - A block that used a link from another website shows nothing on your published page until you pick a file.
   - The editor shows the old address, so you know which animation it was. Pick a **Shape**: **Match it** uses the animation's own shape.
   - Under **More options**, turn **Play when it scrolls into view** and **Repeat** on or off, and set the **Speed** (from 0.25 to 4, where 1 is normal).
@@ -404,10 +405,10 @@ Visual content.
   - Your **Caption** shows under the map, and a screen reader reads it as the map's name.
   - Type your address under **Address for directions** to add a "Get directions" link, which opens a map app in a new tab. Leave it empty for no link.
   - Under **More options**, pick a **Shape**: 16:9, 4:3, 1:1 or 9:16.
-  - A caption over 200 characters or an address over 300 characters is not accepted. Each place you settle on adds two pictures of the map, light and dark, to the **Maps** folder in **My media**. Visitors see the picture until the map itself loads.
+  - A caption over 200 characters or an address over 300 characters is not accepted. Each place you settle on adds two pictures of the map, light and dark, to the **Maps** folder in **My Media**. Visitors see the picture until the map itself loads.
   - The map always shows "© OpenStreetMap contributors", because the map data's license asks for it.
 - **3D model**: A 3D object your visitor can turn, such as a product or a vase.
-  - Under **3D model file**, pick a `.glb` file from **My media**. Upload it there first if it is not there yet.
+  - Under **3D model file**, pick a `.glb` file from **My Media**. Upload it there first if it is not there yet.
   - Under **Cover picture**, pick the picture that shows before the model loads. Pick a **Shape** for the box.
   - Under **Describe it for screen readers**, type what the model is.
   - On your page a visitor sees the cover and a **View in 3D** button. The model loads when they press it. They drag to turn it, or use the arrow keys.
@@ -417,7 +418,7 @@ Visual content.
 - **Post card**: A social post shown as a card, for a post you want to quote on your page.
   - The card loads nothing from the social network. You type the words and pick the media yourself. Choose the **Network**, or **Another site**.
   - Type the **Post** words, the **Name** and the **Handle**, pick the poster's **Photo**, and set the **Date**.
-  - Under **Picture or video**, pick a file from **My media**. With a video, the picture is its cover.
+  - Under **Picture or video**, pick a file from **My Media**. With a video, the picture is its cover.
   - Paste the address of the original post under **Link to the original post**.
   - The card shows "View on" and the network's name, and the link opens in a new tab. The address must start with https:// or http://. With no photo, the card shows the poster's initials.
   - If you delete a picked file, make it private in your media, or the virus scan holds it back, the card shows without it, and the editor says why a picture or video is missing.
@@ -430,7 +431,7 @@ Visual content.
   - If you delete the file, make it private in your media, or the virus scan holds it back, nothing shows on your published page, and the editor shows a note that says why. It is in the **Media** group of the **Add** panel.
 - **Podcast episodes**: A list of the newest episodes of your podcast, each with its title, its date, a short text and a player.
   - You add the episodes yourself.
-  - Under **Episodes**, choose **Add episode**, type a title, pick the audio file from **My media** and, if you like, set a date and a short text. An episode with no audio file is left out.
+  - Under **Episodes**, choose **Add episode**, type a title, pick the audio file from **My Media** and, if you like, set a date and a short text. An episode with no audio file is left out.
   - An episode with a later date stays off your page and out of the feed until that day starts on your site's clock.
   - Under **Show details**, set the podcast's name, author, contact email, category and cover picture, and write a few lines about it.
   - Spotify sends a code to the contact email to check that the show is yours.
@@ -467,7 +468,7 @@ Visual content.
 
 Blocks a visitor can click or open.
 
-- **Button** -- A clickable button linking to another page, a section of your site, or an external website. Under **Width**, choose **Auto** (the button is as wide as its label, and the default), **Full** (the button fills the row) or **Full on phones** (full width on a phone, label width on larger screens). A group of buttons shares one choice. Buttons you placed before keep their look, because **Auto** is how they always showed.
+- **Button** -- A clickable button linking to another page, a section of your site, or an external website. Under **Button width**, choose **Auto** (the button is as wide as its label, and the default), **Full** (the button fills the row) or **Full on phones** (full width on a phone, label width on larger screens). A group of buttons shares one choice. Buttons you placed before keep their look, because **Auto** is how they always showed.
 - **File download** -- A button that gives visitors a file from your media, such as a menu, a price list or a brochure.
   - Under **File**, choose **Choose from My Media** and pick any file, or upload one in the media window.
   - Type the **Button text**, or leave it empty to use the file's name.

@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-22 3:08pm
+**Last verified:** 2026-12-22 11:11pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -427,7 +427,7 @@ To animate how a caption appears, select the card, open the **Styles** panel, pi
 Use the **Video** component:
 
 1. Add a **Video** from the **Media** group in the **Add** panel.
-2. In its settings, under **Video file**, pick a video from **My media**, or upload one there. A video can be up to 100 MB.
+2. In its settings, under **Video file**, pick a video from **My Media**, or upload one there. A video can be up to 100 MB.
 3. Pick a **Shape**. Under **More options**, pick a **Cover image** if you want one.
 
 To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image**. The address of a YouTube or Vimeo page does not work there.
@@ -473,7 +473,7 @@ Select the component and click **?** on its toolbar to see:
 - What can look different in the editor than on your site: rules for screen width measure the component, not the whole window; a widget pinned to a corner of the window shows in a corner of the component; and a pop-up from the code stays inside the component.
 - Who can change the code.
 
-**Height.** The component grows to fit its code. If a widget keeps growing, the editor stops it at the height of your screen. To set the height yourself, open the component's settings and set **Height** to **Fixed**, then enter the height in pixels.
+**Height.** The component grows to fit its code. If a widget keeps growing, the editor stops it at the height of your screen. To set the height yourself, open the component's settings and set **Height** to **Fixed**, then enter the height in pixels. Your published page uses the same height. Code that is taller scrolls inside the component.
 
 #### Who can change the code
 
@@ -482,12 +482,12 @@ Code in an HTML component runs for every visitor to your site, so only team memb
 - Without the permission, you can still add, move and style an HTML component, and you see its code run. There is no **Edit Code** button, and a double-click says: "Only people with the Custom Code permission can change this code."
 - In the code editor, the **Tab** key adds an indent. To leave the editor with the keyboard, press **Esc**, then **Tab**. Press **Esc** twice to close the editor.
 - If you can change the code, the link "Manage who has it in Permissions" under **?** opens the page where you choose who else has the permission.
-- When you copy and paste an HTML component, or duplicate it, the copy gets the code only if you have the permission. Otherwise the copy is empty.
+- When you copy and paste an HTML component, or duplicate it, the copy gets the code only if you have the permission. Otherwise the copy is empty, and a message says so.
 - Changing another block into an HTML component starts it empty.
 
 #### Earlier versions of the code
 
-In the code editor, **History** keeps the last 50 versions of the component's code, newest first. Click a version to see who changed it, when, and its code. To put an earlier version back, click **Restore**, read the review, then click **Restore to Draft**. The component gets the code from that version. It goes live the next time you publish the page. Only people with the Custom Code permission can restore a version.
+In the code editor, **History** keeps the last 50 versions of the component's code, newest first. **Live** marks the version your visitors see, and **Live · your draft** says that your draft is the same version. Click a version to see who changed it, when, and its code. To put an earlier version back, click **Restore**, read the review, then click **Restore to Draft**. The component gets the code from that version. It goes live the next time you publish the page. Only people with the Custom Code permission can restore a version.
 
 > **Tip:** If an embedded element does not look right, check that you copied the complete embed code. Most embed codes start with `<iframe` or `<script` -- make sure you have the entire snippet.
 
@@ -545,7 +545,9 @@ Logic decides who sees an element. A rule shows or hides it, and versions show e
 8. Above the conditions, choose **All are true** or **Any is true**.
 9. Save, then publish.
 
-Until a condition is complete, a line under it says what it still needs. The rule does nothing until then.
+Until a condition is complete, a line under it says what it still needs. A new rule does nothing until then. When you change a rule that already works, the old rule counts until the change is complete, and a line says so.
+
+In **Layers**, a small branch icon marks each component that has a rule.
 
 To remove the rule, click **Remove rule** under the conditions. The element is then always shown.
 
@@ -559,14 +561,14 @@ A group lets one rule mix "and" with "or". For example, a banner can show to sig
 4. At the top of the group, choose **All are true**.
 5. Above all the conditions, choose **Any is true**.
 
-The whole group counts as one condition of the rule. A group can't hold another group. A rule holds up to 10 conditions, counting the ones in groups. To remove a group, click its bin icon.
+The whole group counts as one condition of the rule. A group can't hold another group. A rule holds up to 10 conditions, counting the ones in groups. At the limit, the panel says so. To remove a group, click its bin icon.
 
 A rule can check:
 
 - **Link value**: the part after the `?` in a link. In `example.com/?utm_content=ad_c`, the name is `utm_content` and the value is `ad_c`. Ad platforms add these to the links in your ads.
 - **Visitor**: whether the visitor is **Signed in** or **Signed out** of your site.
 - **Date and time**: whether the time now **is after** or **is before** a date and time in your site's time zone. For a date range, such as a holiday sale, use two conditions with **All are true**.
-- **Page value**: a value of the page, such as `page.title`, or of a collection entry, such as `item.price`. A rule can't check a visitor's own details, because one visitor's details must not decide what other visitors see.
+- **Page value**: a value of the page, such as `page.title`, or of a collection entry, such as `item.price`. As you type, the builder offers the names this page has, and it tells you when a name does not exist. An item value works only on a component inside the list. On the component that holds the list, it has no entry to read. A rule can't check a visitor's own details, because one visitor's details must not decide what other visitors see.
 - **Collection**: whether a collection **has entries**, **has no entries**, or has more or fewer than a number. For example, show "Upcoming events" only when the Events collection has entries.
 
 Text comparisons ignore capital letters, so **starts with** `ad_c` also matches `AD_C_video`.
@@ -582,7 +584,7 @@ Text comparisons ignore capital letters, so **starts with** `ad_c` also matches 
 
 A visitor sees the first version whose rule matches. When no rule matches, the visitor sees the default version, which is the version with no rule. Search engines always see the default version.
 
-The canvas shows one version at a time. To see every version in a list, select the **Versions** box that holds them. Each line says what decides that version. Click a version's eye icon to show it on the canvas, or its pencil icon to edit it. A rule on the **Versions** box shows or hides every version.
+The canvas shows one version at a time. To see every version in a list, select the **Versions** box that holds them. Each line says what decides that version. Click a version's eye icon to show it on the canvas, or its pencil icon to edit it. The pencil also shows that version on the canvas. A rule on the **Versions** box shows or hides every version.
 
 ### Check what a visitor sees
 
@@ -597,7 +599,7 @@ The canvas shows every element so you can edit it. To see the page the way a vis
 
 Click **Reset** to go back to a plain preview.
 
-> **Note:** If an element's rule is incomplete or no longer works, your live site hides that element. Open its **Logic** settings to fix the rule.
+> **Note:** If an element's rule no longer works, for example because its collection was deleted, your live site hides that element. Open its **Logic** settings to fix the rule.
 
 ---
 

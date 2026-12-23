@@ -1,6 +1,6 @@
 # Set up email on your own domain
 
-**Last verified:** 2026-12-22 1:00pm
+**Last verified:** 2026-12-23 1:20am
 
 This guide helps you choose how your Helpdesk and Marketing email work with your own domain, for example `support@example.com`. It lists the steps in order and says what to do when setup does not finish.
 
@@ -30,9 +30,9 @@ You can combine these. A common setup uses a subdomain for support mail and a ve
 ## Steps
 
 1. Open your workspace, then **Settings** > **Email**.
-2. Select **+ Add Inbox**. The first time, the button reads **+ Add My First Inbox**.
+2. Select **+ Add Inbox**. The first time, the button reads **+ Add My First Inbox**. To keep the WebNesting address you already have, select **Set Up This Address** instead; the next steps are then not needed.
 
-![The Email settings page the first time, with the Add My First Inbox button and three quick paths](../images/getting-started/email-for-your-domain-first-run.png)
+![The Email settings page the first time, with the Add My First Inbox button and three quick paths: Set Up This Address, Connect Gmail and Set Up Your Subdomain](../images/getting-started/email-for-your-domain-first-run.png)
 
 3. Under **What is it for?**, pick **Helpdesk** for support mail. Pick **Marketing** for an address that only sends campaigns.
 4. Type a **Display name**. Customers see it beside your address, for example "Acme Support".
@@ -43,7 +43,7 @@ You can combine these. A common setup uses a subdomain for support mail and a ve
 6. Under **How does mail arrive?**, pick one choice from the table above: **Forwarding**, **Gmail**, **Your own subdomain** or **Another mail server**. **Forwarding** is picked for you. You cannot change this choice later; to use another way, add another inbox. You may not see **Gmail** yet: it waits for Google's approval.
 7. With **Forwarding** or **Another mail server**, the form asks **How do answers go out?** Pick **WebNesting address** or **Your own domain**. With **Forwarding** you may also see **Your own Gmail address**. It sends replies from your Google Workspace address, and WebNesting cannot read your mail. See [Reply from your own Gmail address](../dashboard/helpdesk.md#reply-from-your-own-gmail-address).
 
-![The mail choices, with Your own subdomain picked and its note about the MX record](../images/getting-started/email-for-your-domain-where-mail-arrives.png)
+![The mail choices, with Your own subdomain picked, the Subdomain box and a note about the DNS record](../images/getting-started/email-for-your-domain-where-mail-arrives.png)
 
 8. Select **Save Inbox**. A Marketing sender shows **Save Sender** instead.
 9. If the screen shows **DNS records**, add them at your DNS provider. Copy each **Name** and **Value** from the list. Never type them from memory.

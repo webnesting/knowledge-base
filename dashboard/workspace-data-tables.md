@@ -1,8 +1,8 @@
 # Workspace data tables
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-23 1:20am
 
-Your workspace keeps its own set of tables, separate from the ones inside each website. They hold the information your products share -- your contacts, your support tickets, your tasks and projects, your marketing campaigns. You will find them under **Settings → Database**. The page is titled **Database Tables**.
+Your workspace keeps its own set of tables, separate from the ones inside each website. They hold the information your products share -- your contacts, your support tickets, your tasks and projects. You will find them under **Settings → Database**. The page is titled **Database Tables**.
 
 Two things happen on this page:
 
@@ -23,7 +23,7 @@ The list shows every table in your workspace:
 | **Group** | Which group or product the table belongs to, or a dash if it is not in one |
 | **Columns** | How many of your own fields you have added to it |
 
-![The workspace Database Tables page listing Contacts, Marketing Campaigns, Helpdesk Tickets, Internal Docs, Projects and Tasks, with the Create Table button circled in orange](../images/dashboard/workspace-data-tables-table-list.png)
+![The workspace Database Tables page listing Contacts, Helpdesk Tickets, Internal Docs, Projects and Tasks, with the New Table button circled in orange](../images/dashboard/workspace-data-tables-table-list.png)
 
 Use **Filters** to narrow the list by **Kind** (all tables, in a group, or not in a group), **Has columns** and **Group**.
 
@@ -59,7 +59,7 @@ To remove a field, open the same **Columns** screen, click the field to open it 
 When the information you want to keep does not belong on a contact, a ticket or a task, make a table for it -- a supplier list, a stock list, a register of equipment.
 
 1. Go to **Settings → Database**.
-2. Click **+ Create Table**.
+2. Click **+ New Table**.
 3. Enter a **Display Name** -- what you will see in menus and lists, like "Suppliers".
 4. Add a **Description** if it helps your team know what belongs in it.
 5. Optionally pick a **Group** to keep it with related tables (see below).

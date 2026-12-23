@@ -1,6 +1,6 @@
 # Account security
 
-**Last verified:** 2026-12-20 6:54am
+**Last verified:** 2026-12-22 11:11pm
 
 Your WebNesting account is the key to everything you build. This guide walks you through signing in, protecting your account, and what to do if something goes wrong.
 
@@ -151,7 +151,7 @@ If you want to update your password, you can do so from your account security pa
 5. If you connected an AI tool to your account, the box **Also disconnect my AI tools** is on. Turn it off to keep your tools connected.
 6. Select **Update Password**.
 
-Your new password must be at least 8 characters long. It must differ from the password you use now.
+Your new password must be at least 8 characters long. It must differ from the password you use now. WebNesting refuses the most common passwords, such as "password123", and your own email address. A password you already have keeps working.
 
 When you change your password, WebNesting signs you out on every other device. The device you changed it on stays signed in.
 
@@ -206,7 +206,7 @@ You can turn on one or both methods. With both on, you choose which one sign-in 
 
 ![The Two-Factor Authentication status with the Set Up Authenticator App and Turn On Email Codes buttons](../images/dashboard/account-security-two-factor.png)
 
-### How to Turn On 2FA with an Authenticator App
+### How to turn on 2FA with an authenticator app
 
 1. Sign in to your account.
 2. Open the **Security** page (avatar > **Manage Account** > **Security**).
@@ -233,7 +233,7 @@ Any authenticator app will work. Here are some popular free options:
 - **Microsoft Authenticator** (iPhone and Android)
 - **Authy** (iPhone, Android, and Desktop)
 
-### How to Turn On 2FA with Email
+### How to turn on 2FA with email
 
 1. Sign in to your account.
 2. Open the **Security** page.
@@ -265,7 +265,7 @@ If you have both methods on, you will see a link to switch between them. For exa
 
 > **Tip:** If your email code doesn't arrive, select **Send a New Code** below the form to get a fresh one.
 
-### Choosing Which Method Comes First
+### Choosing which method comes first
 
 With both the authenticator app and email codes on, you can choose which one sign-in asks for first.
 
@@ -462,6 +462,8 @@ If you can't remember your password, you can reset it by email.
 
 The sign-in page opens. Sign in with your new password.
 
+A reset link works once, within one hour. If you open one that was used or is too old, the page says so. Select the button on that page to get a new link.
+
 A reset signs you out on every device and disconnects every AI tool. If you think someone got into your account, this is the one thing to do first. If the sign-in page says that an AI tool is still connected, sign in and disconnect it in **Connected Apps**.
 
 > **Tip:** The reset link is sent to the email on file for your account. If you don't see it within a few minutes, check your spam or junk folder. If you still can't find it, make sure you are entering the same email address you used to create your account.
@@ -475,7 +477,7 @@ One account gets at most 5 reset emails an hour, so nobody can fill your inbox w
 Here are some simple things you can do to protect your WebNesting account:
 
 - **Turn on 2FA.** This is the single best thing you can do to secure your account. Even one method (app or email) makes a big difference.
-- **Use a strong, unique password.** Avoid short passwords or ones you use on other sites. A good password is at least 8 characters and includes a mix of letters, numbers, and symbols.
+- **Use a strong, unique password.** Avoid short passwords or ones you use on other sites. A good password is at least 8 characters and includes a mix of letters, numbers, and symbols. WebNesting refuses the most common ones.
 - **Don't share your password.** If someone else needs access to your site, add them as a team member with their own account instead of sharing your login.
 - **Log out on shared devices.** If you sign in from a computer that other people use, always log out when you are done.
 - **Keep your email secure.** Your email is used for password resets and email-based 2FA codes. If your email account is compromised, your WebNesting account could be at risk too.

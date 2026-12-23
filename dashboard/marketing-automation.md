@@ -1,6 +1,6 @@
 # Marketing automations
 
-**Last verified:** 2026-12-20 4:53am
+**Last verified:** 2026-12-23 1:55am
 
 Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -104,10 +104,10 @@ Sends an email to the contact using one of your saved email templates.
 
 - Choose which email template to send.
 - The email goes to the contact who is currently in the automation.
-- Make sure you have created the email template before adding this step.
+- Make sure you have created the email template before adding this step. The automation does not start while the template has no design.
 - Add your **Company Name** and **Company Address** in **Marketing > Settings > Email Footer** first. Anti-spam law requires them in every marketing email.
 
-If either one is missing, automation emails are on hold. The automation page says "Automation emails are on hold. Add your Company Name and Company Address in Marketing settings." with an **Open Marketing settings** link. You also get one notification a day about it. A contact on a **Send Email** step waits on that step; the email is never skipped. It goes out a few minutes after you save both settings, and the automation goes on from there.
+If either one is missing, automation emails are on hold. The automation page says so and names what is missing, with an **Open Marketing settings** link. You also get one notification a day about it. A contact on a **Send Email** step waits on that step; the email is never skipped. It goes out a few minutes after you save what is missing, and the automation goes on from there.
 
 ### Wait
 
@@ -116,6 +116,7 @@ Pauses the automation for a set amount of time before moving to the next step.
 - Choose the **Delay** and its **Unit**: minutes, hours, days, or weeks.
 - Use delays between emails to avoid overwhelming contacts with too many messages at once.
 - For example, wait 3 days between a welcome email and a follow-up.
+- Automations run every five minutes, so a wait of a few minutes can end up to five minutes later.
 
 ### Condition
 
@@ -228,7 +229,10 @@ When you are ready for an automation to start running:
 
 1. Open the automation.
 2. Switch its status from **Paused** to **Active**.
-3. The automation will start processing new trigger events immediately.
+3. If a step is not finished, a message names it, for example a **Send Email** step with no template. Finish the step, then switch to **Active** again.
+4. The automation will start processing new trigger events immediately.
+
+Automations run every five minutes, and each run moves a person one step forward. So a flow of three steps with no wait takes up to 15 minutes. While an automation is **Active**, you cannot save a change that leaves a step unfinished. Pause it first, or finish the step.
 
 Contacts who triggered the event before the automation was activated will not be enrolled retroactively -- only new trigger events are processed.
 
@@ -289,14 +293,16 @@ You can edit an automation at any time -- add steps, remove steps, change the tr
 You can see how many contacts are in an automation and how many have finished.
 
 1. Open the automation you want to check.
-2. Look at **Enrollment Summary** on the Details tab, which shows:
-   - **Currently Enrolled**: people who are going through the automation now.
+2. Look at **People** on the **Details** tab, which shows:
+   - **In Progress**: people who are going through the automation now.
    - **Completed**: people who have finished all the steps.
-   - **Total**: everyone who has entered.
+   - **Left Early**: people who left before the last step.
 
-![The Enrollment Summary with Currently Enrolled, Completed and Total](../images/dashboard/marketing-automation-enrollment-summary.png)
+Below the numbers, a list shows each person in progress: their **Step**, their **State** and their **Next Step**, the time it runs. **State** says **Goes on**, **Waits for email allowance**, **Waits for consent** or **Stopped**.
 
-A draft automation shows no summary until you turn it on.
+![The People section with In Progress, Completed and Left Early, and the list of people in progress](../images/dashboard/marketing-automation-enrollment-summary.png)
+
+A draft automation shows no **People** section until you turn it on.
 
 > **Tip:** Check your enrollments regularly when you first launch an automation. This helps you spot any issues early, like contacts getting stuck on a step or not entering the automation as expected.
 

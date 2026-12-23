@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-20 4:27am
+**Last verified:** 2026-12-23 1:20am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -41,9 +41,9 @@ Marketing, Helpdesk, Tasks and the API have three paid plans each.
 
 A new site has no plan, and its plan costs $0 while you build. It has unlimited pages, 500 MB of storage and 500 MB of bandwidth each month. Only your **Preview** and **Share** links use that bandwidth. Past 500 MB, a share link shows the "temporarily unavailable" page until the 1st or until the site goes live. The site has no public address yet. The usage page calls it "Not published: building free".
 
-Pick a plan when the site is ready. **Go Live** on the Sites page lists Starter, Growth, Pro and Business. It shows the exact price first: the amount you pay now for the rest of this month, then the monthly price on the 1st. With no card saved yet, the window says so instead and has **Open Billing**, where you add one. Choose **Next**, tick two boxes to agree, then choose **Subscribe With Obligation to Pay** to charge your card. Then WebNesting sets up the site on its `webnesting.site` address. If your bank asks you to confirm the payment, the site goes live as soon as the payment goes through. A member who cannot manage billing sees "Ask a workspace owner to put this site live." After an owner approves, the window says so, and **Go Live** puts the site live and charges the card on file.
+Pick a plan when the site is ready. **Go Live** on the Sites page lists Starter, Growth, Pro and Business. It shows the exact price first: the amount you pay now for the rest of this month, then the monthly price on the 1st. With a promotion, a discount or a credit on your account, it takes that off the amount you pay now and names your real next bill under the plans. With no card saved yet, the window says so instead and has **Open Billing**, where you add one. Choose **Next**, tick two boxes to agree, then choose **Subscribe With Obligation to Pay** to charge your card. Then WebNesting sets up the site on its `webnesting.site` address. If your bank asks you to confirm the payment, the site goes live as soon as the payment goes through. A member who cannot manage billing sees "Ask a workspace owner to put this site live." After an owner approves, the window says so, and **Go Live** puts the site live and charges the card on file.
 
-**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. A plan you paid for a year ahead stays live to the end of that paid year instead, with no more billing. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary. A site that is offline but still has its plan shows the plan's name, for example "Offline · Growth plan", instead of "Building free". **Go Live** puts it live again on that plan and charges nothing.
+**Take Offline** works on the monthly cycle. The site stays live, and its plan stays billed, until the end of the current month. Then the site goes offline and its plan ends. If you chose to show your Coming Soon page until then, the site's card says so. A plan you paid for a year ahead stays live to the end of that paid year instead, with no more billing. Its extra module slots stop billing then too. Until the end of the month you can choose **Keep It Live**. To put the site live again afterwards, use **Go Live** and agree to a new price summary. A site that is offline but still has its plan shows the plan's name, for example "Offline · Growth plan", instead of "Building free". **Go Live** puts it live again on that plan and charges nothing.
 
 Within 14 days after the first charge at a new, higher price, **Take Offline** works differently. The site goes offline at once, and its plan and module slots end. We refund the unused part of the period you paid for, counted from the moment you confirm. The window shows the amount before you confirm. See [Cancel a plan](#cancel-a-plan).
 
@@ -157,7 +157,7 @@ The row then shows a chip with the days left, such as "Trial · 9 days left".
 - **If the charge fails:** The product turns off the same day. There is no grace period, and we do not try the charge again. You owe nothing for the trial. Your data stays saved for 30 days, then we delete it. Buy the product within that time to get it back.
 - **If your billing address is outside the United States:** The window reads "Not available in your country yet" in place of the terms, and shows no **Add a Card** button. For now, free trials are only for billing addresses in the United States. See [Where paid plans are available](#where-paid-plans-are-available).
 - **Upgrade any time:** Choose a paid plan or add a feature, and the trial ends that day. The free days you have left are lost. We then charge the plan you choose for the days left in that month. You see and confirm that charge first, and the window says how many free days you lose. If your bank still has to confirm that payment when the trial ends, the trial waits for it. Once you pay, the product stays on with its data.
-- **Limits:** A Helpdesk trial includes 93 answered tickets. A ticket counts once, when you first answer it. A Marketing trial sends at most 500 emails in total. At a limit, that part of the product stops until you upgrade. A trial never charges extra usage. Reaching a limit does not end the trial or stop the charge on its last day. To stop the charge, cancel the trial.
+- **Limits:** A Helpdesk trial includes 93 answered tickets. A ticket counts once, when you first answer it. A Marketing trial sends at most 500 emails in total. At a limit, that part of the product stops until you upgrade. The product's Overview, Billing and Usage tell you when that happens. A trial never charges extra usage. Reaching a limit does not end the trial or stop the charge on its last day. To stop the charge, cancel the trial.
 - **One trial for each product and person:** Trials are for new customers of a product. A workspace gets one trial of each product, also when its owner changes. We also check the saved card and the workspace owner's email address. If either was used for a trial of that product in any workspace, there is no second trial. Two spellings of one mailbox, such as `you+test@example.com` and `you@example.com`, count as one address. We keep the check of the card and the address for 3 years after the trial ends, then delete it. A workspace that paid for the product before gets no trial. A workspace that already gets everything free has no trial.
 - **If your saved card cannot start the trial:** The window says why. The card was used for a trial of this product before, we cannot check it, or it has no billing country. If another saved card can start the trial, select **Use** and that card's name. That card then becomes the default for the whole workspace. You can also select **Add Another Card**.
 - **The email when the trial starts:** It goes to every member with billing rights and to the member who started the trial. It has a PDF attached. The PDF holds the terms you accepted, in the language you read them in. If you live in the EU (its outer regions too, such as Réunion and Åland) or the UK, it also holds the withdrawal information and a model form for withdrawing from the contract. Keep it. Every trial email ends with a way to write to us, a link to the trial on **Billing** where you can cancel, and the name of the seller.
@@ -260,7 +260,7 @@ A site on a paid plan can show a small "Powered by WebNesting" link at the botto
 - **The link shows at once.** Your 5% starts with your next bill. When you turn it on in **Go Live**, the 5% starts with your first bill.
 - **The 5% comes off the site's plan only.** Add-ons and credits stay at full price. A site on a special price gets 5% of that price.
 - **Turn it off** with the same checkbox. The link and the 5% both end with your next bill.
-- **Keep the link visible.** We check it on the last day of each month. If visitors cannot see it, that month's bill has no 5% off for that site, and we email you the reason. Fix the link and we check again the next month.
+- **Keep the link visible.** We check it on the last day of each month. If visitors cannot see it, that month's bill has no 5% off for that site, and we email the workspace owner the reason. Fix the link and we check again the next month.
 
 ### Storage is shared
 
@@ -277,7 +277,7 @@ All your storage is one pool for the whole workspace. It is the storage of each 
 - **If a price goes up:** Everyone who can manage billing gets a bell entry, an email and a phone or browser push. The message names the old and new price and the date of your first bill at the new price, at least 30 days away. A second email comes about 28 days before the new price starts, and at least 10 days before it (15 for a yearly plan). If you cancel within 14 days after the first charge at the new price, we refund the unused part of the period, counted from the moment you confirm. See [Cancel a plan](#cancel-a-plan). It gives the last day to cancel, a **Review or Turn Off** link and our support address. We charge the new price only after that email went to at least one person who can manage billing. If it cannot reach anyone in time, the new price starts one renewal later, and both messages come again. You pay the old price until then. If your own price stays the same, for example because you have a special price, you get no message. To stop the item first, follow the link in the message. Losing the multi-product discount, when you turn a product off, changes your total on the next 1st with no 30-day wait.
 - **If a usage price goes up, or a plan loses something:** The same two emails come when the price of a usage charge goes up, or when a plan or add-on loses a feature, a module slot or part of its allowance. A usage price email reaches every workspace whose plan or add-on can use that charge, even one that has not used it yet. An email about a loss says what goes and what stays the same. Each email says how to avoid the change and has a **Review or Turn Off** link. If the second email cannot reach anyone who can manage billing in time, the change starts one billing month or renewal later. Until then you pay the old price and keep what you have. If we give back what a plan was going to lose before the change starts, nothing changes and no second email comes.
 - **If your workspace is turned off:** It keeps its prices and everything its plans include. A price rise or a loss waits until the workspace is on again and both emails went.
-- **Moving to a bigger plan:** It starts right away. You pay the difference for the rest of the month. If the bigger plan includes an add-on or extra module slots you pay for, we end them at once and take their unused days off the bill. We take off what you paid for those days. If you got a special price or a discount on the add-on, we use the lower amount you paid. An add-on you got free takes nothing off. Before you confirm, the review window lists each one with "Ends today".
+- **Moving to a bigger plan:** It starts right away. You pay the difference for the rest of the month. If the bigger plan includes an add-on or extra module slots you pay for, we end them at once and take their unused days off the bill. We take off what you paid for those days. If you got a special price or a discount on the add-on, we use the lower amount you paid. An add-on you got free takes nothing off. If those days are worth more than the bill, the rest waits for your next bill. **Billing** and **Usage** show it as **Your unused days**. Before you confirm, the review window lists each one with "Ends today".
 - **Moving to a smaller plan:** It starts on the next 1st. You keep the bigger plan until then. To call the move off, select the **Keep** button beside it, on **Billing** or in **Settings** > **Products**. Nothing is charged. An add-on that is set to end has **Keep Add-On**.
 - **Small charges:** A part-month charge under $0.50 is not sent to your card. It is added to your next renewal.
 - **The card fee is in the price.** New invoices have no separate processing fee. An older invoice sent with one still shows it, and you pay the total it was sent with.
@@ -386,7 +386,9 @@ An unpaid renewal invoice is cancelled on the next 1st. After that, open **Setti
 
 Large teams can have a contract with their own terms. Enterprise is not a plan you pick on the Billing page: contact us. An Enterprise contract names a size for each product, and usage past that size is billed after the month on the contract's terms, at the credit prices. An Enterprise workspace does not use credits. It gets the first 10 GB of website bandwidth each month free. Its **Cost Calculator** tab prices each unit you use, not plans. A workspace on plans gets neither.
 
-An Enterprise contract also names a spending line for each month. We email you the first time your charges reach 80% of that line, and again if they pass it. **Billing** shows the same news in a notice above the tabs, so a bill never surprises you. Nothing is stopped at either point. Open **Usage** to see which item adds the most.
+Before a contract starts, **Billing** names the plans in it. It also names each product you pay for now that is not in it. That plan does not renew. The product stays on, and what you use past a free amount is billed after each month at the credit prices. Turn the product off in **Settings** > **Products** if you do not need it, or contact us to add it to the contract.
+
+An Enterprise contract also names a spending line for each month. We email the people who manage billing the first time your charges reach 80% of that line, and again if they pass it. **Billing** shows the same news in a notice above the tabs, so a bill never surprises you. Nothing is stopped at either point. Open **Usage** to see which item adds the most.
 
 ---
 
@@ -402,10 +404,9 @@ An Enterprise contract also names a spending line for each month. We email you t
 
 ### What you'll see
 
-The **Usage** page shows how much you use over time. It shows counts only, no prices.
+The **Usage** page shows how much you use over time. It shows counts only, no prices. Everything to do with money, including your plans, credits and what you have left, is on the **Billing** page.
 
 ![The Usage page with the date ranges, the Show and Where lists, the chart and the Usage This Period table](../images/account/usage-and-billing-usage-page.png)
- (Everything to do with money, including your plans, credits and what you have left, is on the **Billing** page.)
 
 - **Show** picks one thing to chart at a time, for example emails sent, tickets created, open tasks or storage.
 - The chart covers every day of the range you picked, up to today, including days with nothing on them, so you can see exactly when things happened. Switch between **Bar** and **Line** to change how it is drawn.
@@ -448,7 +449,7 @@ The **Billing** page has five tabs: **Current Period**, **Invoice History**, **P
 
 **Current Period** shows your **Credits**, **Your Plans** with the price and the date each one renews, and the **Next Renewal**: what will be charged on the 1st. When a plan's price goes up, **Your Plans** shows a line under it such as "Price goes up to $35.00 a month from your bill on Jan 1, 2027". Below them, **Current Billing Period** lists the charges so far. Its status reads **Accruing** until the month ends. **Your Plans** and **Credits** show only when the workspace has them. A workspace with no paid plan shows "You have no paid plans."
 
-**Payment Methods** holds your saved cards. **Settings** holds **Billing email**, **Billing name** and the billing address, and the **Pay automatically each period** choice. The name and address print under **Bill to** on each invoice and its PDF. They do not change the tax we charge. The **Billing email** gets a copy of every invoice, receipt and refund email, with the invoice PDF attached, so you can enter your accountant's address and forget about it. The people who manage billing still get their own emails. If that address does not accept our email, the Settings tab says so, so you can correct it. Autopay tries your card once a day for up to 14 days. If it still fails, we stop and email you how to pay. A new default card or your own **Pay Now** starts the count again. Below them, **Approved charges** lists every charge your workspace agreed to in a **Check the price** window. Each row shows what the charge was for, where it applies, who agreed and when. The list is a record. To stop a charge, follow the link in its row. A site's plan stops with **Take Offline** on the **Sites** page, and a product or add-on stops where you turned it on. When a member who cannot manage billing asks for a charge, a window called **A charge needs your OK** opens for the owners. They select **Approve**, **Decline** or **Not now**, and the member gets a notice.
+**Payment Methods** holds your saved cards. **Settings** holds **Billing email**, **Billing name** and the billing address, and the **Pay automatically each period** choice. Pick your country from the list. The name and address print under **Bill to** on each invoice and its PDF, in the order your country uses. They do not change the tax we charge. The **Billing email** gets a copy of every invoice, receipt and refund email, with the invoice PDF attached, so you can enter your accountant's address and forget about it. The people who manage billing still get their own emails. If that address does not accept our email, the Settings tab says so, so you can correct it. Autopay tries your card once a day for up to 14 days. If it still fails, we stop and email you how to pay. A new default card or your own **Pay Now** starts the count again. Below them, **Approved charges** lists every charge your workspace agreed to in a **Check the price** window. Each row shows what the charge was for, where it applies, who agreed and when. The list is a record. To stop a charge, follow the link in its row. A site's plan stops with **Take Offline** on the **Sites** page, and a product or add-on stops where you turned it on. When a member who cannot manage billing asks for a charge, a window called **A charge needs your OK** opens for the owners. They select **Approve**, **Decline** or **Not now**, and the member gets a notice.
 
 **Cost Calculator** shows what a set of plans costs. Pick a plan for **Marketing**, **Helpdesk**, **Tasks** and **API**, and select **+ Add a Website** at the top right for each extra site. **Your Monthly Total** updates as you pick. To see the price without one of your websites, open its row and select **Remove Website**. This only takes it out of the estimate. **Start Over from My Account** brings it back. Picking plans here changes nothing on your account. To change your plans, select **Change your plans in Products**.
 
@@ -456,7 +457,7 @@ To change your plans, use **Settings** > **Products**. It shows the same plans, 
 
 ![The Cost Calculator tab with a row for each website and product on the left and Your Monthly Total on the right](../images/account/usage-and-billing-cost-calculator.png)
 
-**Invoice History** lists your invoices with their **Status**, **Total** and **Due Date**. There is one invoice for each plan purchase or renewal, and one for each credit purchase. Select an invoice to open it, and select **Download PDF** for a PDF copy.
+**Invoice History** lists your invoices with their **Status**, **Total** and **Due Date**. There is one invoice for each plan purchase or renewal, and one for each credit purchase. Select an invoice to open it, and select **Download PDF** for a PDF copy. It takes a few seconds: the button says that the PDF is being made. You can pay an unpaid invoice there too, with **Pay**.
 
 ![The Invoice History tab with an invoice period highlighted](../images/account/usage-and-billing-invoice-history.png)
 
@@ -464,11 +465,11 @@ Anything still outstanding appears in a banner at the top of the Billing page.
 
 ### Promotion codes
 
-If you have a promotion code from WebNesting, enter it in one of three places. Each place has **Have a code?**: select it, enter the code and select **Check code** to see what it gives you.
+If you have a promotion code from WebNesting, enter it in one of three places. Each place has **Have a code?**: select it, enter the code and select **Check Code** to see what it gives you.
 
 - **When you sign up**: the code is kept for the first workspace you create. See [Creating your account](creating-your-account.md).
 - **When you create a workspace**: it is applied when you create the workspace.
-- **On the Billing page**: under **Promotion code**. Select **Apply to this workspace**.
+- **On the Billing page**: under **Promotion code**. Select **Apply to This Workspace**.
 
 Details and the messages a refused code shows: [Promotion codes](../dashboard/billing-and-usage.md#promotion-codes).
 
@@ -479,11 +480,13 @@ Details and the messages a refused code shows: [Promotion codes](../dashboard/bi
 When an invoice is outstanding, a banner at the top of the **Billing** page names the amount and has a **Pay Now** button. You can also select **Pay** beside an invoice on the **Invoice History** tab.
 
 1. Select **Pay Now**.
-2. Enter your payment details in the window that opens. WebNesting accepts credit and debit cards. The window shows the **Amount Due**.
+2. In the window that opens, choose one of your saved cards under **Pay With**, or choose another card and enter its details. WebNesting accepts credit and debit cards. The window shows the **Amount Due**.
 3. Select the **Pay** button that shows the amount. Your payment is processed securely through Stripe.
 4. You'll see a confirmation once your payment goes through.
 
-Sometimes your bank asks you to confirm a payment from your saved card. Then the window says so and does not ask for your card again. Select **Pay**, and confirm the payment in your bank's window. If your bank does not confirm it, the window asks for a card instead.
+Sometimes your bank asks you to confirm a payment from your saved card. Then the window says so and does not ask for your card again. Select **Pay**, and confirm the payment in your bank's window. If your bank does not confirm it, or declines the card, the window names that card. Choose another one to pay the same invoice.
+
+**If you change your mind.** Suppose you start to buy a plan or credits and leave before you pay. Billing then says what the unpaid invoice is for. Select **Pay** to finish, or **Cancel This Purchase** to drop it. After a cancel you owe nothing, and nothing turns on. If your bank is still working on the payment, wait for its answer first. An invoice for plans that you already use cannot be cancelled this way.
 
 If you have more than one unpaid invoice, the banner shows the total and the button says **Pay All Now**. One payment then pays them all.
 

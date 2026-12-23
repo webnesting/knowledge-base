@@ -141,7 +141,7 @@ For example, if you have a "Services" page with child pages called "Web Design,"
 
 To show a parent's child pages as the whole header menu, on the parent and on every page under it, set the parent's **Sub-Menu** to **Children**. See [Giving a Section Its Own Header Menu](../dashboard/managing-pages.md#giving-a-section-its-own-header-menu).
 
-Where the dropdown opens follows your header's layout. With **Menu in the middle**, **Logo centered** or **Logo above menu**, it opens centered under its menu item. With the other layouts it opens from the item's left edge. If a dropdown would run off the side of the screen, it opens the other way, or moves back onto the screen.
+Where the dropdown opens follows your header's layout. With **Menu in the middle**, **Menu split around the logo** or **Logo above menu**, it opens centered under its menu item. With the other layouts it opens from the item's left edge. If a dropdown would run off the side of the screen, it opens the other way, or moves back onto the screen.
 
 Keyboard visitors press Tab to move through the menu. On a menu item that has a third-level menu, Tab also stops on its arrow: press Space to open or close that menu. A closed menu is skipped by Tab.
 
@@ -188,7 +188,7 @@ On the menu's bar, click an item under **Open on the page**. The builder opens t
 
 - **Its pages**: the item's pages, in columns. This is where every item starts. A page whose **Menu look** is **Promo card in a mega menu** shows as a card beside the columns ([Layouts and structure](layouts-and-structure.md)).
 - **A menu panel**: one of your menu panels. Pick it in **What opens**, and the menu shows that panel instead of the pages. Only menu panels are listed here. A synced section is not.
-- **+ New Panel**: makes a new menu panel named after the item (for example "Services menu panel") with three columns, picks it for the item, and opens it on your page. In the menu panel's **Settings**, **Columns** picks two, three or four columns.
+- **+ New Panel**: makes a new menu panel named after the item (for example "Services menu panel") with three columns, picks it for the item, and opens it. In the menu panel's **Settings**, **Columns** picks two, three or four columns.
 
 ### Change a panel on your page
 
@@ -200,7 +200,7 @@ Click **Edit Panel** on the menu's bar. The panel opens under its item. The rest
 
 A menu panel shows on your site once you publish it. Until then, the menu shows the item's pages.
 
-If you are already changing your header on the page, **Edit Panel** opens the menu panel on its own page in the builder instead. To change it on the page, click **Close** on your header's bar first.
+In a header of your own, **Edit Panel** opens the menu panel on its own page in the builder instead. Drag your components into its columns there, publish it, then go back to your page. The panel opens on your page only for a **Site menu** you placed on the page itself.
 
 ### How visitors use it
 
@@ -208,7 +208,7 @@ If you are already changing your header on the page, **Edit Panel** opens the me
 - **With a keyboard** -- Press Tab to reach the arrow beside an item, then press Enter or Space to open its panel. The Down arrow moves into the panel and the Up arrow moves back. The Left and Right arrows move between the top items. Escape closes the panel and puts you back on the arrow.
 - **On a phone** -- The panel opens as a section under its item inside the phone menu, one column wide. Tap the arrow beside an item to open or close its section.
 
-With **Menu in the middle**, **Logo centered** or **Logo above menu**, the panel's columns sit in the middle of the panel, under your centered menu. With the other layouts they start at the left, under your logo.
+With **Menu in the middle**, **Menu split around the logo** or **Logo above menu**, the panel's columns sit in the middle of the panel, under your centered menu. With the other layouts they start at the left, under your logo.
 
 Visitors who turn on reduced motion on their device see the panel appear without its slide.
 

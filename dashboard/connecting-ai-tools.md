@@ -196,7 +196,7 @@ With no site ticked, the app can still use the workspace's other tools, such as 
 
 ## Disconnecting
 
-Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. To give an app less access without ending it, use **Change Access** (see above). Nobody else in your workspace sees your list, and you don't see theirs.
+Your account has a **Connected Apps** page with every AI tool you connected. It shows the web address each one connected from, the workspaces it can reach, when it was last used and when you connected it. The name is the one you approved. If the app gives itself another name later, that name stands beside it. To give an app less access without ending it, use **Change Access** (see above). Nobody else in your workspace sees your list, and you don't see theirs.
 
 1. Click your avatar in the top-right corner of any page and choose **Manage Account**.
 2. Select **Connected Apps**.

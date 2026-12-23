@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-22 3:45pm
+**Last verified:** 2026-12-23 1:55am
 
 **Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -68,7 +68,7 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 - **Rename a folder:** Hover over the folder in the sidebar and click the pencil. Everything inside moves with it.
 - **Delete a folder:** Hover over the folder and click the ×. You'll be asked what should happen to the files inside:
   - **Keep the files** — the folder disappears, and its files move up one level.
-  - **Delete the files too** — removes the folder and everything in it.
+  - **Delete the files too** — removes the folder and everything in it. The window names the pages that use these files.
 
 ---
 
@@ -86,7 +86,7 @@ When you open **Files** from the top bar, you can choose more than one file:
 - Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
 - Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
 
-When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them.
+When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them. The file's own buttons in the details panel come back when you choose one file.
 
 ---
 
@@ -106,9 +106,9 @@ Click any file to open its detail panel, showing:
 - Its virus-scan status.
 - **Referenced by** — the Helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
 
-At the bottom of the panel are four buttons: **Open** shows the file in a new tab, **Move** picks another folder, **Public** or **Private** switches who can see it, and **Delete** removes it.
+At the bottom of the panel are four buttons: **Open** shows the file in a new tab, **Move** picks another folder, **Public** or **Private** switches who can see it, and **Delete** removes it. A free photo from Unsplash or WebNesting has no **Public** or **Private** button.
 
-![The bottom of the details panel with Open, Move and Delete, and the Move button ringed](../images/dashboard/media-library-file-actions.png)
+![The bottom of the details panel of a free photo with Open, Move and Delete, and the Move button ringed](../images/dashboard/media-library-file-actions.png)
 
 > **Tip:** Always add alt text to your images. It makes your site more accessible to people using screen readers, and it can improve your search engine ranking. To find the pictures that still need it, choose **Missing Alt Text** in the file type list above your files. A picture leaves that list when you give it alt text or mark it decorative, and you move on to another file.
 
@@ -174,7 +174,9 @@ When the scan finds malware in a public file, the file becomes private and stops
 
 If the file is attached to a Helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking — but the file itself (and its storage usage) is gone.
 
-**Important:** If a file is used on a page of your site, deleting it will leave a broken image or missing file in its place. Check the file's "Referenced by" list first.
+Before anything is deleted, the window tells you where your sites use the file, for example: Used in: “Home” (Harbor Bakery). It also says how many unpublished drafts use it. The same line shows when you delete several files or a folder.
+
+**Important:** A deleted file is gone from your live pages at once, and you can't bring it back. If the window names a page, put another picture there first.
 
 ---
 

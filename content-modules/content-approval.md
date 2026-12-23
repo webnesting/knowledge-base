@@ -27,11 +27,11 @@ Turning approval on or off clears every review that is waiting. Anything in revi
 ## Ask for a review
 
 1. Open the record and write your changes.
-2. Click **Request Review** in the bar at the top of the editor. Your unsaved changes are saved first.
+2. Click **Request Review** in the bar at the top of the editor. Your unsaved changes are saved first. The same button stands at the bottom of the form, and in the menu of the record in its list.
 
 Each site admin gets an email and a message in the bell. The bar now says **In Review**. You can keep editing, and the admin reads your newest draft.
 
-If you click **Publish** or **Publish changes** before an admin approves, your draft is saved and nothing goes live. A message tells you to request a review.
+**Publish** comes back after an admin approves your draft. Until then, nothing you save goes live.
 
 ## Approve or reject a draft
 

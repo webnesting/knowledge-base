@@ -1,6 +1,6 @@
 # Glossary of terms
 
-**Last verified:** 2026-11-27 1:29pm
+**Last verified:** 2026-12-23 1:20am
 
 This glossary explains common terms you will encounter while using WebNesting. If you come across a word you do not recognize, check here for a quick explanation.
 
@@ -38,7 +38,7 @@ This glossary explains common terms you will encounter while using WebNesting. I
 
 **Margin** -- The space outside an element, between it and neighboring elements. Increasing the margin pushes other elements further away.
 
-**Module**: an add-on feature that extends your site's capabilities. Examples include Articles (for a blog), Events (for scheduling), and Store (for selling products). You can turn modules on or off under **Settings** > **Modules** in the site menu.
+**Module**: an add-on feature that extends your site's capabilities. Examples include Articles (for a blog), Events (for scheduling), and Store (for selling products). You can turn modules on or off under **Site Settings** > **Modules** in the site menu.
 
 **Padding** -- The space inside an element, between its edge and its content. Increasing the padding gives the content more breathing room within the element.
 

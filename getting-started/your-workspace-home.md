@@ -1,6 +1,6 @@
 # Your workspace home
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-23 1:20am
 
 Your workspace home shows the numbers you check most, on one screen. If your workspace has Marketing, Helpdesk and Tasks turned on, you can see your email results, your open tickets and your own tasks without opening each area. This guide shows a short daily routine that stays inside WebNesting.
 
@@ -34,7 +34,7 @@ Cards marked **Per site** start on all your sites. Pick one site in the card's s
 
 To change what shows, click **Add Widget** or **Reset Layout** at the bottom of the screen.
 
-![The Add a widget window listing the cards you can add, from Workspace Overview to Usage and Cost](../images/getting-started/workspace-home-add-widget.png)
+![The Add a widget window listing the cards you can add, from Workspace Overview to Contacts Growth](../images/getting-started/workspace-home-add-widget.png)
 
 ---
 

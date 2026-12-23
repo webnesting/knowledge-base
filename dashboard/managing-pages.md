@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 11:11pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -41,7 +41,7 @@ Adding a new page to your site takes just a few steps.
 3. Enter a **Title**. This is the name visitors will see at the top of the page and in their browser tab.
 4. Set the **Page URI**. This is the part of the web address that comes after your domain name. For example, if your domain is `example.com` and the **Page URI** is `about`, the page address will be `example.com/about`. It fills in from the title, and you can change it.
 5. Choose a **Layout**. Layouts control the overall structure of your page, such as whether it has a sidebar, a full-width design, or a specific header and footer style.
-6. Select **Create & Publish** to put the page on your site at once. Select **Create draft** to keep it out of sight until you publish it.
+6. Select **Create & Publish** to put the page on your site at once. Select **Create Draft** to keep it out of sight until you publish it.
 
 Every page needs its own **Page URI**. If you enter one that another page already uses, you'll see a message under the field and can pick a different one.
 
@@ -57,7 +57,7 @@ You can update any page's basic information at any time.
 2. Find the page you want to edit in the list.
 3. Click on the page name, or open the ⋮ menu on its row and choose **Edit**.
 4. Update the title, **Page URI**, layout, menu settings, search settings, or any other settings.
-5. Click **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live site.
+5. Click **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live site.
 
 ![The page settings for the About page, with the Page URI field ringed](../images/dashboard/managing-pages-page-settings.png)
 
@@ -69,9 +69,9 @@ To edit the actual content of the page (text, images, sections), you will use th
 
 You can give a published page a new **Page URI**, or move it under another page, and its old address keeps working. WebNesting adds a permanent (301) redirect from the old address to the new one, so old links and search results still reach the page. Each page under it gets one too, in every language your site uses. A blog post or another item with its own page works the same way.
 
-On a published page, the **Page URI** field says "Changing this keeps the old address working." The redirect is added when you click **Publish**. A plain **Save draft** or **Save changes** keeps the change in the draft and moves no live address. After the publish, a note tells you the old address still works, and the new redirects appear on the [URL Redirects](url-redirects.md) page.
+On a published page, the **Page URI** field says "Changing this keeps the old address working." The redirect is added when you click **Publish**. A plain **Save draft** or **Save Changes** keeps the change in the draft and moves no live address. After the publish, a note tells you the old address still works, and the new redirects appear on the [URL Redirects](url-redirects.md) page.
 
-A page cannot take an address that one of your redirects uses to send visitors somewhere else. The **Page URI** field then says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect on the URL Redirects page, or pick another address. A redirect that sends visitors to this same page is removed for you, so moving a page back to its old address works.
+A page cannot take an address that one of your redirects uses to send visitors somewhere else. The **Page URI** field then says "This web address already sends visitors to another page. Remove that redirect on URLs and Redirects first, or pick another address." Delete that redirect on the URL Redirects page, or pick another address. A redirect that sends visitors to this same page is removed for you, so moving a page back to its old address works.
 
 ### Custom code for one page
 

@@ -1,10 +1,10 @@
 # Contacts management
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:20am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
-![The Contacts list showing name, company, tags, status and created date, with the Add Contact button ringed in orange](../images/dashboard/contacts-management-contact-list.png)
+![The Contacts list showing name, company, tags, status, stage, lead score and created date, with the Add Contact button ringed in orange](../images/dashboard/contacts-management-contact-list.png)
 
 ---
 
@@ -54,12 +54,15 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 1. Go to the **Contacts** section in your workspace sidebar.
 2. Click the **Import CSV** button.
 3. Click **Choose CSV File** and pick your file.
-4. Map your CSV columns to contact fields -- the system will show you the columns from your file and let you match each one to a contact field (email, first name, last name, phone, company, or any custom field you have created).
+4. Map your CSV columns to contact fields -- the system will show you the columns from your file and let you match each one to a contact field (email, first name, last name, phone, company, or any custom field you have created). The first row of your file must hold the column names, not a person.
 5. Choose how to handle duplicates (contacts whose email address already exists in your database):
    - **Skip** -- Leave the existing contact unchanged and do not import the duplicate row.
    - **Update** -- Merge the new information into the existing contact record. Existing data is kept for any fields not included in the import.
    - **Overwrite** -- Replace the existing contact's data entirely with the imported data.
-6. Click **Import** to start the process.
+6. If you use Marketing, answer **Can these people get marketing email?** This answer is required, and it counts for everyone in the file:
+   - **Yes, they all agreed** -- the contacts are **Subscribed** and can get your workspace-wide campaigns. A person who stopped your marketing email before stays unsubscribed.
+   - **No, or I am not sure** -- new contacts are **Pending** and get no marketing email until they agree to it.
+7. Click **Import** to start the process.
 
 After the import finishes, you will see a summary showing how many contacts were created, updated, and skipped.
 
@@ -101,7 +104,7 @@ Below that, small boxes show the numbers that matter for this person, such as **
 
 ### Tabs
 
-- **Activity** -- everything that happened with this person, newest first: notes your team wrote, forms they sent on your sites, campaign emails they were sent, opened or clicked, bounces and spam reports, automations they entered, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
+- **Activity** -- everything that happened with this person, newest first: notes your team wrote, forms they sent on your sites, sites and lists they joined, lists they left, when they agreed to get email and when they unsubscribed (with their reason, if they wrote one), campaign emails they were sent, opened or clicked, automations they entered and the emails those sent, bounces and spam reports, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
 - **Notes** -- notes your team keeps about this person. Write a note in the box and click **Add Note**. Type **@** to mention a teammate; they get a notification with a link to this contact. Only your team sees notes. You can edit or delete your own notes.
 - **Tickets** (if you use the Helpdesk) -- this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
 - **Tasks** (if you use Tasks) -- tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.
@@ -177,7 +180,7 @@ The file holds only the tasks and Helpdesk tickets you can open. Your role decid
 2. At the bottom of the right side, click **Delete Contact**.
 3. Confirm the deletion.
 
-WebNesting moves a deleted contact to the trash. You can restore it there for 30 days. After 30 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
+WebNesting moves a deleted contact to the trash. To bring one back, open **Filters** on the Contacts page, set **Show** to **Trash**, open the menu on the contact's row and click **Restore**. To restore several at once, select them first. The contact comes back with its details, lists and tags, and nobody is subscribed to email by it. You need permission to delete contacts to see the trash. After 30 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
 
 ### Erasing a contact for good
 
@@ -254,6 +257,8 @@ New segments can't be created from the Lists page yet, so new lists are always m
 
 Type in **Search lists** to find a list by name. Click the number in the **Contacts** column to see exactly those people.
 
+Each list has its own name: WebNesting does not save a second list with a name you already use.
+
 To copy a list, open the menu on its row and click **Duplicate**. The copy has the same people, or the same rules for a segment. Nobody is emailed, no automation starts, and nobody's email status changes.
 
 > **Tip:** Lists and tags serve different purposes. Use **lists** to group contacts for a specific purpose, like sending an email campaign. Use **tags** for flexible labels that describe a characteristic, like "VIP" or "Attended Workshop." A contact can be on multiple lists and have multiple tags at the same time.
@@ -317,7 +322,7 @@ Each company record can store:
 - **Industry** -- The industry the company operates in.
 - **Size** -- The approximate number of employees.
 - **Phone** -- A company phone number.
-- **Website** -- The company's full website URL.
+- **Website** -- The company's web address, like example.com or https://example.com.
 - **Address** -- The company's physical address.
 
 ### Creating a company
@@ -368,7 +373,7 @@ Contacts are not just a standalone address book. They connect to several other f
 
 ### Forms
 
-A form on your website can add everyone who fills it in to your contacts. You turn this on for each form: on the form's **Routing** tab tick **Create Contact**, and set the email field's **Marketing Field** to **Email**. Both are needed. See [Form Integration](../content-modules/email-marketing.md#form-integration) for the steps.
+A form on your website can add everyone who fills it in to your contacts. You turn this on for each form: on the form's **Routing** tab tick **Create a Contact**, and set the email field's **Marketing Field** to **Email**. Both are needed. See [Form Integration](../content-modules/email-marketing.md#form-integration) for the steps.
 
 Form fields can be mapped to contact fields so that names, phone numbers, and custom information flow directly into the right places on the contact record. The contact's source shows the form they came from, so you can see exactly how they found you.
 

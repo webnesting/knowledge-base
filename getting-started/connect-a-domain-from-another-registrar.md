@@ -1,6 +1,6 @@
 # Connect a domain from another registrar
 
-**Last verified:** 2026-12-16 10:40am
+**Last verified:** 2026-12-23 1:20am
 
 You own a domain, for example `example.com`, and you want your WebNesting site to open at that address. This guide works at any registrar or DNS provider. Your domain stays registered where you bought it. You add a few DNS records there.
 
@@ -96,7 +96,7 @@ Your secure address turns on by itself once the domain points to your site. If y
 - The domain still shows the old site or an error. Wait longer, then check the records for typos in the name and the value.
 - Your browser shows a security warning. The certificate may still be on its way. Wait up to an hour and try again.
 - A different site appears. A record points somewhere else. Compare each value with your list.
-- The address works with "www." but not without it, or the other way round. Add the records for both versions. Then open your site's **Settings** > **Site Settings** > **Site Configuration** and check **Should your address start with "www."?**.
+- The address works with "www." but not without it, or the other way round. Add the records for both versions. Then open your site's **Site Settings** > **Site Settings** > **Site Configuration** and check **Should your address start with "www."?**.
 - Your email stopped. An email record changed. Put the old MX records back, then email Support.
 
 Still stuck after 48 hours? Email Support at support@webnesting.com. Include your domain name and a screenshot of your DNS records.

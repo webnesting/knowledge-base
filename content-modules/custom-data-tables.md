@@ -1,6 +1,6 @@
 # Custom data tables
 
-**Last verified:** 2026-11-22 9:40pm
+**Last verified:** 2026-12-23 1:20am
 
 Custom data tables let you store and organize any kind of information on your website. Think of them like spreadsheets -- you create a table, set up columns for the information you want to track, and then add rows of data. That data can then be displayed on your website however you like.
 
@@ -49,12 +49,12 @@ Here is how to set up a custom data table from scratch.
 ### Step 1 -- Go to the Database section
 
 1. Log in to your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Database Tables**.
+2. In the site menu, open **Site Settings** and click **Database Tables**.
 3. You will see a list of all existing data tables.
 
 ### Step 2 -- Create a new table
 
-1. Select **+ Create Table**.
+1. Select **+ New Table**.
 2. Enter a **Display Name**. This is the name that appears in menus and lists. Use a clear, descriptive name like "Team Members," "Testimonials," or "FAQ."
 3. Optionally add a **Description**. Leave **Parent table** on **None** unless the table belongs under another one.
 4. Select **Advanced** to see the **Internal name**. It comes from the display name and uses letters and numbers only. You cannot change it after you create the table.

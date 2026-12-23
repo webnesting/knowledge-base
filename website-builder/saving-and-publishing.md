@@ -64,7 +64,7 @@ When you are happy with your changes and ready for visitors to see them, it is t
 
 1. Look at the top right of the builder's toolbar.
 2. Select the blue **Publish** button.
-3. Your changes are saved to your site within moments.
+3. Your changes are saved to your site within moments. The button's status shows **Checking…** while the site checks read the page, then **Publishing…**.
 4. If the site checks find serious issues, a window lists them. Select **Fix** next to an issue to go to it in the builder, **Publish Anyway** to publish with them, or **Not Now** to keep your changes as a draft.
 
 A small dot beside the toolbar shows how your last save went: green, amber or red. Select it to read the issues. At the **Strict** level the window has an **OK** button only, and you fix the issues before you publish. If it says "Checks are still running. Try again in a few seconds.", wait and select **Publish** again. The builder saves your changes in every case. [Site settings](../dashboard/site-settings.md) explains the levels.

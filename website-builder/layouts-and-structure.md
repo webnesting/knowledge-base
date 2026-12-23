@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 10:12pm
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -110,7 +110,7 @@ The footer's parts:
   **Second menu look** is **Links** or **Buttons**. **Buttons** makes the first link your theme's button and the second its outline button; the rest stay links. Put your most important page first in the menu, such as Donate. Your header's second menu has the same looks.
 - **Email sign-up**: **Show an email sign-up** adds a box where visitors type their email to join your list, with a heading and a short text of your own. It shows while your workspace has the Marketing product on.
 - **Details** -- your footer details (such as your address), the copyright line and an extra line of text. **Name in the copyright line** shows a name of your choice, such as your own on a personal site. Leave it empty to use your business name from Site Settings. Under **Extra text position**, choose **Left** to put the extra line first in the bottom bar, where a copyright line usually sits, or **Right** to keep it at the end.
-- **Locations**: turn it on to list your offices or stores. Under **Your locations**, add up to six. Each has a **Name**, an **Address** and an optional **Phone**. Each line of the address shows on its own line, and visitors tap a phone number to call it. The locations sit side by side where they fit, after your footer details.
+- **Locations**: turn it on to list your offices or stores. Under **Your locations**, add up to six. Each has a **Name**, an **Address** and an optional **Phone**. Each line of the address shows on its own line, and visitors tap a phone number to call it. The locations sit side by side where they fit, after your footer details. In the **Three columns** layout, three or more locations get a row of their own.
 - **Award logos**: turn it on to show small logos, such as a license or an award. Under **Your award logos**, add up to six. Each has a **Picture**, a **Description** and an optional **Link**, such as the page that confirms the logo. Leave **Description** empty to use the picture's description from your media library. A logo with no description stays off your live site, because screen readers need words to read. The builder shows such a logo faded, with a note.
 - **Legal text**: a short paragraph of fine print, such as your license number or a note about prices. It sits with your award logos, above the copyright line.
 - **Links and switches** -- your social links, the language switcher and the light and dark switch.
@@ -172,11 +172,11 @@ How it works:
 
 How it works:
 
-- **It works with every layout**: **Logo left**, **Logo centered**, **Logo above menu**, **Logo and menu button**, **Menu on both sides**, **Menu in the middle** and **Three rows**, and with a header you made your own.
+- **It works with every layout**: **Logo left**, **Menu split around the logo**, **Logo above menu**, **Logo and menu button**, **Menu left, logo centered**, **Menu in the middle** and **Three rows**, and with a header you made your own.
 - **Your first section starts at the top of the screen**, behind the header. Its words, pictures and buttons start below the header, so nothing is hidden. With **Logo above menu**, the space is as tall as the logo row and the menu row together.
 - **A section you hide at one screen size** (its display set to **None** in that device view, see [Responsive design](responsive-design.md)) is skipped at that size. The next section starts behind the header there instead.
 - **With an announcement bar or a top bar above it**, the header stays see-through while the bar scrolls away. It frosts the moment it sticks to the top of the screen. The announcement bar and the top bar keep their own solid colors.
-- **The header's words and icons** take a color that reads on your first section. Over a **Video background**, they take the color of that section's own words. Over a section set to a dark or a theme color, they take that section's text color. Otherwise they take the header's own text color.
+- **The header's words and icons** take a color that reads on your first section. Over a **Video background**, they take the color of that section's own words. Over a section set to a dark or a theme color, they take that section's text color. Otherwise they take the header's own text color. A first section that is narrower than the header changes nothing: set its **Width** to **Fill**.
 - **To pick the color yourself**, open **Header colors** and set **Text before scrolling**. Pick a light color over a dark picture. This setting shows only while Glass is on.
 - **Over a picture or a video**, the header has no bar, no shade and no shadow. If the words are hard to read, raise **Shade behind the words** (0 to 100 percent) in **Header colors**. **Blur behind the bar** (0 to 40 pixels) softens the picture under the words. Both start at 0 and show only while Glass is on. Neither one applies once the header sticks and turns frosted.
 - **Words that read on your photo.** When the first section of the page has a photo from your library behind the header, the header words turn dark on a bright photo and light on a dark one. If the photo has bright and dark parts, the header adds the least shade it needs to keep the words readable. Your own **Shade** setting wins when it is higher. A text color you set in **Header colors** wins over the automatic one. Once the header sticks, it uses its own colors.
@@ -273,7 +273,7 @@ Each choice starts as **Same as the rest of the site**, so you only change what 
 
 To go back, pick **Same as the rest of the site** again. **Settings → Header & Footer** lists the layouts that keep their own header or footer, with a link to the builder.
 
-**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default**. Click it to make that layout your site's header. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
+**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default**. Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
 
 The **Content area** block represents the primary content area of your page. Most pages use one **Content area** between the header and footer. Layouts include one by default.
 

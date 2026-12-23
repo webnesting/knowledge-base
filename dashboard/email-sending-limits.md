@@ -39,7 +39,7 @@ Anyone can type any address into a sign-up page, so sign-up emails have their ow
 - One email address gets at most one account email a minute and 3 a day.
 - One email address gets a newsletter confirmation at most once an hour and 3 times a day for each site.
 
-When the day's 200 are used, a visitor who signs up reads "We cannot send sign-up emails right now. Please try again tomorrow." The page never says whether an account exists. The owner gets one email that day, and our support team is told. A newsletter confirmation also waits while your sending is slowed or stopped. With your own domain, the limit of 200 a day does not apply.
+When the day's 200 are used, a visitor who signs up reads "We cannot send sign-up emails right now. Please try again tomorrow." The page never says whether an account exists. Everyone who manages billing gets one email that day, and our support team is told. A newsletter confirmation also waits while your sending is slowed or stopped. With your own domain, the limit of 200 a day does not apply.
 
 ## What the reply box shows
 
@@ -52,7 +52,7 @@ The same message shows above the reply box under a ticket and above the new-tick
 
 ## Emails when you near the limit
 
-The owner of the workspace gets two emails each month:
+Everyone who manages billing gets two emails each month:
 
 - At 90% of the month's 1,000 replies, an email says how many you have left and when the count starts again.
 - When you reach 1,000, an email says you cannot send new replies until the count starts again.
@@ -71,9 +71,9 @@ The shared address is only as good as the mail sent through it. WebNesting looks
 
 The spam levels also need a minimum number of complaints: 1 for the warning, 2 for the slowdown and 3 for the stop. One person who marks a message as spam never stops your sending.
 
-Automatic emails to an address that someone typed do not count here, because anyone can type an address that does not exist. If too many of them come back, only the automatic emails of that form or inbox are paused. The owner gets an email, and you turn them back on in the form or on the **Email** tab. See [Forms](modules-and-features.md#forms) and [Automatic Emails](helpdesk.md#automatic-emails).
+Automatic emails to an address that someone typed do not count here, because anyone can type an address that does not exist. If too many of them come back, only the automatic emails of that form or inbox are paused. Everyone who manages billing gets an email, and you turn them back on in the form or on the **Email** tab. See [Forms](modules-and-features.md#forms) and [Automatic Emails](helpdesk.md#automatic-emails).
 
-The owner gets one email at each level. A banner shows on the **Email** tab and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box.
+Everyone who manages billing gets one email at each level. A banner shows on the **Email** tab and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box.
 
 A slowdown ends by itself when the rates fall. A stop does not end by itself. It ends when you verify your own domain, or when our support team lifts it after a review.
 
@@ -81,7 +81,7 @@ After support lifts it, only the emails you send from then on count toward the r
 
 A stop that ended through your domain then starts again.
 
-While sending is stopped, the email for each new form entry stops too. Your forms keep every entry. Once a day, from 8 am in your workspace's time zone, the owner gets one email with the number of new entries for each form and a link to it. The email comes only on a day with new entries. It holds no details of the people who filled in the forms. These emails end when the stop ends.
+While sending is stopped, the email for each new form submission stops too. Your forms keep every submission. Once a day, from 8 am in your workspace's time zone, everyone who manages billing gets one email with the number of new submissions for each form and a link to it. The email comes only on a day with new submissions. It holds no details of the people who filled in the forms. These emails end when the stop ends.
 
 ## Where you see the reminder
 

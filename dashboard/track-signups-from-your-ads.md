@@ -77,7 +77,7 @@ Google Analytics and Tag Manager are separate. To take them off too, clear their
 
 ## Check that it works
 
-Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The test does not change your own signup numbers. You need permission to edit the site's settings to send one. The button is not there while signups go from the server only, because it tests the code on your pages. Look on the platform's events page after a real signup instead.
+Each main ID has a **Send test signup** button. Save your settings, then select it. A new tab opens and sends one test signup to that platform. The tab tells you what happened: the test was sent, only a visit was sent because the signup ID is empty, or your browser stopped it. An ad blocker often stops it, so turn the blocker off for that tab. The test does not change your own signup numbers. You need permission to edit the site's settings to send one. The button is not there while signups go from the server only, because it tests the code on your pages. Look on the platform's events page after a real signup instead.
 
 On a site with micro sites, the test uses the IDs of the micro site whose settings you have open.
 

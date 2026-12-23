@@ -64,7 +64,7 @@ A private wiki for your team -- how-tos, runbooks, and onboarding notes that onl
 
 Programmatic REST API access to your workspace for developers. When you enable API Access, you get:
 
-- **API tokens** -- Create scoped access tokens so external software, scripts, and integrations can read and update your content
+- **API tokens** -- Create scoped access tokens so external software, scripts, and integrations can read and update your content. A token works on the sites you choose for it, and does only what your role allows there. See [API access](modules-and-features.md#api-access-workspace-product) for how changes and deletes work
 - **Usage controls** -- Your API plan sets your requests and data each month. The Pro plan has a higher rate limit, and the Growth and Pro plans keep your audit log for 365 days
 - **API reference** -- The **API Reference (OpenAPI)** button on the API Access page opens a description of every request a token can make, in the standard OpenAPI format that coding tools and AI assistants can read
 
@@ -173,9 +173,10 @@ A site add-on works differently, turning one off always takes effect right away 
 
 Once a product is off, its row shows a banner with:
 
-- **Turn back on** -- turns the product back on with its data, as long as it's before the deletion date.
+- **Turn back on** -- turns the product back on with its data, as long as it's before the deletion date. A paid product that has no plan does not show this button: choose a plan under the banner, and the product turns back on.
+- **Pay Invoice** -- stands there in place of **Turn back on** when the product is off because the last payment for its plan did not go through. Pay the invoice, and the product comes back at once with its data. If you cannot manage billing, the banner says whom to ask. The page of the product and the email say the same.
 - **Delete now** -- permanently deletes the product's data right away instead of waiting. You'll be asked to type your workspace name to confirm, because this can't be undone.
-- **Download a copy** makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails you a download link that works for 7 days. If a file could not go in, `files-left-out.txt` in the copy names it and says why. Your contacts are not included. They stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
+- **Download a copy** makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails the workspace owner a download link that works for 7 days. If a file could not go in, `files-left-out.txt` in the copy names it and says why. Your contacts are not included. They stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
 
 > **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that -- turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception -- it is free, so its documents are kept for as long as you like.
 

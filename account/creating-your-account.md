@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 10:26pm
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -22,12 +22,12 @@ Welcome to WebNesting! Getting started takes just a few minutes. This guide walk
    - **First name** -- Your first name.
    - **Last name** -- Your last name.
    - **Email** -- The email address you want to use for your account.
-   - **Password** -- Choose a password of at least 8 characters. A note under the field tells you how many characters are left and how to make it stronger with numbers, capitals or symbols.
+   - **Password** -- Choose a password of at least 8 characters. It can't be a very common password, such as "password123", or your own email address. A note under the field tells you how many characters are left and how to make it stronger with numbers, capitals or symbols.
    - **Confirm password** -- Enter the same password again.
    - **Where did you hear about us?** -- Optional. It helps us see which channels work. The list starts with **Choose one**. The choices are **A web search**, **Social media**, **A friend or colleague**, **An article, blog or newsletter**, **A video or podcast**, **An advertisement**, **An event or community** and **Somewhere else**. If you pick **Somewhere else**, a **Where was it?** field opens. Type your answer there (up to 200 characters). You can leave all of this empty.
 4. Check **I am 18 or older and I agree to the Terms and Conditions and the Privacy Policy**. You can't create an account without it. Select **Terms and Conditions** or **Privacy Policy** to read either one in a new tab. When you agree, you accept that our prices can change. We email you at least 30 days before a price goes up. If you leave the box empty, the form says "Please confirm that you are 18 or older and agree to the Terms and Conditions to create your account."
 5. Optionally, check **Send me product updates and tips** if you'd like occasional emails about new features. It's unchecked by default, and you can change your mind anytime from your account portal.
-6. If you have a promotion code for new accounts, select **Have a code?** under **Promotion code**. Type the code and select **Check code**. You see what the code gives you. To use another code, select **Use a different code**.
+6. If you have a promotion code for new accounts, select **Have a code?** under **Promotion code**. Type the code and select **Check Code**. You see what the code gives you. To use another code, select **Use a Different Code**.
 7. Wait for the security check above **Create Account** to show a tick. It usually finishes by itself. Sometimes it asks you to select a box.
 8. Select **Create Account**.
 
@@ -104,7 +104,9 @@ You're all set! Select **Create Your First Workspace** to create your first work
 When you create a workspace, the **Create Workspace** page has a **Promotion code** section:
 
 - If you entered a code when you signed up, a notice names the code and what it gives you. It is applied to this workspace when you create it.
-- To add a code for this workspace, select **Have a code?** (or **Have another code?**), type the code and select **Check code**. You see what it gives you. The code is applied when you select **Create Workspace**.
+- To add a code for this workspace, select **Have a code?** (or **Have another code?**), type the code and select **Check Code**. You see what it gives you. The code is applied when you select **Create Workspace**.
+
+The workspace address fills itself in from the name. It can have up to 45 characters, so a very long name gets a shorter address.
 
 After the workspace is ready, a message names each code that was applied.
 

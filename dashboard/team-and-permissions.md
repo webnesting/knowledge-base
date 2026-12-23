@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-22 11:23am
+**Last verified:** 2026-12-22 6:38pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -29,7 +29,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
 
-The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send a new one, invite the same email address again.
+The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
 
 > **Tip:** The person you invite will need a WebNesting account. If they do not have one yet, they can create one when they accept your invitation.
 
@@ -39,7 +39,7 @@ The person receives an email with an invite link that is valid for 7 days. After
 
 1. Go to **Settings → Members & Permissions**.
 2. The **Members** list shows everyone who has access, along with their roles.
-3. Any pending invitations (people who have not yet accepted) are shown too. To cancel one, open its actions menu and select **Revoke Invitation**.
+3. Any pending invitations (people who have not yet accepted) are shown too. An invitation that ran out says so in the list. Open the ⋮ menu of an invitation to send it again (**Send Again**) or to cancel it (**Revoke Invitation**).
 
 ---
 
@@ -186,15 +186,17 @@ Separately from the roles you create, every workspace member has one of three me
 ### Accepting or declining invitations
 
 When you receive a workspace invitation:
-- Click **Accept Invitation** in the email.
+- Click **Accept Invitation** in the email. The page says which workspace invites you.
 - **New to WebNesting?** The link opens account creation with your email already filled in — the invitation is tied to that address, so leave it as it is. Enter your name and a password, then confirm your email from the message we send you. Once it's confirmed, you're in the workspace with the roles assigned to you.
-- **Already have an account?** Sign in instead. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
+- **Already have an account?** Select **Sign In** on that page. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
 - If you decline, the invitation is removed and you will not have access.
+- **The link no longer works?** An invitation ends after 7 days, after you used it, or when somebody takes it back. The page then says that it ended. Ask the person who invited you to send it again.
 
 ### Pending invitations
 
 Workspace owners and admins can see all pending invitations in the Permissions page. From there, you can:
 - See which invitations are still waiting to be accepted
+- **Send Again** when the email got lost or the invitation ran out
 - **Revoke** an invitation if you change your mind before the person accepts
 
 ---
@@ -228,7 +230,7 @@ Permissions can be set at two levels:
 - **Workspace-wide** — Applies across all sites in your workspace (default)
 - **Per-site** — Applies only to a specific site
 
-When editing permissions for a role, use the **Permissions for** list to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
+When editing permissions for a role, use the **Permissions for** list to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. A product needs a tick in each group. A ticked row names the rows that are still missing. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
 
 A person whose role is for one site only sees that site on the workspace home and in the **Sites** panel, and nothing else of the workspace.
 
@@ -261,7 +263,7 @@ When you pick a site, the matrix has a **Builder Access** group. It sets what a 
 
 | Row | What it controls |
 |-----|------------------|
-| Page Editor | Edit pages and layouts in the builder. |
+| Page Editor | Edit pages and layouts in the builder. The builder opens with **Read**; **Browse** alone does not open it. |
 | Synced Sections | Make and edit synced sections. The row **Synced Sections (List)** under **Content Modules** covers only their list. |
 | Custom Code | Add or change code in an HTML component, in **Site Settings → Code from Other Services** and **Security Policy**, in a page's **Custom Code** group (**Edit Custom Code**), in **SEO Defaults → Code for every page's `<head>`**, and your own CSS in the builder (**Styles → Site stylesheet**), and publish that CSS. This code runs for every visitor to your site, so give it only to people you trust. With **Read** only, a person sees that code but cannot change it. |
 

@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-19 9:20pm
+**Last verified:** 2026-12-23 1:20am
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -19,7 +19,7 @@ When you log in, the first thing you see is the Dashboard home screen. It shows 
 Here are the types of widgets you may see on your home screen:
 
 - **Site Stats** -- Your number of pages, files and users, and how many modules are on
-- **Quick Actions**: Shortcuts such as **New Page**, **Upload Files**, **View Site** (**Preview** while the site is not live), **Modules** and **Settings**
+- **Quick Actions**: Shortcuts such as **New Page**, **Upload Files**, **View Site** (**Preview** while the site is not live), **Modules** and **Site Settings**. You see only what your role may use
 - **Site Health** -- A checkup on your site's status (homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention
 - **Recent Pages** -- A list of pages you have recently created or edited, with quick links to open them
 - **Activity Log** -- The latest changes made on your site
@@ -54,11 +54,12 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 - **Search**: searches across your workspace: pages, content records, tickets, tasks, contacts, and more.
   - Matches for the kind of item you are viewing come first, under **In this section**.
-  - Use the arrow keys to pick a result and press Enter to open it.
+  - Inside a site, that site's results come before the rest of your workspace.
+  - Use the arrow keys to pick a result and press Enter to open it. To open a result in a new browser tab, hold Cmd (Ctrl on Windows) and click it.
   - Press Escape to close the list, and press it again to clear the box.
   - Press Cmd+K (Ctrl+K on Windows) to jump to the box from anywhere. The **Actions** group sits at the top of the list.
   - Type the name of a page, such as "tickets", to go there.
-  - Pick **Switch to dark mode** to change the look, or **Show keyboard shortcuts** to see the list. It also finds your custom domains, redirects, workspace settings, members, plan and invoices, themes, the component library, connected apps and analytics reports.
+  - Pick **Switch to dark mode** to change the look, or **Show keyboard shortcuts** to see the list. It also finds your custom domains, redirects, every page of Site Settings, workspace settings, members, teams, plan and invoices, themes, the component library, connected apps and analytics reports.
   - It shows only the places your role can open, and connected apps shows only the ones you connected.
 
 ### On the right
@@ -100,9 +101,9 @@ On phones and tablets, tap a rail icon to open its panel, then tap a link or tap
 
 ![The Settings panel open beside the icon rail, with the Settings button ringed](../images/getting-started/navigating-settings-panel.png)
 
-When you open a site from **Sites**, the panel changes to that site's own menu. It holds **Pages** and **Settings**, with **Website Builder** at the bottom.
+When you open a site from **Sites**, the panel changes to that site's own menu. It holds **Pages** and **Site Settings**, with **Website Builder** at the bottom.
 
-![A site's menu with Pages and Settings, and Website Builder ringed at the bottom](../images/getting-started/navigating-site-menu.png)
+![A site's menu with Pages and Site Settings, and Website Builder ringed at the bottom](../images/getting-started/navigating-site-menu.png)
 
 ---
 
@@ -146,19 +147,20 @@ The builder has its own toolbar with Save, Publish, Preview, undo/redo, and devi
 
 The Settings section is where you configure how your site works and looks. Settings are organized into groups, and you may see some or all of the following:
 
-- **Your site**: **Site Configuration** (name, whether visitors can see it yet, web address, timezone), **SEO Defaults** (the fallback title and description for pages that do not have their own) and **Languages** (once you turn on the Language module)
+- **Your site**: **Site Configuration** (name, whether visitors can see it yet, web address, timezone), **SEO Defaults** (the fallback title and description for pages that do not have their own), **Cookie Banner** and **Email Settings**
+- **Legal**: **Policies**, your own terms, privacy and other policies
 - **Appearance** -- **Theme**, **Header & Footer** and **Color Mode**
 - **Content** -- **Site Messages** and **Site Images** (your logo, favicon and social sharing image)
 - **Connections**: **Social Settings**, **Google Settings** (Google Analytics and Google Tag Manager) and **Code from Other Services**
 - **Advanced** -- **Security Policy**, **Site Image Groups**, **HTML Blocks** and **All Settings**, every raw setting in one place
 
-![The Site Settings page with the groups Your site, Appearance, Content and Connections](../images/getting-started/navigating-site-settings.png)
+![The Site Settings page with the groups Your site, Legal, Appearance and Content](../images/getting-started/navigating-site-settings.png)
 
-The **Settings** menu in the site menu also holds **API**, **Database Tables**, **Modules**, **Site Settings**, **URLs and Redirects** and **Integrations**. You see only the ones your role allows.
+The **Site Settings** menu in the site menu also holds **API**, **Database Tables**, **Languages** (once you turn on the Language module), **Modules**, **Site Settings**, **URLs and Redirects** and **Integrations**. You see only the ones your role allows.
 
 To change a setting:
 
-1. Open **Settings** in the site menu, then **Site Settings**.
+1. Open **Site Settings** in the site menu, then **Site Settings**.
 2. Select the setting you want to edit.
 3. Make your changes.
 4. Select **Save Changes** to apply them.
@@ -194,7 +196,7 @@ Examples of modules include:
 
 To manage modules:
 
-1. Open **Settings** in the site menu, then **Modules**.
+1. Open **Site Settings** in the site menu, then **Modules**.
 2. Browse available modules.
 3. Select **Turn on** or **Turn off** for the ones you want.
 
@@ -225,10 +227,10 @@ Redirects let you send visitors from one URL to another. This is useful when you
 
 To create a redirect:
 
-1. Open **Settings** in the site menu, then **URLs and Redirects**.
+1. Open **Site Settings** in the site menu, then **URLs and Redirects**.
 2. Click **+ New Redirect**.
-3. Enter the **Input Path** (the old address where someone might go).
-4. Choose the **Output** (where they should end up).
+3. In **From**, enter the path (the old address where someone might go).
+4. In **To**, choose where they should end up.
 5. Save your redirect.
 
 ---
@@ -279,11 +281,11 @@ You can also navigate using any links within the page content. For example, clic
 | Design my page visually | Website Builder |
 | Use the same section on many pages | Website Builder > **Add section** > **Saved by you** ([Synced sections](../website-builder/synced-sections.md)) |
 | Upload or organize files | **Files** in the top bar |
-| Change my site name or logo | Settings > Site Settings > Site Configuration / Site Images |
-| Change my theme or colors | Settings > Site Settings > Theme |
-| Add a blog or other feature | Settings > Modules |
+| Change my site name or logo | Site Settings > Site Settings > Site Configuration / Site Images |
+| Change my theme or colors | Site Settings > Site Settings > Theme |
+| Add a blog or other feature | Site Settings > Modules |
 | See who is visiting my site | The Analytics widget on the site dashboard |
-| Set up a URL redirect | Settings > URLs and Redirects |
+| Set up a URL redirect | Site Settings > URLs and Redirects |
 | Manage team access | Settings > Members & Permissions |
 | See my bill or usage | Settings > Plans & Billing / Usage |
 | Check recent activity | Settings > Activity Log |

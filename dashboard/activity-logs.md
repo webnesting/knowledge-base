@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-19 12:04pm
+**Last verified:** 2026-12-23 1:20am
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -128,7 +128,7 @@ The workspace activity log includes several filters to help you find specific ac
 
 To open the filters, click **Filters** at the top right of the page.
 
-![The Filters panel open beside the Event History list, with the Source, Resource and When choices and a Page resource filter applied](../images/dashboard/activity-logs-workspace-filters.png)
+![The Filters panel open beside the Event History list, with the Source, Resource and When choices](../images/dashboard/activity-logs-workspace-filters.png)
 
 Filters apply the moment you pick them, so there is nothing to submit. If you use the same combination often, click **Save as View…** in the filter panel to keep it as a named view you can return to with one click.
 
@@ -144,9 +144,9 @@ The workspace activity log updates in real time. When a team member makes a chan
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
-Click the bell icon to see recent activity. A change to content reads as one sentence with the person, the item's title, its type and the site, for example: Ana updated the "Summer Sale" Product in Shop. An edit also lists the fields that changed. Click a notification to open the item. If someone deleted the item, you go to its list instead.
+Click the bell icon to see recent activity. **For You** lists what is meant for you, such as a ticket somebody assigned to you or a comment that mentions you. Something in **For You** is not listed a second time as team activity. A change to content reads as one sentence with the person, the item's title, its type and the site, for example: Ana updated the "Summer Sale" Product in Shop. An edit also lists the fields that changed. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
-The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either.
+The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
 
 While you edit a site in the builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
 
@@ -158,7 +158,7 @@ WebNesting can also show a notice on your computer's desktop when something need
 2. Click **Turn On Desktop Notifications** at the bottom of the list.
 3. Choose **Allow** in your browser's prompt.
 
-The button shows until you choose **Allow** or **Block**. If you chose **Block**, turn notifications back on for WebNesting in your browser's site settings.
+The button shows until you choose **Allow** or **Block**. If your browser blocks notifications, the bell says so. To get them again, allow notifications for WebNesting in your browser's site settings.
 
 > **Tip:** The notification bell shows activity from all sites you have permission to access. If you do not see activity from a particular site, check with your workspace owner about your permissions.
 

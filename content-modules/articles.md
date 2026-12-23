@@ -1,6 +1,6 @@
 # Articles and blog posts
 
-**Last verified:** 2026-12-17 3:15pm
+**Last verified:** 2026-12-23 1:55am
 
 The Articles module gives your website a full blog and news section. Use it to share company updates, how-to guides, industry news, or anything else you want to write about. Articles are one of the best ways to keep your website fresh and attract new visitors.
 
@@ -21,7 +21,7 @@ The Articles module is the **Blog** module. It takes **1 module slot** in the si
 Before you can start writing articles, you need to turn on the Articles module.
 
 1. Log in to your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Modules**.
+2. In the site menu, open **Site Settings** and click **Modules**.
 3. Find **Article** in the list of available modules and click **Turn on**.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
@@ -42,7 +42,7 @@ Ready to write your first post? Here is how to create a new article.
 2. Select **+ New Article** at the top of the page.
 3. The article editor opens with three tabs: **Article**, **Page** and **Content**.
 4. Open the **Page** tab. Fill in **Title**, **Page URI** and **Layout**. The page needs all three before you can create the article. The **Page URI** fills in from the title, and you can change it. **Layout** starts on the design your articles use (**Article**). You can choose another for this article.
-5. Select **Create**. The editor stays open so you can add the rest.
+5. Select **Create Draft**. The editor stays open so you can add the rest.
 
 ![The New Article editor on its Article tab, with the Media image and the Preview text box](../images/content-modules/article-editor.png)
 
@@ -76,7 +76,7 @@ You can categorize your article by type. This helps organize your content and ca
 
 Your article has two text areas for content:
 
-**Preview text** -- This is a short summary or teaser of your article. It shows up in article lists and search results to give readers a quick idea of what the article is about. Keep it to a sentence or two. When you share the article on social media or in a chat, the preview card shows the article's featured image and this text. If you write a search description for the page, that description shows instead.
+**Preview** -- This is a short summary or teaser of your article. It shows up in article lists and search results to give readers a quick idea of what the article is about. Keep it to a sentence or two. When you share the article on social media or in a chat, the preview card shows the article's featured image and this text. If you write a search description for the page, that description shows instead.
 
 1. Find the **Preview** field.
 2. Write a brief summary of your article. This is what visitors see before they click to read the full post.
@@ -112,7 +112,7 @@ Categories and tags group posts by topic. A post has one category, such as "Reci
 
 Turn them on first:
 
-1. In the site menu, open **Settings** and click **Modules**.
+1. In the site menu, open **Site Settings** and click **Modules**.
 2. Turn on **Categories**, **Tags**, or both, and confirm.
 
 **Categories** and **Tags** then appear under **Pages** in your site menu. If the Modules list does not show them, your site does not have them yet.
@@ -122,7 +122,7 @@ To make a category or a tag:
 1. In the site menu, open **Pages**, then select **Categories** (or **Tags**).
 2. Select **+ New Category** (or **+ New Tag**) and type its **Name**.
 3. Open the **Page** tab and fill in **Title** and **Layout**. The **Page URI** fills in from the title.
-4. Select **Create**.
+4. Select **Create & Publish**, or **Create Draft** to keep it private for now.
 
 To put one category inside another, such as "Desserts" inside "Recipes", drag it onto the other category in the Categories list.
 
@@ -153,7 +153,7 @@ To publish:
 
 You can also choose **Publish** from the ⋮ menu on the article's row in the list. The same menu has **Duplicate**, which makes a copy of the article.
 
-![The menu on an article row in the list](../images/content-modules/articles-row-menu.png)
+![The menu on the row of a draft article, with Publish](../images/content-modules/articles-row-menu.png)
 
 To take a published article offline, choose **Unpublish** from the ⋮ menu at the top right of the editor, or from the row's ⋮ menu in the list. **Save** keeps your changes as a draft without publishing them.
 
@@ -169,7 +169,7 @@ Need to fix a typo or update your content? Editing is easy.
 2. Find the article you want to update in the list.
 3. Click on the article to open it in the editor.
 4. Make your changes to any field -- title, content, image, or type.
-5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
+5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 The article list shows **Draft**, **Published** or **Unpublished Changes** for each article, and the editor shows the same mark. **Unpublished Changes** also means a design you saved in the builder and did not publish. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
 

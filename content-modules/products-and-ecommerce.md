@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-19 8:31pm
+**Last verified:** 2026-12-23 1:20am
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse and buy -- all from the same dashboard you use to manage the rest of your site.
 
@@ -22,7 +22,7 @@ The **Add** panel in the builder also gets **Product List** and **Product Detail
 Before you can start selling, you need to turn on the E-Commerce module.
 
 1. Log in to your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **Modules**.
+2. In the site menu, open **Site Settings** and click **Modules**.
 3. Find **Store** in the list of available modules and click **Turn on**.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
@@ -44,8 +44,8 @@ Products are the items you are selling. Each product gets its own listing with a
 1. In the site menu, open **Store**, then select **Products**.
 2. Select **+ New Product** at the top of the page.
 3. The editor opens with three tabs: **Product**, **Page** and **Content**. Fill in the product details on the **Product** tab.
-4. To give the product its own page on your site, open the **Page** tab and turn on **Enable page for this record**. Fill in the page fields it shows.
-5. Select **Create**.
+4. To give the product its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in the page fields it shows.
+5. Select **Create & Publish** to show the product on your site, or **Create Draft** to keep it private for now.
 
 ![The product editor with pricing, stock, and image options](../images/content-modules/product-editor.png)
 
@@ -84,7 +84,7 @@ A photo of your product. This is what customers see when browsing your store.
 2. Find the product you want to update in the list.
 3. Click on the product to open it in the editor.
 4. Make your changes -- update the price, description, images, or any other field.
-5. Select **Save changes** to keep your changes as a draft, or **Publish changes** to put them on your live website.
+5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 ### Organizing products
 
@@ -94,7 +94,7 @@ Your products appear in a list in your dashboard. You can browse through them an
 2. Select **Filters** at the top right and set **Status** to **Published**, **Draft** or **Trash**.
 3. Scroll through the list to browse all your products. The **Search** bar at the top of the dashboard also finds a product by name.
 
-![The Products list with a draft product on each row](../images/content-modules/products-list.png)
+![The Products list with five published products](../images/content-modules/products-list.png)
 
 ### Product status (draft vs. published)
 
@@ -135,7 +135,7 @@ Click on any order in the list to see its full details:
 - **Payment Status**: whether the order is **Unpaid**, **Pending**, **Paid**, **Failed**, **Partly refunded** or **Refunded**.
 - **Refunded**: how much of the payment went back to the customer.
 
-The orders list shows each order's Total, Payment Status and Refunded amount.
+The orders list shows each order's Total, Status, Payment Status and Refunded amount.
 
 Once online checkout is available (see "Taking Payments" below), Stripe changes the Payment Status by itself. The order reads **Paid** when the money arrives, which for a bank transfer can be a few days later. If you refund part of the payment in Stripe, the order reads **Partly refunded** and the **Refunded** field shows the amount. It reads **Refunded** after you refund the whole payment.
 

@@ -1,6 +1,6 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-19 8:19pm
+**Last verified:** 2026-12-23 1:55am
 
 When you pick **Answer a few questions**, WebNesting asks about your business and builds the site from your answers. The site gets a look, a logo, colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
@@ -9,7 +9,7 @@ When you pick **Answer a few questions**, WebNesting asks about your business an
 ## Before you start
 
 1. Select **Sites** in the left icon rail, then **+ New Site**.
-2. In **Site Name**, type a name. Check **Site address** and **Site language**.
+2. In **Site name**, type a name. Check **Site address** and **Site language**.
 3. Under **How do you want to start?**, select **Answer a few questions**.
 
 A logo file helps but you do not need one. You can make a logo in the steps below.

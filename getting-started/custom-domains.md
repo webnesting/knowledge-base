@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-18 8:55pm
+**Last verified:** 2026-12-23 1:20am
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -20,7 +20,7 @@ Using your own domain makes your site look more professional, builds trust with 
 
 - **Use the WebNesting address.** Every site gets one when you use **Go Live**. A site you are still building has no public address. Use **Preview** or **Share** until then.
 - **Connect your domain after you create the site.** The **Create Site** form does not ask for a domain. Open the **Domains** screen of your site to connect one.
-- **Choose how your address is written.** Open your site, then **Settings** > **Site Settings** > **Site Configuration**.
+- **Choose how your address is written.** Open your site, then **Site Settings** > **Site Settings** > **Site Configuration**.
   - Under **Web address**, **Always use a secure address?** decides whether anyone who types `http://` is sent to the secure address.
   - **Should your address start with "www."?** decides whether visitors who type it the other way are sent to your choice. Both settings start on **Either works**.
   - When you pick one, search engines are told the move is permanent, so they list only the address you chose.

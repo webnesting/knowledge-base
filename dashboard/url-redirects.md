@@ -1,6 +1,6 @@
 # URL redirects
 
-**Last verified:** 2026-12-20 1:53am
+**Last verified:** 2026-12-23 1:55am
 
 Sometimes you need to change a page's web address, or you want to point an old address to a new one. Redirects make sure that anyone who visits the old address is automatically sent to the right place -- no dead ends, no error pages.
 
@@ -25,14 +25,14 @@ Here are some common reasons to use redirects:
 You can see all the redirects currently set up on your site. On a free site that is not live yet, the page says "Works once your site is live." You can add and save redirects now, and they start working when you go live.
 
 1. Open your WebNesting dashboard.
-2. In the site menu, open **Settings** and click **URLs and Redirects**. The page is titled **URL Redirects**. You can narrow the list with **Filters**, for **Type** and **Target**.
+2. In the site menu, open **Site Settings** and click **URLs and Redirects**. You can narrow the list with **Filters**, for **Type** and **Target**.
 
-![The site menu with Settings open and URLs and Redirects ringed](../images/dashboard/url-redirects-site-menu.png)
+![The site menu with Site Settings open and URLs and Redirects ringed](../images/dashboard/url-redirects-site-menu.png)
 
-![The URL Redirects page with a list of redirects, each with its input path, target and type](../images/dashboard/url-redirects.png)
+![The URLs and Redirects page with a list of redirects, each with its old address, target and type](../images/dashboard/url-redirects.png)
 
 3. You will see the **Active Redirects** list, showing:
-   - **Input Path** -- The old address that visitors might try to visit.
+   - **From** -- The old address that visitors might try to visit.
    - **Target** -- Where they will be sent instead.
    - **Type** -- Whether the redirect is a silent alias, permanent, temporary, or gone. A rule that covers a whole section of your site also shows "and everything under it" below its path.
 
@@ -42,31 +42,31 @@ You can see all the redirects currently set up on your site. On a free site that
 
 Setting up a new redirect takes just a minute.
 
-1. Open the **URL Redirects** page, as described above.
+1. Open the **URLs and Redirects** page, as described above.
 2. Click **+ New Redirect**.
 3. Fill in the following fields:
 
-![The New Redirect form with an input path, an output page and the Type list ringed](../images/dashboard/url-redirects-new-redirect.png)
+![The New Redirect form with an old address, a page to send visitors to and the Type list ringed](../images/dashboard/url-redirects-new-redirect.png)
 
-### Setting the input path (old address)
+### Setting From (the old address)
 
 This is the address you want to redirect away from -- the old or incorrect URL.
 
-1. In the **Input Path** field, enter the path of the old page. You only need the part after your domain name. For example, if the full address was `example.com/old-page`, just enter `/old-page`.
+1. In the **From** field, enter the path of the old page. You only need the part after your domain name. For example, if the full address was `example.com/old-page`, just enter `/old-page`.
 
-> **Tip:** Always start the input path with a forward slash (`/`). For example: `/about-us`, `/services/consulting`, `/blog/old-post-title`. A path can be at most 255 characters long.
+> **Tip:** Always start the path with a forward slash (`/`). For example: `/about-us`, `/services/consulting`, `/blog/old-post-title`. A path can be at most 255 characters long.
 
 To cover a whole section at once, tick **Also match every address under this path**. For example, `/support` then also covers `/support/articles/1`, but not `/supportive`. Every address it covers goes to the same destination.
 
-![A Gone rule for a whole section, with the Also match every address under this path box ringed and no Output menu](../images/dashboard/url-redirects-section-gone.png)
+![A Gone rule for a whole section, with the Also match every address under this path box ringed and no To menu](../images/dashboard/url-redirects-section-gone.png)
 
 A rule for one exact address always wins over a rule that covers a whole section. Of two section rules, the more specific one wins.
 
-### Setting the output (where it goes)
+### Setting To (where it goes)
 
 This is where visitors will be sent when they visit the old address.
 
-1. Open the **Output** menu. You can pick:
+1. Open the **To** menu. You can pick:
    - **A page on your site:** Choose it from the list -- your Homepage and every other page appears there by name.
    - **An external website:** Choose **External URL**, then enter the full web address, like `https://www.example.com/page`. The address must start with `https://` or `http://`, and it can be at most 255 characters long. WebNesting refuses an address such as `example.com/page` and tells you why.
    - **An address on this site:** Choose **An address on this site**, then type the path, like `/fr/menu`. Use it to send visitors to a page in one language, or to an address that is not a page. The path starts with `/` and keeps its own language prefix. This target needs a 301 or 302 redirect. WebNesting refuses a target that would loop back to the old address and asks you to choose another.
@@ -81,7 +81,7 @@ WebNesting offers four types. Here is what each one means in plain terms:
 
 - **Temporary (302)** -- Use this when the change is only for a short while. For example, if you are redesigning a page and want to send visitors somewhere else during the update, a temporary redirect is appropriate. Search engines will keep the old address in their records.
 
-- **Gone (410)** -- Use this when a page was removed on purpose and has no replacement. Visitors see your site's "Page Not Found" page, and search engines learn the page is gone for good, so they drop it sooner than they would after a plain "not found". A Gone rule has no destination, so the **Output** menu disappears when you choose it.
+- **Gone (410)** -- Use this when a page was removed on purpose and has no replacement. Visitors see your site's "Page Not Found" page, and search engines learn the page is gone for good, so they drop it sooner than they would after a plain "not found". A Gone rule has no destination, so the **To** menu disappears when you choose it.
 
 1. Select **Alias**, **301 - Permanently Moved**, **302 - Temporarily Moved**, or **410 - Gone (removed on purpose)**.
 
@@ -100,7 +100,7 @@ WebNesting offers four types. Here is what each one means in plain terms:
 
 You can change any redirect at any time.
 
-1. Open the **URL Redirects** page.
+1. Open the **URLs and Redirects** page.
 2. Find the redirect you want to change in the list.
 3. Click on it, or open the **⋮** menu at the end of its row and choose **Edit**.
 
@@ -117,7 +117,7 @@ The updated redirect takes effect immediately.
 
 If a redirect is no longer needed, you can remove it.
 
-1. Open the **URL Redirects** page.
+1. Open the **URLs and Redirects** page.
 2. Find the redirect you want to remove.
 3. Open the **⋮** menu at the end of its row and choose **Delete**.
 4. Confirm that you want to delete it.
@@ -136,7 +136,7 @@ Once deleted, visitors who go to the old source URL will no longer be redirected
 
 **What to do:** For a published page, WebNesting adds a permanent (301) redirect from `/about-us` to `/about` for you. It does the same when you move a page under another page, and it adds a redirect for each page under the moved one and for the page in your other languages. After the save, a note tells you the old address still works. The new rules appear in your redirects list, where you can edit or delete them.
 
-A page cannot take an address that one of your redirects uses to send visitors somewhere else, because the redirect answers first and visitors would never see the page. If you try, the page's **Page URI** field says "This web address already sends visitors to another page. Remove that redirect on URL Redirects first, or pick another address." Delete that redirect here, or give the page another address. A redirect that sends visitors to the same page is removed for you when the page takes its address, so you can move a page back to its old address.
+A page cannot take an address that one of your redirects uses to send visitors somewhere else, because the redirect answers first and visitors would never see the page. If you try, the page's **Page URI** field says "This web address already sends visitors to another page. Remove that redirect on URLs and Redirects first, or pick another address." Delete that redirect here, or give the page another address. A redirect that sends visitors to the same page is removed for you when the page takes its address, so you can move a page back to its old address.
 
 ---
 
@@ -168,7 +168,7 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 **Situation:** You closed your old help center. Every address under `/support` is gone, and you do not want search engines to keep them.
 
-**What to do:** Create a rule with Input Path `/support`, type **410 - Gone (removed on purpose)**, and tick **Also match every address under this path**. Every address under `/support` now shows your "Page Not Found" page and tells search engines the pages are gone.
+**What to do:** Create a rule with From `/support`, type **410 - Gone (removed on purpose)**, and tick **Also match every address under this path**. Every address under `/support` now shows your "Page Not Found" page and tells search engines the pages are gone.
 
 ---
 

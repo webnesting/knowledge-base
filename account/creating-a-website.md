@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-23 1:55am
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -12,7 +12,7 @@ Sites live inside a workspace. To create a new site:
 
 1. Go to your **account portal** and open the **Workspaces** card.
 2. Pick the workspace you want the site to belong to (or create a new workspace first).
-3. Inside the workspace, select **Sites** in the left icon rail, then select **Create site** (or **+ New Site** at the top right of the page).
+3. Inside the workspace, select **Sites** in the left icon rail, then select **Create Site** (or **+ New Site** at the top right of the page).
 
 You can also start from **Settings** > **Products**: select **Create Site** at the top right of the page, beside the heading.
 
@@ -40,13 +40,13 @@ The form has three parts: the site details, how you want to start, and the look.
 
 ### Choosing a site name
 
-Enter a name in **Site Name**. You will see it in your site list and in the builder. It can include letters, numbers, and spaces, for example "My Bakery".
+Enter a name in **Site name**. You will see it in your site list and in the builder. It can include letters, numbers, and spaces, for example "My Bakery".
 
-![The Site Name field filled in, with the site address field below it](../images/getting-started/setting-up-your-site-name.png)
+![The Site name field filled in, with the site address field below it](../images/getting-started/setting-up-your-site-name.png)
 
 ### Your site address
 
-As you type the name, **Site address** fills itself in (lowercase letters, numbers, and underscores) and the form shows the exact address your site will get. An underscore shows as a hyphen there, for example:
+As you type the name, **Site address** fills itself in (lowercase letters, numbers, and underscores) and the form shows the exact address your site will get. An underscore shows as a hyphen there. The address can have up to 50 characters. For example:
 
 **my-bakery.webnesting.site**
 
@@ -71,7 +71,7 @@ Once you select **Create Site** (**Create Website** in the popup):
 1. Your site begins setting up. This takes about a minute.
 2. A progress list shows each step, from **Creating folders** to **Applying your look**, with a tick beside each step that is done.
 
-   ![The progress list with the first three steps done and Running migrations in progress](../images/getting-started/setting-up-your-site-progress.png)
+   ![The progress list with the first three steps done and Adding pages and content types next](../images/getting-started/setting-up-your-site-progress.png)
 
 3. If you started from a theme, a **Make it yours** screen opens next. Pick your colors, fonts, header layout and light or dark mode. Your new home page changes beside the choices. Click **Done** to save them, or **Skip for Now** to change them later in **Site Settings**, under **Appearance**.
 

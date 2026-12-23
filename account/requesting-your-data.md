@@ -14,7 +14,7 @@ You can download most of what your workspace holds without asking anyone.
 - **One person's data.** Open the contact and select **Download Their Data**. It gathers everything your workspace holds about that person.
 - **Form submissions.** Open the form's **Submissions** tab and export the list.
 - **Files.** Open **Files** in the top bar and download what you need.
-- **A product's data.** Turn the product off, then select **Download a copy** on its card. WebNesting emails you a link that works for 7 days. Your contacts are not in it; they stay in **Contacts**. Turning a product off ends it and its data is deleted after 30 days, so read [Workspace products](../dashboard/workspace-products.md#disabling-a-product) first.
+- **A product's data.** Turn the product off, then select **Download a copy** on its card. WebNesting emails the workspace owner a link that works for 7 days. Your contacts are not in it; they stay in **Contacts**. Turning a product off ends it and its data is deleted after 30 days, so read [Workspace products](../dashboard/workspace-products.md#disabling-a-product) first.
 - **Invoices.** Open an invoice under **Plans & Billing** > **Invoice History** and select **Download PDF**.
 
 ![The Contacts page with the Export CSV button highlighted](../images/account/account-closing-contacts-export-csv.png)
@@ -31,9 +31,9 @@ Your account data is what WebNesting holds about you as a person. You can downlo
 2. Select **Download My Data**.
 3. Type your password, then select **Make My Copy**.
 
-WebNesting makes the copy, most often within a few minutes. Then it emails the address on your account. Select the button in the email. It opens **Your Data** and your download starts. Sign in with the same account first.
+WebNesting makes the copy, most often within a few minutes. Then it emails the address on your account. Select the button in the email. It opens **Your Data** and your download starts. Sign in with the same account first. If you stay on **Your Data**, the page shows **Ready** by itself when the copy is made.
 
-The copy is a zip file. It holds:
+The copy is a zip file with the date in its name, for example `webnesting-data-2026-12-22.zip`. It holds:
 
 - Your profile and how you sign in.
 - The devices you signed in on, and each try to sign in to your account.
@@ -53,7 +53,7 @@ Some things are not in the copy:
 
 Some limits apply:
 
-- Your email address must be confirmed. WebNesting sends a copy only to a confirmed address.
+- Your email address must be confirmed. WebNesting sends a copy only to a confirmed address. If yours is not, select **Send Again** on the page to get a new confirmation email.
 - You can ask for one copy a day.
 - The download works for 7 days. After that, ask for a new copy.
 
