@@ -129,10 +129,10 @@ The screen has four tabs:
 
 - **Colors**: set your **Primary color**, or choose a ready-made color set such as **Ocean Breeze**, **Monochrome**, **Arctic** or **Sunset Warm**.
 - **Fonts**: choose a pair of fonts that work well together.
-- **Header**: choose a layout (**Logo left**, **Menu split around the logo**, **Logo above menu** or **Logo and menu button**). Turn on **Glass header** for a see-through header.
+- **Header**: choose a layout (**Logo left**, **Menu split around the logo**, **Logo above menu** or **Logo and menu button**). Turn on **Glass** for a see-through header.
 - **Color mode**: choose **Light**, **Dark**, or **Match each visitor's device**.
 
-![The Header tab with the four header layouts and the Glass header switch](../images/getting-started/setting-up-your-site-make-it-yours-header.png)
+![The Header tab with the four header layouts and the Glass switch](../images/getting-started/setting-up-your-site-make-it-yours-header.png)
 
 Select **Done** to save your choices. Your site shows them right away. Select **Skip for Now** to keep the theme as it is. You can change all of this later in Site Settings, under **Appearance**.
 

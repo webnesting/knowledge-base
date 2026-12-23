@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-11-29 7:09pm
+**Last verified:** 2026-12-22 11:45pm
 
 Your site's header and footer usually use one of the layouts in **Site Settings → Appearance → Header & Footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
@@ -11,12 +11,15 @@ Visitors see only the published version of your own header or footer. Changes yo
 The quickest start is a copy of the header you have now.
 
 1. Open the builder and select the header at the top of your page.
-2. In the bar on the header, select **Make It My Own**.
-3. Select **Make My Header** to confirm.
+2. In the toolbar on the header, select **Make It My Own** (the person with a pen).
+3. A window asks for a **Name**. It suggests one with your site's name, for example "Acme header". Keep it or type your own. Visitors don't see it.
+4. Select **Make My Header**.
 
-You get a new header named after your site, for example "Acme header". It holds **Site logo**, **Site menu** and **Menu button** components laid out like your current layout. It opens in the builder and you can change anything in it. Your site keeps showing your layout until you publish the header with **Publish & Set as Header**.
+If another synced section, header or footer already has that name, the window says so and you can type another one. **Cancel** closes the window and makes nothing.
 
-Select your footer instead to make your own footer. The copy keeps everything your footer layout shows: your logo and footer text, your social links, your footer details, your footer menus and their titles, your copyright line, your extra footer text, your locations, your award logos and your legal text. The social links, footer details, copyright line, extra footer text, text under the logo, button, locations, award logos and legal text are **Site details** components. The social links still change when you change them in **Site Settings**. The footer details, extra text, text under the logo and button keep the words you typed in the footer's **Settings**. The copyright line always shows this year.
+You get a new header with that name. It holds **Site logo**, **Site menu** and **Menu button** components laid out like your current layout. It opens in the builder and you can change anything in it. Your site keeps showing your layout until you publish the header with **Publish & Set as Header**.
+
+Select your footer instead to make your own footer. The button in the window is then **Make My Footer**. The copy keeps everything your footer layout shows: your logo and footer text, your social links, your footer details, your footer menus and their titles, your copyright line, your extra footer text, your locations, your award logos and your legal text. The social links, footer details, copyright line, extra footer text, text under the logo, button, locations, award logos and legal text are **Site details** components. The social links still change when you change them in **Site Settings**. The footer details, extra text, text under the logo and button keep the words you typed in the footer's **Settings**. The copyright line always shows this year.
 
 A **Site details** component can also show your business info: phone, email, address, opening hours and year founded. Pick the one you want in the component's **Show** list. Each one reads what you entered in **Site Settings**, and it stays off the page while that setting is empty. The opening hours list highlights today's row for each visitor.
 
@@ -28,38 +31,70 @@ You need permission to make synced sections to make your own header or footer. *
 
 ## Change your header on your page
 
-In the builder, your header and footer have a dashed outline, because they show on every page. Until you first select one, a hint under the top bar says so.
+In the builder, your header and footer have a dashed outline, because they show on every page.
+
+Your header has a toolbar with icons. Point at an icon to read what it does. The text also says when something is not saved or not published yet, for example "Edit Header. 2 changes not published."
 
 To pick another layout:
 
 1. Select your header. **Settings** shows the layout it uses.
-2. In **Settings**, pick a **Layout**. The page shows it at once, and **Save Layout** shows under the header's toolbar.
-3. Select **Save Layout**. Every page shows the new layout.
+2. In **Settings**, pick a **Layout**. The page shows it at once. It changes only the pages that use the same page layout, when you publish the page.
+3. To use it on your whole site, select **Make This the Site Default** (the star) in the header's toolbar, and confirm. Your visitors see it at once.
 
-To work on your own header, use **Make It My Own**, or **Edit Header** on a header of your own. The header opens right on your page:
+You can also pick the layout for your whole site in **Site design → Header & footer**. Until you save it, the toolbar shows **Save Layout** (the disk) too.
+
+To work on a header of your own, select the header on your page. Then use one of these in its toolbar:
+
+- **Make It My Own** (the person with a pen) makes a new header from your layout. If you already started one that is not on your site yet, the button is **Make Another Copy**. The one you started stays as it is.
+- **Edit "Acme header"** (the page with a pen), with the name of your header, opens a header you made that is not on your site yet. A header you started for one page layout shows here only on pages with that layout.
+- **Edit Header** (the pen in a square) opens the header your site shows now.
+
+Your footer has the same buttons: **Make It My Own**, **Edit** with the name of your footer, and **Edit Footer**.
+
+The header opens right on your page:
 
 - A blue ring marks the header, and the rest of the page is dimmed with the note "Locked while you edit the header". Clicks on the page do nothing until you close the header.
 - Select a component in the header to change it in **Settings** and **Styles**. Drag new components from **Add** into the header. **Add** lists only components that fit in a header.
+- With nothing selected in the header, **Settings** shows the header's **Name**. The settings and styles of your page are off until you close the header, so you can't change them by mistake.
+- **Undo** and **Redo** work on the header only while it is open. After you close it, they work on your page again.
 - **Layers** lists only the header's components.
-- The top bar's **Publish** and edit-mode switch are off while the header is open. The header's own toolbar has **Publish & Set as Header** (or **Publish**, once it is your header) and **Close**. **Close** keeps your changes as a draft that visitors do not see.
+- The top bar's **Publish**, **Canvas View** and edit-mode switch are off from the moment you select **Edit Header** until you close the header. The header's own toolbar has **Publish & Set as Header** (or **Publish**, once it is your header) and **Close**. **Close** keeps your changes as a draft that visitors do not see. If your header is already on your site, visitors see the published one until you publish again.
 
-If a publish fails, a red notice above the page says so, nothing changes on your site, and the header stays open so you can try again.
+If a publish fails, a message at the bottom of the builder says so. Nothing changes on your site, and the header stays open so you can try again. Select **Messages** to read it again.
 
-When your own header is in use, select it to see its toolbar. **Edit Header** opens it on the page again, and **Go Back to a Standard Layout** shows your layout again. You cannot select the components inside your header from the page itself, because a click selects the whole header. In **Layers**, your header and footer show as **Header:** and **Footer:** with their name and a lock.
+If the site checks can't run when you publish, the message says so. Your header is live all the same.
+
+You can also start from **Canvas View**: select the header or footer of a page there, then **Edit Header** or **Edit Footer**. The builder goes back to that page and scrolls to the header or footer.
+
+When your own header is in use, select it to see its toolbar. **Edit Header** opens it on the page again, and **Go Back to a Standard Layout** (the round arrow) shows your layout again. You cannot select the components inside your header from the page itself, because a click selects the whole header. In **Layers**, your header and footer show as **Header:** and **Footer:** with their name and a lock.
 
 Header and footer widgets have their own group in **Add**, **Header & Footer Widgets**. They never go on a page. Select your header or footer to use one.
 
 Footers work the same way.
 
+**Settings** of your own header or footer shows only what still works there: its words, colors, sizes, width, background picture, announcement bar and phone menu. To change its layout, its menus or what it shows, use **Edit Header** or **Edit Footer**. **Button on phones** has two choices there, **In the phone menu** and **In the phone bar**. To move the button inside the phone menu, open the header with **Edit Header** and move its component.
+
+## Rename your own header or footer
+
+1. Select your own header or footer. You can also do this while it is open for editing, when no component in it is selected.
+2. In **Settings**, change the **Name** at the top.
+3. Press Enter or click outside the field. The new name is saved at once.
+
+The name helps you find it in **Layers**, **Add** and **Site Settings**. Visitors don't see it. If the name is already used, a note under the field says so, and the old name stays until you type another one.
+
+You need permission to edit synced sections to change the name.
+
 ## Publish your own header
 
 A header made for your site has a different publish button in the builder:
 
-1. Open the builder and select your header, then select **Edit Header**.
+1. Open the builder and select your header. Then select **Edit** with the name of your new header (the page with a pen), for example **Edit "Acme header"**. If your site shows that header already, the button is **Edit Header** (the pen in a square).
 2. Add and arrange what you want: your logo, links, a button, a notice.
 3. Select **Publish & Set as Header** in the header's toolbar.
 
-Your header is published and every page shows it at the top, in one step. If something goes wrong, nothing changes on your site. After that, the button says **Publish**, and each publish updates your header on every page. A footer works the same way, with **Publish & Set as Footer**.
+Your header is published and every page shows it at the top, in one step. If something goes wrong, nothing changes on your site. After that, the button says **Publish**, and each publish updates your header on every page. A footer works the same way, with **Edit Footer** and **Publish & Set as Footer**.
+
+If you may not change Site Settings, the button says **Publish**. Your header is then published but not on your site yet. Ask someone who can change Site Settings to set it.
 
 You can also ask an AI tool that you connect to WebNesting to build a header or footer and set it for you.
 
@@ -78,10 +113,19 @@ The layout pictures and the layout choices are hidden while your own header is i
 
 While your header uses a layout, the **Header** part starts with **Change it on your page** and **Edit on My Home Page**. Under the footer layouts, **Edit on My Home Page** opens your home page with the footer selected, so you can make a footer of your own there.
 
+**Use** says what your pages show: **A standard layout**, or a header or footer you made and published. To show one of yours again after you went back to a layout:
+
+1. Under **Header** (or **Footer**), open **Use** and pick its name. The picture shows it at once.
+2. Click **Save Changes**. Every page shows it.
+
+**Site design → Header & footer** in the builder has the same choice.
+
 ## Go back to a standard layout
 
 1. Open **Site Settings → Appearance → Header & Footer**.
 2. Under **Header**, select **Go Back to a Standard Layout**.
 3. Select **Use** and the layout's name to confirm.
 
-Every page shows the layout again at once. Your own header is kept, so you can use it again later. The footer works the same way. You can also do this from your header's bar in the builder.
+Every page shows the layout again at once. Your own header is kept, so you can use it again later: pick it under **Use**. The footer works the same way. You can also do this from your header's toolbar in the builder.
+
+If you chose a header for one page layout only, **Go Back to a Standard Layout** in the builder changes only the pages with that layout. Your visitors see it after you publish the page.

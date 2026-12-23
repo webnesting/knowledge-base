@@ -41,7 +41,7 @@ The sections at the top of the list, under **Made for your site's design**, come
 
 You can also add a component without dragging. Click it, or Tab to it and press Enter or Space. WebNesting puts it right after the block you selected, inside the same section. When you selected an empty section or box, it goes into that box. With nothing selected, it goes at the end of the page. A line for screen readers says where it went. The new component is then selected, so you can change its settings and styles right away.
 
-Some places cannot take some blocks. For example, a header cannot go inside a section, and a page has one **Content area**. The builder then tells you why and leaves your page as it was.
+In **Unlocked** mode, you can put a component almost anywhere. Some places cannot work, such as a component inside itself. The builder then tells you why and leaves your page as it was. See [Where a component can go](#where-a-component-can-go).
 
 The component will appear on your page immediately. You can now click on it to edit its content, or open the **Styles** panel to change how it looks.
 
@@ -184,7 +184,7 @@ The **Add** panel groups blocks by what you want to do: Layout, Text, Media, Int
 The boxes that hold and organize everything else. Using them correctly also helps screen readers and search engines understand your page.
 
 - **Content area** -- The primary content area, used once per page.
-- **Unique to page content container**: the spot in a layout where each page's own content goes. A layout needs one. You rarely add it to a page.
+- **Unique to page content container**: the spot in a layout where each page's own content goes. A layout needs one while its pages have content. You rarely add it to a page.
 - **Section** -- A major division of your page.
 - **Blank box** -- An empty box with no meaning of its own, for grouping or spacing other blocks.
 - **Element**: A box you can turn into any of 24 HTML elements, such as a quote, a list, a figure or a link. In its settings, **Element type** is a list you can search; each type has one plain line that says what it is for, and a note under it says which element your page gets. For the type **Link**, a **Link** field takes the page or address it opens. For a heading type (Heading 1 to 6), **Looks like** sets how big it looks, apart from its level: a Heading 2 can look like a Heading 4 and keep its place in your page's heading order. Changing **Element type** keeps the look you chose. **Custom attributes** adds your own name and value pairs to the element, for styling hooks and screen readers: names that start with `aria-` or `data-`, and `role`, `title` and `lang`. A Date or time can also take `datetime`. A name the builder can't use (such as `id`, `class`, `style` or `onclick`) shows why under its row, and is never saved. Each row has its own **Remove** button.
@@ -345,6 +345,7 @@ Written content.
   - A link the field cannot use is not accepted: it tells you what to type. It is in the **Marketing** group of the **Add** panel.
 - **Table** -- A table of rows and columns, such as a plan comparison or a price list.
   - It starts with four rows and three columns, with a header row. Click a cell and type.
+  - Drop any component on a cell, such as a button or an image, to put it in that cell. In **Layers**, drop it between two rows, and it gets a row of its own.
   - Under **Rows** and **Columns**, type how many you want; taking some away removes the last ones and what is in them, and **Undo** brings them back.
   - Turn on **First row is a header** to make the top row the column headings: a screen reader reads each heading before the cells under it. Type a **Caption** to give the table a title.
   - Under **More options**, tint every other row, draw lines around every cell, or put the caption above or below.
@@ -483,6 +484,7 @@ Blocks a visitor can click or open.
   - It starts with three tabs, each holding a text block.
   - Select a tab in **Layers** to edit its panel, and rename it under **Tab name**.
   - Use the **+** in the toolbar to add a tab, and Alt with the arrow keys to move one.
+  - Drop a component beside the tabs in **Layers**, and it gets a new tab of its own.
   - In the settings, put the tab bar across the top or down the side, and choose which tab shows first.
   - Under **Box**, keep the tabs in a box that matches the cards of your theme, or choose **No box** to put them straight on the page.
   - Turn on **Roomy** to add space under the content and at its sides, so a shadow or outline inside a tab does not get cut off, and to make pill tab names larger. It suits **No box**.
@@ -567,6 +569,29 @@ You can rearrange components on your page at any time.
 
 Your component will snap into place and the rest of the page will adjust automatically.
 
+You can also drag a component up or down in the **Layers** panel. The same rules apply there.
+
+### Where a component can go
+
+The switch at the top of the builder decides which part you can change:
+
+| Mode | Where you can put a component |
+|---|---|
+| **Page** | Anywhere in this page's own content |
+| **Layout** | Anywhere in the shared layout |
+| **Unlocked** | Anywhere, in the page or in the layout |
+
+In **Unlocked** mode, a label appears while you drag over the shared layout: **Shows on every page with this layout**. Drop the component there only if you want it on all those pages. You can also [move a component between the page and the layout](layouts-and-structure.md#move-a-component-between-the-page-and-the-layout).
+
+Some moves cannot work, in any mode. The builder tells you why when you try one:
+
+- A component cannot go inside itself.
+- A component cannot go inside one that holds nothing, such as a divider.
+- While you edit a header or footer in place, close it first to move something in or out.
+- While you edit another language, switch to your main language first to move things.
+
+An unusual place is allowed, but it can confuse search engines or screen readers. **Site Audit** then shows a note under **Best Practices**. These notes never stop you from publishing.
+
 ---
 
 ## Nesting components inside other components
@@ -602,6 +627,8 @@ If you want to remove something from your page:
 3. The component is removed.
 
 The component and its content will be removed from the page.
+
+Is the trash button gray? Then one or more pages have their own content in that part of the layout. Point at the button to see which pages. See [Why can't I delete this part of my layout?](layouts-and-structure.md#why-cant-i-delete-this-part-of-my-layout)
 
 > **Tip:** If you accidentally delete something, use the **Undo** button in the top toolbar (or press Ctrl+Z on Windows, Cmd+Z on Mac) to bring it back.
 

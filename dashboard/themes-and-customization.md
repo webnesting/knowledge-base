@@ -369,9 +369,9 @@ Pick the type of header at the top of every page, and the type of footer at the 
    - **Menu left, logo centered** -- your menu on the left, your logo in the middle, your buttons on the right.
    - **Menu in the middle** -- your logo on the left, your menu in the middle, your button on the right.
    - **Three rows**: small links across the top, then your menu, your logo in the middle and your buttons, then a row of your shop categories. It suits an online store.
-![The header Layout choices, each drawn with the site name, and the Glass header switch](../images/dashboard/themes-header-layouts.png)
+![The header Layout choices, each drawn with the site name, and the Glass switch](../images/dashboard/themes-header-layouts.png)
 
-4. To make your header see-through over the top of your page, turn on **Glass header** under the layouts. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The pictures and previews show it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
+4. To make your header see-through over the top of your page, turn on **Glass** under the layouts. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The pictures and previews show it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
 5. Under **Footer**, find **Layout** and click one:
 
    - **Three columns** -- three columns of the same width: your name and social links, your details, and your menu as one list, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
@@ -410,7 +410,7 @@ A page layout can have its own header or footer. This page then names those layo
 
 > **Tip:** If your header menu has no pages yet, the page says so and links to **Pages**, where you add pages to the header menu.
 
-You can also make your own header or footer. While it is in use, this page shows **Your own header** in place of the layout choices, with **Edit on My Home Page** and **Go Back to a Standard Layout**. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
+You can also make your own header or footer. While it is in use, this page shows **Your own header** in place of the layout choices, with **Edit on My Home Page** and **Go Back to a Standard Layout**. Under **Use**, you pick between **A standard layout** and the headers or footers you made. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
 
 The announcement bar is a part of your header. See [Announcement Bar](../website-builder/layouts-and-structure.md#announcement-bar).
 

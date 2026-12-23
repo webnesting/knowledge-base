@@ -194,7 +194,7 @@ To fix a warning:
 3. Select **Show on page**. The canvas changes to a size that shows the warning, and marks the elements.
 4. Move or resize one of the elements, or make the text smaller.
 
-The builder checks every screen size after each change. A gray tag says whether the canvas shows the warning at the moment: "Showing now" or "Not in this view". **Notices** lists news that is no warning, such as "You're editing the shared layout."
+The builder checks every screen size after each change. A gray tag says whether the canvas shows the warning at the moment: "Showing now" or "Not in this view". **Notices** lists news that is no warning, such as "You're editing the shared layout." or that your page was published. News pops up above the **Messages** button by itself, so you do not have to open the box. An error stays until you close it.
 
 The page marks covered text too, with an orange dashed box and a **Covered** label. Select the label to select the element and read the warning.
 

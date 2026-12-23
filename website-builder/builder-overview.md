@@ -43,7 +43,7 @@ When you pick a device width that is wider than the Canvas, the builder zooms ou
 
 The builder opens ready to edit both your page **and** its shared header and footer, so you can fix a nav link or a footer address without switching anywhere else.
 
-**Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan. **Zoom to fit** in the zoom menu shows every page of the canvas.
+**Canvas View.** Click the canvas icon in the top toolbar to switch into Canvas View, where you can put several pages side by side as frames, pan between them, and zoom in and out. Edit any frame in place. Anything you change on a shared header or footer updates across every frame at once. Hold Cmd (Ctrl on Windows) and scroll to zoom; scroll normally to pan. **Zoom to fit** in the zoom menu shows every page of the canvas. To add a component to any page of the canvas, drag it from **Add** onto that page. To take a component from one page to another, copy it, click the other page, then paste it.
 
 The **Canvases** menu lists your own canvas and the ones your team shares. **New Canvas** starts an empty one and keeps the one you had in the list.
 
@@ -94,7 +94,7 @@ Everything else lives in a single column of icon buttons down the **right** side
 | **Settings** | Options for whatever you currently have selected |
 | **Styles** | Colors, spacing, size, fonts, borders, shadows, and layout for the selected element |
 | **Site design** | Change your whole site's look while you build. The panel opens on your theme, shown in its own fonts and colors. Click it to try another theme. Below it, change the colors, fonts, sizes and shapes, header and footer, and light or dark mode. Every change shows on the page at once. **Save Changes** and **Cancel** appear once you change something. Click **Save Changes** (**Use This Theme** after you pick a theme) to keep it, or **Cancel** to put the page back. Site design changes go live as soon as you save them, without **Publish** |
-| **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things. A group is named by what it holds, such as "2 buttons" or "Text and image" |
+| **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things. Drag a row to move that component. A group is named by what it holds, such as "2 buttons" or "Text and image" |
 | **Site Audit** | Scores your page on performance, accessibility, best practices, and SEO before you publish |
 | **Builder settings** | Your own preferences -- canvas overlays, guide colors, default measurement unit |
 
@@ -164,6 +164,8 @@ There is an important difference between saving and publishing:
 You and your teammates can edit the same page at the same time. You see each other's typing and changes live, and everyone's changes merge without anyone overwriting anyone else. The element a teammate has selected gets a colored outline with their name on it. In Canvas View you also see each other's mouse pointers. Avatars in the top toolbar show who else is currently on the page.
 
 Undo works in every language of your page. It only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
+
+Undo brings back a component you deleted until you publish. After you publish, the component is gone for good. If you press Undo then, the builder tells you which component it can't bring back. Press Undo again to take back the change before it.
 
 ### When an AI tool edits the page
 

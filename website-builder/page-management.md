@@ -50,6 +50,10 @@ You can jump to any page on your site directly from the builder.
 
 Before it opens the other page, the builder saves your changes on the page you were on, including text you are still typing. If that save fails, it asks **Leave without saving?**. Choose **Keep Editing** to stay on your page.
 
+The Back and Forward buttons of your browser work the same way: they open the page you were on before, and the builder saves first.
+
+If one of your pages can't be saved while you work in Canvas View, a message names that page. Your changes on it are kept, also after you leave Canvas View. The builder asks before you leave without them.
+
 The page you are currently editing is highlighted in the list so you always know which one you are working on. If it is a sub-page, the pages above it are open in the list.
 
 > **Tip:** In Canvas View you can skip switching altogether -- add several pages as frames and edit them side by side on one canvas.
@@ -322,7 +326,7 @@ When you edit a page in the builder, you are mainly working in the content area.
 
 The top toolbar runs across the top of the builder. The full tour of it is in the [Builder overview](builder-overview.md#the-top-toolbar). The parts that matter for pages:
 
-- **Page**, **Layout** and **Unlocked** -- Choose whether you edit the page, its shared layout (the header and footer), or everything at once. The part you do not edit is dimmed and locked. The content area, where each page shows its own blocks, cannot be deleted from a layout.
+- **Page**, **Layout** and **Unlocked** -- Choose whether you edit the page, its shared layout (the header and footer), or everything at once. The part you do not edit is dimmed and locked: you cannot select, type in, drag or right-click anything there. You can still scroll over it. When you press a locked part, a message above the **Messages** button says why, with a button to edit that part. You cannot delete a part of a layout while pages have their own content in it. See [Why can't I delete this part of my layout?](layouts-and-structure.md#why-cant-i-delete-this-part-of-my-layout)
 - **Undo** and **Redo**.
 - **Mobile**, **Tablet**, **Laptop**, **Desktop** and **Auto** -- Preview the page at different screen widths. Click one to resize the editing area and see how your page adapts.
 - **Saved** pill -- Shows whether your changes are saved. It reads **Unsaved** or **Saving…** while a save is due or running.

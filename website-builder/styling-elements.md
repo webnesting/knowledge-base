@@ -180,7 +180,7 @@ Every number and text box in the **Styles** panel works like a design tool.
 - **Press the up or down arrow** to nudge a number by one step (for example 1px, or 0.1 for rem).
 - **Hold Shift** with the arrows for bigger steps (ten times as big), or **hold Alt** (Option on a Mac) for smaller steps (a tenth of a step).
 - **Scroll with the mouse wheel** over a box you are typing in to nudge it the same way. Hold Shift for bigger steps.
-- **Drag** a spacing value in the Spacing diagram, or a margin or padding handle on the page, to change it with your mouse. The handles on the page are for a mouse; on a touch screen or with the keyboard, use the boxes in the panel. Hold Shift or Alt while you drag for bigger or finer steps. Press Esc while you drag to cancel.
+- **Drag** a spacing value in the Spacing diagram, or a margin or padding handle on the page, to change it with your mouse. On a touch screen, hold the handle on the page for a moment, then drag. With the keyboard, use the boxes in the panel. Hold Shift or Alt while you drag for bigger or finer steps. Press Esc while you drag to cancel.
 
 Each change is one step in your undo history. Press **Cmd+Z** (Ctrl+Z on Windows) once to undo the whole change, however you made it.
 

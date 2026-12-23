@@ -38,9 +38,9 @@ The header's parts:
   - A new button starts as **Outline**, so your header button and footer button match. If you picked **Filled** before, your button stays **Filled**.
   - **Dark** is a solid button in your header's text color: dark on a light header, light on a dark header and in dark mode.
   - The header button has the same **Color**, **Size** and **Shape** choices as the Button block.
-  - **Shape** starts on **Theme**, which uses your theme's button corners, and the footer button always uses them. The header has a **Search button** switch. It is off until you turn it on, and it shows only when your site has the Search module.
+  - **Shape** starts on **Theme**, which uses your theme's button corners, and the footer button always uses them.
   - **Button on phones** decides where the header button goes on a phone. **In the phone menu** puts it last in the menu's list.
-  - **Pinned at the menu's foot** keeps it at the bottom of the phone menu, where it stays in view while visitors scroll a long menu.
+  - **Pinned at the menu's foot** keeps it at the bottom of the phone menu, where it stays in view while visitors scroll a long menu. Only standard layouts have this choice.
   - **In the phone bar** keeps it in view, small, next to the menu button, so keep its words short.
   - On a narrow phone it gets narrower, and your logo keeps its room.
 - **Category row**: a row of links across the foot of the header, such as your shop's categories. **Three rows** shows it to start with. For any other layout, turn on **Show the category row**. It shows the top pages of your **Header category menu**; pick another menu under **Which menu**. On phones, its links move into the menu, under your main menu.
@@ -149,7 +149,7 @@ Leave a box empty, or pick **Same as the theme**, to use your theme's value. A c
 3. Set **Picture color layer**, the color laid over the picture so your words stay readable. Leave it empty to use the **Background** color.
 4. Set **Picture color layer strength**. **Light** shows more of the picture. **Strong** hides more of it and reads best.
 
-The header's and footer's words take a color that reads on the color layer. The header's picture does not show while **Glass** is on.
+The header's and footer's words take a color that reads on the color layer. The header's picture does not show while **Glass** is on. The picture shows behind a header or footer you made your own too.
 
 The picture fills your header at its own height. For a large picture across the top of the first screen, start your page with a section that has a large picture, and turn on **Glass** so your header sits over it.
 
@@ -167,7 +167,7 @@ How it works:
 **Glass** is a switch every header layout has, and a header of your own too. Turn it on and your header lies over the top of your page, so your first section's picture or color shows through it. The header stays see-through until it sticks to the top of the screen. From then on it is a frosted bar with a thin line under it.
 
 1. In the builder, click your header. **Settings** opens.
-2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, go to **Site Settings → Appearance → Header & Footer** and turn on **Glass header**. The **Site design** panel in the builder has the same switch.
+2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, go to **Site Settings → Appearance → Header & Footer** and turn on **Glass**. The **Site design** panel in the builder has the same switch.
 3. Publish the page.
 
 How it works:
@@ -269,11 +269,11 @@ A page layout can show its own header or footer. The other pages keep the header
 2. Click the header (or the footer) on the page. **Settings** opens.
 3. Pick a **Layout**, or **Use** one of your own headers.
 
-Each choice starts as **Same as the rest of the site**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** on the header. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
+Each choice starts as **Same as the rest of the site**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** (the person with a pen) in the header's toolbar, and give it a name. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
 
 To go back, pick **Same as the rest of the site** again. **Settings → Header & Footer** lists the layouts that keep their own header or footer, with a link to the builder.
 
-**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default**. Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
+**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default** (the star). Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
 
 The **Content area** block represents the primary content area of your page. Most pages use one **Content area** between the header and footer. Layouts include one by default.
 
@@ -286,6 +286,46 @@ When you create a new page (or edit an existing one), you choose a **layout**. T
 Your layout acts like a blueprint. Once you choose it, you fill in the main content area with your own components.
 
 > **Tip:** If you are unsure which layout to use, start with a simple full-width layout. You can always change it later.
+
+### Why can't I delete this part of my layout?
+
+Many pages can share one layout. Each page shows its own content inside a part of that layout. If you deleted that part, the content of those pages would have no place to show.
+
+So the red trash button is gray while any page has its own content there. This is the same in **Page**, **Layout** and **Unlocked**. **Cut** and the Delete key do not work on it either.
+
+1. Point at the gray trash button. The message names the pages, such as: You can't delete this. The page "About" has its own content in it.
+2. Open each page it names. Delete that content, or move it to another part of the page.
+3. Save each page. If the message says **(live version)** after a page's name, publish that page too.
+4. Go back to the layout and delete the part.
+
+Some things to know:
+
+- The message names up to five pages and counts the rest. A page you do not have permission to open is counted, but not named.
+- Pages in the Trash do not count.
+- A part that is empty on every page can be deleted.
+- If someone adds content to a page while you delete the part, the part comes back and a message tells you why. Your other changes are saved.
+
+### Move a component between the page and the layout
+
+You can turn a component of one page into a part of the shared layout, or the other way around.
+
+> **Important:** This changes other pages too. A component you move into the layout shows on every page with that layout. A component you move out of the layout goes away from all the other pages.
+
+1. Choose **Unlocked** at the top of the builder.
+2. Drag the component to its new place, on the page or in **Layers**. Over the layout, a label says **Shows on every page with this layout**.
+3. Drop it. A message says which pages show it now.
+4. Click **Publish** on this page to finish the move. Until then, your live site can show only one side of the change when someone publishes another page with the same layout.
+
+Some things to know:
+
+- The component keeps its look, its translations and its HTML code with its earlier versions. To move an HTML component with code, you need the Custom Code permission.
+- **Undo** puts everything back in one step, also after you publish. Click **Publish** again to put it back on your live site.
+- If you change the component's translations or HTML code after the move and then use **Undo** before you publish, those changes do not go back with it. The component returns with the translations and code it had before the move. Copy your changes first if you want to keep them.
+- If an HTML component has code you have not saved, save it or close the editor before you move the component.
+- [Interactions](animations-and-interactions.md) that aim at the component keep working on this page. An interaction on another page that aims at it stops working, so choose its target again there. An interaction in the layout that aims at a component you moved into one page works on that page only.
+- Custom CSS that you wrote with the component's ID (`#sandbox-component-…`) stops working, because the component gets a new ID. Change the ID in your CSS, or use a class instead.
+- The builder saves the page and the layout together. If a save fails, your work stays in the builder and it tries again.
+- A part of the layout that holds content of other pages cannot move into one page. The message names those pages.
 
 ---
 
