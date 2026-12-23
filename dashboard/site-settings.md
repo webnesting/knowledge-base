@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 10:25pm
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -217,7 +217,7 @@ Two on/off switches control how the addresses inside it are written:
 
 Pick the form that matches how visitors reach your site so search engines see one consistent address for every page. These two switches only apply while **Always use a secure address?** or **Should your address start with "www."?** on the **Site Configuration** page is set to **Either works**. Otherwise the sitemap follows that choice.
 
-### Publishing a List of Your Pages for AI Assistants (llms.txt)
+### Publishing a list of your pages for AI assistants (llms.txt)
 
 AI assistants such as ChatGPT, Claude and Gemini can read a short, plain list of your pages. The file is called `llms.txt` and lives at `example.com/llms.txt`. It is off until you turn it on.
 

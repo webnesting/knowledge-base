@@ -1,6 +1,6 @@
 # Email sending limits on the shared address
 
-**Last verified:** 2026-12-17 11:14am
+**Last verified:** 2026-12-22 10:25pm
 
 If your Helpdesk sends email from the WebNesting shared address (`@webnesting.email`), the address has a sending limit. This guide shows where to read your use and how to remove the limit.
 
@@ -15,7 +15,7 @@ You see the bars while any of your email uses the shared address. This includes 
 
 ## What the colors mean
 
-| Colour | Meaning |
+| Color | Meaning |
 |---|---|
 | Green | You are under 80% of the limit. |
 | Amber | You are at 80% or more. Plan to verify your domain. |

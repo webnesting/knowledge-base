@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-22 10:25pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -609,7 +609,7 @@ One workspace can receive mail for an address domain such as `help.example.com`,
 
 > **Important:** You can only use Option 3 on a domain you control DNS for. If you can't publish DNS records on that domain, use Option 0 or Option 1 instead. (The wizard's DNS-control confirmation checkbox catches the most common mistake here.)
 
-### Option 4: Verified Domain (DKIM-signed outbound)
+### Option 4: Verified domain (DKIM-signed outbound)
 
 Best for: **branded outbound replies + required for marketing campaigns from your own domain.** Combine with any inbound option (0, 1, 2, 3, or 5) to get branded mail in both directions.
 

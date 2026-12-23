@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-22 1:37pm
+**Last verified:** 2026-12-22 10:25pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 
@@ -163,6 +163,8 @@ The controls open in a short panel at the bottom of the screen, so you can see t
 A change applies to the screen size you pick in **Editing for**, such as **Every screen size** or **Tablets and wider**. The builder has two phone sizes: **Small phones** (320 to 575 pixels) and **Large phones** (576 to 767 pixels).
 
 To see where your change shows, select **Messages** at the bottom of the builder. **This element** says it in words, such as "Changes show on tablets only".
+
+> **Check your phone page:** A change at **Every screen size** also moves the phone arrangement you made yourself. The same goes for any other size with its own position. To leave phones as they are, pick **Tablets and wider** in **Editing for** before you move something.
 
 Another size can have its own setting that hides your change. To change that size too:
 
