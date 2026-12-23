@@ -1,6 +1,6 @@
 # Synced sections
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 11:58am
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 
@@ -52,12 +52,12 @@ The page shows the one shared section itself.
 To put a synced section inside a column, inside a layout or inside another synced section, use the **Add** panel:
 
 1. Select **Add** in the panel rail on the right.
-2. Open the **Synced sections** group. It lists every synced section by name.
+2. Scroll to **Synced sections**, under the other groups. It lists every synced section by name.
 3. Drag the section you want onto your canvas.
 
 A synced section can never hold itself. While you change a synced section, the **Synced sections** group grays out that section and every section that holds it, with the line "A synced section can't contain itself."
 
-![A synced section placed on a page. Its name tag, Edit everywhere and Stop syncing sit above it, and the Synced sections group is open in the Add panel](../images/website-builder/synced-section-on-page.png)
+![A synced section placed on a page. Its name tag, Edit everywhere and Stop syncing sit at its top, and the Add panel shows the Synced sections group](../images/website-builder/synced-section-on-page.png)
 
 You can use the same synced section on as many pages as you like, and more than once on one page.
 

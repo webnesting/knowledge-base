@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-12-22 11:45pm
+**Last verified:** 2026-12-23 11:58am
 
 Your site's header and footer usually use one of the layouts in **Site Settings → Appearance → Header & Footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
@@ -12,6 +12,9 @@ The quickest start is a copy of the header you have now.
 
 1. Open the builder and select the header at the top of your page.
 2. In the toolbar on the header, select **Make It My Own** (the person with a pen).
+
+   ![The header's toolbar with the Make It My Own button ringed](../images/website-builder/header-make-it-my-own.png)
+
 3. A window asks for a **Name**. It suggests one with your site's name, for example "Acme header". Keep it or type your own. Visitors don't see it.
 4. Select **Make My Header**.
 
@@ -54,7 +57,7 @@ Your footer has the same buttons: **Make It My Own**, **Edit** with the name of 
 The header opens right on your page:
 
 - A blue ring marks the header, and the rest of the page is dimmed with the note "Locked while you edit the header". Clicks on the page do nothing until you close the header.
-- Select a component in the header to change it in **Settings** and **Styles**. Drag new components from **Add** into the header. **Add** lists only components that fit in a header.
+- Select a component in the header to change it in **Settings** and **Styles**. Drag new components from **Add** into the header. **Add** lists only components that fit in a header. On a phone, a component you add stands beside the menu button.
 - With nothing selected in the header, **Settings** shows the header's **Name**. The settings and styles of your page are off until you close the header, so you can't change them by mistake.
 - **Undo** and **Redo** work on the header only while it is open. After you close it, they work on your page again.
 - **Layers** lists only the header's components.
@@ -93,6 +96,8 @@ A header made for your site has a different publish button in the builder:
 3. Select **Publish & Set as Header** in the header's toolbar.
 
 Your header is published and every page shows it at the top, in one step. If something goes wrong, nothing changes on your site. After that, the button says **Publish**, and each publish updates your header on every page. A footer works the same way, with **Edit Footer** and **Publish & Set as Footer**.
+
+If you made the header for one page layout only, the button is **Publish & Use as Header**. Only the pages with that layout get your header. They show it to visitors after you publish the page you have open.
 
 If you may not change Site Settings, the button says **Publish**. Your header is then published but not on your site yet. Ask someone who can change Site Settings to set it.
 

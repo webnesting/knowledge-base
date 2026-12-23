@@ -1,6 +1,6 @@
 # Responsive design
 
-**Last verified:** 2026-12-09 12:12pm
+**Last verified:** 2026-12-23 11:58am
 
 Your visitors will view your website on all kinds of screens -- large desktop monitors, tablets, and small phone screens. Responsive design means your site automatically adjusts to look good on every device. This guide explains how WebNesting helps you create a site that works everywhere.
 
@@ -20,14 +20,14 @@ WebNesting handles much of this automatically, but you also have full control to
 
 WebNesting lets you preview and customize your site at four device sizes. Each one is a breakpoint size (see [How Breakpoints Work](#how-breakpoints-work)):
 
-| Button | Represents | Breakpoint | Screen Width |
-|--------|-----------|------------|--------------|
-| Mobile | Small phones | XS | 320 to 575 pixels |
-| Tablet | Tablets | MD | 768 to 1023 pixels |
-| Laptop | Laptops | LG | 1024 to 1399 pixels |
-| Desktop | Large screens | XL | 1400 pixels and up |
+| Button | Breakpoint | Screen Width |
+|--------|------------|--------------|
+| Mobile | Small phones | 320 to 575 pixels |
+| Tablet | Tablets | 768 to 1023 pixels |
+| Laptop | Laptops | 1024 to 1399 pixels |
+| Desktop | Desktops | 1400 pixels and up |
 
-The fifth size, Large phones (SM, 576 to 767 pixels, also a phone held sideways), has no button: pick it in the breakpoint picker.
+The fifth size, Large phones (576 to 767 pixels, also a phone held sideways), has no button: pick it in the breakpoint picker.
 
 ### Switching between device views
 
@@ -37,7 +37,7 @@ In the middle of the top toolbar you will find the device controls that resize y
 2. You will see buttons for **Mobile**, **Tablet**, **Laptop**, **Desktop**, and **Auto**. Click one to jump straight to that device width. (**Auto** simply follows the space available on your screen.)
 3. Next to them is a **breakpoint picker** for finer control, listing each screen size by name (Small phones, Large phones, Tablets, Laptops and Desktops) with its widths. For each size you pick whether a style applies to that size and wider, that size and narrower, or that size only, such as "Tablets and wider". After them come any breakpoints you added yourself (see [Adding Your Own Breakpoints](#adding-your-own-breakpoints)). There is also a box for typing an exact width in pixels.
 4. Your page will update to show how it looks at that size.
-5. To go back to the full desktop view, click the auto/reset option.
+5. To go back to the space available on your screen, click **Auto**.
 
 The preview frame will resize to match the selected breakpoint, so you can see exactly what your visitors will see on that device.
 
@@ -59,13 +59,13 @@ Breakpoints are the screen widths where your design changes. Think of them as th
 
 Here are the exact screen widths for each size:
 
-| Size | Label | Screen Width |
-|------|-------|-------------|
-| XS | Extra Small | 320px to 575px (phones in portrait) |
-| SM | Small | 576px to 767px (phones in landscape) |
-| MD | Medium | 768px to 1023px (tablets) |
-| LG | Large | 1024px to 1399px (desktops) |
-| XL | Extra Large | 1400px and up (large desktops) |
+| Size | Screen Width |
+|------|-------------|
+| Small phones | 320px to 575px (phones held upright) |
+| Large phones | 576px to 767px (also phones held sideways) |
+| Tablets | 768px to 1023px |
+| Laptops | 1024px to 1399px |
+| Desktops | 1400px and up |
 
 ![The device buttons in the top toolbar, ringed as a group, beside the breakpoint picker and the width box](../images/website-builder/responsive-preview.png)
 

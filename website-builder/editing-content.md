@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-22 11:11pm
+**Last verified:** 2026-12-23 11:58am
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -38,7 +38,7 @@ When you click into a text area, a **formatting toolbar** will appear near the t
 
 #### Bold, italic, underline, and strikethrough
 
-- **Bold** (the **Toggle bold** button) -- Makes selected text thicker and heavier. Use it to emphasize important words.
+- **Bold** -- Makes selected text thicker and heavier. Use it to emphasize important words.
 - **Italic** -- Slants selected text. Use it for emphasis or for titles of books and articles.
 - **Underline** -- Adds a line under selected text.
 - **Strikethrough** -- Adds a line through the middle of selected text. Useful for showing corrections or removed items.
@@ -263,7 +263,7 @@ You can also control the **Object position** of the image within its container (
 
 Buttons are one of the most important elements on your page. They guide visitors toward taking action -- like contacting you, buying a product, or learning more.
 
-![The Settings panel for a selected button](../images/website-builder/editing-content-button-settings.png)
+![The Settings panel for a group of two buttons, with the Label of the first button ringed](../images/website-builder/editing-content-button-settings.png)
 
 ### Setting button text
 
@@ -278,7 +278,7 @@ Every button needs a destination -- the page or website visitors go to when they
 1. Click on the button to select it.
 2. Open **Settings** in the panel rail on the right.
 3. Find the **Link** field.
-4. Enter the web address (URL) where you want the button to go (for example, https://www.example.com/contact or a page on your own site).
+4. Enter the web address (URL) where you want the button to go (for example, https://www.example.com/contact). For a page or a file of your own site, use the button at the end of the field.
 
 ### Styling button appearance
 
@@ -286,13 +286,17 @@ When you select a button and open **Settings**, you will see several styling opt
 
 **Size:**
 
-- Tiny, Small, Normal, Large, or XL
+- Tiny, Small, Normal, Large, Hero, or XL. **Hero** is a tall, wide button for a section's main action.
+
+**Shape:**
+
+- **Theme** uses your theme's button corners. **Square**, **Rounded** and **Pill** set your own.
 
 **Theme:**
 
-- Primary, Secondary, Success, Info, Warning, Danger, Dark, or Light. Each uses colors from your site's theme.
+- Primary, Secondary, Tertiary, Success, Info, Warning, Danger, Dark, or Light. Each uses colors from your site's theme.
 
-**Style:**
+**Button style:**
 
 - **Filled** -- A solid-colored button (the default look)
 - **Outline** -- A button with just a border and no fill

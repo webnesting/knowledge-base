@@ -1,6 +1,6 @@
 # Telling us what the builder can't do
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-23 11:58am
 
 Sometimes the builder has no block, setting or theme option for what you want. Then you, or the AI app you connected, may add your own code to get it: your own style rules, a Style, or an HTML component. That works, but your page now depends on code you have to look after yourself.
 
@@ -48,13 +48,13 @@ To send the report yourself:
 4. In **Your message**, write the four things below.
 5. Select **Send**.
 
-![The Send feedback window with I have an idea picked, a message written and the Send button ringed](../images/website-builder/feedback-send-feedback-dialog.png)
+![The Send Feedback window with I have an idea picked, a message written and the Send button ringed](../images/website-builder/feedback-send-feedback-dialog.png)
 
 What to write:
 
 - **What I wanted:** for example, "a pricing table with the middle plan highlighted".
 - **What I did instead:** for example, "an HTML component with my own table".
-- **Why:** for example, "no block has a highlighted column".
+- **Why:** for example, "no component has a highlighted column".
 - **Where:** the site and the page, and the names of the style rules, Styles or HTML components you made.
 
 ## Check it worked

@@ -1,6 +1,6 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-22 10:12pm
+**Last verified:** 2026-12-23 11:58am
 
 The builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
@@ -86,7 +86,7 @@ You do not need to go back to the dashboard to add a page. You can create one ri
 1. Open the **Pages** panel.
 2. Click the **New page** button at the top of the panel.
 3. A form will appear where you can set the page details (title, URL, layout, and more).
-4. Enter a **Title**, pick a **Layout**, and fill in anything else you need.
+4. Enter a **Title**. The **Layout** is filled in: keep it, or pick another one. Fill in anything else you need.
 5. Select **Create**. Any unsaved canvas work is saved first, then you land on the new page, ready to edit.
 
 ![The New page window with a title entered and the Create button ringed](../images/website-builder/page-management-new-page-dialog.png)

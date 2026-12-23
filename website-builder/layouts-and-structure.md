@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-22 10:12pm
+**Last verified:** 2026-12-23 11:58am
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -25,7 +25,7 @@ Every header and footer layout can show every part. The layout only decides wher
 1. In the builder, click the header (or the footer). **Settings** opens.
 2. Turn each part on or off, and fill in its words.
 
-![The header's Settings with rings on the Glass and Content width menus, above the Logo group](../images/website-builder/layouts-header-settings.png)
+![The header's Settings scrolled to the Logo group, with the Show the logo switch ringed](../images/website-builder/layouts-header-settings.png)
 
 The header's parts:
 
@@ -74,7 +74,7 @@ With **Dropdown** and three or more levels, **Third level opens** decides where 
 
 Both settings change the page in the builder at once.
 
-The header's **Settings** also has **Phone menu opens from**: **Right**, **Left**, **Top** or **Full screen**. On phones and small tablets, the menu sits behind a menu button and opens from this side. **Full screen** covers the whole screen with large, well-spaced links. With the **Minimal** layout, the menu button shows on every screen, so the full-screen menu opens on a computer too.
+The header's **Settings** also has **Phone menu opens from**: **Right**, **Left**, **Top** or **Full screen**. On phones and small tablets, the menu sits behind a menu button and opens from this side. **Full screen** covers the whole screen with large, well-spaced links. With the **Logo and menu button** layout, the menu button shows on every screen, so the full-screen menu opens on a computer too.
 
 When your menu has pages under its items, **Phone menu sub-pages** decides how they show in the phone menu:
 
@@ -420,17 +420,19 @@ To use them:
 1. Select the section, blank box or Element.
 2. Click **Settings**.
 3. Open **Spacing**.
-4. Pick a size in **Space between rows**, or tick **Line above**.
+4. Pick a size in **Space between rows**, or select **Line above**.
 
 A blank box or Section also has a **Text width** setting in **Container**, next to **Width**. **Full** keeps the width the box already has. **Wide** limits the box to about 960px and **Narrow** to about 770px, and both center the box. A box that is already narrower keeps its own width.
 
-A Section also has a **Section style** panel. **Background** sets the look of the section's background: **Plain** (the default) keeps the page's own background, **Page heading** adds a soft glow and faint dots behind the title with extra space above (it works anywhere on the page, and the glow stays inside the section), **Tinted** gives a light tinted background with a thin line at the top and bottom, and **Photo** fills the section with its first picture, under a dark wash, with light words on top.
+A Section also has a **Section style** panel. **Background** sets the look of the section's background: **Plain** (the default) keeps the page's own background, **Page heading** adds a soft glow and faint dots behind the title with extra space above (it works anywhere on the page, and the glow stays inside the section), **Tinted** gives a light tinted background with a thin line at the top and bottom, and **Photo** fills the section with its first picture, under a dark wash, with light words on top. **Box** is not full width: the section is a box on the page, with your theme's box look.
 
 For **Photo**, put a Picture first in the section; to change the photo, select it and choose another. Pick one at a time. Your theme chooses the colors, so each style fits every theme, in light and dark mode.
 
+Under **Look**, turn on **Closing panel** to draw a section as your theme's closing panel, with the theme's own glow or pattern and centered text. Use it for the call to action that ends a page.
+
 A Section also has a **Band spacing** panel. **Space above and below** sets the space between the section's edges and its content: **Small**, **Medium**, **Large** or **X-large**. Each size looks the same in every theme. It is smaller on a phone. **Theme default** keeps your theme's space. **Height** set to **Fill the screen** makes the section as tall as the window under the header, with its content in the middle, for a page such as "Coming soon". **Fit the content**, the default, makes it only as tall as its content.
 
-![A section's Settings with the Space between rows menu ringed, above Space between rows on a phone](../images/website-builder/layouts-section-settings.png)
+![A section's Settings with the Space between rows choices ringed, above Space between rows on a phone](../images/website-builder/layouts-section-settings.png)
 
 #### Text width
 

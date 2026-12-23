@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-22 3:08pm
+**Last verified:** 2026-12-23 11:58am
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -57,10 +57,12 @@ The toolbar along the top of the screen holds your main controls:
 - **Edit mode** -- Choose whether you are editing the **Page**, its **Layout** (the shared header/footer), or **Unlocked** (everything at once). In Page and Layout mode the other part is dimmed and locked. Click it to see which mode opens it
 - **Undo and Redo**
 - **Add section**: The button with the plus sign. It opens the **Add section** window, where you pick a designed section for your page (see [Add a Section](adding-components.md#add-a-section)). On a phone, it is in the **More** menu.
+- **Language menu**: Shows on a site with more than one language. Pick the language of the page you want to edit.
 - **Canvas View** -- Toggle the multi-page pan-and-zoom canvas
 
 **In the middle:**
 - **Device buttons** -- Mobile, Tablet, Laptop, Desktop, and Auto, for previewing your page at different widths
+- **Preview motion**: Plays the animations that repeat, which the builder holds still while you edit (see [See it in the builder](animations-and-interactions.md#see-it-in-the-builder))
 - **Breakpoint picker** and a custom width box, for finer control
 
 **On the right:**

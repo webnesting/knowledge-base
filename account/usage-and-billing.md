@@ -366,7 +366,7 @@ Each month is billed once. If a later check finds the month was counted a little
 
 ## If a renewal payment fails
 
-If your card does not pay on the 1st, **everything keeps working for 7 days.** We try the card again on days 1, 3, 5 and 7, and email you each time. If the card first fails later in the month, you still get at least 3 days. While your workspace is turned off, we do not charge the card, and your plans stay on until the end of that month. When you turn it back on, we try the card once more. Each email names the last day everything works. You can also pay the invoice yourself at any time with **Pay Now**.
+If your card does not pay on the 1st, **everything keeps working for 7 days.** We try the card again on days 1, 3, 5 and 7, and email you each time. If the card first fails later in the month, you still get at least 3 days. While your workspace is turned off, we do not charge the card, and your plans stay on until the end of that month. When you turn it back on, we try the card once more. Each email names the last day everything works. You can also pay the invoice yourself at any time with **Pay Now**. If you open **Pay Now** in the 30 minutes before a try, we do not charge the card or email you that night. We try the next night, if the plans still work then. The last day everything works stays the same.
 
 **Pay that invoice before you add to the plan.** Until it is paid, you cannot move that plan up or buy add-ons or extra module slots for it. The Cost Calculator tells you the plan has a payment due and shows **Pay Now**. Your picks stay while you pay, and the price then appears. You can still move to a smaller plan or cancel.
 

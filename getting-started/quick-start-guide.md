@@ -1,6 +1,6 @@
 # Quick start guide
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 11:58am
 
 Welcome to WebNesting! This guide will get you up and running in about 10 minutes. Follow these steps to set up your site, make your first edits, and publish your changes.
 
@@ -52,7 +52,7 @@ Welcome to WebNesting! This guide will get you up and running in about 10 minute
 
 3. Enter a **Title** for your page (for example, "About Us" or "Contact").
 4. Set the **Page URI**, the last part of the page's web address.
-5. Choose a **Layout**.
+5. Keep the **Layout** that is filled in, or choose another one.
 6. Select **Create**. The page appears in your pages list and you can start adding content to it right away.
 
 ![The New page form with Title, Page URI and Layout fields and the Create button](../images/getting-started/quick-start-builder-new-page-form.png)
@@ -112,7 +112,7 @@ You can also use the device buttons in the top toolbar to see your site at diffe
 
 ![The builder toolbar with the device buttons, the save pill, Save draft and the Publish button ringed](../images/getting-started/quick-start-builder-publish-bar.png)
 
-Until you publish, your changes are saved as drafts that only you can see. This means you can make as many edits as you want without affecting the live site, then publish everything at once when you are ready.
+Until you publish, your changes are saved as drafts that only you and your team can see. This means you can make as many edits as you want without affecting the live site, then publish everything at once when you are ready.
 
 > **Tip:** You can save your work at any time without publishing. This lets you work on changes across multiple sessions before making them live.
 

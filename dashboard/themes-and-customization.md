@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 11:58am
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -369,14 +369,14 @@ Pick the type of header at the top of every page, and the type of footer at the 
    - **Menu left, logo centered** -- your menu on the left, your logo in the middle, your buttons on the right.
    - **Menu in the middle** -- your logo on the left, your menu in the middle, your button on the right.
    - **Three rows**: small links across the top, then your menu, your logo in the middle and your buttons, then a row of your shop categories. It suits an online store.
-![The header Layout choices, each drawn with the site name, and the Glass switch](../images/dashboard/themes-header-layouts.png)
+![The seven header Layout choices, each drawn with the site name, and the Glass switch under them](../images/dashboard/themes-header-layouts.png)
 
 4. To make your header see-through over the top of your page, turn on **Glass** under the layouts. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The pictures and previews show it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
 5. Under **Footer**, find **Layout** and click one:
 
-   - **Three columns** -- three columns of the same width: your name and social links, your details, and your menu as one list, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
-   - **Centered** -- everything in one centered column.
-   - **Large, with all menus** -- every menu item heads its own column with its pages under it, and your second menu gets a column too. Good for sites with many pages.
+   - **Three columns** -- your logo, social links and details on the left, and your menu in columns beside them, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
+   - **Centered** -- everything centered: your logo, your menu in short rows, then your social links.
+   - **Large, with all menus** -- your logo across the top. Under it, every menu item heads its own column with its pages under it, and your second menu gets a column too. Good for sites with many pages.
    - **Simple** -- one bar with your copyright line and your social links. If you show a menu here, it shows its top pages in one row, without their sub-pages.
 ![The four footer Layout choices drawn with the site name](../images/dashboard/themes-footer-layouts.png)
 

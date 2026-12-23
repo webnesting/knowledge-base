@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-12-22 11:11pm
+**Last verified:** 2026-12-23 11:58am
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
@@ -22,7 +22,7 @@ A new, empty page opens on a list of ready-made sections, right on the Canvas. T
 2. Under **Start with a ready-made section**, find one you like. To see one type, such as Pricing, use the list above the pictures.
 3. Select the picture, or press **Add**. The section goes on your page. To add the next one, press **Add section** at the top of the builder.
 
-![The ready-made section list on an empty page, with Show all 23 sections ringed](../images/website-builder/adding-components-start-new-page.png)
+![The ready-made section list on an empty page, with Show all 27 sections ringed](../images/website-builder/adding-components-start-new-page.png)
 
 To see them all, choose **Show all**. The **Add section** window opens (see [Add a Section](#add-a-section)). To start with an empty page and single components, choose **Build from components**. To take a section back, press the **Undo** arrow at the top of the builder.
 
@@ -55,11 +55,11 @@ The component will appear on your page immediately. You can now click on it to e
 
 To find a component, enter its name or a plain word in the **Search components** box at the top of the **Add** panel. "movie" finds **Video**, and "newsletter" finds **Email Signup**. A longer search needs every word to match.
 
-A line under the box says how many components you see, such as "56 components in 9 groups." The count depends on your site: a component for a module you have not turned on is not listed. Press **Esc** or select **Clear search** to see everything again.
+A line under the box says how many components you see, such as "69 components in 6 groups." The count depends on your site: a component for a module you have not turned on is not listed. Press **Esc** or select **Clear search** to see everything again.
 
 When no component matches but your words fit a section, the panel shows **Looking for a section?** with an **Add section** button under it. Select **Add section** and the **Add section** window opens with your words in its search box. When nothing matches at all, the panel says so. Choose **Clear search** to see every component again.
 
-![The Add panel after a search for restaurant: no component matches, so the panel offers Add section](../images/website-builder/add-panel-section-line.png)
+![The Add panel after a search for welcome: no component matches, so the panel offers Add section](../images/website-builder/add-panel-section-line.png)
 
 The blocks sit in groups by what you want to do. Select a group's name to open or close it. The first time you open the panel, **Layout** is open. After that the panel remembers which groups you opened. While you search, every group with a match opens by itself.
 
@@ -67,20 +67,20 @@ The blocks sit in groups by what you want to do. Select a group's name to open o
 
 A section is a designed part of a page, such as a banner at the top or three customer reviews, made of several blocks. You choose one in the **Add section** window. The window fills the screen, so each section shows as a large live picture in your theme. Every picture is the same size and shows the top of its section. A long section is cut off at the bottom of its picture. On a phone, the filter rows are labeled **Show** and **Type**; slide a row sideways to see all of it.
 
-![The Add section window: types on the left, a search box and a Show choice at the top, and a picture of each section with an Add button](../images/website-builder/add-section-window.png)
+![The Add section window: types on the left, a search box and the source choices at the top, and a picture of each section with an Add button](../images/website-builder/add-section-window.png)
 
 There are four ways to open the window. All four open the same window.
 
 1. **From the top of the builder.** Press **Add section**, the button with the plus sign next to the Undo and Redo arrows. On a narrow screen, it is in the **More** menu.
 2. **From a plus under a section.** Point at the bottom edge of a section, or Tab to it with the keyboard. A round **+** appears, with a dashed line where the section will go. Select it to add a section right after that section. On a touch screen, every **+** shows all the time.
 3. **From an empty page.** Choose **Show all** under **Start with a ready-made section**.
-4. **From the Add panel.** Search for something that is not a block, such as "restaurant", and select **Add section** in the line **Looking for a section?**.
+4. **From the Add panel.** Search for something that is not a component, such as "welcome", and select **Add section** in the line **Looking for a section?**.
 
 ![A plus button between two sections, ringed](../images/website-builder/add-section-plus.png)
 
 In the window:
 
-1. Type in **Search sections** to narrow the list. Use plain words, such as "restaurant" or "prices". The box is ready for you to type when the window opens.
+1. Type in **Search sections** to narrow the list. Use plain words, such as "staff" or "prices". The box is ready for you to type when the window opens.
 2. Pick a type on the left, such as **Hero**, **Pricing** or **FAQ**. The number beside each type counts its sections.
 3. Use **Light** or **Dark** above the pictures to see the sections in either mode. Use **Desktop** or **Phone** to see how they look on a phone. The window remembers both choices.
 4. Select a picture, or press **Add**.
@@ -106,7 +106,11 @@ The **Ready-made** source holds 23 sections:
 - **Information**: **Questions and answers**, **Contact details**, **Meet the team** and **Portfolio gallery**
 - **Help article**: **Docs page, side menu and contents list**, with a menu of pages and a list of its headings (see [Docs columns](layouts-and-structure.md#docs-columns))
 
-With the Forms module on, the list has two more: **Hero with contact form** and **Contact with form**.
+Some modules add more sections to the list:
+
+- **Forms**: **Hero with contact form** and **Contact with form**
+- **Testimonials**: **Testimonials from your list**
+- **FAQs**: **Questions from your FAQ list**
 
 Each section takes its colors, fonts and corners from your theme, so it looks right in light and dark mode. Search finds a section by the words you would use: "staff" finds **Meet the team**.
 
@@ -118,7 +122,7 @@ The words, prices, names and photos in a section are examples. After you add one
 - **Forms**: a section with a form uses the form you made from the **Contact Form** template, or makes that form for you. To change the questions, open the form under **Forms**.
 - **Buttons**: a button links to a page such as `/contact` only when your site has that page live. If it does not, select the button and choose where it goes.
 
-Use **Show** at the top of the window to narrow the list to one source:
+Use the choices beside the search box to narrow the list to one source. On a phone, they are the row **Show**:
 
 - **All**
 - **Made for your site's design**: sections that come with your theme. They show only while that theme is on your site.
@@ -557,7 +561,7 @@ Every colored part inside that block takes the new color. **Theme** is the usual
 
 ## Moving components around
 
-![The small toolbar above a selected text element, with the drag, duplicate and delete buttons](../images/website-builder/adding-components-element-toolbar.png)
+![The small toolbar above a selected text element, ringed, with the drag, duplicate and delete buttons among its icons](../images/website-builder/adding-components-element-toolbar.png)
 
 You can rearrange components on your page at any time.
 

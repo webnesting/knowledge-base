@@ -1,6 +1,6 @@
 # Styling elements
 
-**Last verified:** 2026-12-22 4:02pm
+**Last verified:** 2026-12-23 11:58am
 
 Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
@@ -389,9 +389,9 @@ Spacing controls how much room an element has around and inside it. Think of it 
 
 ### Quick preset values
 
-When you click a spacing value, a small editor opens with a slider, a number box and preset buttons: 0px, 4px, 8px, 16px, 24px and 32px. These let you quickly set common spacing amounts without typing.
+When you click a spacing value, a small editor opens with a slider, a number box and preset buttons: 0px, 4px, 8px, 16px, 24px and 32px. For a margin there is also **auto**. These let you quickly set common spacing amounts without typing.
 
-![The small spacing editor with a slider, a number box and preset buttons from 0px to 32px, with 0px and 32px ringed](../images/website-builder/styling-elements-spacing-presets.png)
+![The small spacing editor with a slider, a number box and preset buttons from 0px to 32px and auto, with 0px and 32px ringed](../images/website-builder/styling-elements-spacing-presets.png)
 
 > **Tip:** Start with even, consistent spacing. Using the same spacing values throughout your page (like 16 for small gaps and 32 for large gaps) creates a clean, professional look.
 
