@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 7:50am
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -296,11 +296,14 @@ So the red trash button is gray while any page has its own content there. This i
 1. Point at the gray trash button. The message names the pages, such as: You can't delete this. The page "About" has its own content in it.
 2. Open each page it names. Delete that content, or move it to another part of the page.
 3. Save each page. If the message says **(live version)** after a page's name, publish that page too.
-4. Go back to the layout and delete the part.
+4. If the message says that a page still has deleted elements, publish that page. Your visitors still see those elements until you do.
+5. Go back to the layout and delete the part.
 
 Some things to know:
 
 - The message names up to five pages and counts the rest. A page you do not have permission to open is counted, but not named.
+- If you press Delete or **Cut** anyway, the reason shows at the bottom right and stays in **Messages**.
+- Something you added and deleted again without publishing it does not count.
 - Pages in the Trash do not count.
 - A part that is empty on every page can be deleted.
 - If someone adds content to a page while you delete the part, the part comes back and a message tells you why. Your other changes are saved.

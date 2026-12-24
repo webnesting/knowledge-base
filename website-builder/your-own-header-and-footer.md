@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 7:50am
 
 Your site's header and footer usually use one of the layouts in **Site Settings → Appearance → Header & Footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
@@ -51,8 +51,9 @@ To work on a header of your own, select the header on your page. Then use one of
 - **Make It My Own** (the person with a pen) makes a new header from your layout. If you already started one that is not on your site yet, the button is **Make Another Copy**. The one you started stays as it is.
 - **Edit "Acme header"** (the page with a pen), with the name of your header, opens a header you made that is not on your site yet. A header you started for one page layout shows here only on pages with that layout.
 - **Edit Header** (the pen in a square) opens the header your site shows now.
+- **Save as New** (the two squares) copies your own header into a new one. It shows once your site uses a header of your own, in place of **Duplicate**.
 
-Your footer has the same buttons: **Make It My Own**, **Edit** with the name of your footer, and **Edit Footer**.
+Your footer has the same buttons: **Make It My Own**, **Edit** with the name of your footer, **Edit Footer** and **Save as New**.
 
 The header opens right on your page:
 
@@ -76,6 +77,21 @@ Header and footer widgets have their own group in **Add**, **Header & Footer Wid
 Footers work the same way.
 
 **Settings** of your own header or footer shows only what still works there: its words, colors, sizes, width, background picture, announcement bar and phone menu. To change its layout, its menus or what it shows, use **Edit Header** or **Edit Footer**. **Button on phones** has two choices there, **In the phone menu** and **In the phone bar**. To move the button inside the phone menu, open the header with **Edit Header** and move its component.
+
+## Copy your own header into a new one
+
+A change to your own header shows everywhere that header is used. To try something else and keep the first one as it is, make a copy:
+
+1. Select your own header on the page.
+2. In its toolbar, select **Save as New** (the two squares).
+3. Type a **Name** for the new header, or keep the one it suggests.
+4. Select **Save as New**.
+
+The copy opens on your page, and you can change it right there. It is a draft, so your visitors keep seeing the first header until you publish the new one. **Cancel** closes the window and makes nothing.
+
+If a message says that HTML components were left empty, you don't have permission to add custom code. Ask someone who does to fill them in.
+
+A footer works the same way. You need permission to add and to edit synced sections.
 
 ## Rename your own header or footer
 
