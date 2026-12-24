@@ -1,6 +1,6 @@
 # Requesting a copy of your data
 
-**Last verified:** 2026-12-20 4:27am
+**Last verified:** 2026-12-24 8:40am
 
 This guide shows how to get a copy of your data. You can download it yourself or ask Support. It also covers a person on your contact list who asks you for their data.
 
@@ -105,7 +105,7 @@ Some data stays. Check this list before you tell the person their data is gone:
 - **Files that something else uses.** A file that another form entry or a ticket reply also uses stays there.
 - **Form entries not linked to the contact.** An entry sent with the same email address but not linked to the contact stays. Find those entries on each site and delete them for good.
 - **Tasks and custom tables.** Tasks about the person stay, and their text can still name them. A custom table entry that named them as its Owner Contact shows **Deleted contact**. Edit or delete what still names them.
-- **The activity log.** Entries about this contact stay, but WebNesting replaces their email address with **[erased]** in them. WebNesting deletes each entry after 1 year.
+- **The activity log.** Entries about this contact stay, but WebNesting replaces their email address with **[erased]** in them. It also deletes the old and new values that the entries kept. WebNesting deletes each entry after 1 year.
 - **Copies outside WebNesting.** The erase does not reach a CSV you exported, a file you downloaded, or data an integration or automation sent to another service. Delete those copies yourself.
 - **Backups.** WebNesting keeps database backups for 30 days and deleted files for up to 60 days, then deletes them. If WebNesting restores a backup in that time, it erases the person again.
 

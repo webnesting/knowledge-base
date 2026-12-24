@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-23 8:50pm
+**Last verified:** 2026-12-24 12:06pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -117,7 +117,7 @@ Each entry shows:
 - **Resource**: the type of content or setting that was affected
 
 Click any entry to open it. It shows:
-- **What changed**: the old and the new value of each field. Older entries do not have this part. For a contact, it names the fields only. You see this part only when you may open the item
+- **What changed**: the old and the new value of each field. Older entries do not have this part. You see this part only when you may open the item. For a contact, only the workspace owner and admins see the old and the new value, for 90 days. Everyone else sees which fields changed
 - Who did it, when, and from which browser and device
 - A button that opens the item, such as **View Ticket**
 
@@ -151,11 +151,23 @@ The workspace activity log updates in real time. When a team member makes a chan
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
-Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you, such as a ticket somebody assigned to you or a comment that mentions you. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
+Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you: a ticket somebody assigned to you, a comment that mentions you, a task that is due today, a form a visitor sent, or a payment that failed. When you read a line, it stays new for your teammates until they read it too. You get the line about a form only when your email address is on that form and your role can open its entries. A busy form gives you one line for the hour, not one for each message. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
 The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
 
 While you edit a site in the builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
+
+### Choose what the bell tells you
+
+1. Click your avatar in the top right corner and choose **Manage Account**.
+2. Click the **Notifications** card.
+3. Turn each kind of notice on or off. Your choice is saved at once.
+
+The choices are only yours and count in every workspace. They do not change your emails. Two kinds are off until you turn them on: **A new ticket has nobody assigned** and **A new task has nobody assigned**.
+
+You only get notices that fit your role. If your role changes, or somebody stops sharing an item with you, the notices about it go away.
+
+A notice opens the page it is about. If your role cannot open that page, the notice opens the closest page that you can open. If there is no such page, the notice is only text, and a click marks it as read. To do something about it, ask your workspace owner.
 
 ### Desktop notifications
 
@@ -199,6 +211,8 @@ WebNesting keeps each workspace and site activity log entry for 1 year, then del
 
 Entries about API access tokens in the workspace activity log go sooner: after 30 days, or 365 days on the Growth and Pro API plans.
 
-When you erase a contact with **Erase for Good**, their entries stay, but WebNesting replaces their email address with **[erased]** in them.
+When someone changes a contact, the entry keeps the old and the new value for 90 days. This covers the name, email, phone, company, status, source, sites and email choices. After 90 days, the entry only says which fields changed. An import has one entry for the whole file, so it does not show the old and new values of each contact.
+
+When you erase a contact with **Erase for Good**, their entries stay. WebNesting replaces their email address with **[erased]** in them, and deletes the old and new values at once.
 
 > **Tip:** Make it a habit to glance at your activity log when you log in. It takes just a few seconds and helps you stay on top of what is happening on your site, especially if you have team members making changes.

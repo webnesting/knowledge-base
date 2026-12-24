@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-23 9:04pm
+**Last verified:** 2026-12-24 8:40am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -200,7 +200,7 @@ Some data stays after the erase:
 - A file that another form entry or a ticket reply also uses stays there.
 - Form entries sent with the same email address but not linked to the contact stay.
 - Tasks about the person stay. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
-- Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them.
+- Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them. It also deletes the old and new values that the entries kept.
 - Copies outside WebNesting stay, such as a CSV you exported or data an integration sent to another service.
 
 [If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.

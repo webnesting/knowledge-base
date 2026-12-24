@@ -1,6 +1,6 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-23 9:04pm
+**Last verified:** 2026-12-24 8:30am
 
 Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from -- all from your dashboard.
 
@@ -75,7 +75,7 @@ The Traffic Chart widget shows your traffic as a visual graph over time. This ma
 2. The chart shows pageviews, visitors, average duration and bounce rate. Select the filter icon (**Metrics**) at the top of the widget to pick which numbers to show, such as visitors, new users or sessions.
 3. Select the calendar button to look at a shorter or a longer time.
 
-Every day of the period is on the chart, also a day with no visits. For 12 months, the chart shows one point for each month.
+Every day of the period is on the chart, also a day with no visits. Average duration and bounce rate have no number on such a day, so their lines show a gap there. For 12 months, the chart shows one point for each month.
 
 Numbers with different units have their own scale, for example visitors on the left and percent on the right. Point at a day to read every number for that day.
 
@@ -184,7 +184,15 @@ You can add the widget more than once. Each one keeps its own form, dates and vi
 2. Type in the search box, or pick a status, to find a submission.
 3. Click a name to read all of its answers.
 
-The menu at the end of a row has **Mark as Read**, **Mark as Spam**, **Archive** and **Delete**. To do one of these for several submissions, tick them first and use the menu beside **Select All**. **Export CSV** saves the submissions you see in the list, all pages included.
+**Pick your own dates.** Click the calendar icon and pick **Custom range**. Two date fields appear beside the search. Fill in both, or only one: a first day alone shows everything since that day.
+
+**Sort the list.** Click the head of a column, such as **Form**, **Status** or **Submitted**. Click it again to turn the order around. In a narrow widget the submissions are cards, and a **Sort by** menu above them does the same.
+
+**Choose the columns and the page size.** The button at the top right of the list shows or hides columns. Under the list, pick 10, 25, 50 or 100 submissions a page.
+
+Each widget keeps these choices, so two Forms widgets can show different lists.
+
+The menu at the end of a row has **Mark as Read**, **Mark as Spam**, **Archive** and **Delete**. To do one of these for several submissions, tick them first and use the menu that appears under the list. **Export CSV** saves the submissions of your dates, status and search, all pages included, newest first.
 
 A deleted submission is not gone. Pick the status **Deleted** to restore it, or to delete it for good. You see only the steps that your role allows.
 

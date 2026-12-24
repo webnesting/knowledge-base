@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-24 9:01am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -278,7 +278,7 @@ All your storage is one pool for the whole workspace. It is the storage of each 
 - **If a usage price goes up, or a plan loses something:** The same two emails come when the price of a usage charge goes up, or when a plan or add-on loses a feature, a module slot or part of its allowance. A usage price email reaches every workspace whose plan or add-on can use that charge, even one that has not used it yet. An email about a loss says what goes and what stays the same. Each email says how to avoid the change and has a **Review or Turn Off** link. If the second email cannot reach anyone who can manage billing in time, the change starts one billing month or renewal later. Until then you pay the old price and keep what you have. If we give back what a plan was going to lose before the change starts, nothing changes and no second email comes.
 - **If your workspace is turned off:** It keeps its prices and everything its plans include. A price rise or a loss waits until the workspace is on again and both emails went.
 - **Moving to a bigger plan:** It starts right away. You pay the difference for the rest of the month. If the bigger plan includes an add-on or extra module slots you pay for, we end them at once and take their unused days off the bill. We take off what you paid for those days. If you got a special price or a discount on the add-on, we use the lower amount you paid. An add-on you got free takes nothing off. If those days are worth more than the bill, the rest waits for your next bill. **Billing** and **Usage** show it as **Your unused days**. Before you confirm, the review window lists each one with "Ends today".
-- **Moving to a smaller plan:** It starts on the next 1st. You keep the bigger plan until then. To call the move off, select the **Keep** button beside it, on **Billing** or in **Settings** > **Products**. Nothing is charged. An add-on that is set to end has **Keep Add-On**.
+- **Moving to a smaller plan:** It starts when the time you already paid for ends. That is normally the next 1st. You keep the bigger plan until then. To call the move off, select the **Keep** button beside it, on **Billing** or in **Settings** > **Products**. Nothing is charged. An add-on that is set to end has **Keep Add-On**.
 - **Small charges:** A part-month charge under $0.50 is not sent to your card. It is added to your next renewal.
 - **The card fee is in the price.** New invoices have no separate processing fee. An older invoice sent with one still shows it, and you pay the total it was sent with.
 

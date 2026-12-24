@@ -1,6 +1,6 @@
 # Your account portal
 
-**Last verified:** 2026-12-19 9:05pm
+**Last verified:** 2026-12-24 10:10am
 
 Your account portal is where you manage personal account details and jump into your workspaces. Workspaces are where your websites, billing, usage, team members, and workspace-level features live.
 
@@ -8,7 +8,7 @@ Your account portal is where you manage personal account details and jump into y
 
 ## The account portal cards
 
-When you open your account portal, you'll see six cards: **Profile**, **Security**, **Connected Apps**, **Your Data**, **Accessibility** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
+When you open your account portal, you'll see seven cards: **Profile**, **Security**, **Connected Apps**, **Your Data**, **Notifications**, **Accessibility** and **Workspaces**. If you don't have a workspace yet, for example right after you verify a new account, the portal leads with a **Create Your First Workspace** button above the cards. A workspace is where everything else in WebNesting happens.
 
 ![The My Account page with the Profile, Security, Connected Apps, Your Data, Accessibility and Workspaces cards](../images/account/your-account-portal-cards.png)
 
@@ -47,6 +47,10 @@ Lists the AI tools you connected to WebNesting, such as Claude or Cursor, with t
 Download a copy of the data WebNesting holds about you: your profile, your sign-ins, your workspaces and their invoices, and the terms you agreed to. Select **Download My Data** and type your password. WebNesting emails you when the copy is ready. See [Requesting a copy of your data](requesting-your-data.md#get-a-copy-of-your-account-data).
 
 **Delete Your Account** on the same page deletes your account and the workspaces you own, 14 days or more after you ask. You can cancel until then. See [Closing your workspace or account](closing-your-account.md#delete-your-account-yourself).
+
+### Notifications
+
+Choose what comes up under **For You** in the bell. Each kind of notice has its own switch, such as a ticket assigned to you, a form a visitor sends or a payment that fails. A line under a switch says when it also sends an alert to your phone or computer. The choices are only yours, count in every workspace and are saved at once. They do not change your emails. See [Notification bell](../dashboard/activity-logs.md#notification-bell).
 
 ### Accessibility
 

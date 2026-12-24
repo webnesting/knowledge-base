@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-24 12:36am
+**Last verified:** 2026-12-24 8:16am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -281,11 +281,23 @@ Sometimes you need to give a specific person different access than their role al
 
 ### How overrides work
 
-Each permission for a member can be set to one of three states:
+The page looks like the page of a role. Each row has one switch with five choices:
 
-- **Inherit** — Use the permission from their assigned roles (default)
-- **Allow** — Explicitly grant this permission, even if their roles do not include it
-- **Deny** — Explicitly block this permission, even if their roles include it
+- **Inherit** — The person has what their roles give them. Every row starts here.
+- **None** — The person does not see it at all, even if their roles include it.
+- **View** — The person can look at it, but change nothing.
+- **Edit** — The person can look, change and add, but not delete.
+- **Full** — The person can do everything, also delete.
+
+Every choice except **Inherit** counts for this person, whatever their roles say.
+
+To set each right by itself, select the name of the row. It opens **Browse**, **Read**, **Edit**, **Add** and **Delete**, and each one has three choices:
+
+- **Inherit** — Use what their roles say.
+- **Allow** — The person can do it, even if their roles do not include it.
+- **Deny** — The person cannot do it, even if their roles include it.
+
+A row with a mix that the switch has no word for shows **Custom**.
 
 A member can open a site while at least one of their permissions on it is allowed. If you deny every permission their roles give on a site, the site drops off their Sites list and they cannot open it.
 
@@ -294,9 +306,9 @@ A member can open a site while at least one of their permissions on it is allowe
 1. Go to **Settings → Members & Permissions**.
 2. Find the team member in the members list.
 3. Open the actions menu at the end of their row and select **Overrides**. The **Permission Overrides** page opens.
-4. For each feature area, choose Allow, Deny, or Inherit for each action level.
+4. For each row, pick **Inherit**, **None**, **View**, **Edit** or **Full**. **Set all** at the top of a box sets every row in that box.
 
-![The Permission Overrides grid with an Inherit, Allow and Deny button in each cell](../images/dashboard/team-and-permissions-overrides.png)
+![The Permission Overrides page with one switch for each row: Inherit, None, View, Edit and Full](../images/dashboard/team-and-permissions-overrides.png)
 
 5. Select **Save Overrides**.
 

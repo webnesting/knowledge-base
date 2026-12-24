@@ -1,6 +1,6 @@
 # Builder overview
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 10:10am
 
 The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
 
@@ -185,7 +185,7 @@ If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md)
   - Anyone else in the builder sees that it is paused and who paused it.
   - The AI is told the page is paused, so it can tell the person using it.
   - While the page is paused, the toolbar keeps a chip with a pause badge, even when no AI tool is working, so anyone who can edit the page can open it and click **Resume AI** to let AI tools edit the page again.
-- **You get a notice.** When an AI tool changes a page you have open, the bell in the top bar gets a notice with a link back to the page. Every AI change also shows in the **Activity Log**.
+- **You can look it up.** Every AI change shows under **All** in the bell in the top bar, with a link back to the page, and in the **Activity Log**.
 
 To revert or pause, you need permission to edit the page. If you can only view it, the panel tells you to ask a teammate who can edit it.
 

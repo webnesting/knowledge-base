@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-12-20 5:16am
+**Last verified:** 2026-12-24 9:01am
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -126,7 +126,7 @@ Helpdesk and Marketing offer a free trial. Open the product's row in **Settings*
 
 If a plan ends or goes unpaid, the product turns off and keeps its data. It turns back on when you pay the unpaid plan. See [If a renewal payment fails](../account/usage-and-billing.md#if-a-renewal-payment-fails).
 
-Your first plan, or a change, is charged for the days left in the month. Every plan renews on the 1st. A bigger plan starts at once. A smaller plan starts on the next 1st.
+Your first plan, or a change, is charged for the days left in the month. Every plan renews on the 1st. A bigger plan starts at once. A smaller plan starts when the time you already paid for ends, normally the next 1st.
 
 An open product row shows the day your plan renews. If its price is going up, the row also shows the new price and the date of your first bill at it, at least 30 days after we tell you. See [If a price goes up](../account/usage-and-billing.md#when-you-pay).
 
@@ -159,7 +159,7 @@ If you no longer need a product with a paid plan:
 1. Go to **Settings** > **Products** in your workspace.
 2. Select the product's row to open it.
 3. Pick **No plan**.
-4. Select **Review Changes**. The window shows the last day you paid for and the 1st, when the plan stops billing and the product turns off. A yearly plan keeps the year you paid for, and the window names the day that year ends.
+4. Select **Review Changes**. The window shows the last day you paid for and the 1st, when the plan stops billing and the product turns off. A yearly plan keeps the year you paid for, and the window names the day that year ends. Select the warning icon in the product's row to see what stops while the product is off, and what stays.
 
 A product that is on with no paid plan (such as Tasks Free or Internal Docs) has a **Turn off** button in its row:
 

@@ -1,6 +1,6 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-24 9:54am
 
 When you pick **Answer a few questions**, WebNesting asks about your business and builds the site from your answers. The site gets a look, a logo, colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
@@ -60,15 +60,9 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 - The pages you kept are ready to edit.
 - Products you did not turn on stay off.
 
-Until you publish, your site's **Dashboard** opens with three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. Select **Hide This** to remove them. They disappear when the site goes live.
+Until you publish, your site's **Dashboard** starts with the **First Steps** widget. It has three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. You can move, resize or remove it like any other widget. To get it back, select **+ Add Widget**. It leaves by itself when the site goes live.
 
-After the site goes live, the Dashboard shows up to three next steps in their place:
-
-- **Connect Your Domain** opens **Domains**. It shows until the site has its own web address.
-- **Invite a Teammate** opens the workspace **Members & Permissions** page. It shows while you are the only member and no invitation is waiting.
-- **Choose a Look** opens **Appearance**, then **Theme**. It shows until you pick a look.
-
-A step leaves the card when you finish it. Select **Not Now** to hide a step for good. It stays hidden for you on that site only. You only see a step if you may open the screen it leads to.
+After the site goes live, the **Site Health** widget lists what your site still needs. Its first line is **Domain**: select **Connect your domain** to give the site its own web address.
 
 ---
 

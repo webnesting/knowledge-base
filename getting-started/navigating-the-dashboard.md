@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-23 9:04pm
+**Last verified:** 2026-12-24 10:00am
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -18,9 +18,10 @@ When you log in, the first thing you see is the Dashboard home screen. It shows 
 
 Here are the types of widgets you may see on your home screen:
 
+- **First Steps**: The three steps to get a new site ready. It shows only until the site goes live, and only if your role may add pages and change settings
 - **Site Stats** -- Your number of pages, files and users, and how many modules are on
 - **Quick Actions**: Shortcuts such as **New Page**, **Upload Files**, **View Site** (**Preview** while the site is not live), **Modules** and **Site Settings**. You see only what your role may use
-- **Site Health** -- A checkup on your site's status (domain, homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention
+- **Site Health** -- A checkup on your site's status (domain, homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention. Those things stand at the top of the list
 - **Recent Pages** -- A list of pages you have recently created or edited, with quick links to open them
 - **Activity Log** -- The latest changes made on your site
 - **Analytics**: Pageviews, visitors, average duration and bounce rate. See [Analytics and reports](../dashboard/analytics.md).
@@ -31,7 +32,7 @@ Each widget shows only what your role allows. If your role does not include a wi
 
 You can personalize which widgets appear and how they are arranged:
 
-1. **Add widgets**: select **+ Add Widget** to browse every available widget (**Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics** and **Forms**) and add one to your dashboard. When the Store module is on, the list also has **E-commerce Overview**, **Top Products** and **Orders**. Widgets marked **Per site** show one site's data; if you have more than one site, the picker asks which site before the widget appears. Anything you remove can always be added back from the same list.
+1. **Add widgets**: select **+ Add Widget** to browse every available widget (**Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics** and **Forms**) and add one to your dashboard. When the Store module is on, the list also has **E-commerce Overview**, **Top Products** and **Orders**. On your workspace dashboard, widgets marked **Per site** start with the numbers of all your sites. To see one site, pick it in the menu with the globe at the top of the widget. While your site is not live, the list also has **First Steps**. Anything you remove can always be added back from the same list.
 2. **Remove widgets** -- Each widget has options to remove it if you do not need it.
 3. **Rearrange widgets** -- Drag and drop widgets to put them in the order that works best for you.
 4. **Resize widgets** -- Some widgets can be made wider or narrower to fit your preference.
@@ -67,7 +68,7 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 ### On the right
 
 - **Files** -- Opens **Files**, where you can browse everything your workspace stores.
-- **Notification bell** -- Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number.
+- **Notification bell** -- Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number. You choose what comes up under **For You** in your account, under [Notifications](../account/your-account-portal.md#notifications).
 - **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Talk to a Person…**. **Talk to a Person…** opens a message box that goes to our Support team. A person answers within one business day.
 
 ![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback…, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)

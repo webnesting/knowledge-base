@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-12-22 10:25pm
+**Last verified:** 2026-12-24 9:01am
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -69,7 +69,7 @@ While a site is held, its pages do not open. Its pictures, videos and other file
 
 **See where it went.** On the **Usage** page, click the **Website Bandwidth** row. It shows the GB each website sent (bytes that belong to no site show as **Workspace media library**), and **Files that sent the most**: your top 5 files, each with a small picture, its type and where it is.
 
-**Moving a live site to a smaller plan.** When you choose a plan for a live site that includes less bandwidth than the site uses, **Review Changes** warns you before you agree. It says how much the site uses in an average month, how much the new plan includes, the amount after which the site goes offline until you buy extra usage, and about what that extra usage costs each month. The average comes from the last 3 full months, or from the full months the site has been live if fewer. A site with no full month yet shows no warning. The warning never stops you from saving. It also shows when a live site moves to Free.
+**Moving a live site to a smaller plan.** When you choose a plan for a live site that includes less bandwidth than the site uses, **Review Changes** warns you before you agree. The site's row has a warning icon and says that the site can go offline. Select the icon for the details: how much the site uses in an average month, how much the new plan includes, the amount after which the site goes offline until you buy extra usage, and about what that extra usage costs each month. The average comes from the last 3 full months, or from the full months the site has been live if fewer. A site with no full month yet shows no warning. The warning never stops you from saving. It also shows when a live site moves to Free.
 
 **Ways to lower it:**
 
@@ -127,7 +127,7 @@ You are never charged for time you did not use. A new plan or add-on is charged 
 **Example:** If you add an extra module slot halfway through a 30-day month, you pay about $4 instead of the full $8.
 
 - **A bigger plan** starts right away. You pay the difference for the rest of the month.
-- **A smaller plan** starts on the next 1st. You keep the bigger plan until then. Until that day, the **Keep** button beside the change calls it off.
+- **A smaller plan** starts when the time you already paid for ends. That is normally the next 1st. You keep the bigger plan until then. Until that day, the **Keep** button beside the change calls it off.
 - **A part-month charge under $0.50** is not sent to your card. It is added to your next renewal.
 
 If you turn a site module off, it becomes read-only and frees its slots. Nothing deletes its records on a timer. See [Modules and features](modules-and-features.md#how-to-disable-a-module). A workspace product gives you a choice when you turn it off: see [Workspace products](workspace-products.md#disabling-a-product).

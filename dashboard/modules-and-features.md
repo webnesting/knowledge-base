@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-24 9:42am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -99,7 +99,7 @@ Here is how it works:
 
 - **A module takes slots only while it is on.** Blog, Events and Forms take 1 slot each. A Store takes 4.
 - **Add a slot partway through the month** and you pay only for the days left. After that it renews on the 1st with your other plans.
-- **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the 1st, when the lower plan and its extra slots start.
+- **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the time you already paid for ends, normally on the next 1st. Then the lower plan and its extra slots start.
 - **Extra slot prices appear on your plan invoice.**
 - **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
 
@@ -200,7 +200,7 @@ What you get when you enable it:
 - **Rich Text** questions, where the visitor can bold text and make lists, and **Cropped Picture** questions, where the visitor crops their picture to the square, wide or tall shape you chose
 - A **Repeating Group** question, which asks the same small set of questions for each guest or item. Visitors click **Add another** to add a row, and can remove a row or move it up or down. You name the questions and set the fewest and most rows. The Submissions tab and the CSV file list each row as "1. Guest name: Ada; Meal: Fish".
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
-- An **Analytics** page for each form (the **Analytics** button on the form's **Submissions** tab) that shows which sources and campaigns bring you signups, such as "facebook · social" ([how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
+- A **Forms** widget for your dashboard that shows which sources and campaigns bring you signups, such as "facebook · social" ([see your form results](analytics.md#see-your-form-results-on-the-dashboard), [how to tag your links](analytics.md#tag-your-links-to-see-where-visitors-come-from))
 
 **Send people to a form with an answer already chosen.** Add the question's field name and the answer to the page address, such as `yoursite.com/contact?class=sunday-morning`. It works for questions with a list of choices. The visitor can still change the answer.
 
@@ -228,7 +228,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **Use a form as a template.** Open the form, open the **More actions** menu and click **Save as Template**. To rename or delete the template, point at the **Sites** icon on the left (on a phone, tap it), then open **Forms > Templates** in the site's menu.
 
-**See the submissions of all your forms.** In **Forms**, click **See all submissions**. Each row shows who wrote, the first answers, the form and the time. Use the filters to see one form, or only new ones. The **Forms** widget on your dashboard shows them too. See [Read and sort your submissions on the dashboard](analytics.md#read-and-sort-your-submissions-on-the-dashboard).
+**See the submissions of all your forms.** Add the **Forms** widget to your dashboard and pick the view **Submissions**. Each row shows who wrote, the first answers, the form and the time. Pick one form to see only its submissions, or a status to see only new ones. See [Read and sort your submissions on the dashboard](analytics.md#read-and-sort-your-submissions-on-the-dashboard).
 
 **Copy a field.** Open the menu (three dots) on the field's row and click **Duplicate**. The copy appears right below with the same settings. Change its label, then save the form.
 
@@ -268,7 +268,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **Email yourself and reply to visitors.** On the **Notifications** tab, click **+ Add Notification** and choose the **Type**:
 
-- **Admin Email** tells you and your team about each new submission. Type the addresses in **To Addresses**, with commas between them.
+- **Admin Email** tells you and your team about each new submission. Type the addresses in **To Addresses**, with commas between them. A team member whose own address is there also gets a line in the bell.
 - **Respondent Email** answers the visitor. **Email Field** is the question that holds their address.
 
 To send your submissions to another system, use the **Webhook URL** under **Integrations**.

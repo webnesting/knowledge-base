@@ -1,6 +1,6 @@
 # Schedule a page or a post to go live later
 
-**Last verified:** 2026-12-21 10:26pm
+**Last verified:** 2026-12-24 10:10am
 
 Pick a date and a time, and your draft goes live by itself. You can do this for pages, articles, events, products and the other content your site publishes.
 
@@ -35,7 +35,7 @@ What happens depends on your site's check level:
 | **Standard** | It goes live, and a message in the bell lists the issues. |
 | **Strict** | It stays a draft, and a message in the bell tells you why. Fix the issues, then publish it or pick a new time. |
 
-The message goes to the person who set the time and to the site's admins. It appears in the app, not by email.
+The message goes to the person who set the time and to the site's admins. It appears in the app, and as an alert on your phone or computer if you turned alerts on. We do not send it by email.
 
 ## If your site uses content approval
 
