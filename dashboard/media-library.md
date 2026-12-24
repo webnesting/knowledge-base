@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-23 10:06pm
 
 **Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -15,7 +15,7 @@ On your workspace home, click **Add Widget** and choose **Media Library**. It sh
 There are two ways to open **Files**:
 
 - **The Files button** — Click **Files** in the top bar of your workspace. It opens **Files** from anywhere, for organizing, uploading, and cleaning up.
-- **The picker** — Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), **Files** opens too, so you can pick a file.
+- **The picker** — Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), **Files** opens too, so you can pick a file. Its title then says what to choose, for example **Choose a Picture**, and it starts in the folder of the website you're working on.
 
 Both show the same files and folders.
 
@@ -27,7 +27,7 @@ A search also finds free photos, shown after your own files in the same list. We
 
 **Photo credit on your site.** These free photos come from photographers on Unsplash. When a page of your site shows one, a small line at the bottom of the page names the photographer, for example **Photo by Clay Banks on Unsplash**. It is added for you, uses your footer's colors, and is there only while the page shows such a photo. Your own pictures get no line.
 
-To look through every WebNesting photo without typing a search, click **WebNesting photos** beside the search box. The search box then searches only those photos. Click the button again, or click any folder, to go back to your files.
+To look through every WebNesting photo without typing a search, click the picture button in front of the search box (**WebNesting photos**). The search box then searches only those photos. Click the button again, or click any folder, to go back to your files.
 
 The first list narrows the view to one kind of file: **Images**, **Missing Alt Text**, **Videos**, **Documents**, **Audio**, **Archives**, **Animations** or **3D Models**. The second list sorts by **Date**, **Name**, **Size** or **Type**, and the two buttons after it switch between a grid and a list. When no file is selected, the panel on the right shows how many files you have and how much storage they use.
 
@@ -35,9 +35,9 @@ The first list narrows the view to one kind of file: **Images**, **Missing Alt T
 
 ## How your files are organized
 
-Everything starts at **Root** — the top of your workspace's file tree. Inside it you'll see:
+Everything starts at **All files** — the top of your workspace's file tree. Inside it you'll see:
 
-- **A folder for each of your sites** — files that belong to a specific website.
+- **A folder for each of your sites**, with the site's name — files that belong to a specific website.
 - **Your own folders** — create as many as you like, nested however you like.
 - **Managed folders** (marked with a small lock) — folders WebNesting creates and manages for you:
   - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. If your workspace has team visibility on, you see only the attachments of tickets you can open. The totals in **Files** count only those, and a site's logo or image setting can't use an attachment you can't see.
@@ -50,7 +50,7 @@ Managed folders can't be renamed or deleted (files land in them automatically), 
 ## Uploading files
 
 1. Open **Files** from the top bar.
-2. Navigate to the folder you want the files in (or stay at Root).
+2. Navigate to the folder you want the files in (or stay at **All files**).
 3. Click **Upload** at the bottom left and choose one or more files. You can also drag files from your computer into the window.
 4. Watch the progress bar; your files appear as soon as they finish.
 
@@ -68,7 +68,9 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 - **Rename a folder:** Hover over the folder in the sidebar and click the pencil. Everything inside moves with it.
 - **Delete a folder:** Hover over the folder and click the ×. You'll be asked what should happen to the files inside:
   - **Keep the files** — the folder disappears, and its files move up one level.
-  - **Delete the files too** — removes the folder and everything in it. The window names the pages that use these files.
+  - **Delete the files too** — removes the folder and everything in it. The window lists the pages that use these files.
+
+  If the folder is empty, the window says "This folder is empty." and only asks you to confirm.
 
 ---
 
@@ -86,7 +88,7 @@ When you open **Files** from the top bar, you can choose more than one file:
 - Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
 - Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
 
-When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them. The file's own buttons in the details panel come back when you choose one file.
+When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
 
 ---
 
@@ -174,7 +176,7 @@ When the scan finds malware in a public file, the file becomes private and stops
 
 If the file is attached to a Helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking — but the file itself (and its storage usage) is gone.
 
-Before anything is deleted, the window tells you where your sites use the file, for example: Used in: “Home” (Harbor Bakery). It also says how many unpublished drafts use it. The same line shows when you delete several files or a folder.
+Before anything is deleted, the window lists where your sites use the file, for example **Used in 10 places**. Each line has the name of a page or entry and its website. It names up to five places and counts the rest. It also says how many unpublished drafts use the file. The same list shows when you delete several files or a folder.
 
 **Important:** A deleted file is gone from your live pages at once, and you can't bring it back. If the window names a page, put another picture there first.
 
@@ -195,7 +197,9 @@ WebNesting supports a wide range of file types:
 - MP4
 - WebM
 
-When you upload a video, your browser takes a still from it, one second in (sooner in a very short clip). The still shows on the video's tile in Files, in its details, and on your page under the play button until a visitor presses play. If your browser can't read the video, it uploads without a still and shows a play icon instead. In the **Video** block, a **Cover image** you choose shows in place of the still.
+When you upload a video, your browser takes a still from it, one second in (sooner in a very short clip). The still shows on the video's tile in Files, in its details, and on your page under the play button until a visitor presses play. If your browser can't read the video, it uploads without a still and shows a play icon instead. The tile also shows how long the video is. A video you uploaded a while ago may have no still and no length.
+
+**Choose your own picture for a video.** Click the video in **Files**. Under **Related Image**, click **Add Image** and choose a public picture. It shows before the video plays, on your pages and in Files, in place of the still. **Change Image** picks another one, and **Remove** goes back to the still. In the **Video** block, a **Cover image** you choose still wins on that page.
 
 A video can be up to 100 MB, like any file. A video you upload uses your site's included bandwidth each time a visitor watches it, and then credits. If a video is larger than 100 MB, export it again at a smaller size, such as 1080 or 720 lines, or cut it into parts.
 

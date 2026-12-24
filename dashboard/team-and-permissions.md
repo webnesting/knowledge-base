@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-22 6:38pm
+**Last verified:** 2026-12-24 12:36am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -12,7 +12,7 @@ WebNesting lets you invite other people to help manage your website. You control
 
 Team members, roles, and permissions are all managed **at the workspace level**, in one place, and apply across every site in that workspace.
 
-To get there: open your workspace, point at **Settings** at the bottom of the icon rail, then select **Members & Permissions**. The page is titled **Permissions**.
+To get there: open your workspace, point at **Settings** at the bottom of the icon rail, then select **Members & Permissions**. It has two tabs: **Members** and **Roles**.
 
 ![The Settings menu with Members & Permissions ringed](../images/dashboard/team-and-permissions-settings-menu.png)
 
@@ -29,7 +29,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
 
-The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
+The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Invitation Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
 
 > **Tip:** The person you invite will need a WebNesting account. If they do not have one yet, they can create one when they accept your invitation.
 
@@ -38,8 +38,8 @@ The person receives an email with an invite link that is valid for 7 days. After
 ## Viewing your current team members
 
 1. Go to **Settings → Members & Permissions**.
-2. The **Members** list shows everyone who has access, along with their roles.
-3. Any pending invitations (people who have not yet accepted) are shown too. An invitation that ran out says so in the list. Open the ⋮ menu of an invitation to send it again (**Send Again**) or to cancel it (**Revoke Invitation**).
+2. The **Members** tab opens. **People in this workspace** shows everyone who has access, with their roles.
+3. **Invited** shows the people who did not join yet. Point at the **Invited** label, or tap it, to see until when the invitation is valid. An invitation that ran out says so. Open the ⋮ menu of an invitation to send it again (**Send Invitation Again**) or to cancel it (**Cancel Invitation**).
 
 ---
 
@@ -47,12 +47,15 @@ The person receives an email with an invite link that is valid for 7 days. After
 
 1. Go to **Settings → Members & Permissions**.
 2. Find the person you want to remove.
-3. Open the ⋮ menu at the end of their row, choose **Remove**, and confirm.
-4. Their access is removed immediately, on every site in the workspace. Their roles and any member-specific permissions are removed too.
+3. Open the ⋮ menu at the end of their row and choose **Remove**.
+4. If they still have open work, the window asks **Who takes over their work?** It shows each kind of work with its count, such as open tickets and open tasks. Pick a person for each, or keep **Leave unassigned**. The list holds only people who may open that work.
+5. Click **Remove**.
+
+Their access is removed immediately, on every site in the workspace. Their roles and any member-specific permissions are removed too. Closed tickets, finished tasks and comments keep their name.
 
 If you invite the same person again later, they get only the roles in the new invitation, after they accept it.
 
-To cancel a pending invitation that has not been accepted yet, find it in the same list, open its ⋮ menu and choose **Revoke Invitation**. The link in the email stops working, and the person cannot join unless you invite them again.
+To cancel a pending invitation that has not been accepted yet, find it under **Invited**, open its ⋮ menu and choose **Cancel Invitation**. The link in the email stops working, and the person cannot join unless you invite them again.
 
 > **Tip:** Removing someone's access does not delete any content they created. All pages, articles, and other content remain on your site.
 
@@ -75,11 +78,11 @@ What the owner can do:
 
 ### Built-in roles
 
-Every workspace starts with three built-in roles. They show with a **Built-in** label under **Roles** on the **Members & Permissions** page.
+Every workspace starts with three built-in roles. They are in the **Built-in roles** box on the **Roles** tab of the **Members & Permissions** page.
 
 - **Admin** -- Full access to the workspace and every site within it.
 - **Member** -- Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
-- **Viewer** -- Read-only access to all workspace and site resources.
+- **Viewer** -- Can look at all content, but change nothing.
 
 ### Custom roles
 
@@ -96,61 +99,64 @@ For example, you might create:
 To create a new role:
 
 1. Go to **Settings → Members & Permissions**.
-2. Under **Roles**, click **+ Create Role**.
+2. Open the **Roles** tab and click **+ Create Role**.
 3. Give your role a **Title** (for example, "Editor" or "Content Reviewer").
 4. Add a **Description** so you remember what this role is for.
 5. Click **Create Role**.
 
 ![The Create Role form with a title and a description filled in](../images/dashboard/team-and-permissions-create-role.png)
 
-After creating the role, the permissions editor opens, where you set exactly what this role is allowed to do.
+After creating the role, its page opens, where you set exactly what this role is allowed to do.
+
+### Deleting a role
+
+1. On the **Roles** tab, open the ⋮ menu of the role and choose **Delete**. A built-in role cannot be deleted.
+2. The window names the people who have the role, the invited people included. Under **Which role do they get instead?**, pick another role, or keep **No role**.
+3. Click **Delete**.
 
 ---
 
 ## Setting permissions for a role
 
-Permissions control what actions a role can perform on each type of content on your site. Each content type (like Pages, Articles, Files, etc.) has five permission levels: **Browse**, **Read**, **Edit**, **Add** and **Delete**.
+Each row on a role's page is one area, such as Pages, Articles or Files. Each row has one switch with four choices:
 
-### Browse
+| Choice | What the person can do |
+|--------|------------------------|
+| **None** | Nothing. They do not see the area at all. |
+| **View** | Look at it, but change nothing. |
+| **Edit** | Look, change and add. |
+| **Full** | Everything, also delete. |
 
-Allows the person to view lists of items. For example, Browse permission on Pages lets them see the list of all pages on your site.
+To set a right by itself, click the name of the row. Its five checkboxes open:
 
-### Read
+- **Browse** -- see the list of items, such as all pages on your site.
+- **Read** -- open one item and read it.
+- **Edit** -- change an item that exists.
+- **Add** -- make a new item, such as a new blog post.
+- **Delete** -- remove an item, such as an uploaded file.
 
-Allows the person to view the details of individual items. For example, Read permission on Pages lets them open and read any page.
-
-### Add
-
-Allows the person to add new items. For example, Add permission on Articles lets them write new blog posts.
-
-### Edit
-
-Allows the person to edit existing items. For example, Edit permission on Pages lets them make changes to pages that already exist.
-
-### Delete
-
-Allows the person to remove items. For example, Delete permission on Files lets them delete uploaded files.
+A row with another mix than the four choices says **Custom**.
 
 If someone turns off the page of an event or a product, WebNesting deletes that page, so they need Delete permission on Pages. Anyone with Edit permission on Events can remove the dates and tickets inside an event.
 
 ### How to set permissions
 
 1. Go to **Settings → Members & Permissions**.
-2. Under **Roles**, click **Edit Permissions** on the role you want to change. (**Edit Role** changes only its title and description.)
-3. You will see a grid showing every feature area along the left side, and the five permission levels across the top.
+2. Open the **Roles** tab and click the role you want to change. (**Edit Name** in its ⋮ menu changes only its title and description.)
+3. At the top right, pick the whole workspace or one site.
 
 ![The permissions grid for the Member role, with Browse, Read, Edit, Add and Delete columns](../images/dashboard/team-and-permissions-edit-permissions.png)
 
-4. Check the boxes to grant permission, or uncheck them to remove permission.
+4. Pick **None**, **View**, **Edit** or **Full** for each row. **Set all** at the top of a box sets every row in that box.
 5. Click **Save Permissions** when you are finished.
 
 > **Tip:** Start with fewer permissions and add more as needed. It is safer to give someone limited access and expand it later than to give them too much access from the start.
 
 ### Limit a role to some micro sites
 
-A site with [micro sites](micro-sites.md) shows **Where this role can work** under the **Permissions for** list. Its help text names the site you picked.
+A site with [micro sites](micro-sites.md) shows **Where this role can work** at the top of the role's page. Its help text names the site you picked.
 
-1. Open the role's **Edit Permissions** page and pick the site.
+1. Open the role's page and pick the site at the top right.
 2. Open **Where this role can work**.
 3. Clear each place this role should not work in: **Main site** or a micro site.
 4. Click **Save Permissions**.
@@ -164,7 +170,7 @@ With every place picked, the role works across the whole site. You need at least
 After you invite someone to your site, you can assign them one or more roles:
 
 1. Go to **Settings → Members & Permissions**.
-2. Find the team member in the list.
+2. Find the team member on the **Members** tab.
 3. Open the actions menu at the end of their row and select **Roles**.
 4. The **Assign Roles** window lists all available roles. Check the roles you want to assign to this person.
 5. Click **Save**.
@@ -194,34 +200,14 @@ When you receive a workspace invitation:
 
 ### Pending invitations
 
-Workspace owners and admins can see all pending invitations in the Permissions page. From there, you can:
+Workspace owners and admins can see all pending invitations on the **Members** tab, under **Invited**. From there, you can:
 - See which invitations are still waiting to be accepted
-- **Send Again** when the email got lost or the invitation ran out
-- **Revoke** an invitation if you change your mind before the person accepts
+- **Send Invitation Again** when the email got lost or the invitation ran out
+- **Cancel Invitation** if you change your mind before the person accepts
 
 ---
 
-## Permission matrix
-
-The permission matrix gives you fine-grained control over what each role can do. Each row represents a feature area, and each column represents an action level.
-
-### Permission levels
-
-| Level | What It Allows |
-|-------|---------------|
-| Browse | View lists of items (e.g., see all pages) |
-| Read | View details of individual items |
-| Edit | Modify existing items |
-| Add | Create new items |
-| Delete | Remove items |
-
-### Editing role permissions
-
-1. Go to **Settings → Members & Permissions**.
-2. Under **Roles**, click **Edit Permissions** on the role you want to configure.
-3. You will see the permission matrix with all feature areas listed.
-4. Check or uncheck boxes to grant or remove specific permissions.
-5. Click **Save Permissions** to apply changes.
+## Workspace and site permissions
 
 ### Site-specific permissions
 
@@ -230,24 +216,24 @@ Permissions can be set at two levels:
 - **Workspace-wide** — Applies across all sites in your workspace (default)
 - **Per-site** — Applies only to a specific site
 
-When editing permissions for a role, use the **Permissions for** list to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the grid groups rows as **Workspace**, **Workspace Modules** and **Workspace Data**. A product needs a tick in each group. A ticked row names the rows that are still missing. For one site, it groups them as **Admin Sections**, **Content Modules**, **Builder Access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
+When editing permissions for a role, use the list at the top right to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the rows stand in the boxes **Workspace**, **Workspace modules** and **Workspace data**. A product needs at least **View** in each box. A row that is on names the rows that are still missing. For one site, the boxes are **Admin sections**, **Content modules**, **Builder access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
 
 A person whose role is for one site only sees that site on the workspace home and in the **Sites** panel, and nothing else of the workspace.
 
 ### Limit a role to micro sites
 
-When the site you pick has micro sites, a **Where this role can work** list shows under the **Permissions for** list. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
+When the site you pick has micro sites, a **Where this role can work** list shows at the top of the page. Use it to let a role work in some parts of the site only. See [Micro sites](micro-sites.md).
 
-1. Pick the site in the **Permissions for** list.
+1. Pick the site in the list at the top right.
 2. Open **Where this role can work**.
 3. Pick **Main site**, the micro sites the role may work in, or both.
 4. Select **Save**.
 
-A role with every place picked has no limit, and every role starts that way. Save needs at least one place picked. To stop a role working on the site, untick its permissions on that site.
+A role with every place picked has no limit, and every role starts that way. Save needs at least one place picked. To stop a role working on the site, set its permissions on that site to **None**.
 
 A person with a limited role sees only the allowed micro sites in the switch above each CMS page. With one allowed place there is nothing to pick, so its name stands there as text. **Main site** shows only when it is ticked, and **All** shows only when no role limits the person. When a person has two roles, each role counts only in the micro sites it allows. The site owner has no limit. If the Micro Sites module is off, a role without **Main site** ticked cannot work on the site. A connected AI assistant follows the same limit as the person who connected it.
 
-The **Permissions for** list tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
+The list of sites tags a role that has a limit with **Limited to micro sites**. A ticked micro site in the Trash shows **(In the Trash)** after its name, and a removed one shows **Removed micro site**. When the Micro Sites module is off, the list says the role can still only work where it is ticked.
 
 A person whose role allows only micro sites in the Trash or removed micro sites, or whose role needs the Micro Sites module while it is off, sees why on the site's card. The card asks them to contact a workspace owner. You can give them access again by restoring the micro site, turning the module back on, or changing the role.
 
@@ -255,31 +241,31 @@ The site styles apply to the whole site, so only a person who can edit pages on 
 
 If two people change the same role at the same moment, the second person sees "Another change to this role is in progress. Try again in a moment." Save again after a few seconds.
 
-A row with the tag **Off on this site** belongs to a module that is turned off on that site. Its boxes count again when the module is on.
+A module that is turned off on a site is not on the page for that site. Its permissions are kept, and they are back when you turn the module on again.
 
 ### Builder Access
 
-When you pick a site, the matrix has a **Builder Access** group. It sets what a role can do in the website builder on that site:
+When you pick a site, the page has a **Builder access** box. It sets what a role can do in the website builder on that site:
 
 | Row | What it controls |
 |-----|------------------|
 | Page Editor | Edit pages and layouts in the builder. The builder opens with **Read**; **Browse** alone does not open it. |
-| Synced Sections | Make and edit synced sections. The row **Synced Sections (List)** under **Content Modules** covers only their list. |
+| Synced Sections | Make and edit synced sections. The row **Synced Sections (List)** under **Content modules** covers only their list. |
 | Custom Code | Add or change code in an HTML component, in **Site Settings → Code from Other Services** and **Security Policy**, in a page's **Custom Code** group (**Edit Custom Code**), in **SEO Defaults → Code for every page's `<head>`**, and your own CSS in the builder (**Styles → Site stylesheet**), and publish that CSS. This code runs for every visitor to your site, so give it only to people you trust. With **Read** only, a person sees that code but cannot change it. |
 
 ![The Builder Access group with the Custom Code row ringed and unticked](../images/dashboard/team-and-permissions-builder-access.png)
 
-Admins have **Custom Code** on every site. Members and new roles you create do not, until you check **Edit** on the **Custom Code** row. Site owners always have it. To give one person Custom Code without changing their role, use a member override (below).
+Admins have **Custom Code** on every site. Members and new roles you create do not, until you pick **Edit** on the **Custom Code** row. Site owners always have it. To give one person Custom Code without changing their role, use a member override (below).
 
 ### Reports
 
-When you pick a site, the matrix also has a **Reports** group. It sets who can see that site's analytics on the dashboard:
+When you pick a site, the page also has a **Reports** box. It sets who can see that site's analytics on the dashboard:
 
 | Row | What it controls |
 |-----|------------------|
 | Analytics | See the site's visitor and traffic figures, Google Analytics ones included. Store sales and top products also need **Browse** on the **Order** row. Form conversions and the Signups column of Traffic Sources also need **Browse** on the **Submission** row. |
 
-The built-in Admin, Member and Viewer roles have **Analytics** on every site. A role you create gets it when you check **Browse** on the **Analytics** row. Every role you already had when this row arrived kept Analytics on each site it could open, so uncheck it on any role that should not see the figures. If member overrides shut a person out of a site, the new row leaves them out of that site. If a person could open a site only through a member override, they still see its figures.
+The built-in Admin, Member and Viewer roles have **Analytics** on every site. A role you create gets it when you pick **View** on the **Analytics** row. Every role you already had when this row arrived kept Analytics on each site it could open, so set it to **None** on any role that should not see the figures. If member overrides shut a person out of a site, the new row leaves them out of that site. If a person could open a site only through a member override, they still see its figures.
 
 When a role leaves out a figure, the dashboard widget for it shows a lock and a line such as "Your role doesn't include this site's analytics." It also says that a workspace admin can turn it on under Roles.
 
@@ -326,7 +312,7 @@ If someone on your team connects an AI assistant to your workspace, it signs in 
 
 So the role you give someone is also the limit on what their AI assistant can reach. A support role that covers Helpdesk and nothing else gives their assistant exactly that much, and nothing more.
 
-It also means your changes take effect straight away. If you untick a permission, or remove the person from the workspace entirely, their assistant loses that access on its very next request. There is no separate list of AI connections to find and clean up.
+It also means your changes take effect straight away. If you take a permission away, or remove the person from the workspace entirely, their assistant loses that access on its very next request. There is no separate list of AI connections to find and clean up.
 
 > **Tip:** See [Connecting an AI tool](connecting-ai-tools.md) for how someone connects one, and what it can and cannot do.
 
@@ -341,7 +327,7 @@ Teams group teammates so work can be routed to the right people — a ticket or 
 - **Add a team** — click **+ Add Team**. To add one inside an existing team, open that team's **⋮** menu and choose **Add Sub-Team**.
 - **Put teams in order** — drag a team by its grip (**⋮⋮** on the left of the row) up or down. The order you set is the order teams appear everywhere.
 - **Move a team inside another** — drag it to the right to place it inside the team above it, or to the left to move it back out.
-- **Prefer not to drag?** Open a team's **⋮** menu and choose **Move to…**: pick which team it should sit under (or **Top level**) and whether it goes first or last there. **Move Up** and **Move Down** in the same menu nudge it one place.
+- **Prefer not to drag?** **Move Up** and **Move Down** in a team's **⋮** menu move it one place. On a keyboard, go to the grip and press the arrow keys: up and down change the place, right and left move the team inside another one or back out.
 - **From a team's own page** — open a team and change its **Parent team**, then click **Save Changes**.
 
 Every change saves right away. A team can't be placed inside itself or one of its own sub-teams.

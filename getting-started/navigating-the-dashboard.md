@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 9:04pm
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -20,7 +20,7 @@ Here are the types of widgets you may see on your home screen:
 
 - **Site Stats** -- Your number of pages, files and users, and how many modules are on
 - **Quick Actions**: Shortcuts such as **New Page**, **Upload Files**, **View Site** (**Preview** while the site is not live), **Modules** and **Site Settings**. You see only what your role may use
-- **Site Health** -- A checkup on your site's status (homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention
+- **Site Health** -- A checkup on your site's status (domain, homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention
 - **Recent Pages** -- A list of pages you have recently created or edited, with quick links to open them
 - **Activity Log** -- The latest changes made on your site
 - **Analytics**: Pageviews, visitors, average duration and bounce rate. See [Analytics and reports](../dashboard/analytics.md).
@@ -31,7 +31,7 @@ Each widget shows only what your role allows. If your role does not include a wi
 
 You can personalize which widgets appear and how they are arranged:
 
-1. **Add widgets**: select **+ Add Widget** to browse every available widget (**Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics**, **Form Submissions** and **Form Analytics**) and add one to your dashboard. When the Store module is on, the list also has **E-commerce Overview**, **Top Products** and **Orders**. Widgets marked **Per site** show one site's data; if you have more than one site, the picker asks which site before the widget appears. Anything you remove can always be added back from the same list.
+1. **Add widgets**: select **+ Add Widget** to browse every available widget (**Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics** and **Forms**) and add one to your dashboard. When the Store module is on, the list also has **E-commerce Overview**, **Top Products** and **Orders**. Widgets marked **Per site** show one site's data; if you have more than one site, the picker asks which site before the widget appears. Anything you remove can always be added back from the same list.
 2. **Remove widgets** -- Each widget has options to remove it if you do not need it.
 3. **Rearrange widgets** -- Drag and drop widgets to put them in the order that works best for you.
 4. **Resize widgets** -- Some widgets can be made wider or narrower to fit your preference.
@@ -53,11 +53,13 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 ### In the middle
 
 - **Search**: searches across your workspace: pages, content records, tickets, tasks, contacts, and more.
-  - Matches for the kind of item you are viewing come first, under **In this section**.
+  - Matches for the kind of item you are viewing come first, under **In this section**. When none match, the list says so and shows results from other places below.
   - Inside a site, that site's results come before the rest of your workspace.
+  - Use the two menus under the box to choose **where** to search and **what** to look for.
+  - Each group shows how many results it has. Click **See all results** at the bottom to open them on one page. There, **Show more** adds more results below the ones you see.
   - Use the arrow keys to pick a result and press Enter to open it. To open a result in a new browser tab, hold Cmd (Ctrl on Windows) and click it.
   - Press Escape to close the list, and press it again to clear the box.
-  - Press Cmd+K (Ctrl+K on Windows) to jump to the box from anywhere. The **Actions** group sits at the top of the list.
+  - Press Cmd+K (Ctrl+K on Windows) to jump to the box from anywhere.
   - Type the name of a page, such as "tickets", to go there.
   - Pick **Switch to dark mode** to change the look, or **Show keyboard shortcuts** to see the list. It also finds your custom domains, redirects, every page of Site Settings, workspace settings, members, teams, plan and invoices, themes, the component library, connected apps and analytics reports.
   - It shows only the places your role can open, and connected apps shows only the ones you connected.
@@ -65,7 +67,7 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 ### On the right
 
 - **Files** -- Opens **Files**, where you can browse everything your workspace stores.
-- **Notification bell** -- Shows what needs your attention. Click through to your activity feed.
+- **Notification bell** -- Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number.
 - **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Talk to a Person…**. **Talk to a Person…** opens a message box that goes to our Support team. A person answers within one business day.
 
 ![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback…, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)

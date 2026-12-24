@@ -65,7 +65,7 @@ Until you publish, your site's **Dashboard** opens with three steps: **Edit Your
 After the site goes live, the Dashboard shows up to three next steps in their place:
 
 - **Connect Your Domain** opens **Domains**. It shows until the site has its own web address.
-- **Invite a Teammate** opens the workspace **Permissions** page. It shows while you are the only member and no invitation is waiting.
+- **Invite a Teammate** opens the workspace **Members & Permissions** page. It shows while you are the only member and no invitation is waiting.
 - **Choose a Look** opens **Appearance**, then **Theme**. It shows until you pick a look.
 
 A step leaves the card when you finish it. Select **Not Now** to hide a step for good. It stays hidden for you on that site only. You only see a step if you may open the screen it leads to.

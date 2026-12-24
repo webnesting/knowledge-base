@@ -15,19 +15,23 @@ The **Sites** page inside a workspace is where you manage all your sites. This g
 You'll see one card for every website in that workspace. Each card shows:
 
 - **The site name**: the name you gave your site.
-- **The web address**: where your site lives, for example my-bakery.webnesting.site.
-- **When it was last updated**: for example, "Updated Oct 27, 2026".
-- **View Site** and **Manage Site** buttons for a live site.
+- **Status**: where the site stands, for example **Live**, **Building** or **Off for visitors**.
+- **Address**: where your site lives, for example my-bakery.webnesting.site.
+- **Domain**: your own domain, or **Connect Your Domain**.
+- **Last updated**: for example, "Oct 27, 2026".
+- **Manage Site** and **View Site** buttons for a live site.
 
-A site that is built but not live yet sits in its own **Building free** group. Its card has **Preview**, **Manage Site** and **Go Live**. **Preview** shows the whole site to you only, under a bar that says the site is not live yet. **Go Live** asks you to pick a plan and confirm the price. A site goes live only with a billing address in the United States for now: see [Where paid plans are available](usage-and-billing.md#where-paid-plans-are-available). **Active Sites** lists the sites that are live now. A site that shows your Coming Soon page until it goes offline sits under **Showing Your Coming Soon Page**.
+Sites that need your attention come first. When there is something to know about a site, a colored box on its card says what.
 
-A building-free site also has a **Share** button. It makes a link, good for 30 days, that lets anyone see the site before it is live. Choose **Copy Link** when the link appears, because the page shows it only once. A site can have 5 links at a time, and **Turn Off** ends a link at once. Anyone who opens a link that is turned off or past its 30 days sees a page that says so and asks them to get a new link from you.
+A site that is built but not live yet has the status **Building**. Its card has **Manage Site**, **Preview** and **Go Live**. **Preview** shows the whole site to you only, under a bar that says the site is not live yet. **Go Live** asks you to pick a plan and confirm the price. A site goes live only with a billing address in the United States for now: see [Where paid plans are available](usage-and-billing.md#where-paid-plans-are-available). A site that shows your Coming Soon page until it goes offline says so in its status.
 
-To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. Until then the card says "Live until" with the date (or that visitors see your Coming Soon page, if you chose that), and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
+A site that is not live yet also has **Share** in the **⋮** menu in the top corner of its card. It makes a link, good for 30 days, that lets anyone see the site before it is live. Choose **Copy Link** when the link appears, because the page shows it only once. A site can have 5 links at a time, and **Turn Off** ends a link at once. Anyone who opens a link that is turned off or past its 30 days sees a page that says so and asks them to get a new link from you.
+
+To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. Until then the card says "Live until" with the date (or that visitors see your Coming Soon page, if you chose that) and why the site goes offline, and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
 
 ![The Sites page with a card for each site and the Manage Site button highlighted](../images/getting-started/sites-list-manage-site.png)
 
-Select **Filters** at the top right. Pick a status (**Active**, **Building free**, **Provisioning** or **Failed**) to narrow the list.
+Select **Filters** at the top right. Pick a status (**Active**, **Building**, **Provisioning** or **Failed**) to narrow the list.
 
 ![The Sites page with the + New Site button and the Filters button at the top right](../images/account/managing-your-websites-new-site-button.png)
 

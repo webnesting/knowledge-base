@@ -1,6 +1,6 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 9:04pm
 
 Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from -- all from your dashboard.
 
@@ -75,6 +75,8 @@ The Traffic Chart widget shows your traffic as a visual graph over time. This ma
 2. The chart shows pageviews, visitors, average duration and bounce rate. Select the filter icon (**Metrics**) at the top of the widget to pick which numbers to show, such as visitors, new users or sessions.
 3. Select the calendar button to look at a shorter or a longer time.
 
+Every day of the period is on the chart, also a day with no visits. For 12 months, the chart shows one point for each month.
+
 Numbers with different units have their own scale, for example visitors on the left and percent on the right. Point at a day to read every number for that day.
 
 > **Tip:** Look for patterns in your traffic. Do you get more visitors on certain days of the week? Does traffic spike after you publish new content? These patterns can help you plan when to post new content.
@@ -99,16 +101,17 @@ Traffic Sources shows where your visitors come from before they arrive at your s
 2. At the top of the widget, click the view button (its tooltip shows the current view, such as "Overview").
 3. Choose **Traffic Sources**.
 
-The widget groups your visits by type, with the share of all visits for each:
+The widget is a table. Each type of source has its share of all visits, with a bar, and its number of visits:
 - **Direct** -- People who typed your website address directly into their browser, or used a bookmark.
 - **Organic Search** -- People who found your site through Google, Bing, or another search engine.
 - **Social** -- People who clicked a link to your site from a social media platform.
 - **Referral** -- People who clicked a link to your site from another website.
 - **Email** and **Paid** -- People who came from an email or an ad, when your link says so (see [Tag Your Links](#tag-your-links-to-see-where-visitors-come-from)).
+- **Unknown source** -- Signups that belong to no visit in the table, for example from a visitor who blocks tracking. They have a number of signups only.
 
 Under each type, you see each source by name and its number of visits, for example **facebook · social** or **google · search**. A **Campaigns** list at the bottom shows the visits for each campaign name you put on your links.
 
-If your site has a form, each channel, source and campaign also shows its **Signups** and its **Rate**. The rate is the signups divided by the visits. A dash means there are more signups than visits, so there is no share to show. One person can sign up more than once in a visit, and a visitor who blocks tracking is not counted as a visit. These are the same sources you see on your form's **Analytics** page.
+If your site has a form, each type, source and campaign also shows its **Signups** and its **Rate**. The rate is the share of the visits that signed up. A visit counts once, also when the person sends the form two times, so a rate is never more than 100%. A dash means there is nothing to work out a rate from: no visits, or signups that belong to no counted visit. These are the same sources you see on your form's **Analytics** page.
 
 ### Tag your links to see where visitors come from
 
@@ -134,16 +137,16 @@ WebNesting keeps a visitor's tags for the whole visit, without cookies. If someo
 
 ### See where your signups come from
 
-Each form shows which sources, campaigns and ads bring you signups.
+The **Forms** widget on your dashboard shows which sources, campaigns and ads bring you signups.
 
-1. In the site menu, open **Forms** and click your form.
-2. Open the **Submissions** tab.
-3. Click **Analytics**.
-4. Pick the dates at the top right (last 7, 30 or 90 days, or all time).
+1. Add the **Forms** widget to a dashboard ([how to add it](#see-your-form-results-on-the-dashboard)).
+2. Click the form icon at the top of the widget and pick your form.
+3. Click the calendar icon and pick the dates.
+4. Click the last icon and pick **Sources**, **Campaigns** or **Ads**.
 
-**Signups by source** lists each source with its kind, for example **facebook · social**, and its number of signups and share. **Signups by campaign** lists each campaign name from your links. **Signups by ad** lists each ad name from your links with the source and campaign it came with, for example **ad_1 · facebook · spring_sale**. The same ad name on two sites is two lines, so you can compare the sites. The **Form Analytics** dashboard widget has the same three lists.
+**Sources** lists each source with its kind, for example **facebook · social**, and its number of submissions and share. **Campaigns** lists each campaign name from your links. **Ads** lists each ad name from your links with the source and campaign it came with, for example **ad_1 · facebook · spring_sale**. The same ad name on two sites is two lines, so you can compare the sites.
 
-A submission marked as spam is not a signup. WebNesting marks a post as spam by itself when it comes from a script that never opened your page, so a bot cannot add signups. To mark one yourself, open it from the **Submissions** tab, set its **Status** to **Spam** and save. It stays in the list, and the **Status Breakdown** still counts it, but every signup number and the conversion rate leave it out. This includes the **Form Analytics** widget, **Conversions** and **Traffic Sources**.
+A submission marked as spam is not a signup. WebNesting marks a post as spam by itself when it comes from a script that never opened your page, so a bot cannot add signups. To mark one yourself, open the **Submissions** view of the widget and choose **Mark as Spam** in the menu of its row. It stays in that list, and the **Status** view still counts it, but every other number and the conversion rate leave it out. This includes **Conversions** and **Traffic Sources**.
 
 What the names mean:
 - A name from your link tag, such as **facebook**, comes first.
@@ -153,22 +156,53 @@ What the names mean:
 
 ### See your form results on the dashboard
 
-The **Form Analytics** widget puts the same numbers on your dashboard.
+The **Forms** widget shows the results of your forms and the submissions themselves.
 
 1. On your site's **Dashboard**, or on your workspace dashboard, click **+ Add Widget**.
-2. Choose **Form Analytics**. On a workspace dashboard, pick the site.
-3. Pick one form at the top of the widget, or keep **All forms**.
-4. Click the gear icon to pick the dates.
+2. Choose **Forms**. On a workspace dashboard, click the globe icon at the top of the widget to pick a website, or keep **All sites**.
+3. Click the form icon to pick one form, or keep **All forms**. With **All sites**, pick a website first.
+4. Click the calendar icon to pick the dates, up to **All time**.
+5. Click the last icon to pick what the widget shows.
 
-The widget shows **Views**, **Signups** and **Conversion**. Views and conversion count the whole life of the form. Signups count the dates you picked. Below them you see a chart of signups by day, and the signups by source and by campaign.
+| View | What you see |
+|---|---|
+| **Overview** | Submissions in your dates and today, views, conversion rate and the top source |
+| **Submissions Over Time**, **By Hour** | A chart by day, or by hour of the day |
+| **Sources**, **Campaigns**, **Ads** | Where the visitors came from |
+| **Compare Forms** | Your forms side by side |
+| **Status** | How many are new, read, archived or spam |
+| **Submissions** | The submissions themselves |
+| **Answers** | The answers to one question, counted |
+
+Views and conversion rate count the whole life of the form. The other numbers count the dates you picked. The conversion rate shows a dash when a form has more submissions than views.
+
+You can add the widget more than once. Each one keeps its own form, dates and view.
+
+### Read and sort your submissions on the dashboard
+
+1. In the **Forms** widget, pick the view **Submissions**.
+2. Type in the search box, or pick a status, to find a submission.
+3. Click a name to read all of its answers.
+
+The menu at the end of a row has **Mark as Read**, **Mark as Spam**, **Archive** and **Delete**. To do one of these for several submissions, tick them first and use the menu beside **Select All**. **Export CSV** saves the submissions you see in the list, all pages included.
+
+A deleted submission is not gone. Pick the status **Deleted** to restore it, or to delete it for good. You see only the steps that your role allows.
+
+### Count the answers to a question
+
+1. In the **Forms** widget, pick one form.
+2. Pick the view **Answers**.
+3. Pick a **Question**.
+
+For choices, stars and scales you see how many people gave each answer, and the share. For a question people answer in their own words you see the latest answers. Spam is not counted.
 
 ### See how each form converts
 
-The **Conversions** widget lists every form on your site as a goal. You set up nothing. Each form shows its signups in the last 30 days and the share of your visits that signed up. A dash in place of the share means there are more signups than visits. Goals you set up yourself also stay in the list.
+The **Conversions** widget lists every form on your site as a goal. You set up nothing. Each form shows its signups in the last 30 days and the share of your visits that signed up. A visit counts once in the share, also when the person signs up two times. A dash in place of the share means the signups belong to no counted visit. Goals you set up yourself also stay in the list.
 
 ### See your store orders
 
-If your site has a store, add the **Orders** widget. It shows the paid orders and the revenue for the dates you pick, the average order, and your latest orders. It compares them with the period before. An order you refunded in part counts at the amount you kept, and the latest orders show it as **Partly refunded** with the amount that went back.
+If your site has a store, add the **Orders** widget. It shows the paid orders and the revenue for the dates you pick with the calendar icon at the top, the average order, and your latest orders. It compares them with the period before. An order you refunded in part counts at the amount you kept, and the latest orders show it as **Partly refunded** with the amount that went back.
 
 To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, ad, the site that sent the visitor, and the first page of the visit.
 
@@ -177,8 +211,8 @@ To see one signup's source, open it from the **Submissions** tab. The **Where th
 The Device Breakdown widget shows what kinds of devices your visitors use.
 
 1. In the **Analytics** widget, switch the view to **Devices**.
-2. You will see a chart showing the split between desktop computers, tablets, and mobile phones.
-3. You can switch the view to see browser or operating system breakdowns using the widget settings.
+2. The ring shows the split between desktop computers, tablets and mobile phones, with your total number of sessions in the middle.
+3. The lists show the sessions and the share of each kind of device and of each browser.
 
 This is useful for making sure your site looks good on the devices your visitors actually use.
 
@@ -199,7 +233,8 @@ The Real-Time Visitors widget shows who is on your site right now.
 
 1. In the **Analytics** widget, switch the view to **Real-Time**.
 2. You will see a count of currently active visitors.
-3. The widget updates by itself, live or every 30 seconds, and shows pageview activity, including which pages are being viewed and what devices visitors are using.
+3. The widget updates by itself. The top right says **Live**, or how often it updates.
+4. Each line is a page that somebody opened. The icon shows the device. The columns show where the visitor **Came from**, the **Browser**, the **Country** and how long ago the page was **Seen**. A small widget shows fewer columns.
 
 > **Tip:** Real-time data is great for checking the immediate impact of a new social media post or email campaign. Share a link and watch the visitors arrive.
 
@@ -214,10 +249,8 @@ If you use Google Analytics, you can connect it to your WebNesting dashboard to 
 Connecting a Google account adds it to your workspace's integrations, so only the workspace owner and people whose role can add integrations (the Admin role, by default) can do it. Everyone else sees "Ask a workspace admin to connect Google Analytics." in the widget settings instead of the button.
 
 1. On your dashboard, look for the **Analytics** widget. If it is not on your dashboard yet, select **+ Add Widget** and choose **Analytics**.
-2. Open the widget's settings by selecting its settings icon (the gear icon). If the window has a **Site** list, pick one website there: Google Analytics reads one website at a time.
-3. Click the **Connect Google Analytics** button. The **Data Source** list above it switches the widget between **Internal Analytics** and Google Analytics.
-
-![The settings window of the traffic widget with the Site, Data Source and Date range lists](../images/dashboard/analytics-widget-settings.png)
+2. Google Analytics reads one website at a time. If the widget has a globe icon at the top, click it and pick one website.
+3. Open the widget's settings with the gear icon. Click the **Connect Google Analytics** button. The **Data Source** list above it switches the widget between **Internal Analytics** and Google Analytics.
 
 4. A window will open asking you to sign in to your Google account and grant permission. Follow the prompts to authorize the connection.
 5. Once connected, select which Google Analytics property you want to display.

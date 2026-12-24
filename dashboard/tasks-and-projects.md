@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-23 9:04pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -375,7 +375,7 @@ Click **Export CSV** to download every entry the report is showing as a spreadsh
 
 #### The Time Report on your dashboard
 
-Add the **Time Report** widget from **+ Add Widget** to see the same hours without opening the report. It shows the total, billable hours and entries for a period, then the hours **By person** and **By project**. Open its settings to pick the period (this week, last week, this month, last month, the last 30 days or this year), to show people only or projects only, and to choose how many rows each list shows. **Open the full report** takes you to the report with the same period already chosen, and **Download CSV** gives you the same file as **Export CSV**.
+Add the **Time Report** widget from **+ Add Widget** to see the same hours without opening the report. It shows the total, billable hours and entries for a period, then the hours **By person** and **By project**. Click the calendar icon at its top to pick the period (this week, last week, this month, last month, the last 30 days or this year). Open its settings to show people only or projects only, and to choose how many rows each list shows. **Open the full report** takes you to the report with the same period already chosen, and **Download CSV** gives you the same file as **Export CSV**.
 
 ---
 

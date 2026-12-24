@@ -1,6 +1,6 @@
 # Dashboards
 
-**Last verified:** 2026-11-24 9:40am
+**Last verified:** 2026-12-23 9:04pm
 
 A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace.
 
@@ -36,17 +36,13 @@ A website widget (visits, pages, forms, orders, site health, storage and more) s
 
 To show one website, or to go back to all of them:
 
-1. Click the small site name next to the widget's title (for example **All sites**). The widget's settings open.
+1. Click the globe icon at the top of the widget.
+2. Pick a website, or **All sites**. The widget changes at once, and the name next to its title says what it shows.
 
-![The widget settings with the Site list set to All sites and a Data Source list](../images/dashboard/dashboards-widget-site.png)
-
-2. Under **Site**, pick a website, or **All sites**.
-3. Click **Save Settings**. The widget changes in place.
-
-You can also open the settings with the widget's gear icon.
+In the **Forms** widget, pick the website first, then the form. If you pick another website, the widget goes back to **All forms**.
 
 - If a website is still being set up or cannot be read right now, the widget leaves it out and names it under the numbers.
-- **Google Analytics** reads one website at a time. Pick a website under **Site** to connect it.
+- **Google Analytics** reads one website at a time. Pick one website with the globe icon to connect it.
 - On a website's own dashboard, the widgets always show that website.
 
 ## Start from a template
@@ -57,7 +53,7 @@ A template is a dashboard with its widgets already chosen. The templates are **W
 
 - You see a template only when your workspace uses the products it needs. Support needs Helpdesk, Marketing needs Marketing and Projects and time needs Tasks. The website templates need a website, and **Signups and forms** and **Store** need a website that has forms or a store.
 - If a widget's product is off, it is left out of your copy.
-- If your workspace has one website, the website widgets show it. If it has several, they show **All sites**. You can change each one to a single website in its settings.
+- If your workspace has one website, the website widgets show it. If it has several, they show **All sites**. You can change each one to a single website with the globe icon at its top.
 - Your dashboard is a copy. You can change it freely, and a later change to the template never touches it.
 - Your own home dashboard, **Workspace Overview**, starts from the **Workspace overview** template. Once made, a template never changes it.
 - The templates are only in the **+ New Dashboard** window.

@@ -19,7 +19,7 @@ You pay your plans in advance. Use past what a plan includes comes from your cre
 
 ## What is included
 
-Each plan includes an amount that starts over on the 1st of every month. It is your **included amount**. The **Usage** page shows it as **Included This Month**: what you used, what is left, and **Past included amount** when you are past it. When nothing is left, the line says **Used up**. Credits you bought never add to "what is left". They only pay once the included amount is gone.
+Each plan includes an amount that starts over on the 1st of every month. It is your **included amount**. The **Usage** page shows it under **What you have used**: what you used and what your plan includes, and **Past included amount** when you are past it. When nothing is left, the row says **Used up**. Credits you bought never add to the included amount. They only pay once the included amount is gone.
 
 A new site has no plan while you build it, and that costs $0. It has unlimited pages, 500 MB of storage and 500 MB of bandwidth each month, used only by **Preview** and **Share** links. You pick a plan when you use **Go Live**. Contacts, team members and API tokens are unlimited on every plan. The full table of plans and prices: [Usage and billing](../account/usage-and-billing.md#plans). A paid site can save 5% on its plan by showing a "Powered by WebNesting" link in its footer: [Save 5% with a "Powered by WebNesting" link](../account/usage-and-billing.md#save-5-with-a-powered-by-webnesting-link).
 
@@ -69,7 +69,7 @@ While a site is held, its pages do not open. Its pictures, videos and other file
 
 **See where it went.** On the **Usage** page, click the **Website Bandwidth** row. It shows the GB each website sent (bytes that belong to no site show as **Workspace media library**), and **Files that sent the most**: your top 5 files, each with a small picture, its type and where it is.
 
-**Moving a live site to a smaller plan.** When you choose a plan for a live site that includes less bandwidth than the site uses, **Review and Turn On** warns you before you agree. It says how much the site uses in an average month, how much the new plan includes, the amount after which the site goes offline until you buy extra usage, and about what that extra usage costs each month. The average comes from the last 3 full months, or from the full months the site has been live if fewer. A site with no full month yet shows no warning. The warning never stops you from saving. It also shows when a live site moves to Free.
+**Moving a live site to a smaller plan.** When you choose a plan for a live site that includes less bandwidth than the site uses, **Review Changes** warns you before you agree. It says how much the site uses in an average month, how much the new plan includes, the amount after which the site goes offline until you buy extra usage, and about what that extra usage costs each month. The average comes from the last 3 full months, or from the full months the site has been live if fewer. A site with no full month yet shows no warning. The warning never stops you from saving. It also shows when a live site moves to Free.
 
 **Ways to lower it:**
 
@@ -148,7 +148,7 @@ If your card does not pay on the 1st, everything keeps working for 7 days. We tr
 
 ### When something is off because of a payment or a limit
 
-A red notice says what is off, why, and how to bring it back. You see it on **Home**, **Sites**, **Usage**, **Products** and **Billing**, and on the Dashboard of the site that is off. On the **Sites** page, that site is under **Off for Visitors**, not under **Active Sites**.
+A red notice says what is off, why, and how to bring it back. You see it on **Home**, **Sites**, **Usage**, **Products** and **Billing**, and on the Dashboard of the site that is off. On the **Sites** page, that site comes first, and its card says **Off for visitors** and why.
 
 - **An unpaid invoice.** Select **Pay Invoice**. Everything that invoice stopped comes back at once.
 - **A plan that was not paid before the next 1st.** That invoice is cancelled. Choose a plan again to bring the site back.
@@ -176,13 +176,13 @@ To see your current and past bills:
 
 ![The Billing page, Current Period tab, with Credits, Your Plans and Current Billing Period](../images/dashboard/billing-and-usage-billing-page.png)
 
-4. **Current Period** shows your **Credits** and balance, **Your Plans** with the price and the date each one renews (and, when a plan's price goes up, the new price and the date of your first bill at it, at least 30 days after you are told), and the **Next Renewal**: what will be charged on the 1st, with each discount, special price, complimentary period or product credit as its own line. **Credits**, **Your Plans** and **Next Renewal** show only when the workspace has them. The **Current Billing Period** charges, **Invoice History**, **Payment Methods** and the **Cost Calculator** are always there.
-5. Past invoices are on **Invoice History**: select one to open it, or **Download PDF** for a copy. Anything outstanding appears in a banner at the top. **Pay Now** pays a single invoice on the spot.
+4. **Current Period** starts with boxes for your credit balance, the monthly total of your plans, your next renewal and the estimated total of this month. Below them it shows your **Credits**, **Your Plans** with the price and the date each one renews (and, when a plan's price goes up, the new price and the date of your first bill at it, at least 30 days after you are told), and the **Next Renewal**: what will be charged on the 1st, with each discount, special price, complimentary period or product credit as its own line. **Credits**, **Your Plans** and **Next Renewal** show only when the workspace has them. The **Current Billing Period** charges, **Invoice History**, **Payment Methods** and the **Cost Calculator** are always there.
+5. Past invoices are on **Invoice History**: select one to open it, or **Download PDF** for a copy. An open invoice shows its total at the top, then each charge under the workspace, the website or **From WebNesting**, with a subtotal for each group. Anything outstanding appears in a banner at the top. **Pay Now** pays a single invoice on the spot.
 6. There is one invoice for each plan purchase or renewal and one for each credit purchase.
 
-To see how much you have used, open the **Usage** page. When your workspace has plans or credits, **Included This Month** shows each part of your plans (API requests and API data too), what you used and what is left, and your credit balance, with **Buy Credits**.
+To see how much you have used, open the **Usage** page. **What you have used** shows each part of your plans (API requests and API data too) and how much of it you used. The **Credits** card shows your credit balance, with **Buy Credits**.
 
-![Included This Month with a storage meter, the credits used this month and Buy Credits](../images/dashboard/billing-and-usage-included.png)
+![The Usage page with the list of what you have used, and the Credits card with Buy Credits](../images/dashboard/billing-and-usage-included.png)
 
 When you use more than your plan includes and your credits did not pay for it, the **Usage** page also shows **Extra Usage on Your Next Bill**. It lists each kind of use, and each site, with the amount so far this month and a total. Credits you buy before the 1st pay for this first, so the total drops. The amount goes on your renewal invoice on the 1st as one **Extra usage** line for each kind of use and each site, with its month, units and price. The invoice email names the same lines. With no paid plan, the section is called **Extra Usage Carried Into Next Month** and shows no dollars: the use comes off next month's included amount. The section does not show when you owe nothing. More: [Extra usage on your next bill](../account/usage-and-billing.md#extra-usage-on-your-next-bill).
 
@@ -226,11 +226,11 @@ With two or more paid plans, you also get the multi-product discount: your highe
 
 ### Where you see it
 
-The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. **Your unused days** is money you paid for an add-on that a bigger plan now includes; it comes off your next bill. When a bill used a part of a credit, its line says how much is left. A credit that is used up leaves the list. If you have an Enterprise contract, it also says when the contract starts or ends, which plans it includes and which of your products it does not. **Your Plans** names a free period or a discount beside the plan it is for.
+The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. **Your unused days** is money you paid for an add-on that a bigger plan now includes; it comes off your next bill. When a bill used a part of a credit, its line says how much is left. A credit that is used up leaves the list. A promotion that ended this month stays until the month closes. If you have an Enterprise contract, it also says when the contract starts or ends, which plans it includes and which of your products it does not. **Your Plans** names a free period or a discount beside the plan it is for.
 
-The **Usage** page has a **From WebNesting** section under **Usage This Period**. It lists what WebNesting gave your workspace for the month your date range ends in. For bonus units it shows how many you earned, used and have left, and when they end. WebNesting emails everyone who manages billing when something is given, and 7 days before it ends.
+The **Usage** page has a card **Extras from WebNesting**. It lists the bonuses and discounts you have now, and when they end. For bonus units it says how many you used. **Show ended** opens the ones that ended this month. WebNesting emails everyone who manages billing when something is given, and 7 days before it ends.
 
-The Usage page shows counts, never money.
+Apart from your credits, the Usage page shows counts, not prices.
 
 ### Refund policy
 
@@ -261,7 +261,7 @@ A promotion code is a code from WebNesting that gives your workspace an offer, s
 To use a code on a workspace you already have:
 
 1. Open the workspace, then **Settings** → **Plans & Billing**.
-2. On the **Billing** page, find **Promotion code** and click **Have a code?**
+2. On the **Billing** page, find **Promotion code** under **From WebNesting** and click **Have a code?**
 ![The Promotion code section with the Code box and Check Code button](../images/dashboard/billing-and-usage-promotion-code.png)
 
 3. Type the code and click **Check Code**. You see what the code gives you, for example "5,000 bonus Marketing emails a month for 3 months". Nothing is applied yet.
@@ -290,7 +290,7 @@ You need permission to manage billing in the workspace to see the **Promotion co
 
 ### Use what your plans include
 
-Your included amounts start over on the 1st, and unused included amounts do not carry over. Credits do. Check **Included This Month** on the **Usage** page now and then to see whether a smaller or bigger plan would fit.
+Your included amounts start over on the 1st, and unused included amounts do not carry over. Credits do. Check **What you have used** on the **Usage** page now and then to see whether a smaller or bigger plan would fit.
 
 ### Only turn on add-ons you need
 

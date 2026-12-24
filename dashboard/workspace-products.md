@@ -39,7 +39,7 @@ Ticket management for customer support. When you enable Helpdesk, you get:
 - **Knowledge base** -- Write self-service articles so customers can find answers on their own
 - **SLA policies** -- Set response time targets to keep your team on track
 - **Canned responses** -- Save and reuse replies for common questions
-- **Site connections** -- Connect your websites so a form on a site can send its submissions to your ticket list
+- **Tickets from your forms** -- Let a form on your website open a ticket each time someone fills it in
 
 ### Tasks
 
@@ -77,14 +77,14 @@ Programmatic REST API access to your workspace for developers. When you enable A
 
 ## Enabling a product
 
-**Settings** > **Products** is where you pick a plan for each website and product. Nothing changes on your account until you select **Review and Turn On**.
+**Settings** > **Products** is where you pick a plan for each website and product. Nothing changes on your account until you select **Review Changes**.
 
 1. Go to your workspace and select **Settings** at the bottom of the left icon rail.
 2. Select **Products** (in the side menu, or the **Products** tab at the top of the page).
 3. Each website and product shows as one row: its name on the left, and its plan and monthly price on the right.
 4. Select the product's row to open it.
 5. Pick a plan. **Your Monthly Total** changes as you pick.
-6. Select **Review and Turn On**. A window shows what you pay now and what you pay each month.
+6. Select **Review Changes**. A window shows what you pay now and what you pay each month.
 7. Select **Subscribe With Obligation to Pay** to agree. The product appears in your workspace sidebar right away.
 
 A closed row also shows a one-line description under the name and a status label such as **On**. A product is never on without a plan, so turning one on always starts with picking a plan. **Internal Docs** is free and has a **Turn on** button in its row.

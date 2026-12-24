@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 9:04pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -24,7 +24,7 @@ Beyond ticket management, the Helpdesk includes a knowledge base where you can p
 
 The inbox is the main view of the Helpdesk. It shows all your support tickets in one place, like a shared email inbox for your whole team.
 
-Click **Helpdesk** in your workspace sidebar. The Helpdesk menu has **Overview**, **All**, **Unclaimed**, **My tickets** and **Watching**, then your teams under **My Teams**, then **Site Connections** and **Settings**. **Overview** opens your **Helpdesk Overview** dashboard. Change its widgets, or use another dashboard instead (see [Dashboards and Reports](dashboards-and-reports.md#choose-the-helpdesk-tasks-and-marketing-overviews)). **All** opens the **Tickets** list with key details at a glance.
+Click **Helpdesk** in your workspace sidebar. The Helpdesk menu has **Overview**, **All**, **Unclaimed**, **My tickets** and **Watching**, then your teams under **My Teams**, then **Settings**. **Overview** opens your **Helpdesk Overview** dashboard. Change its widgets, or use another dashboard instead (see [Dashboards and Reports](dashboards-and-reports.md#choose-the-helpdesk-tasks-and-marketing-overviews)). **All** opens the **Tickets** list with key details at a glance.
 
 ![The Helpdesk Overview dashboard with the Helpdesk menu on the left](../images/dashboard/helpdesk-overview.png)
 
@@ -73,7 +73,7 @@ There are several ways a ticket can be created:
 
 - **From the inbox** -- Click **+ New Ticket** at the top of the ticket list. You write the first message to a customer, and it opens a ticket.
 - **By email** -- When a customer emails one of your Helpdesk inboxes, a ticket opens in your list. See [Connecting Your Email](#connecting-your-email).
-- **From a form on your website** -- A form on a connected site can open a ticket each time someone fills it in. See [Turning a Form on Your Site Into a Ticket](#turning-a-form-on-your-site-into-a-ticket).
+- **From a form on your website** -- A form on your site can open a ticket each time someone fills it in. See [Turning a Form on Your Site Into a Ticket](#turning-a-form-on-your-site-into-a-ticket).
 
 ### Ticket fields
 
@@ -470,29 +470,7 @@ Articles nest under other pages the way pages do. Use a parent page, such as a "
 
 ---
 
-## Site connections
-
-You can connect your websites to the Helpdesk. A connected site can send form submissions to your ticket list.
-
-### Connecting a site
-
-1. Click **Site Connections** in the Helpdesk menu.
-2. Click **Connect Site**.
-3. Under **Site**, select the website you want to connect.
-4. Tick **Active**.
-5. Save your settings.
-
-The **Connected Sites** list shows each site with its **Active** status and the date it was **Connected**. A connected site can also turn a form into a ticket, as described below.
-
-### Disconnecting a Site
-
-1. Click **Site Connections** in the Helpdesk menu.
-2. Click the **⋮** menu on the site's row, then **Disconnect**.
-3. Click **Disconnect** again to confirm.
-
-The site leaves the list. Its tickets stay. A form that makes tickets still does: switch that off on the form's **Routing** tab. To bring the site back, click **Connect Site** and pick it again.
-
-### Turning a form on your site into a ticket
+## Turning a form on your site into a ticket
 
 A form on your website -- a contact form, a support request form, a "get a quote" form -- can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
 
@@ -851,7 +829,7 @@ The sidebar then shows the rating as **Satisfaction**, for example 4/5, with the
 
 ### Seeing your satisfaction score
 
-The **Customer Satisfaction (CSAT)** widget adds up every rating on tickets closed in the period you choose. Add it to your workspace dashboard with **+ Add Widget**, then open its settings to pick the period (the last 7, 14, 30 or 90 days) and what it shows:
+The **Customer Satisfaction (CSAT)** widget adds up every rating on tickets closed in the period you choose. Add it to your workspace dashboard with **+ Add Widget**, then pick the period (the last 7, 14, 30 or 90 days) with the calendar icon at the top of the widget. Open its settings to choose what it shows:
 
 - **Score and responses** -- the average rating out of 5, how many customers rated, and the share who gave 4 or 5 stars, each next to the same figure for the period before.
 - **Score trend** -- a line of the average rating for each day.
@@ -863,7 +841,7 @@ With no ratings in the period, the widget says so instead of showing a score.
 
 ## Reports on your dashboard
 
-Three Helpdesk widgets give you reports. Add any of them from **+ Add Widget** on your workspace dashboard or your Helpdesk Overview, and use the widget's settings to choose the period.
+Three Helpdesk widgets give you reports. Add any of them from **+ Add Widget** on your workspace dashboard or your Helpdesk Overview, and use the calendar icon at the top of the widget to choose the period.
 
 - **Ticket Volume** -- tickets opened and resolved each day, with the totals next to the period before. Choose **Split tickets by** to see the same tickets by channel, priority or team.
 - **Response & Resolution Times** -- the average time to a first reply, the average time to close a ticket, and the share of tickets that met their SLA. Tick only the figures you want.

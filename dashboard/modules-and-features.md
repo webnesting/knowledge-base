@@ -40,7 +40,7 @@ You see a switch only for a module that you can turn on or off. When your role c
 
 ## The language module
 
-**Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review and Turn On**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
+**Language** lets your site be in more than one language. It is off by default. It takes no module slot, and your plan sets how many extra languages a site can have. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review Changes**. Then add languages in **Languages** in the site menu. Any language can be the main language: click **Make Main Language** on the list to change it. See [Site settings](site-settings.md#languages).
 
 When you turn it off, your site shows one language. Addresses such as `/fr/about` show "page not found". Your text in the other languages stays stored, and comes back when you turn the module on again.
 
@@ -48,7 +48,7 @@ When you turn it off, your site shows one language. Addresses such as `/fr/about
 
 ## The micro sites module
 
-**Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review and Turn On**. Then add micro sites in **Micro sites** in **Site Settings**. See [Micro sites](micro-sites.md).
+**Micro sites** lets you run small sites inside your site, each with its own address, pages, entries, settings and look. It is off by default and takes no module slot. Pick it in the module list in **Site Settings**, then **Modules**, and select **Review Changes**. Then add micro sites in **Micro sites** in **Site Settings**. See [Micro sites](micro-sites.md).
 
 When you turn it off, your site shows the main site only. Your micro sites and their content stay stored, and come back when you turn the module on again.
 
@@ -58,12 +58,12 @@ When you turn it off, your site shows the main site only. Your micro sites and t
 
 1. Go to **Site Settings** > **Modules** in your site menu.
 2. Pick the module in the module list.
-3. Select **Review and Turn On**.
+3. Select **Review Changes**.
 4. Check the price in the window, then confirm.
 
 A module that fits your plan's free slots costs nothing. A free module, such as Language or Accounts, also costs nothing. When your picked modules need more slots than the plan has, the calculator adds extra slots at $8 each a month, or you can pick a bigger plan. Nothing is charged before you confirm. See [Choosing plans, modules and add-ons](../account/usage-and-billing.md#choosing-plans-modules-and-add-ons-in-the-calculator).
 
-If you cannot manage billing, **Review and Turn On** asks a workspace owner to approve the change. Nothing is charged until an owner does.
+If you cannot manage billing, **Review Changes** asks a workspace owner to approve the change. Nothing is charged until an owner does.
 
 Once a module is enabled, new menu items will appear in your dashboard. For example, enabling the Articles module adds an "Articles" section where you can create and manage blog posts.
 
@@ -77,7 +77,7 @@ If you no longer need a module:
 
 1. Go to **Site Settings → Modules** in your site menu.
 2. Remove the module from the module list.
-3. Select **Review and Turn On**, then confirm in the window that opens.
+3. Select **Review Changes**, then confirm in the window that opens.
 
 A module that is off is **read-only**. Its records stay, and nothing deletes them on a timer. The module's list shows **Turned off: read-only**. You can still read every entry, here and on your published site. You cannot add, edit or delete entries. The builder shows an entry's page to look at, with a note and **Turn back on**. A form and a store checkout on your site stop taking new entries.
 
@@ -228,7 +228,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **Use a form as a template.** Open the form, open the **More actions** menu and click **Save as Template**. To rename or delete the template, point at the **Sites** icon on the left (on a phone, tap it), then open **Forms > Templates** in the site's menu.
 
-**See the submissions of all your forms.** In **Forms**, click **See all submissions**. Each row shows who wrote, the first answers, the form and the time. Use the filters to see one form, or only new ones.
+**See the submissions of all your forms.** In **Forms**, click **See all submissions**. Each row shows who wrote, the first answers, the form and the time. Use the filters to see one form, or only new ones. The **Forms** widget on your dashboard shows them too. See [Read and sort your submissions on the dashboard](analytics.md#read-and-sort-your-submissions-on-the-dashboard).
 
 **Copy a field.** Open the menu (three dots) on the field's row and click **Duplicate**. The copy appears right below with the same settings. Change its label, then save the form.
 

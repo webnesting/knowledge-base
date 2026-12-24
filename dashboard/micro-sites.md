@@ -143,7 +143,7 @@ A micro site has its own **Code from Other Services**. Code you add there, in an
 
 ## Let a role work in some micro sites only
 
-Go to **Settings → Members & Permissions**, select **Edit Permissions** on a role, pick the site, then use **Where this role can work**. See [Team and permissions](team-and-permissions.md#limit-a-role-to-some-micro-sites).
+Go to **Settings → Members & Permissions**, open the **Roles** tab, click a role, pick the site at the top right, then use **Where this role can work**. See [Team and permissions](team-and-permissions.md#limit-a-role-to-some-micro-sites).
 
 A person with a limited role sees only their own micro sites in the Micro sites list and cannot rename or remove any other. Search and the all-sites dashboard leave out a site whose main site the role does not allow.
 

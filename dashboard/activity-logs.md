@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 8:50pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -97,30 +97,37 @@ The workspace activity log captures everything that happens at the workspace lev
 - **Role management** — Creating, updating, or deleting permission roles
 - **Permission changes** — Updating role permissions, member role assignments, permission overrides
 - **Product changes** — Enabling or disabling workspace products (Marketing, Helpdesk, Tasks)
+- **Payments** — One line for each payment, with its amount, for example: Paid invoice #61. A payment that did not go through says that it was started and not finished
 - **Contact lists and tags** — Adding a contact to a list or taking it off, and tagging or untagging a contact. Each entry names the contact and the list or tag
 
 In addition to workspace-level events, the log also shows activity from all your individual sites, giving you a single view of everything happening across your workspace.
 
 ### Viewing the workspace activity log
 
-![The workspace Activity Log page with the Event History list of time, event, source and resource, and the Filters button circled in orange](../images/dashboard/activity-logs-workspace-page.png)
+![The workspace Activity Log page with the list of time, event, source and resource, and the Filters button circled in orange](../images/dashboard/activity-logs-workspace-page.png)
 
 1. Go to your **Workspace** dashboard.
 2. Click **Settings** at the bottom of the icon rail, then **Activity Log**.
 3. You will see a chronological list of all activity across your workspace and sites.
 
-The page is titled **Activity Log**, and its list is called **Event History**. Each entry shows:
+Each entry shows:
 - **Time** the action occurred
-- **Event**: what happened, in plain language. A change to content names the item by its title, and an edit lists the fields that changed below it
+- **Event**: what happened, in plain language, and who did it. A change to content names the item by its title. When a person does the same thing several times in a minute, it is one line with the number of times
 - **Source**: whether it was a workspace-level action or which site it occurred on
 - **Resource**: the type of content or setting that was affected
 
-Click on any entry to expand it and see additional details about the action under **Technical details**. With the keyboard, press Tab until the entry's time is selected, then press Enter. Press Enter again to close it.
+Click any entry to open it. It shows:
+- **What changed**: the old and the new value of each field. Older entries do not have this part. For a contact, it names the fields only. You see this part only when you may open the item
+- Who did it, when, and from which browser and device
+- A button that opens the item, such as **View Ticket**
+
+With the keyboard, press Tab until the entry's time is selected, then press Enter. Press Enter again to close it.
 
 ### Filtering the workspace activity log
 
 The workspace activity log includes several filters to help you find specific activity:
 
+- **Person** — See what one person did. The list also has the Support User and **The system**, for things that happen on their own
 - **Source** — Filter by workspace-level activity or activity from a specific site
 - **Resource** — Filter by the type of content (for example, only show page changes or only show permission changes)
 - **When** — Choose **Any time**, **Today**, **Last 7 days**, **Last 30 days** or **Custom** (a start and an end date). The dates are your own days, in the timezone on your profile — the same days the list shows next to each entry.
@@ -128,7 +135,7 @@ The workspace activity log includes several filters to help you find specific ac
 
 To open the filters, click **Filters** at the top right of the page.
 
-![The Filters panel open beside the Event History list, with the Source, Resource and When choices](../images/dashboard/activity-logs-workspace-filters.png)
+![The Filters panel open beside the list, with the Source, Resource and When choices](../images/dashboard/activity-logs-workspace-filters.png)
 
 Filters apply the moment you pick them, so there is nothing to submit. If you use the same combination often, click **Save as View…** in the filter panel to keep it as a named view you can return to with one click.
 
@@ -144,7 +151,7 @@ The workspace activity log updates in real time. When a team member makes a chan
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
-Click the bell icon to see recent activity. **For You** lists what is meant for you, such as a ticket somebody assigned to you or a comment that mentions you. Something in **For You** is not listed a second time as team activity. A change to content reads as one sentence with the person, the item's title, its type and the site, for example: Ana updated the "Summer Sale" Product in Shop. An edit also lists the fields that changed. Click a notification to open the item. If someone deleted the item, you go to its list instead.
+Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you, such as a ticket somebody assigned to you or a comment that mentions you. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
 The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
 

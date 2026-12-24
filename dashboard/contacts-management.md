@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-23 9:04pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -211,7 +211,7 @@ If WebNesting cannot reach one of your sites, the note says the erase stopped, a
 
 ## Seeing how your contacts grow
 
-Add the **Contacts Growth** widget to your workspace dashboard with **+ Add Widget**. Open its settings to pick the period (the last 7, 14, 30 or 90 days) and what it shows:
+Add the **Contacts Growth** widget to your workspace dashboard with **+ Add Widget**. Click the calendar icon at its top to pick the period (the last 7, 14, 30 or 90 days). Open its settings to pick what it shows:
 
 - **Totals** -- all your contacts, how many were added in the period (next to the period before), and how many are inactive.
 - **New contacts per day** -- a chart of contacts added each day.
@@ -240,7 +240,7 @@ Use manual lists when you want full control over who is in the group. For exampl
 
 ### Segments
 
-A segment is a smart list that includes every contact who matches its rules. Nobody adds contacts to it by hand. Each segment on the Lists page shows its rules in a short line under its name, such as "Contacts who match all of 2 conditions."
+A segment is a smart list that includes every contact who matches its rules. Nobody adds contacts to it by hand. Each segment on the Lists page shows its rules in words under its name, such as "Everyone with the tag VIP" or "Everyone who matches all of these: status is active; has the tag VIP". If a list has a description, it shows there too.
 
 New segments can't be created from the Lists page yet, so new lists are always manual. A segment with no rules shows "No conditions yet, so this segment has no contacts."
 
@@ -255,7 +255,7 @@ New segments can't be created from the Lists page yet, so new lists are always m
 
 ### Finding, opening and copying a list
 
-Type in **Search lists** to find a list by name. Click the number in the **Contacts** column to see exactly those people.
+Type in **Search lists** to find a list by name. If nothing matches, click **Clear Search** to see all your lists again. Click the number in the **Contacts** column to see exactly those people.
 
 Each list has its own name: WebNesting does not save a second list with a name you already use.
 
