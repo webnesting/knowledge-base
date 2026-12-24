@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-24 10:00am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -97,11 +97,12 @@ If the change fails, your site stays as it was.
 
 With more than one language, these settings have a **Language** menu at the top of the page. Pick a language to write its words:
 
-- **Header & Footer:** the header and footer each language shows. The announcement bar's words are in your header's **Settings** in the builder, one row per language like the header's other words.
 - **Site Messages:** the maintenance message.
 - **SEO Settings:** the title and description search engines show.
 
 A box you leave empty shows your main language's words. They stand in the box in gray, as a hint, until you enter your own. The line beside **Save Changes** names the language you save in, for example **Saving in German**. Empty link words show "Learn more" in the visitor's language. Removing a language keeps what you wrote for it.
+
+The header and footer each language shows are picked in the builder, with their words and the announcement bar. See [Your own header and footer](../website-builder/your-own-header-and-footer.md#show-another-header-in-another-language).
 
 To write pages in another language, see [Publishing Your Site in More Than One Language](managing-pages.md#publishing-your-site-in-more-than-one-language).
 

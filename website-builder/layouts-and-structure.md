@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-24 7:50am
+**Last verified:** 2026-12-24 10:00am
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -167,7 +167,7 @@ How it works:
 **Glass** is a switch every header layout has, and a header of your own too. Turn it on and your header lies over the top of your page, so your first section's picture or color shows through it. The header stays see-through until it sticks to the top of the screen. From then on it is a frosted bar with a thin line under it.
 
 1. In the builder, click your header. **Settings** opens.
-2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, go to **Site Settings → Appearance → Header & Footer** and turn on **Glass**. The **Site design** panel in the builder has the same switch.
+2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, open **Site design → Header & footer** in the builder, turn on **Glass** and click **Save Changes**.
 3. Publish the page.
 
 How it works:
@@ -259,7 +259,7 @@ The bar shows on the page in the builder as you type. Click the bar to open the 
 
 **More than one language.** If your site has more than one language, pick the language in the language menu in the builder's top bar and write the message in the box, as for the header's other words. A language you leave empty shows your main language's message. Empty link text reads **Learn more** in each visitor's language, such as "En savoir plus" in French.
 
-The bar used to be in **Site Settings → Appearance → Header & Footer**. Your bar was moved onto your header for you. The bar never shows on your Coming Soon page.
+The bar never shows on your Coming Soon page.
 
 ### A different header for some pages
 
@@ -271,7 +271,7 @@ A page layout can show its own header or footer. The other pages keep the header
 
 Each choice starts as **Same as the rest of the site**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** (the person with a pen) in the header's toolbar, and give it a name. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
 
-To go back, pick **Same as the rest of the site** again. **Settings → Header & Footer** lists the layouts that keep their own header or footer, with a link to the builder.
+To go back, pick **Same as the rest of the site** again.
 
 **Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default** (the star). Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
 

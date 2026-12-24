@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 10:00am
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -47,7 +47,7 @@ A warm studio look. The page is warm white, buttons are deep fig purple and shap
 
 Good Proof also comes with four sections made for it. You find them under Made for your site's design when you add a section: an opening with two facts and a photo, recent work with photos, a client story with two results beside a photo, and the team with a studio photo and portraits.
 
-Good Proof has two page backgrounds, Paper warmth and Blueline. Pick one in Settings, Appearance, Header & Footer. It works well for design studios, consultants and other small service businesses.
+Good Proof has two page backgrounds, Paper warmth and Blueline. Pick one in the builder, under Site design, Page background. It works well for design studios, consultants and other small service businesses.
 
 ### Kiln
 
@@ -358,9 +358,9 @@ The copy is separate: changing one doesn't change the other. Its fonts come alon
 
 Pick the type of header at the top of every page, and the type of footer at the bottom. Your pages and menus stay the same; only their arrangement changes. Everything else about your header and footer is in the builder: click the header or footer on a page and open **Settings**. See [Layouts and structure](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show).
 
-1. In the site menu, open **Site Settings** and click **Site Settings**.
-2. Under **Appearance**, click **Header & Footer**.
-3. Under **Header**, find **Layout** and click one. Each one is drawn with your own site name and menu:
+1. Open any page in the builder.
+2. Open **Site design** and click **Header & footer**.
+3. Under **Header**, open **Layout** and pick one. The page shows it at once:
 
    - **Logo left** -- your logo on the left, your menu on the right.
    - **Menu split around the logo** -- your logo in the middle, with your menu split on both sides.
@@ -369,20 +369,20 @@ Pick the type of header at the top of every page, and the type of footer at the 
    - **Menu left, logo centered** -- your menu on the left, your logo in the middle, your buttons on the right.
    - **Menu in the middle** -- your logo on the left, your menu in the middle, your button on the right.
    - **Three rows**: small links across the top, then your menu, your logo in the middle and your buttons, then a row of your shop categories. It suits an online store.
-![The seven header Layout choices, each drawn with the site name, and the Glass switch under them](../images/dashboard/themes-header-layouts.png)
+![Drawings of the seven header layouts with the site name, and the Glass switch under them](../images/dashboard/themes-header-layouts.png)
 
-4. To make your header see-through over the top of your page, turn on **Glass** under the layouts. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The pictures and previews show it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
-5. Under **Footer**, find **Layout** and click one:
+4. To make your header see-through over the top of your page, turn on **Glass**. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The page in the builder shows it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
+5. Under **Footer**, open **Layout** and pick one:
 
    - **Three columns** -- your logo, social links and details on the left, and your menu in columns beside them, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
    - **Centered** -- everything centered: your logo, your menu in short rows, then your social links.
    - **Large, with all menus** -- your logo across the top. Under it, every menu item heads its own column with its pages under it, and your second menu gets a column too. Good for sites with many pages.
    - **Simple** -- one bar with your copyright line and your social links. If you show a menu here, it shows its top pages in one row, without their sub-pages.
-![The four footer Layout choices drawn with the site name](../images/dashboard/themes-footer-layouts.png)
+![Drawings of the four footer layouts with the site name](../images/dashboard/themes-footer-layouts.png)
 
 6. Click **Save Changes**. Your site shows the new layouts at once.
 
-The large pictures at the top of each part are your own home page with the layout you picked. They change the moment you click a layout, with no reload. The phone picture shows the menu open. The layout marked **This theme's default** is the one your theme comes with.
+> **Tip:** If your header menu has no pages yet, **Header & footer** says so and links to **Pages**, where you add pages to the header menu.
 
 On phones and small tablets, your menu sits behind a menu button. Visitors can open it with the keyboard too, and close it with **Esc**. It opens from the right. To change the side, click your header in the builder and pick **Phone menu opens from** in its **Settings**.
 
@@ -390,27 +390,27 @@ On phones and small tablets, your menu sits behind a menu button. Visitors can o
 
 Some themes come with extra page backgrounds. Each one is a made design or picture, such as a screen of printed dots or a soft wash of ink. They stay quiet behind your text. A few move very slowly. Movement is an option, and you never have to use it.
 
-1. In the site menu, open **Site Settings** and click **Site Settings**.
-2. Under **Appearance**, click **Header & Footer**.
-3. Under **Page background**, click one:
+1. Open any page in the builder.
+2. Open **Site design** and click **Page background**.
+3. Click one:
 
    - The first choice is what your theme comes with. Its name says what it shows, followed by "(default)": for example **Plain color (default)**, or **Fine speckle (default)** on Kiln.
    - A background from your theme: each one shows a small picture of itself and a note if it moves.
    - **Plain color**: the page's background color only, with no pattern or picture. It uses the color you already set for your page background, so there is no second color to set. When your theme's default is already a plain color, the list shows it once, as the first choice.
 
-4. Click **Save Changes**.
+4. Click **Save Changes**. Every page of your site shows it.
 
-The preview shows the background you click before you save. **Page background** does not appear for a theme that has no extra backgrounds. A moving background shows a pause button on your site. By default it sits at the end of each page, after the footer, and reads "Pause the moving background".
+The page in the builder shows the background you click before you save. A moving background stands still there and moves on your published pages, with a pause button. By default the button sits at the end of each page, after the footer, and reads "Pause the moving background".
 
 To float a small round button in the corner of the screen instead, pick **Floating corner** under **Pause button**. That field shows only when the background you picked moves. Visitors who asked their device for less motion never see it move.
 
+This background is for your whole site. A page can also have colors, images or gradients of its own, set in its **Settings**. Your own images and gradients cover the theme's background, and a note under **Page background** says so on such a page. To set your own for every page, click **Use Your Own Color or Pictures**. If your theme has no extra backgrounds, **Page background** opens those settings at once.
+
 On webnesting.com, each theme page lists its backgrounds, and the full screen preview has a **Page background** list to switch between them.
 
-A page layout can have its own header or footer. This page then names those layouts and links to the builder, where you change them. To give one layout its own header, see [Layouts and structure](../website-builder/layouts-and-structure.md#a-different-header-for-some-pages).
+A page layout can have its own header or footer. To give one layout its own header, see [Layouts and structure](../website-builder/layouts-and-structure.md#a-different-header-for-some-pages).
 
-> **Tip:** If your header menu has no pages yet, the page says so and links to **Pages**, where you add pages to the header menu.
-
-You can also make your own header or footer. While it is in use, this page shows **Your own header** in place of the layout choices, with **Edit on My Home Page** and **Go Back to a Standard Layout**. Under **Use**, you pick between **A standard layout** and the headers or footers you made. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
+You can also make your own header or footer. Under **Use** in **Site design → Header & footer**, you pick between **A standard layout** and the headers or footers you made. See [Your own header and footer](../website-builder/your-own-header-and-footer.md).
 
 The announcement bar is a part of your header. See [Announcement Bar](../website-builder/layouts-and-structure.md#announcement-bar).
 

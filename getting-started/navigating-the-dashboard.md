@@ -152,7 +152,7 @@ The Settings section is where you configure how your site works and looks. Setti
 
 - **Your site**: **Site Configuration** (name, whether visitors can see it yet, web address, timezone), **SEO Defaults** (the fallback title and description for pages that do not have their own), **Cookie Banner** and **Email Settings**
 - **Legal**: **Policies**, your own terms, privacy and other policies
-- **Appearance** -- **Theme**, **Header & Footer** and **Color Mode**
+- **Appearance** -- **Theme** and **Color Mode**. Your header, footer and page background are in the builder, under **Site design**
 - **Content** -- **Site Messages** and **Site Images** (your logo, favicon and social sharing image)
 - **Connections**: **Social Settings**, **Google Settings** (Google Analytics and Google Tag Manager) and **Code from Other Services**
 - **Advanced** -- **Security Policy**, **Site Image Groups**, **HTML Blocks** and **All Settings**, every raw setting in one place

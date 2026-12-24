@@ -1,8 +1,8 @@
 # Your own header and footer
 
-**Last verified:** 2026-12-24 7:50am
+**Last verified:** 2026-12-24 10:00am
 
-Your site's header and footer usually use one of the layouts in **Site Settings → Appearance → Header & Footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
+Your site's header and footer usually use one of the layouts in the builder's **Site design → Header & footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
 Visitors see only the published version of your own header or footer. Changes you save but do not publish stay in the builder.
 
@@ -99,7 +99,7 @@ A footer works the same way. You need permission to add and to edit synced secti
 2. In **Settings**, change the **Name** at the top.
 3. Press Enter or click outside the field. The new name is saved at once.
 
-The name helps you find it in **Layers**, **Add** and **Site Settings**. Visitors don't see it. If the name is already used, a note under the field says so, and the old name stays until you type another one.
+The name helps you find it in **Layers**, **Add** and **Site design**. Visitors don't see it. If the name is already used, a note under the field says so, and the old name stays until you type another one.
 
 You need permission to edit synced sections to change the name.
 
@@ -121,32 +121,38 @@ You can also ask an AI tool that you connect to WebNesting to build a header or 
 
 Something must be published before a header or footer can be used. An empty one is not published, so your pages never show an empty header.
 
-## See and change your own header in Site Settings
+## Choose the header your site shows
 
-Open **Site Settings → Appearance → Header & Footer**. While your own header is in use, the **Header** part shows:
+Headers and footers are set in the builder. Open any page there, then open **Site design → Header & footer**. **Use** says what your pages show: **A standard layout**, or a header or footer you made and published. To show one of yours again after you went back to a layout:
 
-- **Your own header** with an **In use** badge, and its name.
-- When it was published. If you saved changes and did not publish them, it says how many, and that visitors still see the published version.
-- A picture of your header as visitors see it.
-- **Edit on My Home Page**, which opens the builder on your home page with your header selected.
-
-The layout pictures and the layout choices are hidden while your own header is in use.
-
-While your header uses a layout, the **Header** part starts with **Change it on your page** and **Edit on My Home Page**. Under the footer layouts, **Edit on My Home Page** opens your home page with the footer selected, so you can make a footer of your own there.
-
-**Use** says what your pages show: **A standard layout**, or a header or footer you made and published. To show one of yours again after you went back to a layout:
-
-1. Under **Header** (or **Footer**), open **Use** and pick its name. The picture shows it at once.
+1. Under **Header** (or **Footer**), open **Use** and pick its name. The page shows it at once.
 2. Click **Save Changes**. Every page shows it.
 
-**Site design → Header & footer** in the builder has the same choice.
+While one of your own is in use, **Layout** is locked. Pick **A standard layout** under **Use** to choose a layout again.
+
+If the header you used was deleted, a note there says so and names the layout your pages show instead.
+
+## Show another header in another language
+
+If your site has more than one language, every language shows the header of your main language. You can pick another one for a language:
+
+1. Publish the header you want to show. It must be a header of your own.
+2. In the builder, switch to the language, for example French.
+3. Select the header on the page.
+4. At the top of **Settings**, open **Header on French pages** and pick the header.
+5. Confirm. Your visitors see it at once on every page in that language.
+
+To go back, pick **Your English header** in the same list. The other header is kept, so you can use it again later.
+
+A page or page layout with its own choice of header keeps showing that one. A note under the field says so. Your footer works the same way, with a choice of its own.
+
+You need permission to edit Site Settings to change this.
 
 ## Go back to a standard layout
 
-1. Open **Site Settings → Appearance → Header & Footer**.
-2. Under **Header**, select **Go Back to a Standard Layout**.
-3. Select **Use** and the layout's name to confirm.
+1. In the builder, click your header on the page.
+2. In its toolbar, select **Go Back to a Standard Layout** and confirm.
 
-Every page shows the layout again at once. Your own header is kept, so you can use it again later: pick it under **Use**. The footer works the same way. You can also do this from your header's toolbar in the builder.
+Every page shows the layout again at once. Your own header is kept, so you can use it again later: pick it under **Use** in **Site design → Header & footer**. The footer works the same way. You can also pick **A standard layout** under **Use** there and click **Save Changes**.
 
 If you chose a header for one page layout only, **Go Back to a Standard Layout** in the builder changes only the pages with that layout. Your visitors see it after you publish the page.
