@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-23 10:06pm
+**Last verified:** 2026-12-24 3:34pm
 
 **Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -102,11 +102,26 @@ Click any file to open its detail panel, showing:
 - Editable **Title**, **Alt Text**, and **Description**. **Alt Text** is what a screen reader says about a picture; **Description** shows with the picture on your site, as its caption.
 - For a picture, **This image is decorative (no alt text needed)**. Tick it for a picture that only adds looks, such as a texture or a divider. Screen readers then skip it on every page. Alt text you already wrote is kept but not used while it is ticked, and typing new alt text unticks it.
 - For a photo, **Where should this crop from?** (see below).
+- For a picture, **Link**: the page that opens when someone clicks the picture. Leave it empty for no link. If the link can't be used, a message under the box says so. Your other changes are still saved.
 - A line under the fields that says how your changes stand: "Changes save as you go.", "Saving…" and then "Saved". If a change can't be saved (for example, your connection dropped), it says "We couldn't save your changes. Check your connection, then try again." Click **Try Again** when you're back online.
 - The file's name, size, type, and upload date.
 - Where the file came from — for example "Email attachment (Helpdesk)" or "Form upload".
 - Its virus-scan status.
 - **Referenced by** — the Helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
+
+### Change a picture everywhere, or in one place
+
+The title, alt text, description and link in **Files** are the defaults of the file. Every place that shows the file uses them. When you change one, it changes in all of those places.
+
+A line above **Title** tells you so, with the number of places on your sites, such as **Used in 3 places**. Click it to see them. Emails, tasks, tickets and internal docs are not in that list.
+
+One place can also have its own words or link:
+
+- **On a page:** select the picture in the builder and open **Picture details** in **Settings**. See [Editing content](../website-builder/editing-content.md#picture-details).
+- **In an article, event, product or other item:** look under its picture field.
+- **In the text of an article or another item, or in a text on a page:** click the picture and choose **Picture details** in the small window that opens.
+
+A place with its own words keeps them when you change the file. A picture in an email has its own alt text and link.
 
 At the bottom of the panel are four buttons: **Open** shows the file in a new tab, **Move** picks another folder, **Public** or **Private** switches who can see it, and **Delete** removes it. A free photo from Unsplash or WebNesting has no **Public** or **Private** button.
 

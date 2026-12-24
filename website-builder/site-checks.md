@@ -1,6 +1,6 @@
 # Site checks
 
-**Last verified:** 2026-12-22 4:02pm
+**Last verified:** 2026-12-24 3:34pm
 
 Site checks look at a page each time you save it. They find problems that hurt visitors or search ranking, such as a missing page title or a picture with no description. You choose how strict they are. At one end they say nothing. At the other they hold back a page that has a problem.
 
@@ -63,7 +63,7 @@ Site Audit also shows how fast the page loaded after your last publish, under "S
 4. Change the page to fix it, then save.
 5. Check the dot. It updates a few seconds after the save.
 
-Each problem says what is wrong and how to fix it. Many take one edit, such as adding a title or describing a picture. To describe a picture, select it and fill in **Alt text**, or switch on **This image is decorative** when it only adds looks.
+Each problem says what is wrong and how to fix it. Many take one edit, such as adding a title or describing a picture. To describe a picture, select it and fill in **Alt text**, or switch on **This picture is decorative** when it only adds looks.
 
 ---
 

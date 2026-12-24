@@ -1,6 +1,6 @@
 # Articles and blog posts
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-24 3:34pm
 
 The Articles module gives your website a full blog and news section. Use it to share company updates, how-to guides, industry news, or anything else you want to write about. Articles are one of the best ways to keep your website fresh and attract new visitors.
 
@@ -88,6 +88,8 @@ Your article has two text areas for content:
 
 The text editor works like a simple word processor. Highlight text and use the toolbar buttons to format it.
 
+A picture in your text uses the alt text, title, caption and link of its file in **Files**. To change them for this article only, click the picture. A small window opens at the picture. Choose **Picture details** there.
+
 ### Adding a featured image
 
 A featured image appears at the top of your article and in article lists. It is the main visual that represents your post.
@@ -96,6 +98,7 @@ A featured image appears at the top of your article and in article lists. It is 
 2. Click **Add Image** to open the media picker.
 3. Choose an image from **Files**, or upload a new one.
 4. The image will be attached to your article.
+5. Under the picture, type its **Alt text**, or choose **Title, caption and link** for the rest. An empty box uses what the file says in **Files**.
 
 > **Tip:** Choose an eye-catching image that relates to your article's topic. Articles with images get more clicks and look more professional in lists.
 

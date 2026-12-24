@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-22 11:11pm
+**Last verified:** 2026-12-24 3:34pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -267,7 +267,8 @@ In another language you can also:
 - Choose **Hide in French** to hide a component in that language only.
 - Choose **Use a different image in French**, and choose **Use the German image** to go back.
 - Choose **Use a different link in French** to point a link elsewhere.
-- Fill in **Image text in French** for the image description.
+- Open **Picture details** to give a picture its own alt text, title, caption and link in French, in this place only.
+- Fill in **Image text in French** in **Files** to change them everywhere the picture shows in French.
 
 To change the layout, switch to your main language.
 

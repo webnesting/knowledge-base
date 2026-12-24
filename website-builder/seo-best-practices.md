@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-24 3:34pm
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -97,7 +97,7 @@ First, alt text makes your site accessible. Visitors who use screen readers (ass
 ### How to add alt text in WebNesting
 
 1. Click on an image in the builder to select it.
-2. Find the **Alt** field in the image settings panel.
+2. Find **Alt text** under **Picture details** in the image settings panel.
 3. Type a short, descriptive phrase that explains what the image shows.
 4. Save your changes.
 

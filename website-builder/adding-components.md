@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 3:34pm
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
@@ -254,29 +254,31 @@ Written content.
   - **Center** keeps it on the middle of the top edge. All plans in a row are the same height, so the buttons line up. On a narrow screen the plans stack. It is in the **Marketing** group of the **Add** panel.
 - **Image comparison** -- Two pictures with a divider that visitors drag to reveal one or the other, such as a before and an after.
   - Under **Pictures**, choose a **Before picture** and an **After picture** from your media library.
-  - Use two pictures of the same shape; if they differ, the second is cropped to fit the first. Each picture reads out the alt text saved with its file in **Files**.
+  - Use two pictures of the same shape; if they differ, the second is cropped to fit the first. Under each picture, its details take their own alt text, title and caption. An empty box uses what the file says in **Files**.
   - Under **More options**, choose where the divider starts (a quarter, half or three quarters) and type your own **Before label** and **After label**, up to 30 characters each.
   - Visitors can drag the divider with a mouse or a finger, or tab to it and press the left and right arrow keys to move it 5% at a time. Nothing animates.
   - If a visitor's browser runs no scripts, both pictures show, one under the other.
 - **Lightbox gallery**: A grid of small pictures that open large when a visitor clicks one.
   - Under **Pictures**, choose **Choose from My Media** and pick the files.
-  - Choose **Add or remove pictures** to change the set, or **Remove** to take one out.
+  - Choose **Add or remove pictures** to change the set, the arrows to change the order, or **Remove** to take one out.
   - A visitor clicks a picture to see it full size, then moves with the **Previous** and **Next** buttons, the left and right arrow keys, or a swipe on a phone. After the last picture, **Next** shows the first.
-  - **Escape**, the close button or a click on the dark background closes it and puts the visitor back on the picture they were looking at. Under **Picture description**, type what each picture shows. Screen readers read it, and search engines use it.
-  - A picture with no description here uses the alt text of its file in **Files**.
-  - Switch on **This image is decorative** for a picture that only adds looks.
-  - When you choose a picture, the cursor moves into its description box. The large view shows the picture's description and its caption from **Files**.
+  - **Escape**, the close button or a click on the dark background closes it and puts the visitor back on the picture they were looking at.
+  - Under **Picture details**, type the **Alt text** of each picture. Screen readers read it, and search engines use it. You can also give each picture its own title and caption for this gallery.
+  - An empty box uses what the file says in **Files**.
+  - Switch on **This picture is decorative** for a picture that only adds looks.
+  - When you choose a picture, the cursor moves into its alt text box. The large view shows the picture's caption.
   - Under **More options**, set the **Columns** (2 to 6; a phone always shows two), the **Thumbnail shape** (**Square**, **Wide**, **Tall** or **Original**, which keeps each picture's own shape) and the **Gap**.
-  - Turn on **Show captions** to show each picture's caption under its thumbnail on the page. It is the description you wrote in **Files**, and a picture with no description shows nothing.
+  - Turn on **Show captions** to show each picture's caption under its thumbnail on the page. A picture with no caption shows nothing.
   - Thumbnails are cropped to the shape you pick; the large view never is.
   - Only pictures are shown: a video in the list is left out. It is in the **Media** group of the **Add** panel.
 - **Logo strip**: A row of logos, such as your clients or partners.
   - Under **Logos**, choose **Choose from My Media** and pick the logo files.
-  - Choose **Add or remove logos** to change the set, or **Remove** to take one out.
-  - Under **Logo description**, type the company name for each logo. Screen readers read it.
-  - A logo with no description here uses the alt text of its file in **Files**.
-  - Switch on **This image is decorative** for a logo that only adds looks.
-  - When you choose a logo, the cursor moves into its description box.
+  - Choose **Add or remove logos** to change the set, the arrows to change the order, or **Remove** to take one out.
+  - Under **Logo details**, type the company name as the **Alt text** of each logo. Screen readers read it.
+  - Choose **Title, caption and link** to link a logo, for example to the company's own site.
+  - An empty box uses what the file says in **Files**.
+  - Switch on **This picture is decorative** for a logo that only adds looks.
+  - When you choose a logo, the cursor moves into its alt text box.
   - Turn on **Gray until hover** to show the logos in gray and turn each one to its own color when a visitor points at it.
   - Turn on **Light plate in dark mode** when dark logos are hard to see on a dark page. Each logo then stands on a light plate, in dark mode only.
   - Under **More options**, set the **Alignment** (**Left**, **Center**, **Right** or **Spread out**) and the **Gap** (**Small** to **Extra large**).

@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 3:34pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -227,11 +227,30 @@ You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 
 ![The Settings panel for a selected image, with the Choose image(s) button in its toolbar ringed](../images/website-builder/editing-content-image-settings.png)
 
+### Picture details
+
+When you select an image, the settings panel has a **Picture details** section. It sets what the picture says and does in this place:
+
+- **Alt text**: a short description of the picture. Choose a picture and the cursor moves into this box, so you can type straight away.
+- **Title**: a few words that show when someone points at the picture.
+- **Caption**: the text that shows on or under the picture.
+- **Link**: the page that opens when someone clicks the picture.
+
+An empty box follows the picture's file in **Files**. The gray text in the box is what the file says. When you change the file later, this place changes too. What you type here counts only for this place.
+
+To show nothing here, also when the file has something, switch on **No title here**, **No caption here** or **No link here**.
+
+The **Link** box does not show when the picture is already inside something people can click, such as a card with one link for the whole card. That link is used. A link you typed before comes back when you move the picture out.
+
+Where you use several pictures, such as a **Gallery** or a **Slideshow**, each picture has its own details. Choose **Title, caption and link** under a picture to open the rest. Some components show fewer details: a person's photo, for example, has only alt text.
+
+A person's photo next to their name needs no alt text, because the name already says who it is. Screen readers skip the photo then. Type alt text here if you want them to read it.
+
+If your site has more than one language, switch to a language to give the picture its own words and link there. An empty box follows your main language, and then the file.
+
 ### Adding alt text
 
-When you select an image, the settings panel has a **Picture description** section. Alt text is a short description of your image. Choose a picture and the cursor moves into the box, so you can type the description straight away.
-
-Why it matters:
+Why alt text matters:
 
 - **Accessibility** -- Screen readers read alt text aloud to visitors who cannot see the image. This makes your site usable for everyone.
 - **Search engines** -- Search engines use alt text to understand what your image shows, which can help your site appear in image search results.
@@ -239,10 +258,10 @@ Why it matters:
 To add alt text:
 
 1. Click on the image to select it.
-2. Find the box under **Picture description** in the settings.
+2. Find **Alt text** under **Picture details** in the settings.
 3. Type a brief, descriptive phrase (for example: "Team photo at annual company picnic").
 
-If the picture only decorates the page, switch on **This image is decorative** instead. Screen readers then skip that picture on this page.
+If the picture only decorates the page, switch on **This picture is decorative** instead. Screen readers then skip that picture on this page.
 
 > **Tip:** Write alt text that describes what the image shows, not just what it is. "A smiling woman holding a coffee cup in a cafe" is better than "photo1.jpg".
 
@@ -408,11 +427,11 @@ You can also control:
 
 ### Picture captions
 
-A picture's caption is its description in **Files** (the media library). When a card's or an Image block's picture has one, open **Settings** and find **Caption** to choose where it goes:
+A picture's caption is its **Description** in **Files**, or the **Caption** you type under [**Picture details**](#picture-details) for one place. When a card's or an Image block's picture has one, open **Settings** and find **Caption** to choose where it goes:
 
 - **Over the picture: top**, **middle** or **bottom** -- On the picture, up to two lines. If the picture is too small for one line, the caption does not show.
 - **Below the picture** -- Under the picture, inside the card.
-- **Hidden** -- No caption.
+- **Hidden** -- No caption. **No caption here** under **Picture details** does the same for one picture.
 
 The caption follows the picture itself, so it stays on the picture when **Object fit** leaves space around it. A new card or Image block starts with **Over the picture: bottom**.
 
