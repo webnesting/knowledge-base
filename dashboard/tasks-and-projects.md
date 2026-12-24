@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-24 10:10am
+**Last verified:** 2026-12-24 2:02pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -235,7 +235,7 @@ To move a task into a different project, open it and pick a project in the **Pro
 
 ### Dates
 
-On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished. On the day a task is due, and each day it is late, the person it is assigned to gets a line in the bell in the morning.
+On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished. On the day a task is due, the person it is assigned to gets a line in the bell in the morning. Late tasks share one line each morning, such as "10 tasks are late". Click it to see the list of your late tasks.
 
 A task with a due date shows in the Calendar view and the Timeline view.
 

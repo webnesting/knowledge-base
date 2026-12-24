@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-24 12:06pm
+**Last verified:** 2026-12-24 2:07pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -151,7 +151,7 @@ The workspace activity log updates in real time. When a team member makes a chan
 
 Recent activity also appears in the notification bell at the top of your workspace dashboard. This gives you a quick glance at what has been happening without needing to open the full activity log.
 
-Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you: a ticket somebody assigned to you, a comment that mentions you, a task that is due today, a form a visitor sent, or a payment that failed. When you read a line, it stays new for your teammates until they read it too. You get the line about a form only when your email address is on that form and your role can open its entries. A busy form gives you one line for the hour, not one for each message. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
+Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you: a ticket somebody assigned to you, a comment that mentions you, a task that is due today, the number of your late tasks, a form a visitor sent, or a payment that failed. When you read a line, it stays new for your teammates until they read it too. You get the line about a form only when your email address is on that form and your role can open its entries. A busy form gives you one line for the hour, not one for each message. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
 The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
 
@@ -211,7 +211,9 @@ WebNesting keeps each workspace and site activity log entry for 1 year, then del
 
 Entries about API access tokens in the workspace activity log go sooner: after 30 days, or 365 days on the Growth and Pro API plans.
 
-When someone changes a contact, the entry keeps the old and the new value for 90 days. This covers the name, email, phone, company, status, source, sites and email choices. After 90 days, the entry only says which fields changed. An import has one entry for the whole file, so it does not show the old and new values of each contact.
+When someone changes a contact, the entry keeps the old and the new value for 90 days. This covers the name, email, phone, company, status, source, sites and email choices. After 90 days, the entry only says which fields changed. Custom fields are the exception: no value is kept.
+
+An import has one entry with the number of contacts. If you chose **Update** or **Overwrite**, each contact it changed also has its own entry with the old and the new values, under the same rules. The log shows these entries as one line, for example "Updated a contact with an import · 12 contacts". Open the line to see each contact and what changed. A large import has one such line on each page of the log.
 
 When you erase a contact with **Erase for Good**, their entries stay. WebNesting replaces their email address with **[erased]** in them, and deletes the old and new values at once.
 

@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-24 10:00am
+**Last verified:** 2026-12-24 1:59pm
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -167,7 +167,7 @@ How it works:
 **Glass** is a switch every header layout has, and a header of your own too. Turn it on and your header lies over the top of your page, so your first section's picture or color shows through it. The header stays see-through until it sticks to the top of the screen. From then on it is a frosted bar with a thin line under it.
 
 1. In the builder, click your header. **Settings** opens.
-2. Under **Glass**, pick **On**. **Same as the rest of the site** follows your site's choice. To turn it on for every page, open **Site design → Header & footer** in the builder, turn on **Glass** and click **Save Changes**.
+2. Under **Glass**, pick **On**. **Follow the site design** uses your site's choice. To turn it on for every page, open **Site design → Header & footer** in the builder, turn on **Glass** and click **Save Changes**.
 3. Publish the page.
 
 How it works:
@@ -269,11 +269,11 @@ A page layout can show its own header or footer. The other pages keep the header
 2. Click the header (or the footer) on the page. **Settings** opens.
 3. Pick a **Layout**, or **Use** one of your own headers.
 
-Each choice starts as **Same as the rest of the site**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** (the person with a pen) in the header's toolbar, and give it a name. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
+Each choice starts as **Follow the site design**, so you only change what you want. Everything in the header's **Settings** changes this header only, never your whole site. Visitors see the change when you publish the page. To make a header of your own, click **Make It My Own** (the person with a pen) in the header's toolbar, and give it a name. When it is ready, click **Publish & Use as Header**, then publish the page: the pages of this layout then show your own header.
 
-To go back, pick **Same as the rest of the site** again.
+To go back, pick **Follow the site design** again.
 
-**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default** (the star). Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Same as the rest of the site**. The footer works the same way. You need permission to change Site Settings to see this button.
+**Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default** (the star). Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Follow the site design**. The footer works the same way. You need permission to change Site Settings to see this button.
 
 The **Content area** block represents the primary content area of your page. Most pages use one **Content area** between the header and footer. Layouts include one by default.
 

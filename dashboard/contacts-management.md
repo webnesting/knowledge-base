@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-24 8:40am
+**Last verified:** 2026-12-24 2:07pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -66,6 +66,8 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 
 After the import finishes, you will see a summary showing how many contacts were created, updated, and skipped.
 
+With **Update** or **Overwrite**, WebNesting keeps the old and the new values of each contact that changed for 90 days. You find them in the **Activity** tab of the contact and in the workspace's **Activity Log**. Only the workspace owner and admins see the values. Everyone else sees which fields changed. For a custom field, no value is kept.
+
 ### Preparing your CSV file
 
 For the smoothest import experience:
@@ -104,7 +106,7 @@ Below that, small boxes show the numbers that matter for this person, such as **
 
 ### Tabs
 
-- **Activity** -- everything that happened with this person, newest first: notes your team wrote, forms they sent on your sites, sites and lists they joined, lists they left, when they agreed to get email and when they unsubscribed (with their reason, if they wrote one), campaign emails they were sent, opened or clicked, automations they entered and the emails those sent, bounces and spam reports, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
+- **Activity** -- everything that happened with this person, newest first: notes your team wrote, what an import changed, forms they sent on your sites, sites and lists they joined, lists they left, when they agreed to get email and when they unsubscribed (with their reason, if they wrote one), campaign emails they were sent, opened or clicked, automations they entered and the emails those sent, bounces and spam reports, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
 - **Notes** -- notes your team keeps about this person. Write a note in the box and click **Add Note**. Type **@** to mention a teammate; they get a notification with a link to this contact. Only your team sees notes. You can edit or delete your own notes.
 - **Tickets** (if you use the Helpdesk) -- this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
 - **Tasks** (if you use Tasks) -- tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.
