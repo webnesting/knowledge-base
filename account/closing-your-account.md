@@ -1,12 +1,12 @@
 # Closing your workspace or account
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-25 2:07am
 
 This guide shows how to save what you want to keep, how to delete your account yourself, and how to ask Support to close a workspace.
 
-You can delete your whole account yourself on **Your Data**. To close one workspace and keep your account, contact Support. **Settings** > **General** says so under **Danger Zone**.
+You can delete your whole account yourself on **Your Data**. To close one workspace and keep your account, contact Support. **Settings** > **General** has a **Talk to a Person** button for this, under **Danger Zone**.
 
-![The Danger Zone section on the General settings page](../images/account/account-closing-danger-zone.png)
+![The Danger Zone section on the General settings page, which says to contact Support](../images/account/account-closing-danger-zone.png)
 
 ---
 
@@ -66,7 +66,7 @@ The page says why. The most common reasons:
 
 ## Ask Support to close a workspace
 
-1. Email Support at support@webnesting.com from the email address on your account.
+1. Open **Settings** > **General**. Under **Danger Zone**, select **Talk to a Person**. You can also email support@webnesting.com from the email address on your account.
 2. Say whether you want to close one workspace or your whole account.
 3. Give the workspace name.
 4. Say that you have saved what you need.

@@ -315,7 +315,7 @@ When reaching out, the more information you provide, the faster we can help.
 
 ### How to reach us
 
-Select the **⋮** menu in the top bar, then **Talk to a Person…**, or email support@webnesting.com. A person sends the first answer within one business day. See [Getting help](../account/getting-help.md) for the hours and what to write.
+Select the **⋮** menu in the top bar, then **Talk to a Person**, or email support@webnesting.com. A person sends the first answer within one business day. See [Getting help](../account/getting-help.md) for the hours and what to write.
 
 > **Tip:** The more details you include upfront, the fewer back-and-forth messages it takes to solve the problem. A screenshot and a brief description of what happened go a long way.
 

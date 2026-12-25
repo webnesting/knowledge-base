@@ -1,6 +1,6 @@
 # Creating a website
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-25 2:07am
 
 Ready to build your first site? This guide walks you through creating a new website on WebNesting.
 
@@ -14,11 +14,11 @@ Sites live inside a workspace. To create a new site:
 2. Pick the workspace you want the site to belong to (or create a new workspace first).
 3. Inside the workspace, select **Sites** in the left icon rail, then select **Create Site** (or **+ New Site** at the top right of the page).
 
-You can also start from **Settings** > **Products**: select **Create Site** at the top right of the page, beside the heading.
+You can also start from **Settings** > **Products**: select **Create Site** above the list of products.
 
 > **New workspace?** Until a workspace has its first site, **Create Site** under **Settings** > **Products** is the place to start. Once your first site is ready, the **Sites** button in the rail is there for everything after that.
 
-![The Settings Products page with the Create Site button beside the Workspace Products heading](../images/account/creating-a-website-products-websites-card.png)
+![The Settings Products page with the Create Site button above the list of products](../images/account/creating-a-website-products-websites-card.png)
 
 ### The quick way from your workspace list
 
@@ -36,7 +36,7 @@ If you cannot change billing in the workspace, the message asks you to get the w
 
 ## The site creation form
 
-The form has three parts: the site details, how you want to start, and the look.
+The form has two steps: **Site Details** and **Your Look**.
 
 ### Choosing a site name
 
@@ -50,9 +50,15 @@ As you type the name, **Site address** fills itself in (lowercase letters, numbe
 
 **my-bakery.webnesting.site**
 
-You can change the address before creating the site; if you do and want it to follow the name again, select **Match the site name again**.
+WebNesting checks the address while you type. If another site has it, you see "This address is already taken." and a link that fills in a free one.
+
+You can change the address before creating the site; if you do and want it to follow the name again, select **Match the Site Name Again**.
 
 > **Tip:** Keep the address short and easy to remember. You can always connect a custom domain later if you want a different web address.
+
+### Your logo (optional)
+
+Under **Logo**, select **Upload Your Logo** or **Make One**. You can also add a logo later in **Site Settings**.
 
 ### Connecting a custom domain (optional)
 
@@ -60,7 +66,7 @@ If you already own a domain name (like example.com), you connect it after you cr
 
 ### How you want to start, and the look
 
-Under **How do you want to start?** you pick **Start from a theme**, **Answer a few questions**, **Bring over an existing page** (marked **Coming soon**) or **Build it with your AI**. If you start from a theme, **Pick a look** shows each theme drawn with your site name. [Setting up your site](../getting-started/setting-up-your-site.md) explains each choice.
+Under **How do you want to start?** you pick **Start from a theme** or **Build it with your AI**. If you start from a theme, you see a picture of each one. Click a theme to open it as a live site, then select **Use This Theme**. [Setting up your site](../getting-started/setting-up-your-site.md) explains each choice.
 
 ---
 

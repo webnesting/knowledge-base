@@ -86,7 +86,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 > **Tip:** Start with a simple trigger like "Contact Created" or "Added to List" for your first automation. You can always create more automations with different triggers later.
 
-> **Good to know:** Steps run only for contacts whose **Email marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the contact waits in the automation and gets nothing. When you set them to **Subscribed**, the automation continues for them. A contact who still waits after 14 days leaves the automation (2 days for an abandoned cart or a date trigger). The automation's page shows how many people wait. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a Helpdesk ticket do not start it.
+> **Good to know:** Steps run only for contacts whose **Email Marketing** is **Subscribed**. A contact you add yourself starts as **Pending**, so set them to **Subscribed** on their contact page. Until then, the contact waits in the automation and gets nothing. When you set them to **Subscribed**, the automation continues for them. A contact who still waits after 14 days leaves the automation (2 days for an abandoned cart or a date trigger). The automation's page shows how many people wait. The "Contact created" trigger covers contacts you add, import or collect with a form. Contacts that come from a Helpdesk ticket do not start it.
 
 ---
 
@@ -105,7 +105,7 @@ Sends an email to the contact using one of your saved email templates.
 - Choose which email template to send.
 - The email goes to the contact who is currently in the automation.
 - Make sure you have created the email template before adding this step. The automation does not start while the template has no design.
-- Add your **Company Name** and **Company Address** in **Marketing > Settings > Email Footer** first. Anti-spam law requires them in every marketing email.
+- Choose your default company, with its name and mailing address, in **Marketing > Settings > Email Footer** first. Anti-spam law requires them in every marketing email.
 
 If either one is missing, automation emails are on hold. The automation page says so and names what is missing, with an **Open Marketing settings** link. You also get one notification a day about it. A contact on a **Send Email** step waits on that step; the email is never skipped. It goes out a few minutes after you save what is missing, and the automation goes on from there.
 
@@ -236,7 +236,7 @@ Automations run every five minutes, and each run moves a person one step forward
 
 Contacts who triggered the event before the automation was activated will not be enrolled retroactively -- only new trigger events are processed.
 
-An automation with a **Send Email** step sends nothing until you save your **Company Name** and **Company Address** in **Marketing > Settings** (see [Send Email](#send-email)).
+An automation with a **Send Email** step sends nothing until your default company has a name and a mailing address in **Marketing > Settings > Email Footer** (see [Send Email](#send-email)).
 
 ### Starting an automation by hand
 

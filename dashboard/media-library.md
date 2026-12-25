@@ -88,7 +88,7 @@ When you open **Files** from the top bar, you can choose more than one file:
 - Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
 - Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
 
-When you choose two or more files, a bar appears below them with **Move to Folder…** and **Delete** for all of them. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
+When you choose two or more files, a bar appears below them with **Move to Folder** and **Delete** for all of them, and **Clear Selection** at its end. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
 
 ---
 
@@ -157,7 +157,7 @@ Every file is either **public** or **private**:
 - **Public** files can appear on your published websites — page images, backgrounds, downloads.
 - **Private** files (marked with a lock) are never publicly reachable. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
 
-When you're picking a file for a public page (for example in the website builder), private files appear grayed out — they can't be placed on a public site. A setting that needs a picture, such as a logo, lets you choose only pictures.
+When you're picking a file for a public page (for example in the website builder), private files are gray and have a warning sign — they can't be placed on a public site. Point at a gray file, or tap it, to read why you can't pick it. If a file you chose before became private, it stays chosen and shows gray with a check mark, until you choose another file, or remove it where it is used. Visitors cannot see it. A setting that needs a picture, such as a logo, lets you choose only pictures.
 
 A private file that arrived by email or a form can be of a type that Files does not accept, such as a web page or a program. You can download it, but you can't make it public. WebNesting says "That file type cannot be made public."
 

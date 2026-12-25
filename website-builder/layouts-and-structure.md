@@ -61,7 +61,7 @@ With **Mega menu**, three more settings fill each wide panel:
 To show a page as a promo card in its mega menu panel, such as a sale or a case study:
 
 1. Open the page properties of a page under a mega menu item.
-2. Under **Navigation**, set **Menu look** to **Promo card in a mega menu**.
+2. Under **Navigation**, set **Menu Look** to **Promo card in a mega menu**.
 3. Give the page a **Share Image**, a **Menu Description** or both.
 4. Save your changes.
 
@@ -213,7 +213,7 @@ Each setting below works with every header layout and every theme, on phones and
 To make one page stand out in your main menu:
 
 1. Open the page properties of a page in your header's main menu.
-2. Under **Navigation**, set **Menu look** to **Highlighted** or **Button**.
+2. Under **Navigation**, set **Menu Look** to **Highlighted** or **Button**.
 3. Save your changes.
 
 A **Highlighted** page is bolder and underlined, in your menu's hover color. On a phone it stays in the phone bar, next to the menu button, while your header has no button there. In a header you made your own, a **Site details** block set to **Highlighted page (phone bar)** does this. **Make It My Own** adds it for you. A **Button** page looks like your theme's outline button, with your theme's corners, for a sale or an event. Only the top items of your main menu take these looks. Your second menu and your footer show the page as a normal link.

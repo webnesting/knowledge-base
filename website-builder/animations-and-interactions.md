@@ -267,7 +267,7 @@ Open **Site Audit** in the builder and click **Quick scan**. The **Accessibility
 
 ### See it in the builder
 
-The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, next to the screen size menu. In a narrow window it is in the **...** menu, under **View**. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
+The builder keeps loops still while you edit, so your page does not move while you work. To see them move, click **Preview motion** in the top bar, before the device buttons. In a narrow window it is in the **...** menu, under **View**. Click it again to hold them still. It starts off each time you open the builder, and it does not change your site.
 
 ![The builder top bar with the Preview motion button ringed next to the screen size buttons](../images/website-builder/animations-preview-motion.png)
 

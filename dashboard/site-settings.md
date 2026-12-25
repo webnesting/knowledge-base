@@ -18,6 +18,8 @@ Site Settings is where you control the behind-the-scenes details of your website
 
 Each page has its own **Save Changes** button. A **Site Settings** link at the top of each page takes you back to this list.
 
+Most settings have one short line of help. Where there is more to know, an info icon stands beside the name of the setting. Point at it, tap it, or reach it with the **Tab** key to read all of it.
+
 ---
 
 ## Site timezone
@@ -77,7 +79,7 @@ Each language you add gets its own address. Your main language stays at the root
 
 1. Open **Languages** in the site menu.
 2. On the language you want, click **Make Main Language**.
-3. Read the count. If texts are missing, the window lists where they are: pages, the header and footer, forms, settings. Click a place to open it, or click **Close**.
+3. Read the count. If texts are missing, the window lists where they are: pages, the header and footer, forms, settings. Click a place to open it, or close the window with the **X**.
 4. Write the missing texts in that language, then click **Make Main Language** again.
 5. Read what changes, then click **Make Main Language** to confirm.
 
@@ -324,7 +326,7 @@ The defaults work as they are, so for most sites the switch is the only step.
 
 ### See the banner before you publish
 
-Under **How it looks to visitors**, the page shows the banner your visitors see, with your words. It changes as you type. Choose **EU, EEA and UK visitors** or **Everyone else** to see what each group sees. Click **Manage preferences** in the preview to see the choices behind it. To see the banner on your real site as a first-time visitor, click **Open my site and see the banner**. Save first, so your site has your latest changes.
+Under **How it looks to visitors**, the page shows the banner your visitors see, with your words. It changes as you type. Choose **EU, EEA and UK visitors** or **Everyone else** to see what each group sees. Click **Manage preferences** in the preview to see the choices behind it. To see the banner on your real site as a first-time visitor, click **Open My Site and See the Banner**. Save first, so your site has your latest changes.
 
 ### Customize the banner
 
@@ -515,8 +517,8 @@ to this:
 
 ### Switching to Enforce
 
-1. Click **See Details** and look at what would be blocked. **Switch to Enforce…** is offered after that.
-2. Click **Switch to Enforce…**.
+1. Click **See Details** and look at what would be blocked. **Switch to Enforce** is offered after that.
+2. Click **Switch to Enforce**.
 3. Read the list of scripts that will stop running, grouped by page.
 4. Click **Switch to Enforce**.
 
@@ -624,7 +626,9 @@ A new website starts in **Coming soon** mode: visitors see a "Coming Soon" page 
 
 ![The Visibility choice on Site Configuration with the Live and Coming soon cards ringed](../images/dashboard/site-settings-visibility.png)
 
-To take the site back down later, choose **Coming soon** and save. You still see your real site: click your site's name at the top of the dashboard, or **View Site**. This lasts one hour, then click it again. Open your address in a private browser window to see what visitors see.
+To take the site off the web and end its plan, select **Take Whole Site Offline** under the same choice. See [Managing Your Websites](../account/managing-your-websites.md).
+
+To show your Coming Soon page again later, choose **Coming soon** and save. You still see your real site: click **Open Site** at the top right of any page of your site, or **View Site**. This lasts one hour, then click it again. Open your address in a private browser window to see what visitors see.
 
 While your site is in **Coming soon** mode, only your home address shows the Coming Soon page as a normal page. Any other address shows the same Coming Soon page, marked as "page not found", so search engines do not list those addresses. Your sitemap lists only your home address until you go live.
 

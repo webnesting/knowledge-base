@@ -40,7 +40,7 @@ Do not want reports sent? Tell your AI not to send them.
 To send the report yourself:
 
 1. Select the **⋮** menu in the top bar.
-2. Select **Send Feedback…**.
+2. Select **Send Feedback**.
 
    ![The top-bar menu open, with Send Feedback ringed](../images/website-builder/feedback-send-feedback-menu.png)
 

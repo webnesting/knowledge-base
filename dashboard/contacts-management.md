@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-24 2:07pm
+**Last verified:** 2026-12-25 3:05am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -53,16 +53,17 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 
 1. Go to the **Contacts** section in your workspace sidebar.
 2. Click the **Import CSV** button.
-3. Click **Choose CSV File** and pick your file.
-4. Map your CSV columns to contact fields -- the system will show you the columns from your file and let you match each one to a contact field (email, first name, last name, phone, company, or any custom field you have created). The first row of your file must hold the column names, not a person.
-5. Choose how to handle duplicates (contacts whose email address already exists in your database):
-   - **Skip** -- Leave the existing contact unchanged and do not import the duplicate row.
-   - **Update** -- Merge the new information into the existing contact record. Existing data is kept for any fields not included in the import.
-   - **Overwrite** -- Replace the existing contact's data entirely with the imported data.
-6. If you use Marketing, answer **Can these people get marketing email?** This answer is required, and it counts for everyone in the file:
+3. Click **Choose CSV File** and pick your file. The first row of your file must hold the column names, not a person. The rest is on one page. To take another file, click **Change**.
+4. Look at the **Columns** line. WebNesting matches your columns to contact fields: email, first name, last name, phone, company and your custom fields. When all of them match, click **Check** to see them. When one does not match, the columns open by themselves. Pick a field for it, or leave it on **Do not import**.
+5. If you use Marketing, answer **Can these people get marketing email?** This answer is required, and it counts for everyone in the file:
    - **Yes, they all agreed** -- the contacts are **Subscribed** and can get your workspace-wide campaigns. A person who stopped your marketing email before stays unsubscribed.
    - **No, or I am not sure** -- new contacts are **Pending** and get no marketing email until they agree to it.
-7. Click **Import** to start the process.
+6. Choose what happens **if someone is already in your contacts**, by their email address:
+   - **Skip** -- their contact stays as it is.
+   - **Update** -- new details are added. Fields that are not in your file stay as they are.
+   - **Overwrite** -- their details are replaced with the ones in your file.
+7. To put everyone on a list or give them tags, pick those too. Both are optional. You cannot pick a segment, because its rules decide who is in it.
+8. Click **Import**. The button says how many contacts it imports.
 
 After the import finishes, you will see a summary showing how many contacts were created, updated, and skipped.
 
@@ -75,7 +76,8 @@ For the smoothest import experience:
 - Make sure your file has a header row with column names (like "Email," "First Name," "Last Name").
 - The email column is required -- rows without a valid email address will be skipped.
 - Save your file in CSV format. Most spreadsheet applications (Excel, Google Sheets, Numbers) can export to CSV.
-- For a custom **Date & Time** field, write each value as year-month-day and a 24-hour time, like `2026-09-24 14:30`. It's read in your own timezone. The preview tells you about any value it can't read, and those are left empty.
+- For a custom **Date & Time** field, write each value as year-month-day and a 24-hour time, like `2026-09-24 14:30`. It's read in your own timezone. The window tells you how many values it can't read, and those are left empty.
+- For a custom choice field with **More than one answer**, put a comma between the answers, like `Small, Large`.
 
 > **Tip:** Start with a small test import of five to ten contacts to make sure your column mapping is correct before importing your full list.
 
@@ -126,12 +128,14 @@ Each change saves as soon as you make it. There is no separate Edit or Save butt
 
 This section holds the settings that decide what you may send this person.
 
-**Email marketing** (if you use Marketing):
+**Email Marketing** (if you use Marketing):
 
 - **Subscribed** -- the contact receives your workspace-wide marketing emails.
 - **Unsubscribed** -- the contact opted out of marketing emails, or marked one of your emails as spam.
 - **Bounced** -- the contact's email address is not deliverable.
-- **Pending** -- the contact has not opted in to workspace-wide email. A contact you add by hand with **Not yet**, and a contact from a form, start here. The contact's page says so, in the same words as the **Add Contact** window.
+- **Pending** -- the contact has not opted in to workspace-wide email. A contact you add by hand with **Not yet**, and a contact from a form, start here. The contact's page says so in one short line.
+
+One short line under each choice says what it means. Point at the info icon beside the name to read more.
 
 Setting someone to **Subscribed** is what makes them reachable by workspace-wide campaigns, so only do it for people who have genuinely agreed to hear from you.
 
@@ -141,7 +145,7 @@ You can't pick **Bounced** yourself. WebNesting sets it when an email to the con
 
 When a contact marks one of your emails as spam, WebNesting sets them to **Unsubscribed** and unsubscribes them from your lists, the same as if they had used the unsubscribe link. Campaigns skip them. The **Lists** section on their page still names each list, marked **Unsubscribed**. Point at it to see when they unsubscribed. The campaign's **Marked as spam** count on its **Performance** tab goes up by one.
 
-**Helpdesk automatic emails** (if you use the Helpdesk): set it to **Off** and that person stops getting the Helpdesk's automatic emails: the "we got your message" confirmation and the "your ticket is resolved" notice. Replies your team writes still reach them. The workspace-wide switches for these emails are in **Helpdesk > Settings > Email** (see [Helpdesk](helpdesk.md#automatic-emails)).
+**Helpdesk Automatic Emails** (if you use the Helpdesk): set it to **Off** and that person stops getting the Helpdesk's automatic emails: the "we got your message" confirmation and the "your ticket is resolved" notice. Replies your team writes still reach them. The workspace-wide switches for these emails are in **Helpdesk > Settings > Automatic Emails** (see [Helpdesk](helpdesk.md#automatic-emails)).
 
 ### Sites this person belongs to
 
@@ -157,9 +161,9 @@ You can also filter your contact list by site. **Export CSV** always downloads e
 Sometimes one person ends up as two contacts, for example after signing up with a second email address.
 
 1. Open the contact you want to keep.
-2. At the bottom of the right side, click **Merge with Another Contact**.
-3. Search for the other record and pick it.
-4. Where the two records disagree, for example on email or phone, choose which value to keep.
+2. At the top, open the three-dot menu and click **Merge with Another Contact**.
+3. Search for the other record and pick it. To pick a different one later, click **Change**.
+4. A table shows each detail that is different, for example the email or the phone. Choose which one to keep.
 5. Click **Merge and Delete Duplicate**.
 
 The kept contact gets the duplicate's tickets, campaign history, automations, notes, tasks, lists, tags, site memberships and form submissions, and then the duplicate is deleted. Custom table entries that name the duplicate in an Owner Contact column move to the kept contact too.
@@ -172,24 +176,33 @@ When a person can sign in to your website and the merge drops the address they u
 
 ### Downloading a person's data
 
-Click **Download Their Data** at the bottom of the right side. You get everything the workspace holds about that one person, including their notes, tasks and Helpdesk tickets, for when they ask for a copy of it.
+Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks and Helpdesk tickets, for when they ask for a copy of it.
 
 The file holds only the tasks and Helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+
+### Changing several contacts at once
+
+1. On the **Contacts** page, tick the contacts.
+2. In the bar at the bottom, click **Edit All Fields**.
+3. Change the fields you want. **Mixed** means that the contacts differ. You can also add or remove tags and lists.
+4. Click **Save Changes**. Only the fields you changed are saved.
+
+You can't set **Subscribed** for several contacts at once, because each person must agree to marketing email. A contact who left a list can't be put back on it here either.
 
 ### Deleting a contact
 
 1. Open the contact.
-2. At the bottom of the right side, click **Delete Contact**.
+2. At the top, open the three-dot menu and click **Delete Contact**.
 3. Confirm the deletion.
 
-WebNesting moves a deleted contact to the trash. To bring one back, open **Filters** on the Contacts page, set **Show** to **Trash**, open the menu on the contact's row and click **Restore**. To restore several at once, select them first. The contact comes back with its details, lists and tags, and nobody is subscribed to email by it. You need permission to delete contacts to see the trash. After 30 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
+WebNesting moves a deleted contact to the trash. To bring one back, open **Filters** on the Contacts page and set **Show** to **Trash**. The page is now **Contacts in the Trash**, and the **Deleted for Good** column says the day each contact goes. Open the menu on the contact's row and click **Restore**. To restore several at once, select them first. The contact comes back with its details, lists and tags, and nobody is subscribed to email by it. You need permission to delete contacts to see the trash. After 90 days, WebNesting erases the contact for good, the same way as **Erase for Good** (below), and the form entries linked to the contact go too. A contact who comes back no longer has their old website password. They choose a new one with **Forgot password?** on your website, or by signing up there again.
 
 ### Erasing a contact for good
 
 Use **Erase for Good** when a person asks you to remove their data. You cannot undo it, and the contact does not go to the trash. You need permission to delete contacts.
 
 1. Open the contact.
-2. At the bottom of the right side, click **Erase for Good**.
+2. At the top, open the three-dot menu and click **Erase for Good**.
 3. Read the list of what goes. It shows how many form entries the person sent on your sites.
 4. Type the person's email address.
 5. Click **Erase for Good**.
@@ -273,16 +286,19 @@ Tags are color-coded labels you attach to contacts to categorize them in flexibl
 
 Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follow Up Needed."
 
-![The Tags page showing color-coded tags with contact counts, and the Add Tag button ringed in orange](../images/dashboard/contacts-management-tags.png)
+![The Tags page showing color-coded tags, where each can be used and what has it](../images/dashboard/contacts-management-tags.png)
 
 ### Creating a tag
 
-1. Go to **Contacts → Tags**.
+1. Go to **Settings > Tags** in the menu of your workspace.
 2. Click **+ Add Tag**.
 3. Fill in the tag details:
    - **Name** (required) -- A short, descriptive label like "VIP" or "Hot Lead."
-   - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot when viewing your contact list.
+   - **Color** (optional) -- It starts gray. Pick one of the six dots, or the **+** for any other color, to make this tag easy to spot when viewing your contact list.
+   - **Where it can be used** -- Every product is on. Turn one off to hide the tag from its menus. Anything that already has the tag keeps it.
 4. Click **Create Tag**.
+
+Two tags can't have the same name.
 
 ### Applying tags to contacts
 
@@ -294,18 +310,20 @@ The **Lists** section works the same way: pick a list in **Add to a list...** to
 
 ### Finding a tag
 
-Type in **Search tags** to find a tag by name. Click the number in the **Contacts** column to see everyone who has that tag.
+Type in **Search tags** to find a tag by name. The **Used on** column says how many contacts, companies, tickets and tasks have the tag. Click the number of contacts to see them. If your role can't open everything that has the tag, the column says that it is also used in places you can't see. To see only the tags of one product, click **Filters** and pick it under **Product**.
 
 ### Merging tags
 
 If you end up with duplicate or overlapping tags (like "VIP" and "Vip"), you can combine them into one:
 
-1. Go to the **Tags** area and click **Merge Tags**.
+1. Go to **Settings > Tags** and click **Merge Tags**.
 2. Choose the tags you want to combine.
 3. Choose which tag to keep.
 4. Click **Merge Tags**.
 
-Every contact that had one of the merged tags keeps the tag you kept, and the other tags are deleted. A form that added a merged tag to its contacts now adds the tag you kept. The forms change in the background, so on a large account this can take a few minutes. A form entry sent in the meantime still gets the tag you kept. This can't be undone, so double-check your choice before merging.
+Every contact, company, ticket and task that had one of the merged tags gets the tag you kept, and the other tags are deleted. A form that added a merged tag to its contacts now adds the tag you kept. The forms change in the background, so on a large account this can take a few minutes. A form entry sent in the meantime still gets the tag you kept. This can't be undone, so double-check your choice before merging.
+
+If two of your older tags have the same name, the page says so at the top and offers to merge them. It never merges them by itself.
 
 ---
 
@@ -320,19 +338,33 @@ Companies let you associate contacts with the organizations they belong to. This
 Each company record can store:
 
 - **Name** -- The company name.
+- **Mailing address** -- The company's physical address.
+- **Website** -- The company's web address, like example.com or https://example.com.
 - **Domain** -- The company's website domain (like "example.com").
+- **Phone** -- A company phone number.
 - **Industry** -- The industry the company operates in.
 - **Size** -- The approximate number of employees.
-- **Phone** -- A company phone number.
-- **Website** -- The company's web address, like example.com or https://example.com.
-- **Address** -- The company's physical address.
+- **Notes** -- Anything your team should know.
 
 ### Creating a company
 
 1. Go to the **Companies** area within your Contacts section.
 2. Click **+ Add Company**.
-3. Fill in the company details.
-4. Click **Create Company**. The new company opens, so you can add the rest of its details.
+3. Fill in the company details. Only the name is required.
+4. Click **Save Company**.
+
+To change a company later, open it and click **Edit**. To delete it, use the **⋮** menu at the top of its page, or its row in the list.
+
+### Your own companies
+
+Turn on **This is one of our companies** for a business or brand of your own. You can then use its name and address at the end of your marketing emails.
+
+Your own company can have several **Websites**, and also **Lists** and **Tags**. Pick one of your WebNesting websites or type any other address. Campaigns to its lists, or from its websites, end with its name and address. A website and a list can belong to only one of your companies. See [Email Footer](../content-modules/email-marketing.md#email-footer) for the order.
+
+- In the list, your own companies have an **Ours** label. The filters show only your companies, or the companies with one tag or website.
+- The page of a company says where it is used.
+- Your default company cannot be deleted. Choose another default in **Marketing > Settings > Email Footer** first.
+- To change what your emails show, you also need permission to edit Marketing.
 
 ### Linking contacts to companies
 
@@ -350,16 +382,18 @@ For example, a real estate agent might add a "Property Interest" field. A fitnes
 
 ### Creating a custom field
 
-1. Go to **Contacts → Custom Fields**.
+1. Go to **Settings → Custom Fields** and click **Contacts**.
 2. Click **+ Add Field**.
-3. Fill in the field details:
-   - **Display Name** (required) -- The name people see on the form, like "Membership Level" or "Preferred Language."
-   - **Code Name** (required) -- Fills itself in from the display name. It uses lowercase letters, numbers and underscores, like `membership_level` or `address_2`.
-   - **Type** -- The kind of data this field stores, such as **Text**, **Number**, **Date**, **Checkbox** or **Dropdown**.
-   - **Choices** (for **Dropdown** and **Radio Buttons**) -- The values to pick from. Write one on each line.
+3. Fill in the field:
+   - **Name** (required): What people see on the contact, like "Membership Level" or "Preferred Language."
+   - **Type**: The kind of answer this field holds, such as **Text**, **Number**, **Date**, **Checkbox** or **Dropdown**.
+   - **Choices** (for **Dropdown** and **Radio Buttons**): The values to pick from. Write one on each line.
+   - **Required**: Turn it on when a contact cannot be saved without this field.
 4. Click **Create Field**.
 
-To change or delete a field later, click its row (or press Enter on it) to open it.
+To change a field later, click it. To delete it, open the **⋮** menu on its row and choose **Delete Field**.
+
+Companies have custom fields too. Click **Companies** in the same list to add one. See [Custom fields of your workspace](workspace-data-tables.md) for every setting.
 
 ### How custom fields work
 
@@ -425,7 +459,7 @@ The list also has **Stage** and **Lead Score** columns. Click a column title to 
 
 You can combine multiple filters to get exactly the view you need. For example, you might filter for "Active contacts tagged as VIP who are on the Newsletter list."
 
-> **Tip:** Do you use the same filters often? Open **Filters**, set them, then select **Save as View…**. The view keeps them for next time.
+> **Tip:** Do you use the same filters often? Open **Filters**, set them, then select **Save as View**. The view keeps them for next time.
 
 ---
 
@@ -437,12 +471,11 @@ Each contact also has a stage: **Subscriber**, **Lead**, **Qualified** or **Cust
 
 To set the points:
 
-1. Go to **Contacts** and open **Settings**.
-2. Find **Lead Scoring**.
-3. Enter the points for **Opens an Email**, **Clicks a Link** and **Fills in a Form**. A rule with 0 points is off.
-4. Enter the score at which a Subscriber **Becomes a Lead** and the score at which a Lead **Becomes Qualified**.
-5. Choose whether **A Paid Order Makes a Contact a Customer**.
-6. Click **Save Scoring Rules**.
+1. Go to **Contacts → Lead Scoring**.
+2. Enter the points for **Opens an Email**, **Clicks a Link** and **Fills in a Form**. A rule with 0 points is off.
+3. Enter the score at which a Subscriber **Becomes a Lead** and the score at which a Lead **Becomes Qualified**.
+4. Choose whether **A Paid Order Makes a Contact a Customer**.
+5. Click **Save Scoring Rules**.
 
 New rules apply from the next open, click or form entry. Old scores stay as they are. Each email's first open and first click count once, and each form entry counts once.
 

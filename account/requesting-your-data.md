@@ -82,7 +82,7 @@ To send them a copy:
 
 1. Open **Contacts** and find the person by name or email.
 2. Open the contact.
-3. Select **Download Their Data**.
+3. Open the three-dot menu at the top and select **Download Their Data**.
 4. Send them the file.
 
 ![A contact's page with Merge with Another Contact, Download Their Data and Delete Contact](../images/account/requesting-your-data-download-their-data.png)
@@ -92,7 +92,7 @@ To send them a copy:
 Use **Erase for Good** when a person asks you to remove their data. You cannot undo it.
 
 1. Open the contact.
-2. Select **Erase for Good**.
+2. Open the three-dot menu at the top and select **Erase for Good**.
 3. Read the list of what goes. It shows how many form entries the person sent on your sites.
 4. Type the person's email address.
 5. Select **Erase for Good**.
@@ -111,7 +111,7 @@ Some data stays. Check this list before you tell the person their data is gone:
 
 Nothing stops a later import or form from adding the person again. If they asked you to stop contacting them, do not add their address back.
 
-**Delete Contact** is a different action. It moves the contact to the trash, and you can restore it from there for 30 days. After that, WebNesting erases it for good. Do not use it for a person who asks to be removed.
+**Delete Contact** is a different action. It moves the contact to the trash, and you can restore it from there for 90 days. After that, WebNesting erases it for good. Do not use it for a person who asks to be removed.
 
 ---
 
@@ -121,7 +121,7 @@ Nothing stops a later import or form from adding the person again. If they asked
 - **The email link says the copy has expired.** The download works for 7 days. Select **Download My Data** to ask for a new copy.
 - **Download My Data is grayed out.** Confirm your email address first. If the page says you can ask for the next copy later, wait until the time it shows.
 - **The contact is not there.** Search by the email address they used. Check **Filters** to be sure no filter hides them.
-- **You cannot see the button.** You need permission to read contacts. **Delete Contact** and **Erase for Good** also need permission to delete contacts. Ask your workspace owner.
+- **You cannot see the action in the menu.** You need permission to read contacts. **Delete Contact** and **Erase for Good** also need permission to delete contacts. Ask your workspace owner.
 - **The Contacts page says an erase stopped.** WebNesting could not reach one of your sites, so some form entries or files are still there. Select **Try Again** on that note. If it stops again, email Support. Do not tell the person the erase is done until the note is gone.
 
 ---

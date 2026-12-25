@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-12-24 10:00am
+**Last verified:** 2026-12-24 11:46pm
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -118,15 +118,16 @@ Each card shows a small picture of your site in that theme, with your site's nam
 You pick your first look when you create a site, so your site opens already looking the way you want.
 
 1. Go to **Sites** and click **Create Site**. You can also click **Create a website** on the page that lists your workspaces.
-2. Type your site's name.
-3. Under **How do you want to start?**, choose **Start from a theme**.
-4. Under **Pick a look**, click the look you like. Each one is drawn with your new site's name, so you see how your site will look.
-5. If the theme comes with an example site, choose one:
-   - **Start from this example site** -- your site gets the example pages and sample text, ready for you to change.
+2. Type your site's name and click **Next**.
+3. Under **How do you want to start?**, keep **Start from a theme**.
+4. Under **Pick a theme**, click a theme to open it as a live site. You can search, or filter by **Site type** and **Style**.
+5. Click **Use This Theme** in the window that opens.
+6. Under **What your site starts with**, choose one:
+   - **Starter pages** -- your site gets pages with sample text, ready for you to change.
    - **Just the look** -- your site gets the theme's colors and fonts, and starts with one empty home page.
-6. Click **Create Site** (or **Create Website** in the pop-up).
+7. Click **Create Site** (or **Create Website** in the pop-up).
 
-The looks come in this order: themes with an example site first, then starter pages like **Business**, **Events** and **Portfolio** (these use the Default look), then themes that bring only colors and fonts.
+Click the heart beside a theme's name to like it. Themes you like come first.
 
 While your site is set up, the last step reads **Applying your look**. If a look can't be applied, your site still opens, on the Default look. Open the Theme page (see [Where to Find Your Theme](#where-to-find-your-theme)) and click **Try Again** in the notice at the top.
 

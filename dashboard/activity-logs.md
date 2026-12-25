@@ -137,7 +137,7 @@ To open the filters, click **Filters** at the top right of the page.
 
 ![The Filters panel open beside the list, with the Source, Resource and When choices](../images/dashboard/activity-logs-workspace-filters.png)
 
-Filters apply the moment you pick them, so there is nothing to submit. If you use the same combination often, click **Save as View…** in the filter panel to keep it as a named view you can return to with one click.
+Filters apply the moment you pick them, so there is nothing to submit. If you use the same combination often, click **Save as View** in the filter panel to keep it as a named view you can return to with one click.
 
 > **Tip:** Use the source filter to quickly see all changes made to a specific site, or set it to "Workspace" to see only workspace-level management activity.
 

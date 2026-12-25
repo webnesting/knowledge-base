@@ -10,7 +10,7 @@ Turn on the Microsites feature first. See [Modules and features](modules-and-fea
 
 ## Add a micro site
 
-1. Open **Site Settings**, then **Micro sites**.
+1. Open **Site Settings**, then **Micro Sites**.
 2. Select **New Micro Site**.
 3. Type a **Name**. The **Address** fills in from the name. You can change it. A line under the box shows the full web address.
 4. If your site has its own domain, you can type a **Subdomain**.

@@ -211,7 +211,7 @@ Under the SEO fields, the page editor shows **How it looks when shared**. A labe
 Sometimes two pages show almost the same content. A search engine then has to pick one to list. A canonical link tells it which one.
 
 1. Open the settings of the page that repeats the other one.
-2. In the **SEO** group, find **Search result link (canonical)**.
+2. In the **SEO** group, find **Search Result Link (Canonical)**.
 3. Type the full address of the page you want listed, such as `https://example.com/guide`.
 4. Save the page.
 
@@ -226,7 +226,7 @@ Leave the field empty for most pages. Every page then names its own address. The
 Some pages should stay out of search results, such as a thank-you page or a draft you are still writing.
 
 1. Open the settings of the page.
-2. In the **SEO** group, set **Show on search engines** to **No**.
+2. In the **SEO** group, set **Show on Search Engines** to **No**.
 3. Save the page.
 
 The page then stays out of your sitemap and asks search engines not to list it. Visitors can still open it if they have the link. A page with a password does the same. A new page starts on **Yes**.

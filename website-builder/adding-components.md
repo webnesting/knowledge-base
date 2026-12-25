@@ -237,7 +237,7 @@ Written content.
   - Under **Settings**, **Button width** **Auto** keeps every button as wide as its words, on a phone too: two buttons stay side by side while they fit and drop to a second line only when they do not. **Full** fills the column.
   - A button is always as tall as its own label, also in a column that is taller than its content. The weight of the label comes from your theme.
 - **Pricing table**: A row of plan cards. It starts with three plans.
-  - For each one, type the **Plan name**, the **Price** (shown just as you type it, such as "$29" or "Free"; it can also hold a variable, as text can: type `{{` and a space, then pick one from the list), what it is **Per** (such as "per month"), and the features under **What is included** (use **Add feature** for more).
+  - For each one, type the **Plan name**, the **Price** (shown just as you type it, such as "$29" or "Free"; it can also hold a variable, as text can: type `{{` and a space, then pick one from the list; when the variable has no value, you see its name in a small blue label, and visitors see nothing there), what it is **Per** (such as "per month"), and the features under **What is included** (use **Add feature** for more).
   - Change the button under **Buttons**. The button fills the width of the plan.
   - To make it only as wide as its label, set **Button width** to **Auto** under **Buttons**, then pick where it sits with **Alignment**.
   - Turn on **Highlight this plan** to raise one plan above the others with a colored edge.
@@ -376,10 +376,10 @@ Visual content.
   - A value you keep is used as written and does not follow later layout changes. Clear the box to go back to automatic.
 - **Frame** (Image and Video, in **Settings** under **Shape**): **None** shows the picture or video as it is. **Screen** puts it in a device-style frame with a thin border and a soft shadow. **Screen with glow** adds a soft glow in your accent color behind the frame. The glow never makes the page wider on a phone.
 - **Slideshow** -- A rotating set of images that transitions between slides.
-- **Video**: A video from your files. Under **Video file**, pick a video from **My Media** or upload one there, then pick a shape.
+- **Video**: A video from your files. Under **Video file**, pick a video from **My Media** or upload one there. Add a cover image if you want one, then pick a shape.
   - A link to YouTube or Vimeo does not play. If the component still has an old link, your page shows no video there.
   - The settings panel shows the address, so you can find that video, upload it and pick it.
-  - Under **More options** you can add a cover image, round the corners, set a **Frame**, and set whether it plays on its own, repeats, shows the player controls, and where it starts.
+  - Under **More options** you can round the corners, set a **Frame**, and set whether it plays on its own, repeats, shows the player controls, and where it starts.
   - A visitor who prefers less motion never sees it play on its own.
   - When **Play on its own** is on, **Only while on screen** pauses the video once it scrolls out of view and plays it again when it returns.
   - A visitor who pauses it stays in charge: it does not restart.

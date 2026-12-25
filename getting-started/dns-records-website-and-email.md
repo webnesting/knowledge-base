@@ -1,6 +1,6 @@
 # Website records and email records
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-24 11:33pm
 
 Your domain can hold records for a website and records for email. WebNesting asks you to add some of each. This guide says which records belong to which job, which ones you must keep, and how to fix the usual mistakes.
 
@@ -62,13 +62,13 @@ Some providers add your domain to the end of the name for you. If you type `www.
 
 Most records show within 5 to 30 minutes. Some take up to 48 hours. Select **Verify Now** on the email list, or **Check Now** on the **Domains** screen of your site, to look again.
 
-An email domain you start and do not finish is removed after 14 days. You get a reminder after 12 days. A domain that was verified once stays when its records break. See [Helpdesk](../dashboard/helpdesk.md#what-happens-when-dns-setup-isnt-finished).
+An email domain you start and do not finish is removed after 14 days. You get a reminder after 12 days. A domain that was verified once stays when its records break. See [When the records are not finished](../dashboard/connecting-your-email.md#when-the-records-are-not-finished).
 
 ## If you are stuck
 
 - Compare each record with your list, one character at a time.
 - Open the guide for your provider: [GoDaddy](connect-your-domain/godaddy.md), [Namecheap](connect-your-domain/namecheap.md), [Cloudflare](connect-your-domain/cloudflare.md), [Squarespace Domains](connect-your-domain/squarespace-domains.md), [IONOS](connect-your-domain/ionos.md) or [Porkbun](connect-your-domain/porkbun.md).
-- After 48 hours, select the **⋮** menu, then **Talk to a Person…**. Give your domain and a screenshot of your DNS records. See [Getting help](../account/getting-help.md).
+- After 48 hours, select the **⋮** menu, then **Talk to a Person**. Give your domain and a screenshot of your DNS records. See [Getting help](../account/getting-help.md).
 
 ## Where to go next
 

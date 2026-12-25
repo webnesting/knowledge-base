@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-12-24 9:01am
+**Last verified:** 2026-12-25 2:07am
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -80,7 +80,7 @@ Programmatic REST API access to your workspace for developers. When you enable A
 **Settings** > **Products** is where you pick a plan for each website and product. Nothing changes on your account until you select **Review Changes**.
 
 1. Go to your workspace and select **Settings** at the bottom of the left icon rail.
-2. Select **Products** (in the side menu, or the **Products** tab at the top of the page).
+2. Select **Products** in the side menu.
 3. Each website and product shows as one row: its name on the left, and its plan and monthly price on the right.
 4. Select the product's row to open it.
 5. Pick a plan. **Your Monthly Total** changes as you pick.
@@ -89,7 +89,7 @@ Programmatic REST API access to your workspace for developers. When you enable A
 
 A closed row also shows a one-line description under the name and a status label such as **On**. A product is never on without a plan, so turning one on always starts with picking a plan. **Internal Docs** is free and has a **Turn on** button in its row.
 
-![The Products tab in workspace Settings, with a row for each website and product](../images/dashboard/workspace-products-settings-tab.png)
+![The Products page in workspace Settings, with a row for each website and product](../images/dashboard/workspace-products-settings-tab.png)
 
 If you cannot see **Billing**, **Products** shows each product without its plans. A product that costs money and has no plan yet has no **Turn on** for you: ask a member who can see **Billing** to pick its plan. Where **Turn on** shows and the product costs money, a window called **Check the price** opens. It shows what you pay now, what you pay each month and the day the plan renews. Select **Agree**, or **Cancel** to stop. If the price changes while the window is open, it shows the new price and asks you to check it again.
 

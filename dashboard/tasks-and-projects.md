@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-24 2:02pm
+**Last verified:** 2026-12-25 12:40am
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -28,13 +28,16 @@ To create a new project:
 
 1. Click **Tasks** in your workspace sidebar, then **All Projects** under **Projects**.
 2. Click **+ New Project**.
-3. Give your project a **Name** and optionally add a **Description**.
-4. Choose a **Color** to make the project easy to identify at a glance.
-5. Click **Create**.
+3. On the **General** tab, give your project a **Name**. Everything else is optional: a description, a color, the view it opens in, dates, status and teams.
+4. Look at the **Statuses** tab. It starts with your default statuses, and you can change them for this project.
+5. Add **Milestones** and **Custom Fields** on their tabs, if you want them.
+6. Click **Create Project**.
+
+Nothing is saved until you click **Create Project**. The target date cannot be before the start date.
 
 ![The Projects page with a card for each project and the + New Project button](../images/dashboard/tasks-and-projects-project-list.png)
 
-Your new project appears in your project list, and you can start adding tasks right away. To set a start date and target date for the project's timeline, open the project's settings (see below).
+Your new project appears in your project list, and you can start adding tasks right away. You can change all of it later in the project's settings (see below).
 
 To delete a project, open the **⋮** menu in the corner of its card, choose **Delete** and confirm.
 
@@ -71,7 +74,7 @@ To add a task:
 
 You can add a task from **All Tasks** too, and pick its project in the **Project** field.
 
-To rename a task, open it and change its **Title**. The new name is saved when you leave the field or press Enter.
+To rename a task, open it and click its title at the top, or the pencil beside it. Press Enter or click somewhere else to save. Press Escape to keep the old title. **All activity** shows who changed it.
 
 ### Personal tasks
 
@@ -106,13 +109,15 @@ This view is great for:
 - Scanning through a large number of tasks quickly
 - Sorting and filtering tasks by different fields. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area or pressing Esc
 - Getting a detailed overview of all task information in one place
-- Changing several tasks at once. Tick them, and a bar offers to change their status, priority, person or teams, or to delete them. A status belongs to a project, so pick tasks of one project to change it
+- Changing several tasks at once. Tick them, and a bar at the bottom offers to change their person, status, priority or teams, or to delete them. **Edit All Fields** opens a panel for the other fields too, such as the due date and tags. A status can belong to one project, so pick tasks of one project to change it
+- Seeing what is late. A red **Late** mark stands before the title of an open task whose due date has passed
+- Looking back. **Recently Completed** in My Work is a full list, so you can sort it, edit it and tick tasks in it
 
 ### Timeline view
 
 The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date. A task that also has a start date is a bar from its start date to its due date (see [Dates](#dates)). Point at a bar to read its dates.
 
-Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray when it counts as Closed. The legend under the timeline shows every color.
+Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray when it counts as Closed. The names at the top of the timeline tell you what each color means.
 
 ![The Timeline view with tasks on their due dates, a milestone, the color legend and the unscheduled tasks](../images/dashboard/tasks-and-projects-timeline-view.png)
 
@@ -122,17 +127,9 @@ This view is great for:
 - Planning schedules and spotting conflicts
 - Seeing the overall project timeline from start to finish
 
-#### Capacity above the Timeline
-
-Above the timeline, the **Capacity** section shows each person's load week by week. A week's bar adds the hours the person logged to the hours still planned in that week. Planned hours come from the estimate of each open task assigned to them, minus the time already logged on it. They count in the week of the task's due date. Planned hours of an overdue task count in this week. If a task also has a start date, WebNesting spreads its planned hours over the working days from that date, or from today if that is later, to the due date.
-
-To set a limit, type a number in **Weekly hours** next to the person's name. A week over that number shows **Over by** and the extra hours. Empty the field to remove the limit. Without a limit, the bar shows hours only.
-
-A task with no estimate or no due date has no place on a week. The section says how many such tasks each person has. You see only the tasks you may open. On a project's own Timeline, the section lists the people who have open tasks in that project.
-
 ### Calendar view
 
-The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next. The dot has the color of the task's status, and a late task or milestone is red. A day with more than three tasks says how many more there are, such as **+4 more**: click it to see them all.
+The Calendar view shows your tasks on a monthly calendar. Each task shows on the date it is due, so you can see which deadlines come next. The dot has the color of the task's status, and a late task or milestone is red. The names at the end of the month row tell you which color is which status. A day with more than three tasks says how many more there are, such as **+4 more**: click it to see them all.
 
 ![The Calendar view for one month with tasks and milestones on their dates](../images/dashboard/tasks-and-projects-calendar-view.png)
 
@@ -179,26 +176,27 @@ To change a task's status, click the status badge on the task and select a new s
 Every project has its own list of statuses, so one project can use "To Do / Designing / Review / Done" while another uses "Open / Waiting on Client / Done".
 
 - **A project's statuses** are on its settings page: open the project, click the **gear icon**, and choose the **Statuses** tab. Changes there only affect that project.
-- **Your default statuses** are in **Tasks > Settings > Global Statuses**. A new project starts with a copy of this list; after that, changing the defaults does not change existing projects. Tasks that aren't in any project use these statuses too.
+- **Your default statuses** are in **Settings > Statuses** in the menu of your workspace: the ones where **Tasks** is turned on. A new project starts with a copy of this list; after that, changing the defaults does not change existing projects. Tasks that aren't in any project use these statuses too.
 
-The steps below work the same in both places.
+The steps below work the same in both places. Tickets of the Helpdesk use the **Statuses** page too. To see only the statuses of tasks, click **Filters** and pick **Tasks** under **Product**.
 
-![A project's Statuses tab with + Add Status and a row for each status](../images/dashboard/tasks-and-projects-project-statuses.png)
+![A project's Statuses tab with each category and its statuses under it](../images/dashboard/tasks-and-projects-project-statuses.png)
 
 **To add a status:**
-1. Click **+ Add Status**.
-2. Give it a name (for example "Waiting for Feedback"), pick its **Category**, and choose a color.
-3. Click **Save**.
+1. Click **+ Add Status**, or **Add Status** beside a category.
+2. Give it a name (for example "Waiting for Feedback"), pick its **Category**, and choose a color: one of the six dots, or the **+** for any other color.
+3. On the **Statuses** page of your workspace, choose under **Where it can be used** whether tasks, tickets or both use it.
+4. Click **Create Status**.
 
-**To change the order**, drag a status up or down by the handle at the start of its row. Statuses show in this order everywhere -- the status menu on a task, the board's columns, and filters -- so put the ones still being worked on before the finished ones.
+**To change the order**, drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere -- the status menu on a task, the board's columns, and filters -- so put the categories still being worked on before the finished ones.
 
 **To change a status**, open the menu on its row and choose **Edit**. If you move a status into a category that counts differently, every task in that status moves with it -- for example, moving "Waiting for Feedback" into a category that counts as Closed closes those tasks.
 
-**To delete a status**, open the menu on its row and choose **Delete**. If tasks still have it, pick the status they go to first. The default status can't be deleted, and two statuses in one list can't have the same name.
+**To delete a status**, open the menu on its row and choose **Delete**. If tasks still have it, pick the status they go to first. Deleted tasks count too. If no other status can take them, the question says what to do first. The status marked **New tasks start here** can't be deleted, and two statuses in one list can't have the same name.
 
-**Categories** are shared across your whole workspace, so they are edited only in **Tasks > Settings > Global Statuses**, listed below your statuses. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as** -- Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder the list.
+**Categories** are shared across your whole workspace, so they are edited only in **Settings > Statuses**, where each category has its statuses under it. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as** -- Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
 
-If you also use the Helpdesk, a category can be shared by both: tick **Also use in Helpdesk** when you create or edit it. Shared categories show a **Helpdesk** label, and changes to them apply in both places.
+If you also use the Helpdesk, one status can serve both: turn on **Helpdesk** and **Tasks** under **Where it can be used**. Turning a product off hides the status from its menus there. What already has the status keeps it.
 
 ### Priority
 
@@ -249,13 +247,15 @@ You can set an estimated number of hours for a task to help with planning. This 
 
 When a task is finished, change its status to one that counts as Done to mark it as complete. If you need to revisit a completed task, you can reopen it by changing its status back to one that counts as Open, such as To Do or In Progress.
 
+If the task is blocked by something that is not done yet, or has open subtasks, WebNesting asks **Finish This Task?** first and names what is still open. Choose **Finish Anyway** or **Cancel**. The same question comes in lists, on the board and when you change several tasks at once.
+
 ### Seeing who else has a task open
 
 When a teammate has the same task open, their picture shows at the top of the task, next to the **Watch** button. A green dot means they are there now. Point at the picture to read their name. If more than three people have it open, the rest show as a number with a plus sign. If nobody else has it open, nothing shows, and you never see yourself. This helps two people avoid changing the same task at the same moment.
 
 ### Deleting a task
 
-To remove a task entirely, open it and click **Delete Task** at the bottom of the details sidebar. You'll be asked to confirm — deleting a task also removes its subtasks, comments, and dependencies, and can't be undone. If you only want to hide a finished task, move it to a Done status instead.
+To remove a task entirely, open it, open the three-dot menu at the top and click **Delete Task**. You'll be asked to confirm — deleting a task also removes its subtasks, comments, and dependencies, and can't be undone. If you only want to hide a finished task, move it to a Done status instead.
 
 ---
 
@@ -285,11 +285,15 @@ To add a dependency:
 
 Linked tasks appear just like subtasks, under **Blocked by** and **Blocks** headings: each row shows the task's status, project, priority, assignee, and due date, and you can change them right there or tick the circle to complete it. Click a task's name to open it. To unlink one, open the **⋮** menu on its row and choose **Remove Dependency**.
 
+A link shows on both tasks. If you set that one task **blocks** another, the other task shows it under **Blocked by**.
+
+If you move to a plan without linked tasks, the links you already have stay on the task, only to read.
+
 You can also block a task on a **whole project**. In step 2, choose **Waits on a whole project** and pick one — the task stays blocked until every task in that project is done. It appears under **Blocked by** with a running "N of M done" count that turns green once the project is finished.
 
 Dependencies are especially useful in the Timeline view, where you can see how tasks connect and how delays in one task might affect others downstream.
 
-> **Important:** Dependencies help your team understand the order of work, but they do not prevent someone from working on a blocked task. They serve as a visual guide and planning tool.
+> **Important:** Dependencies help your team understand the order of work, but they do not prevent someone from working on a blocked task. When someone finishes one, WebNesting asks first, and they can still go on.
 
 ---
 
@@ -319,10 +323,10 @@ Milestones appear on the Timeline view as markers, making it easy to see how you
 
 Custom fields let you track extra details on tasks, like a budget, a client name, or a link to a design file. They appear in the details sidebar when you open a task.
 
-- **Fields for every task** -- Go to **Tasks > Settings > Custom Fields**.
+- **Fields for every task** -- Go to **Settings → Custom Fields** and click **Tasks**. Projects have a row there too, for fields on the project itself.
 - **Fields for one project only** -- Open the project, click the **gear icon**, and choose the **Custom Fields** tab. These fields show only on that project's tasks, so a "Budget" field for one client project doesn't clutter everyone else's tasks.
 
-To add a field, click **+ Add Field**, give it a display name, choose its type (text, number, date, dropdown, and more), and click **Create Field**. Two projects can each have a field with the same name, but a project field can't share a name with a field every task already has.
+To add a field, click **+ Add Field**, give it a name, choose its type (text, number, date, dropdown, and more), and click **Create Field**. Two projects can each have a field with the same name, but a project field can't share a name with a field every task already has.
 
 > **Note:** Adding or changing custom fields requires permission to change workspace settings. If you don't have it, you'll see a short note instead of the field editor -- ask a workspace owner or admin.
 
@@ -377,13 +381,35 @@ Click **Export CSV** to download every entry the report is showing as a spreadsh
 
 Add the **Time Report** widget from **+ Add Widget** to see the same hours without opening the report. It shows the total, billable hours and entries for a period, then the hours **By person** and **By project**. Click the calendar icon at its top to pick the period (this week, last week, this month, last month, the last 30 days or this year). Open its settings to show people only or projects only, and to choose how many rows each list shows. **Open the full report** takes you to the report with the same period already chosen, and **Download CSV** gives you the same file as **Export CSV**.
 
+### Capacity
+
+Open **Capacity** under **Reports** in the Tasks sidebar to see how many hours each person has free, for six weeks at a time. The arrows go to earlier and later weeks, and **This Week** brings you back.
+
+- **Weekly hours** is what a person can take on in a week, from 1 to 168. Type a number next to the name. Empty the field to remove the limit; the page then shows the booked hours only.
+- **Free, Full or over** -- each week says how many hours are left, or how many are too many. An overfull week is red.
+- **No estimate or due date** -- a task without one of them has no place in a week. The list says how many such tasks each person has.
+
+A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates. Only tasks you may open are counted.
+
+**Move work to another week or person**
+
+1. Click a person's name to see their tasks, week by week.
+2. Drag a task by its grip (**⋮⋮**) to another week. Or open its **⋮** menu and pick a week under **Move to**.
+3. To hand a task over, open its **⋮** menu and pick a person under **Give to**. A week or person where the task does not fit is red, but you can still pick it.
+
+The hours change right away. Click **Undo** in the notice to take the last change back. A move changes the due date of the task and keeps its day of the week, but never picks a day that is over. If the task has a start date, that moves too. Milestones and linked tasks keep their dates.
+
+**Who sees what:** the workspace owner sees everyone. A team head sees the teams they head and the teams below those. Everybody else sees only their own hours, unless their team [lets its members see each other](team-and-permissions.md#who-sees-each-others-capacity).
+
+Capacity is part of the plans that have the Timeline and Calendar views.
+
 ---
 
 ## Tags
 
 Tags let you organize and categorize tasks across projects. You might use tags like "Design," "Bug Fix," "Client Request," or "Quick Win" to group related tasks together regardless of which project they belong to.
 
-To add a tag to a task, open the task and pick it in the **Tags** field. A task can have more than one tag. The field shows once your workspace has a tag. You make new tags under **Tasks** > **Settings**, on the **Tags** tab.
+To add a tag to a task, open the task and pick it in the **Tags** field. A task can have more than one tag. The field shows once your workspace has a tag. You make new tags in **Settings > Tags** in the menu of your workspace. A tag that is turned off for Tasks is not in the field.
 
 Tags are shared across your workspace, so the same tag can be used in different projects, and on contacts and tickets too. This makes it easy to find all tasks related to a specific topic, no matter where they live.
 

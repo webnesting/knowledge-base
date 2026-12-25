@@ -1,6 +1,6 @@
 # Dashboards
 
-**Last verified:** 2026-12-23 9:04pm
+**Last verified:** 2026-12-24 11:46pm
 
 A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace.
 
@@ -24,7 +24,7 @@ A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, 
 5. Under **Product**, choose **None**, or **Helpdesk**, **Tasks** or **Marketing**. Only people who can use that product see a dashboard tagged with it. If the **Reports** page is filtered to a product, the new dashboard starts with that product.
 6. Under **Who can see it**, choose **Only me**, **A team** or **Everyone in the workspace**.
 7. Click **Create Dashboard**. The new dashboard opens.
-8. Click **+ Add Widget**, then pick a widget. Widgets are grouped by type.
+8. Click **+ Add Widget**, pick a category, then pick a widget. The search looks through all categories.
 
 Drag a widget by its handle to move it. Use a widget's **⋮** menu to make it **Small**, **Medium** or **Large**, or to delete it.
 

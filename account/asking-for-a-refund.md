@@ -43,7 +43,7 @@ Select **Download PDF** if you want to attach a copy to your request.
 
 ## Ask support
 
-1. Select the **⋮** menu in the top bar, then **Talk to a Person…**. A message box opens, and your message goes to Support with the workspace you have open. Or email Support at support@webnesting.com.
+1. Select the **⋮** menu in the top bar, then **Talk to a Person**. A message box opens, and your message goes to Support with the workspace you have open. Or email Support at support@webnesting.com.
 
    ![The top bar menu with Talk to a Person highlighted](../images/account/asking-for-a-refund-talk-to-a-person-menu.png)
 

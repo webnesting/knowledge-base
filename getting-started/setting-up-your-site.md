@@ -1,6 +1,6 @@
 # Setting up your site
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-24 11:46pm
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
@@ -10,72 +10,82 @@ The whole process takes about a minute. When it is done, your site has a name, a
 
 ## Where to start
 
-You can create a site from two places. Both ask the same questions:
+You can create a site from two places. Both have the same two steps, **Site Details** and **Your Look**:
 
-- **Sites** in your workspace: select **Sites** in the left icon rail, then **Create Site**. You can also select **+ New Site** on the **Sites** page. Everything is on one page.
-- Your home page: click **Create a website**. A pop-up asks one question per screen. If you belong to more than one workspace, it first asks which workspace the site goes in.
+- **Sites** in your workspace: select **Sites** in the left icon rail, then **Create Site**. You can also select **+ New Site** on the **Sites** page.
+- Your home page: click **Create a website**. A pop-up opens. If you belong to more than one workspace, it first asks which workspace the site goes in.
 
 ---
 
-## Step 1: Name your site
+## Step 1: Site Details
 
 1. In **Site name**, type the name you want (for example, "Sunny Day Bakery" or "Alex's Portfolio").
 2. Check **Site address**. WebNesting fills it in from the name, and it becomes your site's web address when you go live. You can change it before you create the site. Type lowercase letters, numbers and underscores. An underscore shows as a hyphen in the web address.
+   - WebNesting checks the address while you type. If another site has it, you see "This address is already taken." and a link that fills in a free one.
 3. Check **Site language**. It is the language your site is written in. WebNesting picks it from your browser. Choose another language if your site uses one. You can change it later in **Site Settings**, under **Site Configuration**.
+4. Add a **Logo** if you have one. Select **Upload Your Logo**, or **Make One** to design a logo from your site name. You can also add one later.
+5. Select **Next**.
 
-![The Create Site page with the Site name filled in, the Site address field, and the three ways to start](../images/getting-started/setting-up-your-site-name.png)
+Select the small **i** beside a field to read what it is for.
+
+![The Site Details step with the Site name, Site address, Site language and Logo fields](../images/getting-started/setting-up-your-site-name.png)
 
 ---
 
-## Step 2: Choose how to start
+## Step 2: Your Look
 
 Under **How do you want to start?**, pick one of these:
 
-- **Start from a theme** -- pick a look, with or without example pages. This is the quickest way to a site that looks finished.
-- **Answer a few questions**: answer up to six short questions about your business: its kind, the site name, your logo, the pages you want, a look, and products you might add.
-  - On the logo screen, click **Upload Your Logo**, or **Make One** to design a logo from your business name. Each screen has **Back** and **Skip**.
-  - The look screen shows up to four looks, each drawn with your name and logo.
-  - A look uses your logo's colors when they read well on it.
-  - When they do not, the look keeps its own colors and says so. WebNesting builds the site from your answers. See [Create your site in a few minutes](create-your-site-in-a-few-minutes.md).
-- **Bring over an existing page** -- bring in a page you built somewhere else. This one says **Coming soon** and can't be picked yet.
-- **Build it with your AI** -- connect your own AI assistant (such as Claude or ChatGPT), and it builds the pages with you. WebNesting shows the steps to connect it and a starter prompt with your site's name. Click **Copy Prompt** and paste it into your assistant once it is connected. Your site starts on the Default look.
+- **Start from a theme**: pick a finished design, with or without starter pages. You can change it any time.
+- **Build it with your AI**: connect your own AI assistant (such as Claude or ChatGPT), and it builds the pages with you. WebNesting shows the address to add to your AI app and a prompt with your site's name. Each has a **Copy** button. Your site starts on the Default look.
 
----
+### Pick a theme
 
-## Step 3: Pick a look
+If you chose **Start from a theme**, you see a picture of each theme with its name and the kind of site it shows.
 
-If you chose **Start from a theme**, you see a list of looks. Each one is drawn with your own site name.
+- **Look through a theme.** Move your pointer over a picture and it scrolls down the whole page.
+- **Open it as a live site.** Click a theme. It opens over the whole window, and you can click through its pages. Use the menus at the top to see another **Theme**, another **Site type**, another **Page background**, light or dark, and a computer or a phone.
+- **Pick it.** Select **Use This Theme** in that window. The theme is now marked **Picked**, with the kind of site you looked at.
 
-If you picked a theme on WebNesting.com before you signed up or signed in, that theme is already picked. The line above the list says "You picked <theme> on webnesting.com." You can still pick another look. Once you create a site, the next new site starts on the first look again.
+![The Your Look step with the search, the two filters and the theme cards](../images/getting-started/setting-up-your-site-pick-a-look.png)
 
-The list comes in this order:
+Use the row above the themes to find one:
 
-1. **Themes with an example site**: a full look plus example pages and sample text.
-2. **Starter pages**: **Brand**, **Business**, **Events**, **Help center**, **Personal**, **Portfolio** and **Writer**.
-   - Each brings a set of pages, like About and Contact, on the Default look.
-   - **Brand** is for a company that makes a product and sells it through shops: it brings pages for the products, recipes and stories, questions, and shops that want to stock it.
-   - **Events** also brings sample events, each with its own page, and a page that tells visitors how to book tickets.
-   - **Help center** turns on the Knowledge Base and brings three help topics with four sample articles each, and a Contact support page.
-   - **Writer** is for one writer's blog: essays, a list of every essay and an About page.
-   - If you use **Answer a few questions**, some kinds of business start with a full example site; the list is under [Example sites for ten kinds of business](#example-sites-for-ten-kinds-of-business). Sample cards for people show pictures with no faces. Replace them with your own photos.
-3. **Themes with just a look**: colors and fonts only. Your site starts with one empty home page.
+- **Search** by name, by kind of site or by topic, such as "restaurant", "music" or "warm".
+- **Site type**: pick your kind of site, such as Restaurant or Podcast. Themes made for it come first, and each theme opens as that kind of site.
+- **Style**: show only the themes that are **Bold**, **Calm**, **Warm**, **Clean** or **Dark**.
 
-![The Pick a look list with Bold Deco selected, next to Calling Card, Good Proof and Kiln](../images/getting-started/setting-up-your-site-pick-a-look.png)
+If nothing fits, select **Show Every Theme**.
+
+Click the heart beside a theme's name to like it. Themes you like come first. Themes you liked on the Themes page of WebNesting.com before you signed up or signed in from there are liked here too. A heart you give here does not show on WebNesting.com.
+
+If you picked a theme on WebNesting.com before you signed up or signed in, that theme is already picked. The line above the themes says "You picked <theme> on webnesting.com." You can still pick another one.
+
+### What your site starts with
+
+Under the themes, choose one:
+
+- **Starter pages**: your site gets a set of pages with sample text, ready to change. The card names the pages. They fit the kind of site you picked.
+- **Just the look**: your site gets the theme's colors and fonts, and one empty home page.
+
+If you added a logo, a line says whether the theme uses your logo's colors. When they do not read well on the theme, it keeps its own colors.
+
+> **Tip:** Not sure which to pick? Choose **Starter pages**. Changing sample text is faster than starting from an empty page, and you can delete any page you don't need.
 
 ### When a starter turns something on
 
-Some starters need a module or a product. Writer needs Article. Events and Musician need Event. Help center needs the Knowledge Base. When you pick one, a note lists what it turns on and what that adds to your monthly estimate. It reads, for example, "Your monthly estimate goes up by about $15 a month. Nothing is charged while you build."
+Some starter pages need a module or a product. A writer's site needs Article. An events or musician site needs Event. A help center needs the Knowledge Base. When you pick one, a note lists what it turns on and what that adds to your monthly estimate. It reads, for example, "Your monthly estimate goes up by about $15 a month. Nothing is charged while you build."
 
 - A module that takes a slot needs a site plan with room for it. The note names the smallest plan that fits. You pay for the plan when you go live.
 - A module that takes no slot, such as the Knowledge Base, is included.
 - A product with a free trial shows the days of the trial and the price after it.
 - A product you already have adds nothing.
 
-Pick another start if you would rather not have it. Nothing turns on until you create the site, and nothing is charged while you build.
+Pick another theme or **Just the look** if you would rather not have it. Nothing turns on until you create the site, and nothing is charged while you build.
 
 ### Example sites for ten kinds of business
 
-If you chose **Answer a few questions** and picked one of the ten kinds of business below, the first look has a full example site. Choose **Start from this example site** and you get these pages:
+If you pick one of the ten kinds of business below under **Site type**, choose a theme and keep **Starter pages**, you get these pages:
 
 - **Restaurant or cafe**: Menu, About, Hours and location, Gallery and Contact.
 - **Photographer**: Gallery, Pricing, About and Contact.
@@ -88,28 +98,21 @@ If you chose **Answer a few questions** and picked one of the ten kinds of busin
 - **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
 - **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no license or title, so add your own credentials and the notices your profession requires.
 
-- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. Your site starts with the look you pick and the pages you checked. The home page shows your site's name and one line. Each other page has its title and its place in the menu, and is empty for your own words.
+- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. Your site starts with the theme you pick and the pages that fit that kind of site. The home page shows your site's name and one line. Each other page has its title and its place in the menu, and is empty for your own words.
 
-The names, prices and photos are examples. Replace them with your own. The pages you uncheck on the pages screen are left out.
+The names, prices and photos are examples. Replace them with your own.
 
 The sample photos come from Unsplash. You may keep them, and **Make it yours** says so. The example people have no photo of a face. Replace any photo that should show your own work, team or place. Open a photo in **Media** and click **(Unsplash License)** next to the credit to read the license.
 
 ### Products your kind of site suggests
 
-If you chose **Answer a few questions**, the last question lists products that fit your kind of business, such as Marketing. Each shows its price and starts off. Switch on the ones you want. Nothing turns on or charges yet. When your site is ready, the **See the Price and Turn It On** button opens the page that shows the price and asks for your yes.
-
-Click the look you like. If it is a theme with an example site, choose one:
-
-- **Start from this example site** -- your site gets its pages and sample text, ready to change.
-- **Just the look** -- your site gets the theme's colors and fonts, and one empty home page.
-
-> **Tip:** Not sure which to pick? Choose a theme with an example site. Changing sample text is faster than starting from an empty page, and you can delete any page you don't need.
+If you pick your kind of business under **Site type**, a list under the themes shows products that fit it, such as Marketing. Each shows its price and starts off. Switch on the ones you want. Nothing turns on or charges yet. When your site is ready, the **See the Price and Turn It On** button opens the page that shows the price and asks for your yes.
 
 ---
 
-## Step 4: Create your site
+## Step 3: Create your site
 
-Select **Create Site** (or **Create Website** in the pop-up). A progress list shows each step. The last step is **Applying your look**, where your theme and example pages go on.
+Select **Create Site** (or **Create Website** in the pop-up). A progress list shows each step. The last step is **Applying your look**, where your theme and starter pages go on.
 
 ![The progress list while WebNesting creates the site, with the first three of six steps done](../images/getting-started/setting-up-your-site-progress.png)
 
@@ -119,9 +122,9 @@ If setup takes longer than expected, the list says so and we tell our support te
 
 ---
 
-## Step 5: Make it yours
+## Step 4: Make it yours
 
-If you chose **Start from a theme** or **Answer a few questions**, a **Make it yours** screen opens when the site is ready. It asks you to pick your site's colors, fonts and header. A live preview of your new home page sits beside the tabs. Use **Computer** and **Phone** above the preview to see both sizes.
+If you chose **Start from a theme**, a **Make it yours** screen opens when the site is ready. It asks you to pick your site's colors, fonts and header. A live preview of your new home page sits beside the tabs. Use **Computer** and **Phone** above the preview to see both sizes.
 
 ![The Make it yours screen on the Colors tab, with the Primary color, ready-made color sets and a live home page preview](../images/getting-started/setting-up-your-site-make-it-yours-colors.png)
 
@@ -152,7 +155,7 @@ To try again:
 
 ## After setup: Adding your logo and favicon
 
-Now that your site is set up, you will want to add your own logo and favicon (the small icon that appears in browser tabs).
+If you added no logo when you created the site, add your own logo and favicon now (the small icon that appears in browser tabs).
 
 ### Adding your logo
 

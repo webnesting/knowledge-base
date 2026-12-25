@@ -20,11 +20,25 @@ When you log in to your WebNesting dashboard, you can see all of your pages in o
 
 Each page in the list shows:
 
-- **Page**: the name of the page. Click it to open the page settings. Your home page has a **Home page** tag beside its name. A micro site's home page has the same tag when that micro site is picked.
-- **Updated**: when the page was last changed.
-- **Status**: **Draft** or **Published**.
+- **Page**: the name of the page. Click it to open the page settings. Your home page has a small house beside its name. A micro site's home page has the same house when that micro site is picked.
+- **Layout**: the layout the page uses.
+- **Status**: **Draft**, **Published** or **Unpublished Changes**.
+- **Updated**: the date and time of the last change.
+- **Published**: the date and time the page last went live. **Never** means that visitors cannot see it. **Not recorded** means that the page is live and the moment is not known: it came with your site, or it went live more than a year ago.
 
-Each row also has a ⋮ menu with **Edit**, **Duplicate**, **Publish** or **Unpublish**, and **Delete**. The gear at the end of the header row lets you choose which columns show. When your site has more than one language, a **Language** switch appears above the page title. See [Publishing Your Site in More Than One Language](#publishing-your-site-in-more-than-one-language).
+Point at a row to see two small buttons beside the name. On a phone or tablet they always show.
+
+- **Open in Web Builder** opens the page in the builder.
+- **Open Live Page** opens the page as visitors see it. For a page with changes that are not live yet, it is **Open Draft Preview**. While your site is not live, it is **View Page**, which only you and your team can open.
+
+You can change two things without opening the page:
+
+- Click the **Layout** of a page and pick another one. On a published page, the new layout goes live when you publish the page again.
+- Click the **Status** of a page and choose **Publish** or **Unpublish**.
+
+A page with pages under it has a small button, such as **2 sub-pages**. Click it to show or hide them.
+
+Each row also has a ⋮ menu with **Edit**, **Duplicate**, **Add Sub-Page**, **Publish** or **Unpublish**, and **Delete**. The gear at the end of the header row lets you choose which columns show. It offers every setting of a page, such as **Page URI**. Other lists, such as articles or your own tables, work the same way. When your site has more than one language, a **Language** switch appears above the page title. See [Publishing Your Site in More Than One Language](#publishing-your-site-in-more-than-one-language).
 
 ![A page's ⋮ menu open, with Publish ringed](../images/dashboard/managing-pages-row-menu.png)
 
@@ -148,6 +162,8 @@ Child pages appear beneath their parent page in your site's navigation and in th
 2. Point at the parent page's row and click **New sub-page under** that page (the arrow at the end of the row).
 3. Fill in the form and create the page.
 
+You can also start from the **Pages** list: open the ⋮ menu on the parent page's row and choose **Add Sub-Page**.
+
 The new page appears indented under its parent. See [Managing pages in the builder](../website-builder/page-management.md#creating-a-child-page-sub-page) for the full steps.
 
 The child page's URL will update to reflect the hierarchy. For example, the "Web Design" page might have the address `example.com/services/web-design`.
@@ -210,6 +226,8 @@ Type a word from the page title into the **Search** bar at the very top of the d
 
 The **View** choice under **Status** narrows the list to the pages in one menu, such as **Header menu** or **Footer menu**.
 
+You can also filter by the settings of a page, such as **Layout**, **Menu Visibility** or **Lock Page**, and by the date it was updated or published. Pick more than one choice in a filter to see the pages that have at least one of them.
+
 ---
 
 ## Duplicating a page
@@ -220,7 +238,7 @@ Duplicate a page when you want a new page that starts from one you already have.
 2. Open the ⋮ menu on the page's row and choose **Duplicate**.
 3. Check the address shown, then choose **Duplicate**.
 
-The copy has the same sections, look, search settings and custom code as the page when you last saved it. It has the title "(copy)" added and the address ends in **-copy**. It is a draft, so visitors do not see it until you publish it. Change the title and address in the page settings.
+The copy has the same sections, look, search settings and custom code as the page when you last saved it. It has "(Copy)" added to its title and the address ends in **-copy**. It is a draft, so visitors do not see it until you publish it. Change the title and address in the page settings.
 
 > **Tip:** The copy starts from the last saved version of the page. Save the page in the builder first if you just changed it.
 
@@ -317,7 +335,7 @@ Some pages are essential to your site working properly -- your homepage, your "p
 
 Your **Page Not Found** page shows when someone opens an address that does not exist. It starts with your header and footer, a short message and a button to your home page. You can edit it in the builder like any other page.
 
-A part of your site with its own header and footer can have its own Page Not Found page. Add a page under that part's top page, and make its address the top page's address plus `-404`. For example, a page at `personal` gets its own with a child page at `personal-404`. Visitors who open a missing address in that part of your site then see this page, with that part's header and footer. Set **Show on search engines** to **No** on it.
+A part of your site with its own header and footer can have its own Page Not Found page. Add a page under that part's top page, and make its address the top page's address plus `-404`. For example, a page at `personal` gets its own with a child page at `personal-404`. Visitors who open a missing address in that part of your site then see this page, with that part's header and footer. Set **Show on Search Engines** to **No** on it.
 
 Their web address is fixed as well. When you open one of these pages, the **Page URI** field shows its current value with a note that it can't be changed, and you can't nest the page under another page (which would change its address). Everything else about the page -- its title, layout, content, and search settings -- can still be edited as usual.
 
@@ -325,7 +343,7 @@ Their web address is fixed as well. When you open one of these pages, the **Page
 
 Accidentally deleted a page? You may be able to bring it back.
 
-1. In the **Pages** list, click **Filters** and set **Status** to **Trash**. The page title changes to **Pages — Trash**. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Pages — Trash" is the page title exactly as the app shows it -->
+1. In the **Pages** list, click **Filters** and set **Status** to **Trash**. The page title changes to **Pages · Trash**. <!-- qc-ignore: seeded-copy-tells until 2027-06-30 owner marketing — "Pages · Trash" is the page title exactly as the app shows it -->
 2. Find the page you want to restore.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The page returns to your page list.

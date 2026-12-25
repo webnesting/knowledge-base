@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-24 8:16am
+**Last verified:** 2026-12-25 1:05am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -194,7 +194,7 @@ Separately from the roles you create, every workspace member has one of three me
 When you receive a workspace invitation:
 - Click **Accept Invitation** in the email. The page says which workspace invites you.
 - **New to WebNesting?** The link opens account creation with your email already filled in — the invitation is tied to that address, so leave it as it is. Enter your name and a password, then confirm your email from the message we send you. Once it's confirmed, you're in the workspace with the roles assigned to you.
-- **Already have an account?** Select **Sign In** on that page. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
+- **Already have an account?** The page says **Join** and the name of the workspace. Select **Sign In** there. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
 - If you decline, the invitation is removed and you will not have access.
 - **The link no longer works?** An invitation ends after 7 days, after you used it, or when somebody takes it back. The page then says that it ended. Ask the person who invited you to send it again.
 
@@ -337,12 +337,21 @@ Teams group teammates so work can be routed to the right people — a ticket or 
 ![The Teams page with a list of teams, their member counts and a menu on each row](../images/dashboard/team-and-permissions-teams.png)
 
 - **Add a team** — click **+ Add Team**. To add one inside an existing team, open that team's **⋮** menu and choose **Add Sub-Team**.
+- **See the sub-teams** — a team with teams inside it has a small button with their number after its name. Click it to open or close them.
 - **Put teams in order** — drag a team by its grip (**⋮⋮** on the left of the row) up or down. The order you set is the order teams appear everywhere.
 - **Move a team inside another** — drag it to the right to place it inside the team above it, or to the left to move it back out.
 - **Prefer not to drag?** **Move Up** and **Move Down** in a team's **⋮** menu move it one place. On a keyboard, go to the grip and press the arrow keys: up and down change the place, right and left move the team inside another one or back out.
 - **From a team's own page** — open a team and change its **Parent team**, then click **Save Changes**.
 
 Every change saves right away. A team can't be placed inside itself or one of its own sub-teams.
+
+### Who sees each other's capacity
+
+In [Capacity](tasks-and-projects.md#capacity), a member sees only their own hours. To let a whole team see each other's hours, open the team, tick **Everyone in this team can see each other’s capacity** and click **Save Changes**. It is off for every team until somebody turns it on. The workspace owner and the heads of a team see its members either way.
+
+**Who can change this.** Only a head of the team, a head of a team above it, or a workspace owner can change this setting and choose the heads. For everybody else these controls are off and say whom to ask. In a new team you can make yourself the head, but nobody else. If the new team stands under a team that you lead, you can also choose other heads.
+
+A change to a team can never show you the capacity of more people. If you see "This change would show you the capacity of more people", ask a workspace owner to make it. For example, a head asks an owner to add a new person to the team.
 
 ---
 

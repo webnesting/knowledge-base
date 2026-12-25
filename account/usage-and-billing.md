@@ -63,6 +63,16 @@ A module that is turned off is **read-only**. It frees its slots at once. Your r
 
 A feature that your plan does not include has its own monthly add-on price. Open the **Cost Calculator** on the **Billing** page to see the price of each. A feature add-on is only a price. It adds no tickets, emails, tasks or requests. The plan sets those amounts.
 
+### Examples of features outside your plan
+
+In some places, a feature that your plan does not include shows as an **Example**. The content in it is pale and not real. Only people who can change the plan see examples. Everyone else sees nothing there.
+
+An example never replaces your own data. If you move to a smaller plan, the linked tasks you already have stay on the page for everyone to read. You cannot add, change or remove them there until your plan includes Linked Tasks again.
+
+- **To see what the feature does and costs,** click the example. A small window opens with the price and the ways to get the feature.
+- **To hide an example,** select **Hide** next to **Example**. It is then hidden for you everywhere, and other people still see theirs. A note appears with **Undo** and **Hide All Examples**.
+- **To bring the examples back,** open **Profile** in your account and turn on **Show examples of features outside my plan**. Then select **Save Changes**.
+
 ### What each plan includes
 
 A plan can include features that a smaller plan does not. A feature you add alone costs the add-on price. It stops costing anything once your plan includes it.
@@ -111,7 +121,7 @@ The **Cost Calculator** tab on the **Billing** page has the same plans and modul
 
 ### Deleting a website that is not live yet
 
-You can delete a website that is not live, such as one you are still building. A live website has no **Delete Website** button. Take it offline first.
+You can delete a website that is not live, such as one you are still building. A live website has no **Delete Website** button, also not while it is live until a set date. Take it offline first.
 
 > **Warning:** Deleting a website deletes everything in it: its pages, modules, media and records. You cannot undo this. Its address stops working, and no one in your workspace can open it again.
 
@@ -121,6 +131,8 @@ You can delete a website that is not live, such as one you are still building. A
 4. Read the warning in the window that opens.
 5. Type the website's name exactly as the window shows it.
 6. Select the red **Delete Website** button. It works only after the name matches.
+
+You can also start on the **Sites** page: open the **⋮** menu on the website's card and select **Delete**.
 
 The website leaves your workspace at once, and its files are deleted in the background. To keep the website, select **Cancel** instead.
 
@@ -185,7 +197,7 @@ You can cancel a paid Marketing, Helpdesk, Tasks or API plan on the **Billing** 
 - **Until the end of the month:** The product and its add-ons keep working as before.
 - **On the 1st:** The plan and its add-ons end. Your renewal has no charge for them. The product turns off, and its data stays saved for 30 days, then we delete it. Tasks moves to its Free plan and stays on.
 - **Cancel on the 1st:** If you cancel on the 1st before that day's renewal, the plan ends that day and we do not charge a new month. If the renewal already charged that month, the plan runs through it and ends on the next 1st. The window names the right day.
-- **Tasks on the Free plan:** We delete nothing. Free has 1 project and 20 active tasks. Over those limits, you keep everything but cannot add more. The paid features turn off, and some saved items are hidden, such as the activity log, dependencies and milestones.
+- **Tasks on the Free plan:** We delete nothing. Free has 1 project and 20 active tasks. Over those limits, you keep everything but cannot add more. The paid features turn off, and some saved items are hidden, such as the activity log and milestones. Linked tasks stay visible, but only to read.
 - **Use past the allowance:** For a product that charges for use past its allowance, use before the end day can still be on a later bill. The window and the email say so.
 - **A yearly plan:** You can cancel it at any time. It ends at the end of the year you paid for, and **Cancel Plan** refunds nothing for the rest of that year. The one exception is a cancel after a price rise, below. About 3 weeks before the next year starts, we email everyone with billing rights. The email names the plan, the amount, the renewal day and how to cancel.
 - **A plan with a failed payment:** If the renewal payment failed, the plan ends at once and the product turns off then. You owe nothing for that unpaid month, and we do not try the card again for it. It works the same when you end the plan or an add-on in **Settings** > **Products**, or with **Take Offline**. If the unpaid bill also has other plans, you still owe those.
@@ -490,7 +502,7 @@ When an invoice is outstanding, a banner at the top of the **Billing** page name
 
 Sometimes your bank asks you to confirm a payment from your saved card. Then the window says so and does not ask for your card again. Select **Pay**, and confirm the payment in your bank's window. If your bank does not confirm it, or declines the card, the window names that card. Choose another one to pay the same invoice.
 
-**If you change your mind.** Suppose you start to buy a plan or credits and leave before you pay. Billing then says what the unpaid invoice is for. Select **Pay** to finish, or **Cancel This Purchase** to drop it. After a cancel you owe nothing, and nothing turns on. If your bank is still working on the payment, wait for its answer first. An invoice for plans that you already use cannot be cancelled this way.
+**If you change your mind.** Suppose you start to buy a plan or credits and leave before you pay. A window named **Purchase Not Paid** then shows what you were buying, the amount, and the card that pays. Select **Pay** to finish, or **Cancel This Purchase** to drop it. After a cancel you owe nothing, and nothing turns on. If you close the window, the invoice stays open. For a plan, the **Billing** page then shows the same two buttons at the top. If your bank is still working on the payment, wait for its answer first. An invoice for plans that you already use cannot be cancelled this way.
 
 If you have more than one unpaid invoice, the banner shows the total and the button says **Pay All Now**. One payment then pays them all.
 

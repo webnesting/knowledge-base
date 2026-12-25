@@ -1,6 +1,6 @@
 # Import records or copy them to another site
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-25 3:05am
 
 Two buttons save you typing. **Import** adds many records at once from a spreadsheet. **Also Publish On** copies one record to another site in your workspace.
 
@@ -12,7 +12,7 @@ Use it when your questions, events or articles already live in a spreadsheet.
 2. Open the list of records, for example **FAQs**.
 3. Click **Import**.
 4. Click **Choose CSV File** and pick your file.
-5. Check which field each column fills. We guess where we can. Pick **Do not import** for a column you do not need.
+5. Check which field each column fills. We guess where we can. Pick **Do not import** for a column you do not need. For a choice field with **More than one answer**, put a comma between the answers in the cell.
 6. Click **Continue**. The first 20 rows show as they will import, and nothing is saved yet.
 7. Click **Import**.
 

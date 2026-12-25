@@ -12,8 +12,8 @@ A real person sends the first answer to each new request within one business day
 
 Each of these reaches the same Support team, and the one-business-day promise applies to all four.
 
-- **Talk to a Person.** Select the **⋮** menu in the top bar, then **Talk to a Person…**. Write your message and select **Send**. It goes to Support with the workspace you have open, so you do not need to say which one.
-- **Send Feedback.** Select the **⋮** menu, then **Send Feedback…**. Use it when something is broken or you have an idea. Pick what the message is about before you send it.
+- **Talk to a Person.** Select the **⋮** menu in the top bar, then **Talk to a Person**. Write your message and select **Send**. It goes to Support with the workspace you have open, so you do not need to say which one.
+- **Send Feedback.** Select the **⋮** menu, then **Send Feedback**. Use it when something is broken or you have an idea. Pick what the message is about before you send it.
 - **Email.** Write to support@webnesting.com from the email address on your account, so Support can find your account.
 - **The contact form.** Use the form on the contact page of webnesting.com.
 
@@ -47,7 +47,7 @@ We do not promise a time to fix a problem, or a particular result. We have no li
 
 1. Say what you were trying to do.
 2. Say what happened instead. Copy any message you saw on the screen.
-3. Name your workspace and the page you were on. **Talk to a Person…** adds the workspace for you.
+3. Name your workspace and the page you were on. **Talk to a Person** adds the workspace for you.
 4. Add a screenshot if you can.
 5. For a billing question, give the invoice number. See [Asking for a refund](asking-for-a-refund.md).
 

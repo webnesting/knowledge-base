@@ -196,6 +196,8 @@ Type `{{` and a space in a text to pick a value. Type a word, such as "phone", t
 
 To give everyone else a word, add `or`: `Hi {{ user.first_name or "friend" }}` shows "Hi Ada" to Ada and "Hi friend" to a visitor who is not signed in.
 
+While you type, you see the code of the value. Click outside the text, and you see the value itself. When there is no value yet, you see its name in a small blue label, such as **First name**. Visitors never see that label.
+
 The same works in a form field. Put the value in a field's starting text or its hint text (the placeholder), and a signed-in visitor sees their own name or email there. It works in the browser tab title and the page description too, so a tab can read "Welcome, Ada". Search engines and visitors who are not signed in get the word after `or`.
 
 Emails, titles in search results and site settings always show the word after `or`.
@@ -224,6 +226,8 @@ You can undo any content change by pressing Ctrl+Z (Cmd+Z on Mac).
 2. Click **Choose image(s)** (the picture icon) in that toolbar. The **media picker** opens and shows your files.
 3. Choose an image from your library, or upload a new one.
 4. The image on your page updates at once.
+
+The settings of the image start with **Picture**, which shows the name of the file. Click the **X** beside the name to take the image off the page. **Undo** brings it back.
 
 ![The Settings panel for a selected image, with the Choose image(s) button in its toolbar ringed](../images/website-builder/editing-content-image-settings.png)
 
@@ -451,7 +455,7 @@ Use the **Video** component:
 
 1. Add a **Video** from the **Media** group in the **Add** panel.
 2. In its settings, under **Video file**, pick a video from **My Media**, or upload one there. A video can be up to 100 MB.
-3. Pick a **Shape**. Under **More options**, pick a **Cover image** if you want one.
+3. Under **Video file**, add a **Cover image** if you want one. Then pick a **Shape**.
 
 To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image**. The address of a YouTube or Vimeo page does not work there.
 

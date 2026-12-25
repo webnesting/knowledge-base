@@ -24,7 +24,7 @@ The panel shows your pages organized into groups. Your main site pages are under
 A page can show a mark after its name:
 
 - A house: this is your home page.
-- An eye with a line through it: this page is hidden from search engines. Its **Show on search engines** setting is No, or the page is locked.
+- An eye with a line through it: this page is hidden from search engines. Its **Show on Search Engines** setting is No, or the page is locked.
 - **Draft**: this page was never published, so visitors cannot see it.
 
 To find a page, type part of its name or address in **Search pages** at the top of the panel.
@@ -250,17 +250,17 @@ Each page has its own SEO settings that help search engines understand and displ
 
 ### Available SEO fields
 
-- **Show on search engines**: Choose **Yes** to let search engines find and list this page, or **No** to hide it. A new page starts on **Yes**. A hidden page, or a page with a password, stays out of your sitemap and asks search engines not to list it. Visitors can still open it with its link.
+- **Show on Search Engines**: Choose **Yes** to let search engines find and list this page, or **No** to hide it. A new page starts on **Yes**. A hidden page, or a page with a password, stays out of your sitemap and asks search engines not to list it. Visitors can still open it with its link.
 - **SEO Title**: The title in search results and browser tabs. Leave it empty and the page uses its own title followed by your site name, such as "Our Menu | Acme Bakery". The home page, and a page titled like your site, use the **Title** from your site's SEO defaults. The empty box shows the title the page will use.
 - **SEO Author**: The name search engines read as this page's author, such as the writer of an article. Most pages leave it empty.
 - **SEO Description**: A short summary of the page that appears below the title in search results. Keep it under 160 characters for best results. Leave it empty and an article, event or product page uses its own text. Every other page uses the first paragraph of its text, cut to about 155 characters at a whole word. A page with no paragraph uses the **Description** from your site's SEO defaults. The empty box shows the description the page will use.
 - **SEO Keywords**: Comma-separated words about the page. Google and Bing ignore them today, so most pages leave this blank.
 - **Share Image**: The picture shown when someone shares this page on social media. Leave it empty and an article, event or product page uses its own picture. Every other page uses the image from your site's SEO defaults. If you have no default image either, a shared link shows text only.
-- **Search result link (canonical)**: Leave it empty for most pages. When this page repeats another page, add that page's full address and search engines list that page instead. See [Setting a canonical link](seo-best-practices.md#setting-a-canonical-link).
+- **Search Result Link (Canonical)**: Leave it empty for most pages. When this page repeats another page, add that page's full address and search engines list that page instead. See [Setting a canonical link](seo-best-practices.md#setting-a-canonical-link).
 
 Under these fields, the page editor shows **How it looks in Google** and **How it looks when shared**. Both update as you type.
 
-![The SEO group in Page settings with the Show on search engines choice ringed](../images/website-builder/page-management-seo-fields.png)
+![The SEO group in Page settings with the Show on Search Engines choice ringed](../images/website-builder/page-management-seo-fields.png)
 
 > **Tip:** The SEO description is what people see in Google or other search engines before they click on your link. Write a clear, inviting summary that tells visitors what the page is about.
 

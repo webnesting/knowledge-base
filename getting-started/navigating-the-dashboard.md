@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-24 10:00am
+**Last verified:** 2026-12-25 12:40am
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace -- see the **Workspaces** card in your account portal.)
 
@@ -26,19 +26,19 @@ Here are the types of widgets you may see on your home screen:
 - **Activity Log** -- The latest changes made on your site
 - **Analytics**: Pageviews, visitors, average duration and bounce rate. See [Analytics and reports](../dashboard/analytics.md).
 
-Each widget shows only what your role allows. If your role does not include a widget's information, the widget shows a lock and a short message instead. A workspace admin can turn it on under **Roles**. In **Site Stats**, you see only the counts your role allows.
+Each widget shows only what your role allows. If your role does not include a widget's information, the widget is not on your dashboard and not in **Add Widget**. A workspace admin can turn it on under **Roles**. The widget is then back in its place. In **Site Stats**, you see only the counts your role allows.
 
 ### Customizing your dashboard
 
 You can personalize which widgets appear and how they are arranged:
 
-1. **Add widgets**: select **+ Add Widget** to browse every available widget (**Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics** and **Forms**) and add one to your dashboard. When the Store module is on, the list also has **E-commerce Overview**, **Top Products** and **Orders**. On your workspace dashboard, widgets marked **Per site** start with the numbers of all your sites. To see one site, pick it in the menu with the globe at the top of the widget. While your site is not live, the list also has **First Steps**. Anything you remove can always be added back from the same list.
-2. **Remove widgets** -- Each widget has options to remove it if you do not need it.
+1. **Add widgets**: select **+ Add Widget**, pick a category, then pick a widget. Or type in the search to look through all categories. You can add **Site Stats**, **Quick Actions**, **Site Health**, **Recent Pages**, **Activity Log**, **Storage Usage**, **Conversions**, **Analytics** and **Forms**. When the Store module is on, you can also add **E-commerce Overview**, **Top Products** and **Orders**. On your workspace dashboard, widgets marked **Per Site** start with the numbers of all your sites. To see one site, pick it in the menu with the globe at the top of the widget. While your site is not live, you can also add **First Steps**. You can always add back what you remove.
+2. **Remove widgets** -- Open the menu of a widget and choose **Delete Widget**. Only the widget goes. The data it shows stays. To bring it back at once, select **Undo** in the message.
 3. **Rearrange widgets** -- Drag and drop widgets to put them in the order that works best for you.
 4. **Resize widgets** -- Some widgets can be made wider or narrower to fit your preference.
 5. **Widget settings** -- Some widgets have a settings option that lets you adjust what they display (for example, how many items to show in a list).
 
-> **Tip:** Select **Reset Layout** at the bottom of the screen to go back to the default layout and start fresh.
+> **Tip:** Select **Reset Layout** at the bottom of the screen to go back to the default layout and start fresh. Select **Undo** in the message to get your own layout back.
 
 ---
 
@@ -69,9 +69,9 @@ The toolbar runs across the top of every page. It holds the controls you reach f
 
 - **Files** -- Opens **Files**, where you can browse everything your workspace stores.
 - **Notification bell** -- Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number. You choose what comes up under **For You** in your account, under [Notifications](../account/your-account-portal.md#notifications).
-- **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback…**, **Documentation** and **Talk to a Person…**. **Talk to a Person…** opens a message box that goes to our Support team. A person answers within one business day.
+- **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback**, **Documentation** and **Talk to a Person**. **Talk to a Person** opens a message box that goes to our Support team. A person answers within one business day.
 
-![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback…, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)
+![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)
 - **Your avatar** -- Opens a menu with **Manage Account**, an out-of-office setting, a **Dark Mode** switch, the language choice and **Sign Out**.
 
 > **Tip:** Dark mode lives in the avatar menu on the far right. It is not just a style preference -- if you work in a dimly lit room, dark mode can be easier on your eyes. Your choice is remembered.
@@ -159,7 +159,7 @@ The Settings section is where you configure how your site works and looks. Setti
 
 ![The Site Settings page with the groups Your site, Legal, Appearance and Content](../images/getting-started/navigating-site-settings.png)
 
-The **Site Settings** menu in the site menu also holds **API**, **Database Tables**, **Languages** (once you turn on the Language module), **Modules**, **Site Settings**, **URLs and Redirects** and **Integrations**. You see only the ones your role allows.
+The **Site Settings** menu in the site menu also holds **API**, **Custom Fields**, **Languages** (once you turn on the Language module), **Modules**, **Site Settings**, **URLs and Redirects** and **Integrations**. You see only the ones your role allows.
 
 To change a setting:
 
@@ -270,6 +270,17 @@ Moving between sections is straightforward:
 1. Click any item in the **left sidebar** to go to that section.
 2. If a section has sub-items (shown by a small arrow), click the section name to expand it, then click the specific item you want.
 3. To go back to your workspace home, click the **WebNesting logo** at the top left of the toolbar. To go back to a site's dashboard, open its site menu and select the site name at the top.
+
+### Working with a list
+
+Pages, contacts, tickets, teams and most other things show in the same kind of list.
+
+- **See all columns.** A list with many columns scrolls sideways in its own box. On a phone, swipe the list. The column names stay at the top while you scroll down.
+- **Choose the columns.** Where a list has a **gear** at the end of its header row, use it to pick and reorder the columns.
+- **Act on one row.** Open the **⋮** menu at the end of the row.
+- **Act on several rows.** Point at a row and tick the checkbox that shows at its start. On a phone or tablet the checkboxes always show. Not every list has them, and you only see them if your role can change something in the list. A bar opens at the bottom of the page with what you can do. **Clear Selection** at its end closes it.
+- **Edit several rows at once.** Tick them and click **Edit All Fields**. A panel opens with the fields they share. **Mixed** means that they differ. Only the fields you change are saved. Empty a field that said **Mixed** and it stays as it is on each row. If something can't be saved, a message says how many did not change, and those rows stay ticked. Tasks, tickets, contacts and most content lists have this.
+- **Open the items under a row.** A page with sub-pages, or a team with sub-teams, has a small button with the number of them after its name. Click it to open or close them.
 
 You can also navigate using any links within the page content. For example, clicking a page name in the Pages section will open that page's settings.
 

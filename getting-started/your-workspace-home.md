@@ -1,6 +1,6 @@
 # Your workspace home
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-24 11:46pm
 
 Your workspace home shows the numbers you check most, on one screen. If your workspace has Marketing, Helpdesk and Tasks turned on, you can see your email results, your open tickets and your own tasks without opening each area. This guide shows a short daily routine that stays inside WebNesting.
 
@@ -30,11 +30,13 @@ Under the title, a row of chips shows your member and site counts and the produc
 
 The Marketing, Helpdesk and My Work cards appear only when that product is turned on for the workspace. Other cards are not on by default: click **Add Widget** to add one. These include Team Workload, Team Inbox, Team Activity, Contacts Growth, Usage and Cost, Website Bandwidth, Email Reputation, API Usage, Media Library and Workspace Activity. You see one only if you have permission to see its data. For example, Usage and Cost needs permission to see **Billing**.
 
-Cards marked **Per site** start on all your sites. Pick one site in the card's settings.
+**Add Widget** shows categories first, such as **Team** or **Email**. Pick one to see its cards, or type in the search to look through all of them.
 
-To change what shows, click **Add Widget** or **Reset Layout** at the bottom of the screen.
+Cards marked **Per Site** start on all your sites. Pick one site in the menu at the top of the card.
 
-![The Add a widget window listing the cards you can add, from Workspace Overview to Contacts Growth](../images/getting-started/workspace-home-add-widget.png)
+To change what shows, click **Add Widget** or **Reset Layout** at the bottom of the screen. If you remove every card, both buttons are in the middle of the page.
+
+![The Add a Widget window with its categories, from Workspace to Tasks](../images/getting-started/workspace-home-add-widget.png)
 
 ---
 

@@ -61,12 +61,13 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub — one page for all your connected apps |
 | [Send events with webhooks](dashboard/send-events-to-your-own-address-with-webhooks.md) | Send a signed message to your own address when a contact, invoice or page changes |
 | [Connecting an AI tool](dashboard/connecting-ai-tools.md) | Connect Claude, ChatGPT, Cursor, or another AI assistant to your workspace |
+| [Connecting your email](dashboard/connecting-your-email.md) | Bring customer email into the Helpdesk, and send replies and campaigns from your own address |
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
 | [Marketing automations](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
-| [Database tables](dashboard/database-management.md) | Create custom content structures with tables, columns, and relationships |
-| [Workspace data tables](dashboard/workspace-data-tables.md) | Add your own fields to workspace tables, create your own, and organize them into groups |
+| [Custom fields of a website](dashboard/database-management.md) | Add your own fields to a website, make your own tables, and link them |
+| [Custom fields of your workspace](dashboard/workspace-data-tables.md) | Add your own fields to contacts, companies, tickets, projects and tasks, and make your own tables |
 
 ## Website builder
 

@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-22 10:26pm
+**Last verified:** 2026-12-24 11:46pm
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -106,7 +106,7 @@ When you create a workspace, the **Create Workspace** page has a **Promotion cod
 - If you entered a code when you signed up, a notice names the code and what it gives you. It is applied to this workspace when you create it.
 - To add a code for this workspace, select **Have a code?** (or **Have another code?**), type the code and select **Check Code**. You see what it gives you. The code is applied when you select **Create Workspace**.
 
-The workspace address fills itself in from the name. It can have up to 45 characters, so a very long name gets a shorter address.
+The workspace address fills itself in from the name. It can have up to 45 characters, so a very long name gets a shorter address. A name can have up to 255 characters. The form tells you when a name is too long.
 
 After the workspace is ready, a message names each code that was applied.
 

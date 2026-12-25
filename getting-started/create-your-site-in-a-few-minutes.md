@@ -1,33 +1,31 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-24 9:54am
+**Last verified:** 2026-12-24 11:46pm
 
-When you pick **Answer a few questions**, WebNesting asks about your business and builds the site from your answers. The site gets a look, a logo, colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
+WebNesting builds your site from a few choices: its name, your logo, your kind of business and a theme. The site gets a look, your logo and its colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
 ---
 
-## Before you start
+## Give your site its details
 
 1. Select **Sites** in the left icon rail, then **+ New Site**.
-2. In **Site name**, type a name. Check **Site address** and **Site language**.
-3. Under **How do you want to start?**, select **Answer a few questions**.
-
-A logo file helps but you do not need one. You can make a logo in the steps below.
+2. In **Site name**, type the name of your business. It appears in your site's header.
+3. Check **Site address** and **Site language**. If the address is taken, select the link under it to use a free one.
+4. Under **Logo**, select **Upload Your Logo** and choose a PNG, JPG, WebP or SVG file. Or select **Make One** (see [Make a logo](#make-a-logo)). No logo yet? Leave it empty and add one later.
+5. Select **Next**.
 
 ---
 
-## Answer the questions
+## Pick your look
 
-The top of each screen says which question you are on, such as "Question 3 of 6". Every question has **Skip**, and **Back** returns to the one before. The count can change by one after you pick a kind of site. The last question only shows for kinds of site that have suggestions.
+1. Keep **Start from a theme**.
+2. Under **Site type**, pick your kind of business, such as Restaurant or cafe. Themes made for it come first. Each theme now opens as that kind of site.
+3. Click a theme to see it as a live site. Try another theme, a page background, light or dark, and the phone view from the menus at the top.
+4. Select **Use This Theme** on the one you like.
+5. Under **What your site starts with**, keep **Starter pages**. The card names the pages that fit your kind of business.
+6. Look at the products under it, if there are any. Each one is off. Nothing is added or charged until your site is ready and you say yes to its price.
 
-1. **What kind of site is it?** Pick the card that fits, such as a restaurant, a photographer or a blog. Pick **Something else** if none fits. WebNesting then uses a plain starting point.
-2. **What is your business called?** The name appears in your header and in the preview.
-3. **Do you have a logo?** Select **Upload Your Logo** and choose a PNG, JPG, WebP or SVG file. Or select **Make One** (see the next section). WebNesting picks colors that match your logo.
-4. **Which pages do you need?** WebNesting ticks the pages that fit your kind of site. Untick any you do not want. Your home page is always there.
-5. **Which look do you like?** You see up to four looks, each drawn with your name and logo. A look says "Uses the colors of your logo" when your logo reads well on it. Otherwise it says it keeps its own colors. Select a card to pick that look.
-6. **Want to add anything?** This lists products that fit your kind of site, with their monthly price. Each one is off. Nothing is added or charged until your site is ready and you say yes to its price.
-
-The last screen says "That is all. Create your site when you are ready."
+A line under the themes says whether the theme uses your logo's colors. When they do not read well on it, the theme keeps its own.
 
 ---
 
@@ -55,9 +53,9 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 
 ## What you get
 
-- The header shows the same name, logo, colors and menu you saw in the preview.
+- The header shows your site's name, your logo and a menu of its pages.
 - Your logo's tab icon shows on the browser tab.
-- The pages you kept are ready to edit.
+- The pages for your kind of business are ready to edit.
 - Products you did not turn on stay off.
 
 Until you publish, your site's **Dashboard** starts with the **First Steps** widget. It has three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. You can move, resize or remove it like any other widget. To get it back, select **+ Add Widget**. It leaves by itself when the site goes live.
@@ -76,5 +74,5 @@ After the site goes live, the **Site Health** widget lists what your site still 
 
 ## Where to go next
 
-- [Setting up your site](setting-up-your-site.md) covers the other ways to start.
+- [Setting up your site](setting-up-your-site.md) explains each choice, and how to build your site with your own AI.
 - [Quick start guide](quick-start-guide.md) shows your first edits.

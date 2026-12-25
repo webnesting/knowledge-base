@@ -1,6 +1,6 @@
 # Moving a site to someone else
 
-**Last verified:** 2026-11-15 11:36am
+**Last verified:** 2026-12-25 2:07am
 
 This guide shows the ways to hand a site to another person or business. A site stays in the workspace where you created it. The app has no button that moves one site to a different workspace.
 
@@ -42,14 +42,14 @@ See [Team and permissions](../dashboard/team-and-permissions.md).
 
 ## Transfer the whole workspace
 
-1. Email Support at support@webnesting.com from the email address on your account.
+1. Open **Settings** > **General**. Under **Danger Zone**, select **Talk to a Person**. You can also email support@webnesting.com from the email address on your account.
 2. Give the workspace name and the new owner's name and email address.
 3. Ask the new owner to create a WebNesting account first, and to verify their email address.
 4. Pay any outstanding invoice under **Plans & Billing**.
 
-**Settings** > **General** says transfers are not available in the app yet: contact Support and they take care of it with you.
+You cannot transfer a workspace in the app yet. Support takes care of it with you.
 
-![The General settings page with the note that a transfer goes through Support](../images/account/account-closing-danger-zone.png)
+![The Danger Zone section on the General settings page, which says to contact Support](../images/account/account-closing-danger-zone.png)
 
 The workspace owner pays the workspace's bill. After a transfer, the new owner should check **Plans & Billing** > **Payment Methods** and **Settings**, where **Billing email** and **Billing name** are kept.
 

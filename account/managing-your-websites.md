@@ -27,7 +27,7 @@ A site that is built but not live yet has the status **Building**. Its card has 
 
 A site that is not live yet also has **Share** in the **⋮** menu in the top corner of its card. It makes a link, good for 30 days, that lets anyone see the site before it is live. Choose **Copy Link** when the link appears, because the page shows it only once. A site can have 5 links at a time, and **Turn Off** ends a link at once. Anyone who opens a link that is turned off or past its 30 days sees a page that says so and asks them to get a new link from you.
 
-To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. Until then the card says "Live until" with the date (or that visitors see your Coming Soon page, if you chose that) and why the site goes offline, and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
+To take a live site offline, open the **⋮** menu in the top corner of its card and choose **Take Offline**. The site stays live, and you pay for its plan, to the end of the month. It comes off the web on the 1st. A plan you paid for a year ahead stays live to the end of that year, and nothing more is billed. You can also do it in the site itself: open **Site Settings**, then **Site Configuration**, and select **Take Whole Site Offline** under **Visibility**. Until then the card says "Live until" with the date (or that visitors see your Coming Soon page, if you chose that) and why the site goes offline, and **Keep It Live** undoes the change. Its extra module slots stop billing on the 1st too. Nothing is deleted.
 
 ![The Sites page with a card for each site and the Manage Site button highlighted](../images/getting-started/sites-list-manage-site.png)
 
@@ -73,13 +73,14 @@ Open the site with **Manage Site**, then open **Site Settings** > **Site Setting
 
 You can delete a website that is not live and has no plan or add-on. You need permission to manage websites.
 
-1. Open **Settings** > **Products**.
-2. Select the website's row to open it.
-3. Select **Delete Website**.
-4. Enter the website's name exactly as the window shows it.
-5. Select the red **Delete Website** button.
+1. Open the **Sites** page.
+2. Open the **⋮** menu in the top corner of the website's card and select **Delete**.
+3. Enter the website's name exactly as the window shows it.
+4. Select the red **Delete Website** button.
 
-A live website has no **Delete Website** button: take it offline first. A website with a plan or add-on: cancel the plan first. The **Sites** page has no delete button.
+You can also do it in **Settings** > **Products**: select the website's row, then **Delete Website**.
+
+A live website cannot be deleted, also not while it is live until a set date: take it offline first. A website with a plan or add-on: cancel the plan first.
 
 **Warning:** Deleting a website removes all of its content, pages, images, and settings permanently. This action cannot be undone. Free stock photos the website added stay in **Files**, because your other websites can show them too. Download anything you want to keep first. For form submissions, use the CSV export on each form's **Submissions** tab. For a module's content, use **Download a copy** on its card under **Site Settings** > **Modules**.
 

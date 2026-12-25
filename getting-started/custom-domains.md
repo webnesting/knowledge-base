@@ -1,10 +1,10 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-24 10:10am
+**Last verified:** 2026-12-24 11:33pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
-> **This guide is for your WEBSITE domain only**: the address visitors type to reach your site. Setting up your domain for **email** (so support tickets arrive at `support@example.com` or marketing campaigns send from your domain) is a separate flow with different DNS records. See the [Email Setup section in the Helpdesk guide](../dashboard/helpdesk.md#connecting-your-email) for the email side. You can use the same domain for both. They don't conflict with each other.
+> **This guide is for your WEBSITE domain only**: the address visitors type to reach your site. Setting up your domain for **email** (so support tickets arrive at `support@example.com` or marketing campaigns send from your domain) is a separate flow with different DNS records. See [Connecting your email](../dashboard/connecting-your-email.md) for the email side. You can use the same domain for both. They don't conflict with each other.
 
 ---
 

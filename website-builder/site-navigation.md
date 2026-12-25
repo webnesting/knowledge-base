@@ -186,7 +186,7 @@ Each top item that has pages under it now opens a panel. An item with no pages u
 
 On the menu's bar, click an item under **Open on the page**. The builder opens that item's panel, and **What opens** shows what the panel holds:
 
-- **Its pages**: the item's pages, in columns. This is where every item starts. A page whose **Menu look** is **Promo card in a mega menu** shows as a card beside the columns ([Layouts and structure](layouts-and-structure.md)).
+- **Its pages**: the item's pages, in columns. This is where every item starts. A page whose **Menu Look** is **Promo card in a mega menu** shows as a card beside the columns ([Layouts and structure](layouts-and-structure.md)).
 - **A menu panel**: one of your menu panels. Pick it in **What opens**, and the menu shows that panel instead of the pages. Only menu panels are listed here. A synced section is not.
 - **+ New Panel**: makes a new menu panel named after the item (for example "Services menu panel") with three columns, picks it for the item, and opens it. In the menu panel's **Settings**, **Columns** picks two, three or four columns.
 

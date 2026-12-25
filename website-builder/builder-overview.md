@@ -61,8 +61,9 @@ The toolbar along the top of the screen holds your main controls:
 - **Canvas View** -- Toggle the multi-page pan-and-zoom canvas
 
 **In the middle:**
-- **Device buttons** -- Mobile, Tablet, Laptop, Desktop, and Auto, for previewing your page at different widths
+- **View in Dark Mode** and **View in Light Mode** (a moon or a sun): shows the page you build in the other mode. This changes only your own view. Your visitors see no difference, and nothing is saved. You see this button when your site can be both light and dark. If your site always uses one mode, the button is not there
 - **Preview motion**: Plays the animations that repeat, which the builder holds still while you edit (see [See it in the builder](animations-and-interactions.md#see-it-in-the-builder))
+- **Device buttons** -- Mobile, Tablet, Laptop, Desktop, and Auto, for previewing your page at different widths
 - **Breakpoint picker** and a custom width box, for finer control
 
 **On the right:**
@@ -75,7 +76,7 @@ The toolbar along the top of the screen holds your main controls:
 The toolbar always stays on one line. When the builder has less room, some tools move into the **More** button (three dots), just left of **Publish**:
 
 - **On a smaller laptop screen**, with side panels open, the save status shows only its cloud icon. Point at it to read the status. **Preview motion** and **Manage breakpoints** move into **More**.
-- **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in words, such as **Every screen size**. **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**. **Edit mode**, **Add section** and **Canvas View** stay in the toolbar. When space is tight, the edit mode becomes one button with a menu, and **Canvas View** moves into **More**.
+- **On a tablet**, the device buttons become one button that shows the current device. Tap it to pick another. **Editing for** stays in the toolbar and shows its size in words, such as **Every screen size**. The light and dark button, **Preview motion**, **Manage breakpoints**, the width box and the zoom controls move into **More**. **Edit mode**, **Add section** and **Canvas View** stay in the toolbar. When space is tight, the edit mode becomes one button with a menu, and **Canvas View** moves into **More**.
 - **On a phone**, the toolbar shows the edit mode (one button with a menu), **Undo**, **Redo**, the device button, **Editing for**, **Preview**, **More** and **Publish**.
   - **More** also holds the save status, **Save draft** and who is editing with you. If a save fails, a red dot appears on **More**.
   - When the row does not fit, **Preview** moves into **More**, and then the device button.

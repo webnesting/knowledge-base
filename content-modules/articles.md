@@ -229,7 +229,7 @@ The article will be removed from your article list and will no longer appear on 
 
 Changed your mind? You can bring back deleted articles.
 
-1. In the **Article** list, select **Filters** and set **Status** to **Trash**. The page title changes to **Article — Trash**.
+1. In the **Article** list, select **Filters** and set **Status** to **Trash**. The page title changes to **Article · Trash**.
 2. Find the article you want to recover.
 3. Open the ⋮ menu on its row and choose **Restore**.
 4. The article returns to your article list.

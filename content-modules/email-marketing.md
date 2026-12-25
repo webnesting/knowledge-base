@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-24 4:41pm
+**Last verified:** 2026-12-25 12:40am
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -57,7 +57,7 @@ After enabling the product, the envelope icon in your workspace sidebar opens **
 - **Templates** -- Reusable email designs for campaigns and automations.
 - **Automations** -- Automated email workflows triggered by contact actions.
 - **Contacts** -- Everyone you can email.
-- **Settings** -- Your senders, email footer, email merge fields, and sign-up and sending limits.
+- **Settings** -- The company at the end of your emails, sign-ups, and who gets campaign notices.
 
 ![The Marketing Overview dashboard with the Marketing sidebar](../images/content-modules/email-marketing-overview.png)
 
@@ -92,9 +92,9 @@ Contacts are the heart of the Email Marketing module. Every person who signs up 
 
 ### Email status
 
-![The right column of a contact, with the Email marketing setting under Can we contact them?](../images/content-modules/email-marketing-contact-panel.png)
+![The right column of a contact, with the Email Marketing setting under Can we contact them?](../images/content-modules/email-marketing-contact-panel.png)
 
-Each contact has an email status. You see and change it under **Email marketing**, in the **Can we contact them?** section on the right of the contact's page:
+Each contact has an email status. You see and change it under **Email Marketing**, in the **Can we contact them?** section on the right of the contact's page:
 
 - **Subscribed** -- The contact receives your workspace-wide campaigns.
 - **Unsubscribed** -- The contact opted out, or marked one of your emails as spam. Campaigns skip them.
@@ -121,7 +121,7 @@ More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them)
 ### Editing a contact
 
 1. Click on any contact in your list to open their page.
-2. Change any field on the right side, or the **Email marketing** setting. Each change saves as soon as you make it.
+2. Change any field on the right side, or the **Email Marketing** setting. Each change saves as soon as you make it.
 
 ### Deleting a contact
 
@@ -129,7 +129,7 @@ More detail: [Contacts](../dashboard/contacts-management.md#can-we-contact-them)
 2. Tick the box on its row, then click **Delete** in the bar that appears. You can tick several contacts to remove them together.
 3. Confirm the deletion.
 
-WebNesting moves a deleted contact to the trash. You can restore it there for 30 days. After that, WebNesting erases it for good. When a person asks you to remove their data, open the contact and use **Erase for Good** instead. See [Erasing a Contact for Good](../dashboard/contacts-management.md#erasing-a-contact-for-good).
+WebNesting moves a deleted contact to the trash. You can restore it there for 90 days. After that, WebNesting erases it for good. When a person asks you to remove their data, open the contact and use **Erase for Good** instead. See [Erasing a Contact for Good](../dashboard/contacts-management.md#erasing-a-contact-for-good).
 
 ---
 
@@ -175,22 +175,23 @@ To write to a whole list, open the menu on its row and click **Email This List**
 
 Tags are labels you can attach to contacts to categorize them in flexible ways. Unlike lists (which are for sending emails to groups), tags are for organizing and filtering. A contact can have as many tags as you want.
 
-![The Tags page with the number of contacts for each tag](../images/content-modules/email-marketing-tags.png)
+![The Tags page with where each tag can be used and what has it](../images/content-modules/email-marketing-tags.png)
 
 Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follow Up Needed."
 
 ### Creating a tag
 
-1. Go to **Contacts → Tags**.
+1. Go to **Settings > Tags** in the menu of your workspace.
 2. Click **+ Add Tag**.
 3. Fill in the tag details:
    - **Name** (required) -- A short, descriptive label like "VIP" or "Newsletter Subscriber."
-   - **Color** (optional) -- It starts gray. Choose another color to make this tag easy to spot.
+   - **Color** (optional) -- It starts gray. Pick one of the six dots, or the **+** for any other color, to make this tag easy to spot.
+   - **Where it can be used** -- Every product is on. Turn one off to hide the tag from its menus.
 4. Click **Create Tag**.
 
 ### Using tags
 
-Tags are applied to contacts from the contact's page: pick a tag in **Add tag...** in the **Tags** section on the right. If your workspace has no tags yet, the section says so and links to the **Tags** page. Click the **×** on a tag to take it off the contact. The **Tags** page shows how many contacts have each tag.
+Tags are applied to contacts from the contact's page: pick a tag in **Add tag...** in the **Tags** section on the right. If your workspace has no tags yet, the section says so and links to the **Tags** page. Click the **×** on a tag to take it off the contact. The **Tags** page shows how many contacts, companies, tickets and tasks have each tag.
 
 > **Tip:** Tags and lists serve different purposes. Use **lists** to group contacts for email sends (like "Newsletter Subscribers"). Use **tags** for organizational labels (like "VIP" or "Attended Event"). A contact can be on multiple lists and have multiple tags at the same time.
 
@@ -204,16 +205,16 @@ For example, a real estate agent might add a "Property Interest" field. A fitnes
 
 ### Creating a custom field
 
-1. Go to **Contacts → Custom Fields**.
+1. Go to **Settings → Custom Fields** and click **Contacts**.
 2. Click **+ Add Field**.
-3. Fill in the field details:
-   - **Display Name** (required) -- The name people see on the form, like "Membership Level" or "Preferred Language."
-   - **Field Name** (required) -- Fills itself in from the display name. It uses lowercase letters, numbers and underscores, like `membership_level` or `address_2`.
-   - **Type** -- The kind of data this field stores, such as **Text**, **Number**, **Date**, **Checkbox** or **Dropdown**.
-   - **Required** -- Tick it when every contact must have this field filled in.
+3. Fill in the field:
+   - **Name** (required): What people see on the contact, like "Membership Level" or "Preferred Language."
+   - **Type**: The kind of answer this field holds, such as **Text**, **Number**, **Date**, **Checkbox** or **Dropdown**.
+   - **Choices** (for **Dropdown** and **Radio Buttons**): The values to pick from. Write one on each line.
+   - **Required**: Turn it on when a contact cannot be saved without this field.
 4. Click **Create Field**.
 
-To change or delete a field later, click its row (or press Enter on it) to open it.
+To change a field later, click it. To delete it, open the **⋮** menu on its row and choose **Delete Field**.
 
 ### How custom fields work
 
@@ -235,7 +236,7 @@ The Email Marketing product includes an **Email Signup** component that you can 
 4. Drag the component onto your page.
 5. Save your page.
 
-The signup form includes an email field and a subscribe button. Visitors enter their email, click subscribe, and they are added to your contact database and see your thank-you message. If you've turned on **Ask new subscribers to confirm by email** (see [Marketing Settings](#marketing-settings)), they're asked to check their email instead, and they start getting your marketing emails once they click the link in it. One address gets at most one of these emails an hour and three a day.
+The signup form includes an email field and a subscribe button. Visitors enter their email, click subscribe, and they are added to your contact database and see your thank-you message. If you've turned on **Ask them to confirm by email** (see [Sign-Ups](#sign-ups)), they're asked to check their email instead, and they start getting your marketing emails once they click the link in it. One address gets at most one of these emails an hour and three a day.
 
 A signup joins only the list your component shows, and it starts that list's automations. A person you deleted from Contacts can sign up again. With confirm by email on, they get the link, and their click brings the contact back. With it off, the contact comes back at once and keeps its opt-outs.
 
@@ -305,7 +306,7 @@ An email that is being sent or was sent can no longer be edited. Its page shows 
 Every email takes its look from one of your sites. Under **Looks like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
-- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are grayed out when you choose a picture for an email.
+- Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are gray and have a warning sign when you choose a picture for an email. Point at one, or tap it, to read why.
 - WebNesting stores most pictures as WebP, which some email apps, such as Outlook on Windows, cannot show. So an email uses a JPEG or PNG copy of each picture. A see-through picture stays see-through, and an animated GIF stays animated.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
@@ -351,7 +352,18 @@ An email can print details of each person, such as their first name.
 
 The **Subject** and **Preview Text** have the same **Insert Field** menu under them. Pick **First name, or "there" when there is none** for a greeting: it prints "Hi Ada" to Ada, and "Hi there" to a person whose name you do not know.
 
+While you type, you see the field's code. Click outside the text, and you see an example instead, such as "Jane". A field without an example shows its name in a small blue label, such as **Shoe size**. This is only how it looks while you edit: each person still gets their own details.
+
 If the email holds a code that is not a field, the page names it. Such a code prints nothing in the sent email.
+
+### The logo and the pictures in an email
+
+Select the **Header** block to see its **Logo** at the top of its settings. Select an **Image** block to see its **Image** there.
+
+- To remove the logo or picture, click the **X** beside its file name. If you change your mind, click **Undo**.
+- To choose another one, click **Choose from My Media** in the empty field, or **Choose image(s)** in the toolbar above the block.
+
+When you remove the logo, the logo for dark mode goes with it. If your site has a logo, the email then shows that one.
 
 ### Emails in dark mode
 
@@ -364,16 +376,16 @@ If the email shows your site's logo and the logo is too dark for a dark backgrou
 A logo you chose in the **Header** block itself gets no light background. If it has dark lettering, add a second logo:
 
 1. Select the **Header** block in the email.
-2. In its settings, find **Logo for dark mode**.
+2. In its settings, find **Logo for dark mode**, right under **Logo**.
 3. Choose a logo with light lettering.
 
-Readers in dark mode see this logo, and everyone else sees your normal logo. The email builder canvas always shows the normal logo. Some email apps, such as older versions of Outlook, ignore dark mode and show the normal email.
+Readers in dark mode see this logo, and everyone else sees your normal logo. In the builder, press the moon button after **Undo** and **Redo** to see your email in dark mode, with this logo. Some email apps, such as older versions of Outlook, ignore dark mode and show the normal email.
 
 ### Choosing who gets the email
 
 In **Ready to send**, the **To** row says who gets the email and how many people that is. Click **Change** to pick one of three audiences:
 
-- **Everyone subscribed** -- every contact whose Email Status is **Subscribed** (you can set that on each contact's page, under **Email marketing**).
+- **Everyone subscribed** -- every contact whose Email Status is **Subscribed** (you can set that on each contact's page, under **Email Marketing**).
 - **A list** -- the subscribed contacts on the lists you tick. You can make a new list in the same place, with **Add List**.
 - **People with a tag** -- the subscribed contacts who have any of the tags you tick. You can make a new tag in the same place, with **Add Tag**.
 
@@ -391,7 +403,7 @@ Someone who unsubscribes stops getting email whichever audience you pick -- unsu
 
 - **To** -- who gets the email, with a live count of people. See above.
 - **From** -- who the email is from. If you have no sender yet, the row says **No sender yet** and links to **Set Up a Sender**. Open the row to type a **From Name**, a **From Email** and a **Reply-To** address. Leave a field empty to use the default.
-- **Footer details** -- your company name and postal address. If they are not set, the row links to **Add Footer Details**. Anti-spam law requires them in every marketing email.
+- **Footer details** -- your company name and postal address. If they are not set, the row links to **Add Footer Details**. Anti-spam law requires them in every marketing email. If you have more than one company of your own, the row is called **Company** and says which one stands at the end of this email. To pick another one, open the details and use **Company**. If that company has no mailing address, click **Open Company** and add it there.
 - **When** -- **Right after you confirm**, or **At a set time**. For a set time, pick the date and the time, in your timezone.
 
 The top of the page says **Not ready to send yet.** while something is missing, and how many things there are to fix. Each one has its own box that says how to fix it, with a button that goes there. For a part of the design, such as a button with no words, **Show Me** picks that part in the builder and opens its settings. A box goes away when its thing is fixed. **Send Now** stays off until no box is left.
@@ -414,7 +426,7 @@ To reach each person at the hour they usually open your emails, open **When** an
 
 If no one in the audience can get the email, the **To** row says why: the lists are empty, or no one is **Subscribed** (for a single-site audience, no one opted in on that site). Change a contact's Email Status on their page, then send again.
 
-An email with no design cannot be sent or scheduled. If you start from a template that has no design yet, it shows **No design yet**: design it under **Marketing → Templates** first, or pick another. A scheduled email that still has no sender name or address at its time does not go out. Your notification about it links to **Marketing > Settings**.
+An email with no design cannot be sent or scheduled. If you start from a template that has no design yet, it shows **No design yet**: design it under **Marketing → Templates** first, or pick another. A scheduled email that still has no sender name or address at its time does not go out. Your notification about it links to the page where you fix it: **Marketing > Settings**, or the page of the company that has no mailing address.
 
 In **Sending details**, **Send Me a Test** sends the email to an address you pick. It is filled in with your own address. Use it to see how the email looks in a real inbox before it goes to your people.
 
@@ -478,7 +490,7 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 
 **How it ends.** The pause ends by itself when enough of the bad sends are older than 7 days. You do not need to contact us. The addresses that bounced or marked your email as spam no longer get your campaigns, so your next send goes to a cleaner list. When the pause ends, open the paused campaign and click **Send Now**. It goes only to the people who did not get it yet. If some people unsubscribed in the meantime, the page also shows how many were skipped. They do not get the email. You can also click **Schedule for Later** now and pick a time after the pause ends.
 
-**When a sending campaign is no longer ready.** A campaign that is sending or sent cannot be edited, so the last people get the same email as the first. If you clear the Company Address or the sender name in Marketing settings while a campaign is sending, sending pauses within about a minute. The emails still waiting stay queued, and you get one notice. The campaign page says what is missing. Add it, then click **Send Now** to continue where the campaign stopped. Marketing settings warns you, before you save, when you clear the Company Name or Address while a campaign is sending or scheduled. A scheduled campaign that still lacks them at its send time does not send, and you schedule it again.
+**When a sending campaign is no longer ready.** A campaign that is sending or sent cannot be edited, so the last people get the same email as the first. If you clear the company's address or the sender name while a campaign is sending, sending pauses within about a minute. The emails still waiting stay queued, and you get one notice. The campaign page says what is missing. Add it, then click **Send Now** to continue where the campaign stopped. The company's form warns you, before you save, when you clear the name or address while a campaign is sending or scheduled. A scheduled campaign that still lacks them at its send time does not send, and you schedule it again.
 
 > **Tip:** Most pauses come from an old or bought list. Send only to people who asked for your email, and remove contacts that have not opened anything in a long time.
 
@@ -490,7 +502,7 @@ You get a notice when an automation stops. An email step with no template (delet
 
 If you press **Send** again while a campaign is sending, the page says "This campaign is already sending." Your contacts get the email once. A campaign that stops part way finishes by itself within the hour. The emails that did not leave are marked failed and are not sent later. Their share of your allowance comes back.
 
-To send them to your team as well, the owner can open the Marketing settings page and find **Campaign Notices**. There, pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. With no Team picked, only the owner gets them.
+To send them to your team as well, the owner can open **Marketing > Settings > Campaign Notices**. There, pick one or more Teams in **Also send them to these Teams**. Only the workspace owner can choose these Teams. Other members see the choice but cannot change it. Everyone in a chosen Team gets the same notices. With no Team picked, only the owner gets them.
 
 ---
 
@@ -613,16 +625,34 @@ Every campaign, A/B test and automation email also tells the reader's email app 
 
 ## Marketing settings
 
-Click **Settings** under the Marketing section. The page has four tabs:
+Click **Settings** under the Marketing section. Your sender name, your sender addresses and your daily limit are not here: they are in **Workspace Settings > Email**, and the line at the top of the page links there. The page has three tabs.
 
-- **Senders**: the addresses your campaigns and automations are sent from. Click **+ Add Sender** to set one up. With no sender yet, the tab shows **Set up sending in 3 steps**: pick your domain, add the DNS records (each has a copy button and a line on what it does), then let WebNesting check them. Once a sender name is set, the card says **Sending is set up** instead and offers **Add Your Own Domain**. It's the same setup as **Workspace Settings > Email**, so a sender you add in either place shows up in both. See [Setting Up Your Sending Domain](#setting-up-your-sending-domain) below.
-- **Email Footer**: your **Company Name**, **Company Address** and an optional **Sender Name**. The **Sender Name** is the name your subscribers see in the From line; leave it empty to use the Company Name. Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address, so we add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time. The tab shows a preview of that footer as you type, and a warning while either field is empty. Click **Save Settings** when you're done. Until you add a **Company Address**, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a **Company Name**, unless the email has a **From Name** of its own in the **From** row of **Ready to send**. Automation emails always need the **Company Name**. After you save both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
-- **Email merge fields**: a link to your contacts' custom fields. Add a field there, fill it in on your contacts, and your emails can print it for each person. See [Custom fields](#custom-fields).
-- **Sign-Ups and Limits**: tick **Ask new subscribers to confirm by email** to turn on "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first, and they receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
+### Email Footer
 
-  The same tab has a **Daily Sending Limit**: enter the most marketing emails to send per day (campaigns and automations together), or leave it empty to set no limit of your own. It's handy to spread a big campaign over several days. Under it you see how many marketing emails you can send today. New senders start small, so that mailbox providers learn to trust them. The number grows after each day you send at least half of it. With your own verified domain you start at 500 a day, then 1,000, 2,000, 5,000 and 10,000. From the shared `webnesting.email` address you start at 50 a day, then 100, and then 200 with your replies included. It goes back to the start when you change your sending domain, or after your sending was paused for bounces or spam complaints. It also goes down one step for each 30 days without a marketing email. Anything over the limit isn't lost — it waits and goes out the next day, starting at midnight in your workspace's timezone. The tab shows how many emails went out today, and a campaign that's waiting says in its results when it will pick up again. Click **Save Settings** when you're done.
+Anti-spam laws (like CAN-SPAM in the United States) require every marketing email to say who sent it and give a physical mailing address. We add these to the bottom of every campaign and automation email, followed by **Unsubscribe** and **Manage Preferences** links. If your email design already shows your company name and address, or already has your working unsubscribe link, we don't add that part a second time.
 
-![The Sign-Ups and Limits tab with the confirm-by-email checkbox and the Daily Sending Limit](../images/content-modules/email-marketing-settings-signups.png)
+The name and address come from your own companies in **Contacts > Companies**:
+
+- **Default company**: its name and address stand at the end of every email that has no other company. Click **Edit Company** to change them, or **New company** to add one. **What people see** shows the end of the email.
+- **Other companies**: for when you run more than one business or brand. Click **Add Company**, pick one of your own companies, and choose the websites or lists it is for. Campaigns to those lists, or from those websites, then end with that company's name and address.
+
+Every campaign names one company. A company you pick in the campaign itself comes first. Then comes the company of its list, then the company of its website, and then your default company. Automation emails always name your default company.
+
+Until the company has a mailing address, a campaign can't be sent or scheduled, and automation emails wait. A campaign also needs a sender name or a company name. After you add both, waiting automation emails continue within about 20 minutes, unless another limit, such as your **Daily Sending Limit**, still holds them. If you clear either one while a campaign is sending, see [Why sending can be paused](#why-sending-can-be-paused).
+
+### Sign-Ups
+
+Turn on **Ask them to confirm by email** for "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first. They receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
+
+### Campaign Notices
+
+We email you only when something stops your emails from going out. The workspace owner always gets these emails, and can pick Teams that get them too. See [Why sending can be paused](#why-sending-can-be-paused).
+
+### Your daily limit
+
+In **Workspace Settings > Email**, click **Set Your Own Marketing Limit** to set the most marketing emails to send per day (campaigns and automations together), or leave it empty to set no limit of your own. It's handy to spread a big campaign over several days.
+
+New senders start small, so that mailbox providers learn to trust them. The number grows after each day you send at least half of it. With your own verified domain you start at 500 a day, then 1,000, 2,000, 5,000 and 10,000. From the shared `webnesting.email` address you start at 50 a day, then 100, and then 200 with your replies included. It goes back to the start when you change your sending domain, or after your sending was paused for bounces or spam complaints. It also goes down one step for each 30 days without a marketing email. Anything over the limit isn't lost: it waits and goes out the next day, starting at midnight in your workspace's timezone. A campaign that's waiting says in its results when it will pick up again.
 
 ---
 
@@ -643,25 +673,25 @@ Marketing campaigns can be sent from one of two places:
 
 ### How to set it up
 
-Marketing's sending domain uses the same domain-verification flow as Helpdesk's outbound — they share workspace-level verified domains and sender identities, so you only do this once even if you also use Helpdesk.
+Marketing sends from its own part of your domain, `mail.example.com`. It has its own DNS records, also when your Helpdesk already sends from `example.com`.
 
 1. Go to **Workspace Settings → Email**.
-2. Click **+ Add Inbox** → pick **Marketing** as the product.
+2. Click **+ Add Sender**.
 3. Type an address on a domain that you own, such as `news@example.com`. The form shows the address your campaigns go out from: `news@mail.example.com`. The part `mail.` keeps your campaigns apart from your everyday email. An address at a mail service such as gmail.com cannot be used.
-4. Check **I can add DNS records for this domain.**
+4. Tick **I can add DNS records for this domain**, then click **Save Sender**.
 5. We register your domain with our email provider and show you DNS records to publish — a domain-ownership proof record, DKIM signing keys, a bounce subdomain (MAIL FROM), SPF, and DMARC. The ownership record proves the domain is really yours, even if it's already sending from somewhere else.
-6. Publish at your DNS provider. Click **Verify now** until everything resolves (typically 5-15 minutes).
-7. Once it's verified, your campaigns can send from it. You can also start this setup from **Marketing > Settings > Senders > + Add Sender**; it's the same setup.
+6. Publish at your DNS provider. Click **Check Now** until all records are found (most often within 15 minutes).
+7. Once it's verified, your campaigns can send from it. **Marketing > Settings** has a link to this page.
 
-**Your From address always has to be one of these two things:** your WebNesting-hosted address, or a domain you've verified here. If you try to save a From address on any other domain — in Marketing Settings or on an individual campaign — you'll see "Use your workspace address or a domain you've verified in Email settings" and the save won't go through. This keeps anyone from sending campaigns that look like they came from a different company (including us).
+**Your From address always has to be one of these two things:** your WebNesting-hosted address, or a domain you've verified here. If you try to save a From address on any other domain — in Email settings or on an individual campaign — you'll see "Use your workspace address or a domain you've verified in Email settings" and the save won't go through. This keeps anyone from sending campaigns that look like they came from a different company (including us).
 
 **Where replies go.** A campaign from your own domain is sent from a no-reply address, so a reply needs a **Reply-To** address. Type one in the **Reply-To** field in the **From** row of **Ready to send**. If you leave it blank, replies go to your Helpdesk inbox while Helpdesk is on. With Helpdesk off, they go to the workspace owner's email. Under the field, the page says which address replies go to. A campaign that can no longer be edited, such as a sent one, shows it on the **Replies go to** line. Automation emails use the same address as a campaign with a blank **Reply-To**.
 
-> **Full walkthrough:** See the [Helpdesk email setup guide](../dashboard/helpdesk.md#connecting-your-email) for the complete decision matrix (Options 0-5) and detailed DNS step-by-step. The same domain verification works for both Marketing and Helpdesk.
+> **Full walkthrough:** See [Connecting your email](../dashboard/connecting-your-email.md) for every way to set up an address, and [Send from your own domain](../dashboard/connecting-your-email.md#send-from-your-own-domain) for the DNS records step by step.
 
 ### Why Marketing doesn't support Gmail OAuth or IMAP
 
-Helpdesk has five inbound options (Forwarding, Gmail OAuth, Outlook OAuth, your own subdomain, IMAP). Marketing only supports two — the WebNesting-hosted shared sender or your verified domain. Why the restriction?
+Helpdesk has five ways to get mail (Forwarding, Gmail, Outlook, Subdomain, Other Server). Marketing only supports two — the WebNesting-hosted shared sender or your verified domain. Why the restriction?
 
 - **Gmail's per-day quota is ~2,000 emails.** Outlook's is ~10,000/day. Any non-trivial marketing campaign hits these limits and stops mid-send.
 - **Recipients see "via gmail.com" in their inbox** when you send marketing through Gmail OAuth — which makes the email look like spam.
@@ -671,7 +701,7 @@ If you need branded outbound from Gmail-only infrastructure for low-volume notif
 
 ### Brand logo in recipient inbox (BIMI)
 
-Once you have a verified domain set up for marketing sending, you can also show **your company logo next to outbound email** in supporting inboxes (Yahoo, La Poste, and — with a Verified Mark Certificate — Gmail and Apple Mail). See the [BIMI section of the Helpdesk email guide](../dashboard/helpdesk.md#brand-logo-in-recipient-inbox-bimi) for the full setup. The same BIMI configuration applies to both your marketing and Helpdesk mail.
+Once you have a verified domain set up for marketing sending, you can also show **your company logo next to outbound email** in supporting inboxes (Yahoo, La Poste, and — with a Verified Mark Certificate — Gmail and Apple Mail). See [Show your logo beside your emails](../dashboard/connecting-your-email.md#show-your-logo-beside-your-emails) for the full setup.
 
 ---
 
@@ -696,11 +726,11 @@ The CAN-SPAM Act requires that marketing emails include:
 - A working unsubscribe link.
 - Accurate "From" and "Subject" information.
 
-The Email Marketing module adds a working unsubscribe link to every email automatically, so your design does not need one. Fill in your company name and address in the Marketing Settings: until you do, campaigns and automation emails do not go out.
+The Email Marketing module adds a working unsubscribe link to every email automatically, so your design does not need one. Fill in your company name and address in **Marketing > Settings > Email Footer**: until you do, campaigns and automation emails do not go out.
 
 ### GDPR compliance
 
-If you serve customers in the European Union, the General Data Protection Regulation (GDPR) requires explicit consent before sending marketing emails. Only mark a contact **Subscribed** when they have clearly agreed to hear from you, and use signup forms that say what people are signing up for. To get proof that each subscriber asked to hear from you, turn on **Ask new subscribers to confirm by email** in **Marketing > Settings > Sign-Ups and Limits**: new subscribers then confirm by clicking a link we email them, and we record when and from where they signed up.
+If you serve customers in the European Union, the General Data Protection Regulation (GDPR) requires explicit consent before sending marketing emails. Only mark a contact **Subscribed** when they have clearly agreed to hear from you, and use signup forms that say what people are signing up for. To get proof that each subscriber asked to hear from you, turn on **Ask them to confirm by email** in **Marketing > Settings > Sign-Ups**: new subscribers then confirm by clicking a link we email them, and we record when and from where they signed up.
 
 > **Tip:** While WebNesting provides tools to help with compliance, you are responsible for ensuring your email marketing practices meet the legal requirements in your jurisdiction. Consult a legal professional if you are unsure about your obligations.
 

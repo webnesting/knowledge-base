@@ -196,7 +196,7 @@ What you get when you enable it:
 - A **Form** block in the **Site modules** group of the website builder for adding forms to any page
 - Submission tracking with filtering and status management. On a form's **Submissions** tab, click **Export CSV** to download the answers (newest first, with the labels your visitors saw) for Excel or Google Sheets. The file also shows where each visitor came from, the names of the files they sent, and a link to each submission
 - Email notifications when forms are submitted, and an automatic reply to the person who filled in the form (up to 100 automatic replies a day per site; over that, the submission is still saved and you still get your own email)
-- Built-in form templates to get started quickly. In **Forms**, click **Start From a Template** and pick one. The new form opens as a draft, so nobody sees it until you publish it
+- Built-in form templates to get started quickly. In **Forms**, click **Start From a Template** and pick one. Your own templates come first. Click the eye beside a template to see the form before you use it. The new form opens as a draft, so nobody sees it until you publish it
 - **Rich Text** questions, where the visitor can bold text and make lists, and **Cropped Picture** questions, where the visitor crops their picture to the square, wide or tall shape you chose
 - A **Repeating Group** question, which asks the same small set of questions for each guest or item. Visitors click **Add another** to add a row, and can remove a row or move it up or down. You name the questions and set the fewest and most rows. The Submissions tab and the CSV file list each row as "1. Guest name: Ada; Meal: Fish".
 - **Embed Externally** in a form's **More actions** menu, with code that puts the form on another website ([Put a form on another website](embed-a-form-on-another-website.md))
@@ -232,7 +232,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **Copy a field.** Open the menu (three dots) on the field's row and click **Duplicate**. The copy appears right below with the same settings. Change its label, then save the form.
 
-**Preview a form.** Open the form and click **Preview Form**. Choose **Desktop** or **Phone**. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
+**Preview a form.** Open the form and click **Preview Form**. Choose **Computer** or **Phone**. If your site has a light and a dark look, choose **Light** or **Dark** too. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
 
 **Open a form on a date.** Open the form, go to **Settings** and set **Opening Date**. Until then, visitors read "This form is not open yet." The form opens by itself, and a page can take about a minute to show it. Leave the date empty to open the form now. The opening date must be before the **Close Date**.
 

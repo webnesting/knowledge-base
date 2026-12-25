@@ -1,17 +1,19 @@
 # Email sending limits on the shared address
 
-**Last verified:** 2026-12-22 10:25pm
+**Last verified:** 2026-12-24 11:33pm
 
 If your Helpdesk sends email from the WebNesting shared address (`@webnesting.email`), the address has a sending limit. This guide shows where to read your use and how to remove the limit.
 
 ## Where to see your use
 
 1. Open **Settings**, then **Email**.
-2. Find the **Emails this month** bar above your inboxes.
+2. Find **Sending limits** under the list of your addresses.
 
-The page shows two bars. **Emails this month** counts the replies you sent this month, against a limit of 1,000. **Emails today** counts the replies and marketing emails you sent today, against a limit of 200. Every person on an email counts as one, so a reply with two people in CC counts as three.
+The page shows two bars. **Replies this month** counts the replies you sent this month, against a limit of 1,000. **All emails today** counts the replies and marketing emails you sent today, against a limit of 200. With Marketing on, a third bar, **Marketing emails today**, counts only your marketing emails. Every person on an email counts as one, so a reply with two people in CC counts as three.
 
-You see the bars while any of your email uses the shared address. This includes email from your site when your main inbox is Gmail or Outlook. The bars go away when you verify your own domain for each product that sends email.
+You see the bars while any of your email uses the shared address. This includes email from your site when your main inbox is Gmail or Outlook. The first two bars go away when you verify your own domain for each product that sends email.
+
+You can also set a daily limit of your own for marketing emails. Click **Set Your Own Marketing Limit**.
 
 ## What the colors mean
 
@@ -65,15 +67,15 @@ The shared address is only as good as the mail sent through it. WebNesting looks
 
 | What it sees | What happens |
 |---|---|
-| More than 3% bounce, or more than 0.05% marked as spam | You get a warning email, and an amber message shows on the **Email** tab, in the dashboard widget and above the reply box. Sending continues. |
+| More than 3% bounce, or more than 0.05% marked as spam | You get a warning email, and an amber message shows on the **Email** page, in the dashboard widget and above the reply box. Sending continues. |
 | More than 5% bounce, or more than 0.1% marked as spam | Sending from the shared address slows to 10 emails an hour. |
 | More than 8% bounce, or more than 0.3% marked as spam | Sending from the shared address stops. |
 
 The spam levels also need a minimum number of complaints: 1 for the warning, 2 for the slowdown and 3 for the stop. One person who marks a message as spam never stops your sending.
 
-Automatic emails to an address that someone typed do not count here, because anyone can type an address that does not exist. If too many of them come back, only the automatic emails of that form or inbox are paused. Everyone who manages billing gets an email, and you turn them back on in the form or on the **Email** tab. See [Forms](modules-and-features.md#forms) and [Automatic Emails](helpdesk.md#automatic-emails).
+Automatic emails to an address that someone typed do not count here, because anyone can type an address that does not exist. If too many of them come back, only the automatic emails of that form or inbox are paused. Everyone who manages billing gets an email, and you turn them back on in the form or on the **Email** page. See [Forms](modules-and-features.md#forms) and [Automatic Emails](helpdesk.md#automatic-emails).
 
-Everyone who manages billing gets one email at each level. A banner shows on the **Email** tab and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box.
+Everyone who manages billing gets one email at each level. A banner shows on the **Email** page and above the reply box and the new-ticket form while sending is slowed or stopped. A reply you cannot send stays in the box.
 
 A slowdown ends by itself when the rates fall. A stop does not end by itself. It ends when you verify your own domain, or when our support team lifts it after a review.
 
@@ -86,7 +88,7 @@ While sending is stopped, the email for each new form submission stops too. Your
 ## Where you see the reminder
 
 - After your first test email in the add-inbox steps, a blue message says the shared address has a monthly limit and offers **Verify Your Domain**.
-- On the **Email** tab, the same kind of message shows once you have used half of the month's limit.
+- On the **Email** page, the same kind of message shows once you have used half of the month's limit.
 - The **Email Deliverability** dashboard widget shows both bars and the same reminder. When sending from the shared address has stopped because too many emails bounced or were marked as spam, the widget tells you and has the same button to verify your domain. Add it from the widget list on the workspace dashboard. If your replies go out from your own mailbox (Gmail or Outlook) or your own domain, but form emails or campaigns still use the shared address, the widget says so and still shows their limits.
 - The welcome email you get after setting up email mentions it as one of the next steps.
 
@@ -97,7 +99,7 @@ Select the X on a blue message to hide it. A workspace with its own verified dom
 Verify your own domain. Your emails then leave from your own address, and the limit no longer applies.
 
 1. Open **Settings**, then **Email**.
-2. Open **Why this limit**.
+2. Under **Sending limits**, click **Why This Limit**.
 3. Select **Verify Your Domain to Send Without a Limit**.
 4. Follow the add-inbox steps.
 
