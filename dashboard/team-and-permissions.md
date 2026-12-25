@@ -129,7 +129,7 @@ Each row on a role's page is one area, such as Pages, Articles or Files. Each ro
 
 To set a right by itself, click the name of the row. Its five checkboxes open:
 
-- **Browse** -- see the list of items, such as all pages on your site.
+- **Browse** -- see the list of items, such as all pages on your site. For website content, the list shows the name, the web address and the status of each item. The other details need **Read**.
 - **Read** -- open one item and read it.
 - **Edit** -- change an item that exists.
 - **Add** -- make a new item, such as a new blog post.
