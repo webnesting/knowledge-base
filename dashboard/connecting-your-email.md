@@ -193,8 +193,8 @@ Your emails then carry your own address, and mail providers can check that they 
 ### When the records are not finished
 
 - The page counts the days until we remove an unfinished domain. You get a reminder email after 12 days, and we remove the domain after 14 days. This keeps typing mistakes and forgotten setups from staying for ever.
-- To keep the domain, add the records and click **Check Now**.
-- When all records are found, our check can still run. You do not need to add more. If the page still counts the days after that, contact support.
+- To keep the domain, add the records and click **Check Now**. You can add them on any day before the domain is removed.
+- When all records are found, the domain stays and the page stops counting. Our check can still run for a day or more. We check again by ourselves each night, so you do not need to do more.
 - If you do not need the domain, click **Remove Domain** on the same page.
 - We never remove a domain that was verified once. If its records break later, the domain and its addresses stay until you fix the records or remove the domain yourself.
 

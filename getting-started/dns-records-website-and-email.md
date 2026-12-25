@@ -62,7 +62,7 @@ Some providers add your domain to the end of the name for you. If you type `www.
 
 Most records show within 5 to 30 minutes. Some take up to 48 hours. Select **Verify Now** on the email list, or **Check Now** on the **Domains** screen of your site, to look again.
 
-An email domain you start and do not finish is removed after 14 days. You get a reminder after 12 days. A domain that was verified once stays when its records break. See [When the records are not finished](../dashboard/connecting-your-email.md#when-the-records-are-not-finished).
+An email domain you start and do not finish is removed after 14 days. You get a reminder after 12 days. A domain whose records are all there stays, also when you added them late. A domain that was verified once stays when its records break. See [When the records are not finished](../dashboard/connecting-your-email.md#when-the-records-are-not-finished).
 
 ## If you are stuck
 
