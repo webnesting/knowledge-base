@@ -1,10 +1,10 @@
 # Sell tickets
 
-**Last verified:** 2026-12-26 7:30am
+**Last verified:** 2026-12-26 10:10am
 
 Sell tickets on the page of your own event, or let people register for free. Buyers get their tickets by email, and you check them in at the door with your phone.
 
-**What it costs.** Tickets come with the Events module, with no price per ticket. When a buyer pays, WebNesting takes 1% of the payment. Your payment provider takes its own fee too. A free ticket costs you nothing.
+**What it costs.** Tickets come with the Events module, with no price per ticket. When a buyer pays, WebNesting takes 1% of the payment. You choose if you pay that fee or if [the buyer pays it](#choose-who-pays-the-fee). Your payment provider takes its own fee too. A free ticket costs you nothing.
 
 This guide starts with an event that has no tickets yet. To make the event first, see [Events](events.md).
 
@@ -13,7 +13,7 @@ This guide starts with an event that has no tickets yet. To make the event first
 ## Before you start
 
 - **Turn on the Events module.** See [How to enable the events module](events.md#how-to-enable-the-events-module).
-- **Paid tickets need a payment provider that is connected to your website.** You cannot connect one yet, so for now you can only give out free tickets. Later, the money goes to your own account.
+- **Paid tickets need the Payments and donations module.** It is coming soon, so for now you can only give out free tickets. You can already enter a price, and visitors then see **Not sold online**. When the module is here, you turn it on and connect your payment provider. The money goes to your own account.
 - **Give the event its own page.** The tickets are sold there. Open the event's **Page** tab and turn on **Give this record its own page**.
 
 ---
@@ -67,11 +67,30 @@ One tax rate counts for all tickets of the event. It does not change with the ad
 
 1. Open the event and find **Tickets**.
 2. Fill in **Tax Name**, for example "Sales tax", and **Tax Rate (%)**. Leave the rate empty for no tax.
-3. Set **Tax Included in the Price** to **Yes** if your prices already hold the tax. Set it to **No** to add the tax to the price.
+3. Set **Tax Included in the Price** to **Yes** if your prices already hold the tax. Set it to **No** to add the tax to the price. Buyers then see "plus tax" beside each price.
 4. In **Refund Policy**, say when a buyer can get the money back. Buyers get this text with their tickets.
 5. Publish the event.
 
 If you are not sure which tax you must charge, ask a tax adviser.
+
+---
+
+## Choose who pays the fee
+
+WebNesting takes 1% of each payment for a ticket. You choose for each event who pays it.
+
+1. Open the event and find **Tickets**.
+2. In **Who Pays WebNesting's Fee**, choose **You pay it** or **The buyer pays it**.
+3. Publish the event.
+
+| You choose | A ticket of $20.00 | You see on your page |
+|------------|--------------------|----------------------|
+| **You pay it** | The buyer pays $20.00 | $20.00 |
+| **The buyer pays it** | The buyer pays $20.20 | $20.20, with "includes $0.20 ticket platform fee" under it |
+
+Buyers see the full price from the start, so the fee never comes as a surprise at the end. A promo code and the sales tax count on that full price. If you refund a ticket, the fee goes back to the buyer too.
+
+The fee of your payment provider is separate, and you always pay it.
 
 ---
 
@@ -100,6 +119,8 @@ Open the event. Two tabs show your sales:
 Each buyer gets an email with the order, a PDF with a code for each ticket, and a calendar file. An order of more than 10 tickets gets one PDF with a page for each ticket. Buyers also become [contacts](../dashboard/contacts-management.md) in your workspace. They get no marketing emails unless they agree to them.
 
 An order that nobody paid is hidden from the list. To see those, choose **Not completed** in **Order status**.
+
+A paid order keeps the buyer's name and email for your books, 10 years to start with. A free one keeps them for 2 years. Then they go, and the order stays. When you [erase a contact](../dashboard/contacts-management.md#erasing-a-contact-for-good), the email goes at once and the name stays, also on orders that are not linked to a contact and have the same email address. You can then no longer send those tickets again, but they still work at the door. You choose the years in [Paid Orders](products-and-ecommerce.md#how-long-an-order-keeps-a-name).
 
 ### Send the tickets again
 
@@ -159,7 +180,7 @@ Did you remove it already? The date stays under **Published showings** with the 
 2. If the **Showing** is not the right one, choose another.
 3. Select **Scan with the Camera** and hold the code of the ticket in front of it. You can also type the code that is on the ticket and select **Check In**.
 
-If the tab says that the camera does not work, type the code.
+The first time, your phone asks if the website may use the camera. Select **Allow**. If the tab says that the camera does not work, type the code.
 
 | You see | It means |
 |---------|----------|

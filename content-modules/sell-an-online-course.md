@@ -1,6 +1,6 @@
 # Sell an online course
 
-**Last verified:** 2026-12-26 7:40am
+**Last verified:** 2026-12-26 10:15am
 
 Put your lessons in order on your own website and sell them or give them away. Students sign in, take the lessons and see how far they are.
 
@@ -12,13 +12,32 @@ Put your lessons in order on your own website and sell them or give them away. S
 
 ## Before you start
 
-1. Go to **Site Settings** > **Modules** in your site menu and turn on **Courses**.
-2. Turn on **Accounts** in the same list. Students need it to sign in on your website.
-3. To sell a course, your website needs a connected payment provider. You cannot connect one yet. Until you can, nobody can buy a course, but you can offer free courses and enrol students yourself.
+1. Go to **Site Settings** > **Modules** in your site menu and turn on **Courses**. This turns on **Accounts** too, because students sign in on your website.
+2. To sell a course, your website needs a connected payment provider. You cannot connect one yet. Until you can, nobody can buy a course, but you can offer free courses and enrol students yourself.
 
 > **Memberships is coming soon.** You cannot turn it on yet, so you cannot include a course in a membership yet. This guide shows how that works once [Memberships](../dashboard/memberships.md) opens.
 
 A free course needs no payment provider. When your website can take payments, the money goes to your own account.
+
+---
+
+## Choose your course settings
+
+These settings count for every course on this website. Go to **Site Settings** in your site menu and select **Course Settings** under **Content**.
+
+**Questions under a lesson**
+
+- **Name on a question:** other students see the first name, or only the word "Student".
+- **Who sees a question:** all students, or only the student who asked and your team.
+- **Review questions first:** a new question waits until your team shows it or answers it. This is off at the start.
+
+The line at the question form always tells the student who sees the question and the name.
+
+> **Note:** A choice that hides more counts for earlier questions too. A choice that shows more does not: a question sent as private stays private, and one sent without a name stays without one.
+
+**Switches of a new course**
+
+Choose how each switch stands when you add a course: **Certificate**, **Questions**, **Welcome email**, **Reminder email**, **New lesson email** and **Tax in the price**. Courses you already have do not change, and you can still change each switch in a course.
 
 ---
 
@@ -136,7 +155,7 @@ Each certificate has a code of 16 characters. Anyone with the code can check on 
 
 ## Answer questions
 
-Turn on **Questions** on the **Course** tab. Students can then ask a question under each lesson. Everyone who can open the lesson sees the question and the student's first name.
+Turn on **Questions** on the **Course** tab. Students can then ask a question under each lesson. Everyone who can open the lesson sees the question and the student's first name. You can show less in your [course settings](#choose-your-course-settings).
 
 Your team gets an email about a new question.
 
@@ -144,7 +163,7 @@ Your team gets an email about a new question.
 2. Select **Answer** next to the question and write your answer.
 3. Select **Send Answer**. It shows on the lesson's page with the name of your website, and the student gets an email.
 
-Select **Hide** to take a question off the page. A question that looks like spam is hidden from the start. Select **Show on Page** if it is a real one.
+Select **Hide** to take a question off the page. A question that looks like spam is hidden from the start. Select **Show on Page** if it is a real one. A question that waits for your review shows after **Show on Page** or after your answer.
 
 ---
 
@@ -155,6 +174,8 @@ Each course has three switches on the **Course** tab:
 - **Welcome email:** when a student starts the course.
 - **Reminder email:** one time, when a student did not finish a lesson for 7 days.
 - **New lesson email:** when a lesson opens that had to wait some days. One email names all lessons that opened.
+
+Each reminder has a **Stop reminders** link. A student who presses it gets no more reminders about any course on your website. The other course emails still come. A contact who said no to all marketing email gets no reminder either.
 
 ---
 
@@ -205,3 +226,13 @@ Turn the module off in **Site Settings** > **Modules**. Your courses, lessons an
 - Nobody new can start or buy a course.
 - Students who have a course can still read its lessons. They cannot complete lessons, take quizzes or ask questions.
 - Students get no emails about the course.
+- **Accounts** stays on. If you turn **Accounts** off while Courses is on, students cannot sign in, so they cannot open their lessons. Their progress is kept.
+
+---
+
+## When a student asks for their data
+
+- **A copy:** open the contact and select **Download Their Data**. The file holds their courses, finished lessons, quiz tries, certificates and questions from all your websites.
+- **To be removed:** select **Erase for Good** on the contact. Their certificates and questions are deleted, and a certificate's code no longer works. Send the person a copy of the certificate first if they want one. Your student numbers stay, without a name.
+
+See [Requesting your data](../account/requesting-your-data.md).

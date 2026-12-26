@@ -62,12 +62,12 @@ A private wiki for your team -- how-tos, runbooks, and onboarding notes that onl
 
 ### Bookings
 
-Let people book a time with you on your website. Bookings is **free and off by default**. On each website that takes bookings, the Bookings module takes 2 [module slots](modules-and-features.md#module-pricing). Bookings opens step by step: if you do not see it in **Settings** > **Products**, it is not open for your workspace yet. When you turn it on, you get:
+Let people book a time with you on your website. Bookings is **free and off by default**. On each website that takes bookings, the Bookings module takes 2 [module slots](modules-and-features.md#module-pricing). When you turn it on, you get:
 
 - **Services** -- What people can book, with a length and a price
-- **Staff and their hours** -- Who does the work and when they are free, with an optional Google or Microsoft calendar
-- **A calendar of appointments** -- See, move and cancel every appointment of your team
-- **Reminder emails** -- Sent 24 hours and 1 hour before an appointment
+- **Staff and their hours** -- Who does the work and when they are free
+- **A calendar of appointments** -- See, move and cancel every appointment of your team, and mark who came
+- **Emails** -- A confirmation when somebody books, and reminders 24 hours and 1 hour before
 
 How to set it up: [Bookings & Appointments](bookings-and-appointments.md).
 

@@ -42,7 +42,7 @@ Before you can start collecting contacts, you need to turn the product on.
 4. Find **Marketing** in the list of products.
 5. Click **Turn on**, then confirm with **Enable**.
 
-Once enabled, you will see a new **Marketing** section appear in your workspace sidebar. This section contains everything related to your contacts, lists, tags, templates, campaigns, automations, and marketing settings.
+Once enabled, you will see a new **Marketing** section appear in your workspace sidebar. This section contains everything related to your contacts, lists, tags, templates, campaigns, and marketing settings.
 
 > **Tip:** When you enable Marketing, several related features are activated automatically, including mailing lists, tags, custom fields, and email templates. You do not need to enable these separately.
 
@@ -55,9 +55,10 @@ After enabling the product, the envelope icon in your workspace sidebar opens **
 - **Overview** -- Your **Marketing Overview** dashboard: your marketing stats, recent campaigns and automations to start with. Change its widgets, or use another dashboard instead. See [Dashboards and Reports](../dashboard/dashboards-and-reports.md#choose-the-helpdesk-tasks-and-marketing-overviews).
 - **Campaigns** -- Create and send email campaigns to your contacts and lists.
 - **Templates** -- Reusable email designs for campaigns and automations.
-- **Automations** -- Automated email workflows triggered by contact actions.
 - **Contacts** -- Everyone you can email.
 - **Settings** -- The company at the end of your emails, sign-ups, and who gets campaign notices.
+
+Emails that go out by themselves, when a contact does something, are on the **Automations** page in the **Settings** group of your workspace menu, in the **Contacts** tab. See [Automations for contacts](../dashboard/marketing-automation.md).
 
 ![The Marketing Overview dashboard with the Marketing sidebar](../images/content-modules/email-marketing-overview.png)
 

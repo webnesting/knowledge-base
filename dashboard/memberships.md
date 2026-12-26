@@ -1,6 +1,6 @@
 # Memberships
 
-**Last verified:** 2026-12-26 5:30pm
+**Last verified:** 2026-12-26 11:19am
 
 Let people join your website, for free or for money, and keep some pages for members only. You make the tiers, such as Silver and Gold. You choose which tier opens which page.
 
@@ -41,7 +41,7 @@ A tier is one kind of membership.
 
 A free tier needs nothing more. For a paid tier, your website needs a payment provider. **You cannot connect one yet.** Until you can, use free tiers. The money of a paid tier goes to your own account.
 
-**PayPal takes one-time payments only.** With PayPal alone, you can sell free and one-time tiers. **Every month** and **Every year** are gray, and nobody can join a tier that has one of them. To sell those, connect Stripe too.
+**Only Stripe takes monthly and yearly payments.** With another provider alone, you can sell free and one-time tiers. **Every month** and **Every year** are gray, and nobody can join a tier that has one of them. To sell those, connect Stripe too. Select **Open Payments** under the message to go to the page for it. The link shows only if you may open that page.
 
 ---
 
@@ -99,6 +99,8 @@ Open **Memberships** > **Members**. Filter the list by contact, tier or status.
 | **Canceled** | The membership ended, or it ends on the date under **Paid until** |
 | **Waiting for payment** | They started to pay and did not finish. They have no access |
 
+**A member who is on hold.** Your payment provider tells us each time a member pays. Sometimes that message does not come. The member then keeps the pages for 7 days after the time they paid for. After that, the pages close, and **My Membership** says that access is on hold. The next message from the provider opens them again. When you open such a member, a notice at the top says so. Look at the payment in your provider's account first. This is the same for monthly and yearly tiers. A membership that you gave for free does not depend on these messages.
+
 **Give somebody a membership for free.** Start a new one in **Members**, choose the **Contact** and the **Tier**, and save. To end it, set **Status** to **Canceled**. Access ends at once, or on the date in **Paid until** if you enter one.
 
 ---
@@ -113,7 +115,15 @@ You cannot edit a paid membership by hand, because it follows the payment.
 
 The member keeps the tier until the last day they paid for, and pays nothing after that. If their last payment did not go through, access ends right away. A cancel gives no money back.
 
+**The member gets an email** that says you stopped their payment. They get no email when they cancel in **My Membership** themselves.
+
+**If the payment does not stop,** the window says so and the membership stays as it is. Wait a few minutes and try again. If it says that the payment account is not connected, connect that account again first.
+
+The **Payments** page in your site menu lists these payments too, with the name of the member and the tier. So does the window that opens when you delete a website with running payments.
+
 **Change Tier** in the same notice moves the member to another tier. The member is charged as described above.
+
+**Before you erase a member for good,** cancel their paid membership first. [Erase for Good](contacts-management.md#erasing-a-contact-for-good) does not stop the payment, and the person can no longer sign in to cancel it. The window says how many payments still run.
 
 A tier that was paid one time has nothing to cancel. Only a refund ends it. A full refund closes the pages at once.
 
@@ -123,4 +133,22 @@ A tier that was paid one time has nothing to cancel. Only a refund ends it. A fu
 
 Turn the module off in **Site Settings** > **Modules**. Your tiers and members stay stored. Locked pages stay locked, for everyone.
 
-> **Cancel the paid memberships first.** Turning the module off does not stop your members' payments.
+**You cannot turn Memberships off while a member still pays.** The window lists the members who pay each month or year.
+
+1. Select **Stop All** and confirm. Each member gets an email that says you stopped their payment.
+2. Wait until the window says that no member pays any more.
+3. Turn the module off.
+
+You need the right to stop payments. Without it, ask an owner or admin. If you make the change in the Cost Calculator, the same list shows there before you pay.
+
+**A member may have paid until a later day.** While Memberships stays on, they keep their tier until that day. When you turn it off sooner, their pages close too. To let them use what they paid for, turn Memberships off after that day.
+
+If **Stop All** leaves a payment in the list, try again in a few minutes. If its payment account is not connected any more, stop the payment in your provider's account. Then open the list of payments from the window and confirm it there.
+
+Monthly orders of your store do not count here, and **Stop All** in this window does not touch them.
+
+**Somebody may be paying right now.** Turning the module off also closes the payment pages that are open. If somebody has just paid, or can still pay with PayPal, Memberships stays on. Try again in some minutes, at most two hours.
+
+If a payment still comes in after the turn-off, we stop it at the end of its paid time and send your team an email. The person who paid gets an email too. It says that the membership is not available now, and that your team decides about the money and will get in touch. We do not give the money back for you. Give it back in your account with the payment provider, or turn the module on again. Then write to the person.
+
+**The same goes for Accounts.** Your members sign in with Accounts, so you cannot turn it off while a member still pays. The window is the same.

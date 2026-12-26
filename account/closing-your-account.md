@@ -1,6 +1,6 @@
 # Closing your workspace or account
 
-**Last verified:** 2026-12-25 2:07am
+**Last verified:** 2026-12-26 10:50am
 
 This guide shows how to save what you want to keep, how to delete your account yourself, and how to ask Support to close a workspace.
 
@@ -48,9 +48,10 @@ This deletes your account and every workspace you own. It also removes you from 
 
 1. WebNesting emails you the deletion date. It is 14 days from the day you ask, or the day after a paid plan ends if that is later.
 2. Your workspaces keep working until that date. Their plans stop renewing, so no new bill comes.
-3. To change your mind, open **Your Data** and select **Cancel the Deletion**. You can cancel until the deletion starts. Plans that stopped renewing stay off until you turn them on again. Can you not sign in, because somebody took your account? Write to Support: see [getting your account back](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
-4. On the deletion date, WebNesting deletes your account, the workspaces you own and its own customer record of you.
-5. WebNesting emails you when the deletion is done.
+3. If people pay your websites every month or year, those payments stop 14 days before the deletion date. That can be the day you ask. **Your Data** shows who pays and the date. Each person gets an email. They keep what they already paid for until your workspace is deleted.
+4. To change your mind, open **Your Data** and select **Cancel the Deletion**. You can cancel until the deletion starts. Plans that stopped renewing stay off until you turn them on again. Monthly payments that already stopped stay stopped, so people have to sign up again. Can you not sign in, because somebody took your account? Write to Support: see [getting your account back](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
+5. On the deletion date, WebNesting deletes your account, the workspaces you own and its own customer record of you.
+6. WebNesting emails you when the deletion is done. If a payment to your websites could not be stopped, the email names it. Stop it at your payment provider, or the person keeps paying.
 
 WebNesting keeps some records after the deletion. Invoices and payments stay for 7 years, because tax law requires them. They do not hold your name, email, billing address or card. Proof of the terms you agreed to stays for 3 years. A record that you asked for the deletion stays for 2 years, with dates only. Your Support tickets and their messages stay for 2 years after each one closes, so we can answer later questions about them.
 
@@ -76,8 +77,8 @@ The page says why. The most common reasons:
 ## What happens after you ask
 
 1. Support sets your closing date. Unless you ask for another date, it is the last day you already paid for, or today. WebNesting emails you that date and the day the data is deleted. Your workspace shows the same dates in a banner.
-2. Your plans end on that date. No new bill comes after it.
-3. You have 14 days after the closing date to change your mind. Email Support and they stop the closure. You get an email that says the workspace stays open.
+2. Your plans end on that date. No new bill comes after it. Payments that people make to your websites every month or year stop on that date too, and each person gets an email.
+3. You have 14 days after the closing date to change your mind. Email Support and they stop the closure. You get an email that says the workspace stays open. Monthly payments that already stopped stay stopped.
 4. After those 14 days, WebNesting deletes the workspace: its websites, domains, pages, files, contacts and every product's data.
 5. WebNesting emails you when the deletion is done.
 6. If you have no other workspace, the same email says your account is deleted too. If you still own or belong to another workspace, your account stays and you can still sign in.

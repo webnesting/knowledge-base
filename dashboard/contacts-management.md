@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-25 3:05am
+**Last verified:** 2026-12-26 10:15am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -176,9 +176,11 @@ When a person can sign in to your website and the merge drops the address they u
 
 ### Downloading a person's data
 
-Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks and Helpdesk tickets, for when they ask for a copy of it.
+Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks, Helpdesk tickets, course records, store orders and event tickets, for when they ask for a copy of it.
 
-The file holds only the tasks and Helpdesk tickets you can open. Your role decides if you can open tasks or tickets at all, and team visibility can hide some of them. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+The file holds only the tasks, Helpdesk tickets, course records and orders you can open. Your role decides if you can open them at all, and team visibility can hide some tasks and tickets. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+
+Read the file before you send it. It has your team's notes on their orders. An order that is not linked to the contact is in the file when it has the same email address, and it says `found_by_email_only`. Two people can share an address, so take the order out if it is not theirs.
 
 ### Changing several contacts at once
 
@@ -203,9 +205,10 @@ Use **Erase for Good** when a person asks you to remove their data. You cannot u
 
 1. Open the contact.
 2. At the top, open the three-dot menu and click **Erase for Good**.
-3. Read the list of what goes. It shows how many form entries the person sent on your sites.
-4. Type the person's email address.
-5. Click **Erase for Good**.
+3. Read the list of what goes. It shows how many form entries the person sent on your sites. If the window says that it could not check everything, click **Try Again**. You can erase only after the check worked.
+4. If the person wrote [blog comments](../content-modules/blog-comments.md#when-you-erase-a-contact), choose **Delete their comments** or **Keep them as anonymous** for each website. You can read the comments first.
+5. Type the person's email address.
+6. Click **Erase for Good**.
 
 WebNesting deletes the person's contact record, website login, lists, tags, marketing history and your team's notes about them at once. Duplicates you merged into the contact go at the same time. Next it deletes the form entries linked to their contact on every site in your workspace, and the files sent with those entries. This usually takes a few minutes, and the **Contacts** page shows a note while it runs.
 
@@ -214,8 +217,13 @@ Some data stays after the erase:
 - Helpdesk tickets no longer link to the contact, but their messages still show the person's name, email address and words. To delete them for good, email Support and name the tickets.
 - A file that another form entry or a ticket reply also uses stays there.
 - Form entries sent with the same email address but not linked to the contact stay.
+- Blog comments you keep as anonymous stay, without the name and the email address. Comments of other people stay too, and can say the person's name.
 - Tasks about the person stay, and their history says **a deleted contact** in place of the name. If another contact has the same name, some lines can keep it. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
 - Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them, and the address of each merged duplicate too. If a teammate or another contact uses that address today, entries about them keep it. It also deletes the old and new values that the entries kept.
+- Paid orders and paid tickets stay in your books with the person's name and address, because tax law can ask for them. Their email address, their phone number and your notes on the order go. The window says how many orders stay and until when. Send or refund open orders first, and stop monthly payments: after the erase, no email about an order can reach the person. An order that nobody paid keeps no name. This includes orders placed without an account, when they have the same email address and are not linked to another contact. See [How long an order keeps a name](../content-modules/products-and-ecommerce.md#how-long-an-order-keeps-a-name).
+- Appointments in Bookings keep only the service, the staff member and the time. The person's name, their notes and the link to them go. If an appointment is still to come, the window says so: cancel it first, or the time stays taken without a name.
+- Memberships stay in your members list without a name, and their payments stay in your payment records. If the person still pays every month or year, the window says so. [Stop these payments first](memberships.md#cancel-a-paid-membership): the erase does not stop them, and the person can no longer sign in to cancel.
+- On sites with Courses, their certificates and questions are deleted. Finished lessons and quiz results stay without a name, so your student numbers stay right.
 - Copies outside WebNesting stay, such as a CSV you exported or data an integration sent to another service.
 
 [If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.

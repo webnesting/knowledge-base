@@ -65,10 +65,11 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
 | [Automations](dashboard/automations.md) | Make rules that assign, answer, tag or close tickets and tasks for you, or make a task again each week |
-| [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, calendars and reminder emails |
+| [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, a calendar of appointments and reminder emails |
 | [Memberships](dashboard/memberships.md) | Coming soon: sell or give away member tiers, lock pages to them, and manage your members |
+| [Payment providers](dashboard/getting-paid.md) | Coming soon: connect your Stripe, PayPal or Square account and take payments on your websites |
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
-| [Marketing automations](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
+| [Automations for contacts](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
 | [Custom fields of a website](dashboard/database-management.md) | Add your own fields to a website, make your own tables, and link them |
 | [Custom fields of your workspace](dashboard/workspace-data-tables.md) | Add your own fields to contacts, companies, tickets, projects and tasks, and make your own tables |
 

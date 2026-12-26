@@ -1,18 +1,18 @@
-# Marketing automations
+# Automations for contacts
 
-**Last verified:** 2026-12-26 4:55am
+**Last verified:** 2026-12-26 11:00am
 
-Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
+Automations for contacts let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
 ---
 
-## What are marketing automations?
+## What are automations for contacts?
 
 An automation is a sequence of steps that runs automatically when a specific event occurs. You define a **trigger** (what starts the automation) and then add **steps** (what happens next). Once you activate the automation, it works in the background without any effort on your part.
 
 For example, you could create a welcome series that sends a thank-you email immediately when someone joins your mailing list, waits three days, and then sends a follow-up email with your best content. Every new subscriber goes through the same experience automatically.
 
-Automations are part of the Marketing product in your workspace. You will find them under **Automations** in the **Marketing** menu of your workspace sidebar. Rules for tickets and tasks have their own page: see [Automations](automations.md).
+All automations of your workspace are on one page. Open **Automations** in the **Settings** group of your workspace menu, then the **Contacts** tab. Automations for contacts come with the Marketing product. The tab **Tickets and Tasks** next to it has the rules for your team's work: see [Automations: rules for tickets and tasks](automations.md).
 
 **What automation emails cost.** Each email an automation sends counts as a marketing email, with the same monthly allowance as campaign emails. When the allowance is used up, automation emails wait until you add credits or the month starts over. The **Usage** page counts them in **Marketing Emails Sent**. An email that fails to send is not counted. See [Usage and billing](../account/usage-and-billing.md#what-happens-at-a-limit).
 
@@ -37,7 +37,7 @@ Each contact can only be in an automation once at a time. If the same trigger fi
 
 To create a new automation:
 
-1. Click **Marketing** in your workspace sidebar, then **Automations** under **Automation**.
+1. Open **Automations** in the **Settings** group of your workspace menu, then the **Contacts** tab.
 2. Click **+ New Automation**.
 
    ![The Automations list with the + New Automation button](../images/dashboard/marketing-automation-list.png)
@@ -82,7 +82,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Task Completed** -- Runs when a linked task is completed. Available when the Tasks product is enabled in your workspace. Use it to notify stakeholders or trigger next steps when a piece of work is finished.
 
-> **Ready-made store automations:** Turn on the Store in one of your sites first. The store triggers and these automations need it. Then, on the **Automations** page, click **Add Store Automations**. WebNesting adds two drafts, **Abandoned Cart Recovery** and **Post-Purchase Thank You**, with their emails. Read them, change the wording, and activate them when you are ready. In a store email, put `{{ trigger.store_url }}` in a paragraph to insert a link to your store.
+> **Ready-made store automations:** Turn on the Store in one of your sites first. The store triggers and these automations need it. Then, on the **Contacts** tab of the **Automations** page, click **Add Store Automations**. WebNesting adds two drafts, **Abandoned Cart Recovery** and **Post-Purchase Thank You**, with their emails. Read them, change the wording, and activate them when you are ready. In a store email, put `{{ trigger.store_url }}` in a paragraph to insert a link to your store.
 
 > **Tip:** Start with a simple trigger like "Contact Created" or "Added to List" for your first automation. You can always create more automations with different triggers later.
 
@@ -278,7 +278,7 @@ Each email still checks consent and your sending limits when its step runs. A pe
 
 ### Duplicating an automation
 
-On the **Automations** page, open the menu on a row and click **Duplicate**. The copy has the same trigger and steps, with nobody in it. It is a draft, so it sends nothing until you turn it on.
+On the **Contacts** tab of the **Automations** page, open the menu on a row and click **Duplicate**. The copy has the same trigger and steps, with nobody in it. It is a draft, so it sends nothing until you turn it on.
 
 ### Editing an automation
 

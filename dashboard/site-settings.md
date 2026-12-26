@@ -792,6 +792,10 @@ To stop, turn the switch off and save. Your site stops offering the install. The
 
 The switch covers the whole site. A micro site uses the main site's choice.
 
+### Paid orders
+
+Under **Paid Orders** you choose how many years a paid order or ticket keeps the buyer's name: 10 to start with. **Pause clearing** stops this for an audit or a dispute. See [How long an order keeps a name](../content-modules/products-and-ecommerce.md#how-long-an-order-keeps-a-name).
+
 ### Site messages and HTML blocks
 
 **Site Messages** (under **Content**) holds your maintenance message. Your header and footer words are on the header and footer themselves: click them in the builder and open **Settings** (see [Choosing what your header and footer show](../website-builder/layouts-and-structure.md#choosing-what-your-header-and-footer-show)). **HTML Blocks** (under **Advanced**) holds named blocks of formatted text that your theme shows by name. Both keep your formatting: headings, bold and italic text, lists, tables, links, images and embedded videos or maps.

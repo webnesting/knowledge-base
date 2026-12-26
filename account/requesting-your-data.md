@@ -1,6 +1,6 @@
 # Requesting a copy of your data
 
-**Last verified:** 2026-12-24 8:40am
+**Last verified:** 2026-12-26 10:15am
 
 This guide shows how to get a copy of your data. You can download it yourself or ask Support. It also covers a person on your contact list who asks you for their data.
 
@@ -83,7 +83,8 @@ To send them a copy:
 1. Open **Contacts** and find the person by name or email.
 2. Open the contact.
 3. Open the three-dot menu at the top and select **Download Their Data**.
-4. Send them the file.
+4. Read the file. It has your team's notes on their orders. An order marked `found_by_email_only` was found by the email address alone, so take it out if it is not theirs.
+5. Send them the file.
 
 ![A contact's page with Merge with Another Contact, Download Their Data and Delete Contact](../images/account/requesting-your-data-download-their-data.png)
 
@@ -94,8 +95,9 @@ Use **Erase for Good** when a person asks you to remove their data. You cannot u
 1. Open the contact.
 2. Open the three-dot menu at the top and select **Erase for Good**.
 3. Read the list of what goes. It shows how many form entries the person sent on your sites.
-4. Type the person's email address.
-5. Select **Erase for Good**.
+4. If the person wrote blog comments, keep **Delete their comments** selected for each website.
+5. Type the person's email address.
+6. Select **Erase for Good**.
 
 WebNesting deletes the person's contact record, website login, lists, tags, marketing history and your team's notes about them at once. Next it deletes the form entries linked to their contact on every site in your workspace, and the files sent with those entries. This usually takes a few minutes. The **Contacts** page shows a note while it runs.
 
@@ -104,10 +106,24 @@ Some data stays. Check this list before you tell the person their data is gone:
 - **Helpdesk tickets.** The tickets no longer link to the contact, but their messages still show the person's name, email address and words. Keep them only if you have a reason the law accepts, for example a legal claim. To delete them for good, email Support and name the tickets. If you merged one of their tickets into another, the messages they sent after the merge are on the ticket you merged it into. Name that ticket too if those messages must go.
 - **Files that something else uses.** A file that another form entry or a ticket reply also uses stays there.
 - **Form entries not linked to the contact.** An entry sent with the same email address but not linked to the contact stays. Find those entries on each site and delete them for good.
+- **Blog comments.** Comments you keep as anonymous stay without the name and the email address, but the text can still say who wrote it. Comments of other people stay, and can say the person's name. Check both. [How comments are erased](../content-modules/blog-comments.md#when-you-erase-a-contact).
 - **Tasks and custom tables.** Tasks about the person stay, and their text can still name them. A custom table entry that named them as its Owner Contact shows **Deleted contact**. Edit or delete what still names them.
 - **The activity log.** Entries about this contact stay, but WebNesting replaces their email address with **[erased]** in them. It also deletes the old and new values that the entries kept. WebNesting deletes each entry after 1 year.
+- **Paid orders and tickets.** These stay in your books with the name and address, because tax law can ask for them. Their email address, their phone number, your notes and the names of other guests on their tickets go. The window says until when the orders stay. An order that nobody paid keeps no name. Tell the person what you keep, with [the text below](#tell-the-person-which-orders-you-keep).
+- **Orders with another email address.** The erase also reaches an order the person placed without an account, by its email address. An order with a different email address that is not linked to the contact stays as it is. Find those orders on each site and clear the details yourself. If two people share that email address, the erase clears it from the orders of both that are not linked to a contact.
+- **Appointments.** An appointment in Bookings keeps only the service, the staff member and the time. The person's name and their notes go. Cancel a coming appointment first, or the time stays taken without a name. If your team wrote about the person in a calendar of its own, delete that too.
+- **Memberships.** A membership stays in your members list without a name, and its payments stay in your payment records. If the person still pays every month or year, stop that payment first. The erase does not stop it, and they can no longer sign in to cancel.
+- **Course records.** Their certificates and questions are deleted, and a certificate's code no longer works. Finished lessons and quiz results stay without a name.
 - **Copies outside WebNesting.** The erase does not reach a CSV you exported, a file you downloaded, or data an integration or automation sent to another service. Delete those copies yourself.
 - **Backups.** WebNesting keeps database backups for 30 days and deleted files for up to 60 days, then deletes them. If WebNesting restores a backup in that time, it erases the person again.
+
+#### Tell the person which orders you keep
+
+If paid orders stay, you can send this. Fill in the date from the window.
+
+> We deleted your personal data. We keep the record of your purchase, with your name and address, until {date}, because tax law makes us keep it. We use it for nothing else. You can complain to your data protection authority.
+
+Use those details for nothing else, such as marketing. If the law does not make you keep them, choose a shorter time before you erase the person: [How long an order keeps a name](../content-modules/products-and-ecommerce.md#how-long-an-order-keeps-a-name).
 
 Nothing stops a later import or form from adding the person again. If they asked you to stop contacting them, do not add their address back.
 

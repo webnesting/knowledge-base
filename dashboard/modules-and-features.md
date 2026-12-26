@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-26 8:15am
+**Last verified:** 2026-12-26 10:15am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -180,7 +180,7 @@ What you get when you enable it:
 - The **Book a Time** block in the website builder, where visitors pick a service, a person, a day and a time
 - Bookings that arrive in your workspace, where you move or cancel them
 
-Your services, staff and hours are in the **Bookings** product of your workspace, which is free. Turn that on first. Bookings opens step by step, so you see it only once it is open for your workspace. See [Bookings & Appointments](bookings-and-appointments.md).
+Your services, staff and hours are in the **Bookings** product of your workspace, which is free. Turn that on first. See [Bookings & Appointments](bookings-and-appointments.md).
 
 ### Courses
 
@@ -193,7 +193,7 @@ What you get when you enable it:
 - A page for each course and each lesson, with videos and files that only students can open
 - A **My Courses** block, where students see their progress and certificates
 
-Turn on **Accounts** too, because students sign in. Courses opens step by step, so you see it only once it is open for your workspace. See [Sell an online course](../content-modules/sell-an-online-course.md).
+Turning on Courses turns on **Accounts** too, because students sign in. Courses opens step by step, so you see it only once it is open for your workspace. See [Sell an online course](../content-modules/sell-an-online-course.md).
 
 ### Memberships (coming soon)
 
@@ -393,6 +393,7 @@ A few things worth knowing:
 - **One account works across all your websites.** If you run several sites in the same workspace, a person signs up once and uses the same password everywhere -- but they still have to confirm by email before they can sign in to each additional site, so one site's audience never quietly becomes another's.
 - **Sign-ups cost nothing.** People who sign up are contacts, and contacts are unlimited on every plan.
 - **Turning it off leaves your pages alone.** Your Login and Register pages stay exactly as you designed them; visitors just can't sign in any more. Nobody is removed from your contacts.
+- **It stays on while a member pays.** If members pay you for a [membership](memberships.md#turn-off-memberships), stop their payments first. The window lists them.
 
 ---
 

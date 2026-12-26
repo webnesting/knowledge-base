@@ -1,6 +1,6 @@
 # Automations: rules for tickets and tasks
 
-**Last verified:** 2026-12-26 4:55am
+**Last verified:** 2026-12-26 11:00am
 
 A rule does the same small job for you each time something happens. For example, it gives every urgent ticket to the right person, or makes the same task each Monday.
 
@@ -14,7 +14,7 @@ A rule reads like one sentence with three parts:
 2. **If**: what must be true. This part is optional. With no condition, the rule runs each time.
 3. **Then**: what the rule does, such as "Assign to a person".
 
-A rule works on tickets or on tasks. To send emails to your contacts over days or weeks, use [Marketing automations](marketing-automation.md) instead.
+A rule works on tickets or on tasks. To send emails to your contacts over days or weeks, use the **Contacts** tab of the same page. See [Automations for contacts](marketing-automation.md).
 
 **Which plan has rules.** Rules for tickets come with Helpdesk Growth and Pro. Rules for tasks and tasks that repeat come with Tasks Growth and Pro. On a smaller plan you can add each one alone. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes).
 
@@ -22,7 +22,7 @@ A rule works on tickets or on tasks. To send emails to your contacts over days o
 
 ## Where to find your rules
 
-- **All rules:** open **Automations** in the **Settings** group of your workspace menu.
+- **All rules:** open **Automations** in the **Settings** group of your workspace menu. The page has two tabs: **Tickets and Tasks** and **Contacts**. You see the tabs when you may open both.
 - **Rules for tickets only:** open **Settings** in the Helpdesk menu, then the **Automations** tab.
 - **Rules for tasks only:** open the settings of Tasks and find **Automations**.
 
@@ -108,7 +108,7 @@ If you move to a plan without rules, your rules stop. You can still open them, t
 
 ## Rules never start each other
 
-What a rule changes does not start another rule. This keeps two rules from working against each other without end. It does not start a Marketing automation either.
+What a rule changes does not start another rule. This keeps two rules from working against each other without end. It does not start an automation for contacts either.
 
 ---
 
@@ -124,4 +124,4 @@ A person sees only the rules of the products they can open.
 
 - **[Helpdesk](helpdesk.md)**: tickets, SLA policies and canned responses.
 - **[Tasks and projects](tasks-and-projects.md)**: projects, tasks and time.
-- **[Marketing automations](marketing-automation.md)**: emails to your contacts, in steps.
+- **[Automations for contacts](marketing-automation.md)**: emails to your contacts, in steps.

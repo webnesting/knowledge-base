@@ -269,6 +269,39 @@ The timeline says it when a refund does not go through. No money went back then,
 
 An order that was paid in another way cannot be refunded here. Give the money back the way you received it. Then set **Payment** to match.
 
+### How long an order keeps a name
+
+A paid order is part of your books. It keeps the buyer's name, email, phone and address for 10 years after the end of the year of the sale. Then WebNesting clears them. The items, amounts, tax and dates stay. For example, an order from March 2027 loses the name on January 1, 2038.
+
+Your country decides how long you must keep these details. Ask your accountant.
+
+> **Warning:** A cleared name does not come back. When you choose a shorter time, older orders lose their names the next night.
+
+1. Go to **Site Settings**, open **Your site**, and select **Site Configuration**.
+2. Under **Paid Orders**, choose the years in **Keep names on paid orders for**. You can choose 3 to 12 years.
+3. Save.
+
+Is there an audit or a dispute? Turn on **Pause clearing** in the same place. No order loses its name while it is on. Turn it off when the case is closed.
+
+Good to know:
+
+- This counts for store orders and [event tickets](sell-tickets.md), on the main site and its micro sites.
+- The years start at the latest of the payment, the delivery or the event, and the last refund.
+- A paid order loses its name when its years are over, also when nobody marked it as **Fulfilled**.
+- An order with a monthly payment that still runs keeps its name.
+- A free order, or one that nobody paid, loses the name after 2 years.
+- When you [erase a contact](../dashboard/contacts-management.md#erasing-a-contact-for-good), their paid orders keep the name and address until this time is over. The email address, phone number and notes go at once, so send open orders first. The same happens to orders placed without an account, when they have the same email address. The order says so at the top.
+
+### What to say in your privacy policy
+
+You can paste this in your [privacy policy](../website-builder/add-your-terms-and-privacy-policy.md). Change the number if you chose other years. Ask a lawyer if you are not sure.
+
+> When you buy from us, we keep your name, contact details, address and order to deliver it and for our books. We keep the name and address on paid orders for 10 years after the end of the year of the sale, because tax law asks for it. If you start a checkout and do not pay, we delete your details after 30 days.
+
+Do you have a list of cookies? Add this line when your cart is open:
+
+> **wn_cart**: remembers what is in your cart. Set when you add a product. Lasts 30 days after you last change the cart.
+
 ### Communicating with customers
 
 Good communication keeps customers happy and reduces support requests:
@@ -314,6 +347,7 @@ This is what a shopper will see from the product to the order.
 
 Good to know:
 
+- When a shopper does not pay, the details they typed are deleted 30 days after their last change. The checkout says so.
 - A guest's cart stays for 30 days after the last change. The cart of a signed-in shopper stays longer.
 - While a shopper pays, the items are held for them for up to 40 minutes.
 - The checkout reads your prices and stock again. When something changed, the shopper sees it before they pay.

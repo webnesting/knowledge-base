@@ -1,12 +1,10 @@
 # Bookings & Appointments
 
-**Last verified:** 2026-12-26 5:15am
+**Last verified:** 2026-12-26 10:20am
 
 Let people book a time with you on your website. You say what they can book, who does it and when that person is free. Each booking shows in your workspace, where you can move or cancel it.
 
 **What it costs.** Bookings has no price of its own in your workspace. On each website that takes bookings, the Bookings module takes 2 module slots. See [Module pricing](modules-and-features.md#module-pricing).
-
-> **Bookings opens step by step.** If you do not see **Bookings** in **Settings** > **Products**, it is not open for your workspace yet.
 
 ---
 
@@ -32,10 +30,9 @@ A service is one thing people can book, such as a haircut, a first lesson or a c
 3. Enter a **Name** and the **Length in minutes**, from 5 minutes to 24 hours.
 4. Enter a **Price** and choose the **Currency**. Enter 0 for a free service.
 5. Add a **Description** if you like.
-6. Leave **Deposit** empty, unless your website can take payments. See [Ask for a deposit](#ask-for-a-deposit).
-7. Need time to prepare or clean up? Fill in **Minutes to keep free before** and **Minutes to keep free after**. Nobody can book that time.
-8. Under **Who's doing this?**, check each person who gives the service. If your staff list is still empty, do this later.
-9. Select **Save Service**.
+6. Need time to prepare or clean up? Fill in **Minutes to keep free before** and **Minutes to keep free after**. Nobody can book that time.
+7. Under **Who's doing this?**, check each person who gives the service. If your staff list is still empty, do this later.
+8. Select **Save Service**.
 
 To take a break from a service, switch off **People can book this**. Its appointments stay. A service you delete goes to **Services in the Trash**, where you can restore it.
 
@@ -68,26 +65,7 @@ People can only book a time inside the hours you save here.
 
 **One day is different?** Under **Dates with their own hours**, select **Add Hours You're Free**. On that date, these hours take the place of the weekly ones.
 
-**A whole day off?** You cannot close a date here yet. If the person's calendar is connected, add a busy entry for that day in it. You can also switch off **Takes new bookings** until they are back.
-
----
-
-## Connect a calendar
-
-This is optional and takes about 5 minutes. When a staff member's Google or Microsoft calendar is connected:
-
-- Nobody can book a time when that calendar is busy.
-- Each confirmed appointment goes into the calendar. It moves when you move the appointment, and goes away when you cancel it.
-
-The calendar entry shows the name of the service and a link to your workspace. It does not show who the customer is.
-
-1. Open the **Staff** tab and select a person you have saved.
-2. Under **Connect a calendar**, select **Connect Google** or **Connect Microsoft**.
-3. Sign in with the account that this person uses, and allow access to the calendar.
-
-If you do not see a button for Google or Microsoft, that connection is not open yet. Bookings works without a calendar: people then book inside the staff hours. If the page says to ask the owner of your workspace, your role cannot connect accounts.
-
-If the page says that the calendar does not answer any more, select **Connect Again**. Until you do, its busy times do not count. **Disconnect** ends the connection and leaves the appointments that are already in the calendar.
+**A whole day off?** You cannot close a date here yet. Switch off **Takes new bookings** until the person is back.
 
 ---
 
@@ -109,31 +87,21 @@ A service shows only when it is on and at least one person gives it. If the bloc
 3. They enter their name and email, and a phone number or a note if they like.
 4. They select **Book now**.
 
-The page then says that the appointment is booked, with the day and time. Two people cannot book the same time with the same person. The visitor also becomes a [contact](contacts-management.md) in your workspace. This does not sign them up for your marketing emails.
+The page then says that the appointment is booked, with the day and time. They also get an [email that confirms it](#emails-about-an-appointment). Two people cannot book the same time with the same person. The visitor also becomes a [contact](contacts-management.md) in your workspace. This does not sign them up for your marketing emails.
 
-> **No confirmation email yet.** Visitors read the confirmation on the page only, and your team gets no email about a new booking. Look at your **Calendar** page to see what is new.
+### What the form says about personal data
 
----
+Above the button, the form says that your website uses the visitor's details to manage the booking, and it links to your privacy page. The link opens the same page as the **Privacy policy** link of your [cookie banner](site-settings.md#cookie-banner): the page you chose there, or your page at `/privacy` or `/privacy-policy`. If your site has no such page, the line has no link, and the builder shows a note to add one.
 
-## Ask for a deposit
-
-A deposit is the part of the price that people pay when they book. You set it on the service, and it cannot be more than the price.
-
-**A deposit needs a payment company that is connected for your website.** You cannot connect one yet. Until you can, a service with a deposit does not show on your website. Leave **Deposit** empty for now, and people can book the service without paying.
-
-Once your website can take payments, it works like this:
-
-- The visitor pays on the page of the payment company. Their time is kept for 30 minutes.
-- If they do not pay, nothing is booked and the time is free again.
-- If you cancel the appointment, the deposit goes back to the customer.
+Under the note field, the form asks people not to write health details. Your visitors read both lines in the language of the page.
 
 ---
 
 ## See and change appointments
 
-Open **Calendar** in the Bookings menu. It shows every appointment of your team, a month at a time. You can filter by person, by service, and by status: **Not confirmed yet**, **Confirmed** or **Cancelled**. "Not confirmed yet" means that the appointment waits for its deposit. The **Overview** lists the next ones.
+Open **Calendar** in the Bookings menu. It shows every appointment of your team, a month at a time. You can filter by person, by service, and by status, such as **Confirmed**, **Completed** or **Cancelled**. The **Overview** lists the next ones.
 
-Select an appointment to see the customer, the time, the deposit and any notes. Times on this page are in your own time zone.
+Select an appointment to see the customer, the time and any notes. Times on this page are in your own time zone.
 
 **To move it:**
 
@@ -149,11 +117,27 @@ Select an appointment to see the customer, the time, the deposit and any notes. 
 
 If a customer has no email address, the window says so. Tell them yourself.
 
+**To say how it went:**
+
+Once an appointment has started, select it and choose **Completed** or **Did Not Come**. Pressed the wrong one? Choose the other one, or **Put Back to Confirmed**. The customer gets no email about this.
+
+The **Overview** also shows the last few appointments of the past week that have no mark yet, with the same two buttons.
+
+---
+
+## Emails about an appointment
+
+These emails go out by themselves:
+
+- **It is booked.** The person who booked gets one email in your website's name, with the service, the person, the day and the time, in the language of the page they booked on. The time is in your website's time zone. To change or cancel, they contact you, and you do it on the **Calendar** page.
+- **It moved or it is cancelled.** They get an email with the new time, or one that says it is cancelled.
+- **Somebody booked with you.** The staff member gets one email with the customer's name, the service and the time, in their own time zone. If their role cannot open Bookings, the email leaves out the customer's name. A person who books a time with themselves gets none.
+
 ---
 
 ## Reminders
 
-WebNesting emails people before a confirmed appointment, so fewer forget it. The email is in your website's name and language.
+WebNesting emails people before a confirmed appointment, so fewer forget it. The email is in your website's name and in the language the person booked in.
 
 1. In the Bookings settings, open the **Messages** tab.
 2. Switch **24 hours before** and **1 hour before** on or off. Both are on when you start.
@@ -177,5 +161,5 @@ Somebody who books less than 24 hours ahead gets only the reminder of 1 hour bef
 
 - **[Modules and features](modules-and-features.md)**: turn modules on and off, and see how slots work.
 - **[Workspace products](workspace-products.md)**: the other products of your workspace.
-- **[Contacts management](contacts-management.md)**: find the people who booked.
+- **[Contacts management](contacts-management.md)**: find the people who booked, or erase a person who asks for it.
 - **[Helpdesk](helpdesk.md)**: tickets for your team.
