@@ -70,7 +70,7 @@ Ask Support if you need something the copy does not hold, or you cannot sign in.
 3. Give your workspace name.
 4. Say what you need: all of it, or one part, such as your contacts.
 
-Support's target is to answer within 14 days. Support sends the copy to the email address on your account.
+Support confirms within 3 business days that it has your request. You get an answer within one month or 30 days, whichever ends first. If Support needs more time, it tells you why before that date. Support sends the copy to the email address on your account.
 
 ---
 

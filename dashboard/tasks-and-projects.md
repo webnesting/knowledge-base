@@ -235,6 +235,10 @@ If the issue is private or WebNesting cannot find it, the task shows **Private o
 
 To move a task into a different project, open it and pick a project in the **Project** field in the details sidebar. The task's status switches to the new project's default status, and any team it inherited from its old project updates to match the new one.
 
+### Tasks in a private project
+
+Sometimes you can open a task but not the project it is in. The task then shows **Private project** in place of the project's name, everywhere you see the task. Lists and reports put all such projects together, and a search for the project's name does not find the task. To see the project, ask someone who manages it to give you access.
+
 ### Dates
 
 On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished. On the day a task is due, the person it is assigned to gets a line in the bell in the morning. Late tasks share one line each morning, such as "10 tasks are late". Click it to see the list of your late tasks.
@@ -396,7 +400,7 @@ Open **Home** in the sidebar and click **Time Report** under **Reports** to see 
 **Whose hours you see:** the workspace owner and [executives](team-and-permissions.md#executives) see everyone. A team head sees the teams they head and the teams below those. Everybody else sees only their own hours, unless their team [lets its members see each other](team-and-permissions.md#who-sees-each-others-capacity). The totals, the lists, the dashboard widget and the CSV file all show the same people. The [activity log](activity-logs.md) follows the same rule: everybody can read that a person logged time on a task, but only those who see that person’s hours read how many.
 
 - **Totals** at the top: total, billable, and non-billable hours, and the number of entries.
-- **By Project** and **By Person** break the hours down. Time on tasks that aren't in a project shows as **No project**, and time on Helpdesk tickets as its own **Helpdesk tickets** row. Without Tasks there is no **By Project** list.
+- **By Project** and **By Person** break the hours down. Time on tasks that aren't in a project shows as **No project**, and time on Helpdesk tickets as its own **Helpdesk tickets** row. Time on tasks in projects you cannot open is one row, **Private project**. Without Tasks there is no **By Project** list.
 - **Also in the totals** -- hours on tickets and work you cannot open. You see how many hours and whose they are, but not what the work is. The line shows only when there are such hours.
 - **Time Entries** lists every entry, newest first. Click a task or ticket name to open it, or use the **⋮** menu to edit or delete an entry you're allowed to change.
 

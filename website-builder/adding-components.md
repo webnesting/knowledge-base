@@ -540,6 +540,9 @@ The parts that frame every page, and blocks that show content from your site's m
 - **Product List / Product Detail**: Products from your Store module. The Product List shows your products as cards in a grid, three across on a wide screen. Each card has the product's photo, name, price and a **More info** button that opens the product's page. Prices show in the currency of your store.
 - **Cart Icon**, **Checkout Button** and **My Orders**: these blocks are not in the **Add** panel yet. They come when the store's cart and checkout open, which is when you can connect a payment provider to your website. See [How shoppers buy](../content-modules/products-and-ecommerce.md#how-shoppers-buy).
 - **Form**: Embeds a form from your Forms module. Requires the Forms module.
+  - To put the field and its button side by side, turn on **Field and button on one line**. It is for a form with one field, such as a newsletter that asks only for an email address. On a phone the button stands under the field.
+  - On one line the field's label does not show. Give the field a placeholder in the form, such as "Your email address".
+  - A form with more fields does not fit on one line. The settings tell you when the form you picked is too long.
   - To ask one more question after a visitor sends the form, pick a second form under **After sending: ask one more question**.
   - When the visitor sends the first form, the second takes its place, with shared answers such as the email already filled in. Each form keeps its own answers and its own thank-you message.
   - The first form's redirect is skipped, so the second form can show.
