@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-24 9:01am
+**Last verified:** 2026-12-26 4:55am
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -99,10 +99,13 @@ A plan can include features that a smaller plan does not. A feature you add alon
 | Helpdesk teams | $18 | Growth |
 | Helpdesk SLA targets and business hours | $18 | Growth |
 | Helpdesk time tracking, time report and linked tasks | $18 | Growth |
+| Helpdesk [rules](../dashboard/automations.md) | $18 | Growth |
 | Helpdesk satisfaction surveys | $26 | Pro |
 | Tasks dependencies and milestones | $5 | Growth |
 | Tasks custom fields and templates | $5 | Growth |
 | Tasks time report | $5 | Growth |
+| Tasks that repeat | $5 | Growth |
+| Tasks [rules](../dashboard/automations.md) | $5 | Growth |
 | Tasks portfolios | Not sold alone | Pro |
 | API 365-day log history | $22 | Growth |
 | API high speed limit | $69 | Pro |

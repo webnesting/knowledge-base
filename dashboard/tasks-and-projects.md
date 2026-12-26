@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-25 12:22pm
+**Last verified:** 2026-12-26 4:55am
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -16,7 +16,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 > **Free plan:** Tasks starts on a Free plan with 1 project and 20 open tasks at once. It needs no card. When you reach 20 open tasks, finish a task or upgrade to Starter to add more. A second project needs Starter too. See [Usage and billing](../account/usage-and-billing.md).
 
-**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, and the time report. On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios), which are not sold alone. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios), which are not sold alone. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
 
 ---
 
@@ -510,6 +510,12 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 
 ---
 
+## Tasks that repeat, and rules
+
+A rule can make the same task every day, on the days of the week you choose, or once a month. Other rules assign a new task, change its status or add subtasks for you. You find them in the settings of Tasks under **Automations**, and on the **Automations** page of your workspace. See [Automations](automations.md).
+
+---
+
 ## Tips
 
 - **Start with one project.** If you are new to task management, create a single project and get comfortable before adding more. You can always expand later.
@@ -526,5 +532,6 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 ## Where to go next
 
 - **[Workspace products](workspace-products.md)**: Learn how to enable Tasks and other workspace products, and understand pricing.
+- **[Automations](automations.md)**: Make rules for your tasks, and tasks that repeat.
 - **[Team and permissions](team-and-permissions.md)**: Set up your team and control who can access and manage tasks.
 - **[Activity logs](activity-logs.md)**: See how task activity appears in your workspace activity log.

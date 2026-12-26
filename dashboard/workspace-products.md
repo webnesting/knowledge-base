@@ -1,8 +1,8 @@
 # Workspace products
 
-**Last verified:** 2026-12-25 2:07am
+**Last verified:** 2026-12-26 5:15am
 
-WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Six products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
+WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Seven products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
 ---
 
@@ -60,6 +60,17 @@ A private wiki for your team -- how-tos, runbooks, and onboarding notes that onl
 - **Always free** -- No plan to buy and no credits used
 - **Optional GitHub sync** -- Keep your docs in a GitHub repository and edit them in either place
 
+### Bookings
+
+Let people book a time with you on your website. Bookings is **free and off by default**. On each website that takes bookings, the Bookings module takes 2 [module slots](modules-and-features.md#module-pricing). Bookings opens step by step: if you do not see it in **Settings** > **Products**, it is not open for your workspace yet. When you turn it on, you get:
+
+- **Services** -- What people can book, with a length and a price
+- **Staff and their hours** -- Who does the work and when they are free, with an optional Google or Microsoft calendar
+- **A calendar of appointments** -- See, move and cancel every appointment of your team
+- **Reminder emails** -- Sent 24 hours and 1 hour before an appointment
+
+How to set it up: [Bookings & Appointments](bookings-and-appointments.md).
+
 ### API access
 
 Programmatic REST API access to your workspace for developers. When you enable API Access, you get:
@@ -87,7 +98,7 @@ Programmatic REST API access to your workspace for developers. When you enable A
 6. Select **Review Changes**. A window shows what you pay now and what you pay each month.
 7. Select **Subscribe With Obligation to Pay** to agree. The product appears in your workspace sidebar right away.
 
-A closed row also shows a one-line description under the name and a status label such as **On**. A product is never on without a plan, so turning one on always starts with picking a plan. **Internal Docs** is free and has a **Turn on** button in its row.
+A closed row also shows a one-line description under the name and a status label such as **On**. A product is never on without a plan, so turning one on always starts with picking a plan. **Internal Docs** and **Bookings** are free, and each has a **Turn on** button in its row.
 
 ![The Products page in workspace Settings, with a row for each website and product](../images/dashboard/workspace-products-settings-tab.png)
 
@@ -118,7 +129,7 @@ Each product is a plan with a flat monthly price and an included amount that sta
 
 With two or more paid plans, your highest-priced plan is full price and every other plan is 5% off with two plans and 10% off with three or more. The details, what happens at a limit, and how credits work: [Usage and billing](../account/usage-and-billing.md).
 
-Plans also list items we plan to launch, marked **Coming soon**. These are AI search optimization on every Websites plan, the Payments, Memberships, Bookings, Restaurant ordering and Online courses modules, and 21 add-ons for Helpdesk, Tasks, Marketing and API plans. An add-on shows its name and the **Coming soon** label. A module shows the label and a grayed slot count. Neither shows a price or a switch. You cannot buy or turn any of them on yet, and none changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
+Plans also list items we plan to launch, marked **Coming soon**. These are AI search optimization on every Websites plan, the Payments, Memberships, Restaurant ordering and Online courses modules, and 21 add-ons for Helpdesk, Tasks, Marketing and API plans. An add-on shows its name and the **Coming soon** label. A module shows the label and a grayed slot count. Neither shows a price or a switch. You cannot buy or turn any of them on yet, and none changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
 
 The **Cost Calculator** on the **Billing** page only works out a price. Nothing you pick there changes your plans or charges you. Select **Change your plans in Products** to go to **Settings** > **Products**.
 
@@ -161,7 +172,7 @@ If you no longer need a product with a paid plan:
 3. Pick **No plan**.
 4. Select **Review Changes**. The window shows the last day you paid for and the 1st, when the plan stops billing and the product turns off. A yearly plan keeps the year you paid for, and the window names the day that year ends. Select the warning icon in the product's row to see what stops while the product is off, and what stays.
 
-A product that is on with no paid plan (such as Tasks Free or Internal Docs) has a **Turn off** button in its row:
+A product that is on with no paid plan (such as Tasks Free, Bookings or Internal Docs) has a **Turn off** button in its row:
 
 1. Select **Turn off**.
 2. A confirmation window states what happens up front: the plan ends, you have paid for it until the date it names, and its data is **permanently deleted 30 days after it turns off** unless you turn it back on before then. Below that it lists how many of your tickets, campaigns or projects are kept.
@@ -179,7 +190,7 @@ Once a product is off, its row shows a banner with:
 - **Download a copy** makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails the workspace owner a download link that works for 7 days. If a file could not go in, `files-left-out.txt` in the copy names it and says why. Your contacts are not included. They stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
   - **A copy of Tasks** holds only the hours you can see in the [Time Report](tasks-and-projects.md#time-report). The workspace owner and [executives](team-and-permissions.md#executives) get everyone's hours, so ask one of them when you need the full copy.
 
-> **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that -- turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception -- it is free, so its documents are kept for as long as you like.
+> **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that -- turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception -- it is free, so its documents are kept for as long as you like. **Bookings** is free too, but its data is deleted after the 30 days.
 
 > **Helpdesk and your sites' knowledge bases:** once Helpdesk is off, the public knowledge base comes off each of your sites, but its articles are kept with the rest of your Helpdesk data. Turn Helpdesk back on and the knowledge base returns to your sites as it was; if the 30 days run out (or you choose **Delete now**), the articles are deleted along with your tickets.
 

@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-24 9:42am
+**Last verified:** 2026-12-26 5:15am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -12,7 +12,7 @@ Your site starts with the basics: pages, media uploads, and user management. Whe
 
 A module is a feature pack that adds a whole new section to your website. For example, the Articles module gives you everything you need to run a blog. The E-Commerce module lets you sell products online.
 
-Your site plan includes module slots, and each module you turn on takes some of them. A Blog, Events or Forms module takes 1 slot. A Store takes 4. A module you leave off keeps its slots free. See [Module pricing](#module-pricing).
+Your site plan includes module slots, and each module you turn on takes some of them. A Blog, Events or Forms module takes 1 slot. Bookings takes 2. A Store takes 4. A module you leave off keeps its slots free. See [Module pricing](#module-pricing).
 
 ---
 
@@ -97,11 +97,11 @@ Each paid Websites plan includes module slots: 2 on Starter, 5 on Growth, 10 on 
 
 Here is how it works:
 
-- **A module takes slots only while it is on.** Blog, Events and Forms take 1 slot each. A Store takes 4.
+- **A module takes slots only while it is on.** Blog, Events and Forms take 1 slot each. Bookings takes 2. A Store takes 4.
 - **Add a slot partway through the month** and you pay only for the days left. After that it renews on the 1st with your other plans.
 - **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the time you already paid for ends, normally on the next 1st. Then the lower plan and its extra slots start.
 - **Extra slot prices appear on your plan invoice.**
-- **Coming soon modules take no slots.** Payments, Memberships, Bookings, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
+- **Coming soon modules take no slots.** Payments, Memberships, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
 
 > **Tip:** Visit the **Billing** section of your account to see exactly what you are being charged for each month.
 
@@ -168,6 +168,18 @@ Events are laid out the way concert halls and venues show them, in your theme's 
 - **Event Detail** shows the event's own page. It has a large picture, the dates, and a ticket box with the time and the **Buy tickets** button. Below them come the description, the rest of the pictures (click one to see it full size), and a list of every date with its own ticket buttons.
 - A ticket with an on-sale date in the future shows **On sale** with that date until sales open. A ticket with no link shows **No ticket needed**, which suits a free event.
 - Each event's page uses the **Event** layout. The Event Detail block is already on it, so a new event's page shows its details with nothing more to add. Set the page's **Layout** to **Event** to use it.
+
+### Bookings
+
+**Cost:** 2 module slots
+
+The Bookings module lets visitors book a time with you on your site, such as a haircut, a first lesson or a call.
+
+What you get when you enable it:
+- The **Book a Time** block in the website builder, where visitors pick a service, a person, a day and a time
+- Bookings that arrive in your workspace, where you move or cancel them
+
+Your services, staff and hours are in the **Bookings** product of your workspace, which is free. Turn that on first. Bookings opens step by step, so you see it only once it is open for your workspace. See [Bookings & Appointments](bookings-and-appointments.md).
 
 ### Email Marketing (workspace product)
 

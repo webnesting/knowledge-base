@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-24 11:33pm
+**Last verified:** 2026-12-26 4:55am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
 
@@ -16,7 +16,7 @@ Beyond ticket management, the Helpdesk includes a knowledge base where you can p
 
 > **Tip:** The Helpdesk is a workspace-level product. To enable it, see the [Workspace products](workspace-products.md) guide.
 
-**Which plan has what.** Every plan has a ready-made inbox with a WebNesting address. It is always included and does not count. Starter adds 1 inbox of your own. Growth has 5 inboxes of your own, teams, SLA policies and time tracking. Pro has no limit on inboxes and satisfaction surveys too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
+**Which plan has what.** Every plan has a ready-made inbox with a WebNesting address. It is always included and does not count. Starter adds 1 inbox of your own. Growth has 5 inboxes of your own, teams, SLA policies, time tracking and [rules](automations.md). Pro has no limit on inboxes and satisfaction surveys too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
 
 ---
 
@@ -651,7 +651,9 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 | Email | When it's sent | Never sent |
 |---|---|---|
 | **Confirm we got their email** | A customer emails you and a new ticket opens | For tickets your team starts, for form submissions (the form's own confirmation handles those), or to automated senders such as no-reply addresses, bounce messages, and out-of-office replies |
-| **Tell them when their ticket is resolved** | A ticket is marked resolved | For conversations your team started |
+| **Tell them when their ticket is resolved** | A ticket is marked resolved | For conversations your team started. When a rule closes the ticket, it is also not sent if a machine wrote the last message |
+
+**Answers your rules send.** A rule can answer a customer with a canned response. That is an automatic email too. See [Automations](automations.md#emails-to-your-customers).
 
 **To your team:**
 
@@ -662,7 +664,7 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 
 Your team is also notified inside the app either way, so turning a team email off doesn't mean anyone misses anything.
 
-**Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
+**Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. Answers your rules send, and the "resolved" email when a rule closes a ticket, count toward the same 100. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
 
 **When automatic emails come back.** If too many automatic emails from one inbox go to addresses that do not work, or get marked as spam, we pause the automatic emails of that inbox and email everyone who manages billing. New tickets still open. To start them again, open **Settings**, then **Email**, look at your latest tickets for made-up addresses, and click **Turn Back On** beside the inbox. An inbox connected to Gmail or Outlook is never paused this way.
 
@@ -672,7 +674,7 @@ Your team is also notified inside the app either way, so turning a team email of
 
 ### Turning off automatic emails for one person
 
-Sometimes one contact shouldn't get automatic emails: a partner who emails you often, a shared mailbox, or someone who asked you to stop. Open their contact (**Contacts**, then click their name) and find **Can we contact them?** in the sidebar and set **Helpdesk Automatic Emails** to **Off**. They stop getting the confirmation and "resolved" emails; your team's replies still reach them.
+Sometimes one contact shouldn't get automatic emails: a partner who emails you often, a shared mailbox, or someone who asked you to stop. Open their contact (**Contacts**, then click their name) and find **Can we contact them?** in the sidebar and set **Helpdesk Automatic Emails** to **Off**. They stop getting the confirmation and "resolved" emails, and the answers your rules send. Your team's replies still reach them.
 
 > **Tip:** Automatic emails also carry a standard "this is an automatic message" marker, so a customer's own out-of-office reply doesn't answer them and start a back-and-forth.
 

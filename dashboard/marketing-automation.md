@@ -1,6 +1,6 @@
 # Marketing automations
 
-**Last verified:** 2026-12-25 6:09pm
+**Last verified:** 2026-12-26 4:55am
 
 Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -12,7 +12,7 @@ An automation is a sequence of steps that runs automatically when a specific eve
 
 For example, you could create a welcome series that sends a thank-you email immediately when someone joins your mailing list, waits three days, and then sends a follow-up email with your best content. Every new subscriber goes through the same experience automatically.
 
-Automations are part of the Marketing product in your workspace. You will find them under **Automations** in the **Marketing** menu of your workspace sidebar.
+Automations are part of the Marketing product in your workspace. You will find them under **Automations** in the **Marketing** menu of your workspace sidebar. Rules for tickets and tasks have their own page: see [Automations](automations.md).
 
 **What automation emails cost.** Each email an automation sends counts as a marketing email, with the same monthly allowance as campaign emails. When the allowance is used up, automation emails wait until you add credits or the month starts over. The **Usage** page counts them in **Marketing Emails Sent**. An email that fails to send is not counted. See [Usage and billing](../account/usage-and-billing.md#what-happens-at-a-limit).
 

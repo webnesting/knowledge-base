@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-26 4:57am
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse and buy -- all from the same dashboard you use to manage the rest of your site.
 
@@ -8,10 +8,11 @@ The E-Commerce module turns your WebNesting website into an online store. You ca
 
 ## What the E-Commerce module includes
 
-When you enable E-Commerce, you get two connected tools:
+When you enable E-Commerce, you get three connected tools:
 
-- **Products** -- Create product listings with titles, descriptions, prices, images, and inventory tracking.
+- **Products** -- Create product listings with titles, descriptions, prices, images, and inventory tracking. A product can come in variants, such as sizes and colors.
 - **Orders** -- Record and manage your orders.
+- **Store Settings** -- Set your store's name, currency, tax and order numbers in one place.
 
 The **Add** panel in the builder also gets **Product List** and **Product Detail** blocks, so you can show your products on your site.
 
@@ -27,11 +28,31 @@ Before you can start selling, you need to turn on the E-Commerce module.
 4. A window shows what it costs before anything happens.
 5. Click **Enable** to confirm. The module activates right away.
 
-Once enabled, **Store** appears in your site menu, below **Pages**, with links to **Products** and **Orders**.
+Once enabled, **Store** appears in your site menu, below **Pages**, with links to **Products**, **Orders** and **Store Settings**.
 
 > **Tip:** Online checkout on product pages is not available yet, so visitors cannot pay through your site today. See "Taking Payments" below for what you can do now.
 
 The Store module takes **4 module slots** in the site's plan. Each paid Websites plan includes slots: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. An extra slot costs $8 a month. Every site has unlimited pages, so product pages never cost extra. See [Module slots and feature add-ons](../account/usage-and-billing.md#module-slots-and-feature-add-ons).
+
+---
+
+## Store settings
+
+Your store has one page of settings. It is there as soon as the module is on.
+
+1. In the site menu, open **Store**, then select **Store Settings**.
+2. Change what you need.
+3. Select **Publish Changes** to use the new settings.
+
+- **Store Name**: the name on order emails and receipts. Leave it empty to use the name of your site.
+- **Store Status**: **Open** or **Closed**. Visitors can see your products in both states, but they can order only while the store is open.
+- **Currency**: the currency of your prices. Your prices keep their numbers when you change it. They are not converted.
+- **Prices Include Tax**: pick **Yes** when the prices you type already include tax.
+- **Order Number Prefix**: what stands before each order number. With `#`, your first order is #1001.
+- **Checkout Without an Account**: pick **No** when shoppers must sign in before they can order.
+- **Weight Unit**: the unit for a product that names no unit of its own.
+
+> **Tip:** These settings get your store ready for online checkout, which is not available yet. Until then, product pages show prices in US dollars.
 
 ---
 
@@ -78,6 +99,34 @@ A photo of your product. This is what customers see when browsing your store.
 
 > **Tip:** Use clear, well-lit product photos. Show the product from its best angle. If possible, include multiple photos showing different views or the product in use.
 
+**Compare-at Price**
+The price before a sale. Leave it empty when there is no sale.
+
+**Details**
+**Product Type**, **Vendor** and **Tags** help you sort your products. Separate tags with a comma. **Weight** is what a parcel with the product weighs. **Status** says whether the product is **For sale**, **Not ready** or **No longer sold**. It is a note for you and your team for now. To take a product off your site, use **Unpublish**.
+
+### Options and variants
+
+Use options when one product comes in different versions, such as a shirt in sizes and colors.
+
+1. Open the product.
+2. Under **Options**, add an option and name it, for example "Size".
+3. Add its **Choices**, for example "Small" and "Large".
+4. Add a second option if you need one, for example "Color" with "Red" and "Blue".
+5. Save the product.
+
+Saving makes one variant for each combination. Two sizes and two colors make four variants, such as "Small / Red". Each one starts at the product's price. Open the product again to give a variant its own price, SKU, image, weight and stock.
+
+- **You do not sell a combination?** Delete that variant. It stays away when you save again.
+- **You remove a choice?** Its variants go too.
+- **You add a new option later?** Your variants keep their prices and stock, and get the first choice of the new option.
+- **Stock:** turn on **Count the Stock** and fill in **In Stock**. **Sell When Out of Stock** keeps a variant for sale at 0.
+- **Cost per Item:** what you pay for it. Only you and your team see it.
+
+A product can have up to 100 variants.
+
+> **Tip:** Your product pages do not show the choices to shoppers yet. Set up your variants now, and list the choices in the description until then.
+
 ### Editing a product
 
 1. In the site menu, open **Store**, then select **Products**.
@@ -123,50 +172,82 @@ You can view and manage your orders from your dashboard, and add an order yourse
 
 ### Order details
 
-![The New Order form with Status set to Processing and Payment Status set to Paid](../images/content-modules/store-order-editor.png)
+Click any order in the list to see it. Your store gives each order its own number, such as **#1001**, when it is first saved. You choose what stands before the number in **Store Settings**, under **Order Number Prefix**.
 
-Click on any order in the list to see its full details:
+The form holds the fields of the order:
 
-- **Title**: a reference name or number for the order.
-- **Email**: the customer's email address.
-- **Subtotal**, **Tax** and **Total**: the amounts for the order.
-- **Currency**: the currency of the amounts.
-- **Status**: the current state of the order (see below).
-- **Payment Status**: whether the order is **Unpaid**, **Pending**, **Paid**, **Failed**, **Partly refunded** or **Refunded**.
-- **Refunded**: how much of the payment went back to the customer.
+- **Status**, **Payment** and **Fulfillment**: where the order stands (see below).
+- **Contact**, **Email**, **First Name**, **Last Name** and **Phone**: who placed the order.
+- **Subtotal**, **Discount**, **Shipping**, **Tax** and **Total**: what the order costs. The parts must add up to the total.
+- **Currency** and **Refunded**: the currency of the amounts, and how much went back to the customer.
+- **Notes** and **Tags**: what your team wants to remember. Customers do not see them.
 
-The orders list shows each order's Total, Status, Payment Status and Refunded amount.
+Beside the form of a published order you see:
 
-Once online checkout is available (see "Taking Payments" below), Stripe changes the Payment Status by itself. The order reads **Paid** when the money arrives, which for a bank transfer can be a few days later. If you refund part of the payment in Stripe, the order reads **Partly refunded** and the **Refunded** field shows the amount. It reads **Refunded** after you refund the whole payment.
+- **Items**: what the customer bought, at the price of that day.
+- **Refunds**: each refund, with its amount and where it stands. You see this after the first refund.
+- **Shopper**: the name, email, phone, shipping address and billing address. An address stays as it was when the order was placed.
+- **Timeline**: what happened with the order, newest first.
 
-### Order status tracking
+The orders list shows each order's Status, Payment, Fulfillment, Email, Total and Refunded amount.
 
-Each order has a status that tells you where it is in the fulfillment process. A new order starts as **Pending**. These are the choices:
+### Where an order stands
 
-- **Pending** -- The order is recorded, but you have not started working on it yet.
-- **Processing** -- You are preparing the order (packing, labeling, etc.).
-- **Completed** -- The order has gone to the customer and everything is finalized.
-- **Cancelled** -- The order was cancelled before it was fulfilled.
-- **Refunded** -- The customer got their money back.
+Three fields say where an order is. Each one changes without the others.
 
-### Updating order status
+**Status** is the order itself:
 
-As you work through each order, update its status to keep things organized and to communicate progress:
+- **Open** -- You are still working on it. A new order starts here.
+- **Archived** -- You are done with it.
+- **Canceled** -- The order does not go ahead. Canceling an order does not refund it.
 
-1. Click on the order to open its details.
-2. Find the **Status** field.
-3. Select the new status from the dropdown.
-4. Save your changes.
+**Payment** is the money:
 
-Work through statuses in order: move from Pending to Processing when you start preparing the order, and then to Completed when everything is done. Use the **Payment Status** field the same way to record whether the customer has paid.
+- **Not paid yet** -- No money arrived.
+- **Authorized** -- The payment is approved, but not taken yet.
+- **Paid** -- You have the money.
+- **Partly refunded** or **Refunded** -- Some or all of the money went back.
+- **Voided** -- The payment was called off before it was taken.
+
+**Fulfillment** is the goods:
+
+- **Not fulfilled yet** -- Nothing went out.
+- **Partly fulfilled** -- Some items went out.
+- **Fulfilled** -- The customer has everything they bought.
+
+### Updating an order
+
+1. Click the order to open it.
+2. Choose the new **Status**, **Payment** or **Fulfillment**.
+3. Save and publish your changes.
+
+Each change gets a line on the timeline.
+
+When a customer pays online, **Payment** changes by itself. Change it by hand only for an order you were paid for in another way.
 
 > **Tip:** Check your orders regularly so none are left waiting. Getting back to customers quickly builds trust and keeps them coming back.
 
-### Payment information
+### Adding a note
 
-Each order has a **Payment Status** field. You set it yourself, because your site does not collect payments yet (see "Taking Payments" below).
+1. Open the order and find the **Timeline**.
+2. Type your note in **Add a note**.
+3. Select **Add Note**.
 
-> **Tip:** Keep your own record of refunds and payment disputes in your payment service, and set the order's **Status** and **Payment Status** to match.
+Only your team sees it.
+
+### Refunding an order
+
+You can refund an order that a customer paid through the payment provider connected to your site. This starts to work when online checkout is available (see "Taking payments" below).
+
+1. Open the order and find **Items**.
+2. Select **Refund**.
+3. Enter the amount. You can refund all that is left, or a part of it.
+4. Add a reason if you like. Your team sees it on the timeline.
+5. Select **Refund** to confirm.
+
+The money goes back the way the customer paid. You cannot undo a refund.
+
+An order that was paid in another way cannot be refunded here. Give the money back the way you received it. Then set **Payment** to match.
 
 ### Communicating with customers
 

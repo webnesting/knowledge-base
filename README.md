@@ -57,13 +57,15 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Billing and usage](dashboard/billing-and-usage.md) | Understand your bill, pricing, usage tracking, and manage costs |
 | [Account security](dashboard/account-security.md) | Passwords, two-factor authentication, SSO, and keeping your account safe |
 | [Activity logs](dashboard/activity-logs.md) | View a history of changes made to your site |
-| [Workspace products](dashboard/workspace-products.md) | Enable and manage workspace products (Marketing, Helpdesk, Tasks, Internal Docs, API Access) |
+| [Workspace products](dashboard/workspace-products.md) | Enable and manage workspace products (Marketing, Helpdesk, Tasks, Internal Docs, Bookings, API Access) |
 | [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub — one page for all your connected apps |
 | [Send events with webhooks](dashboard/send-events-to-your-own-address-with-webhooks.md) | Send a signed message to your own address when a contact, invoice or page changes |
 | [Connecting an AI tool](dashboard/connecting-ai-tools.md) | Connect Claude, ChatGPT, Cursor, or another AI assistant to your workspace |
 | [Connecting your email](dashboard/connecting-your-email.md) | Bring customer email into the Helpdesk, and send replies and campaigns from your own address |
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
+| [Automations](dashboard/automations.md) | Make rules that assign, answer, tag or close tickets and tasks for you, or make a task again each week |
+| [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, calendars and reminder emails |
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
 | [Marketing automations](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
 | [Custom fields of a website](dashboard/database-management.md) | Add your own fields to a website, make your own tables, and link them |
@@ -99,6 +101,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | Guide | Description |
 |-------|-------------|
 | [Articles and blog posts](content-modules/articles.md) | Create and manage blog posts and news articles |
+| [Blog comments](content-modules/blog-comments.md) | Let visitors comment on your articles, approve and answer comments, and stop spam |
 | [Events](content-modules/events.md) | Create events with dates, showings, and tickets |
 | [FAQs](content-modules/faqs.md) | Write the questions visitors ask, group them and put them in order |
 | [Products and e-commerce](content-modules/products-and-ecommerce.md) | Manage products and record orders |

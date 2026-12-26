@@ -201,6 +201,8 @@ If you want to hide a page from visitors, you can lock it so only your team can 
 
 A locked page shows only to team members who can use the builder on that site. Sign in to WebNesting first, then open the page on your published site: it sends you to WebNesting for a moment and brings you back. Everyone else sees your **Page Not Found** page.
 
+When your site has visitor accounts, you can also check **Site User**. The page then opens for every visitor who is signed in to your site. If you check more than one box, anyone who matches one of them can open the page.
+
 ---
 
 ## Planning your site navigation

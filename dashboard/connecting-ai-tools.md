@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-25 12:40am
+**Last verified:** 2026-12-26 3:52am
 
 You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -98,6 +98,7 @@ The AI is signed in as **your** WebNesting account, so:
 - Set a contact who unsubscribed, or who never agreed, back to **Subscribed**, but only after it shows you when and why they left and you confirm that they asked to join again. It also asks before it marks a ticket solved when that emails the customer, and before it changes double opt-in or the address in your emails.
 - Read your Helpdesk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app and its address, for example "via Claude (claude.ai)".
 - Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as an ad platform token, is never shown to it. Plain words, such as your business name and your search title and description, change at once. Any other setting, such as a tracking ID, your site's status, the cookie banner or the time zone, needs your yes first. The AI shows you each setting's value now and its new value.
+- List the [comments on your blog posts](../content-modules/blog-comments.md), and approve, answer, delete or mark one as spam, but only after it shows you the comment and you say yes.
 - Add, change and list your **URLs and Redirects**: send an old address to a new page, show a page at a second address, or send visitors to another website. It checks that the page exists and that an outside address is a full web address, so a redirect never silently does nothing. It asks for your yes first when a redirect sends visitors to another website, takes addresses offline, or hides a live page.
 - Add or remove a language of your site, or change its main language, after it shows you what changes and you say yes.
 - Work in a micro site. Name the micro site and the AI reads and changes that micro site's pages, entries, settings, redirects, custom code, theme and Builder content.
