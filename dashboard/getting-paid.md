@@ -71,17 +71,20 @@ Do you not see the account there? Go to **Settings** > **Integrations** and test
 
 Adyen checks your business before you can take payments.
 
-1. Select **Adyen**. Give the legal name, the country, the line of business and the website of your business.
-2. You go to Adyen's own pages. Fill in your details and your bank account, then come back to WebNesting.
+1. Select **Adyen**. Under **About Your Business**, fill in the **Legal Name**, **Country**, **Industry** and **Website** of your business. WebNesting fills in what it already knows. Check it, because the country cannot be changed later.
+2. Select **Continue to Adyen**. You go to Adyen's own pages. Fill in your details and your bank account, then come back to WebNesting.
 3. Wait for the approval. The check can take some days.
 4. Go to **Payment methods** on your company's page and select **Use This Account**.
 
 Do you not see the account there? Go to **Settings** > **Integrations** and test the Adyen connection. The message says if the account can take payments.
 
 - Adyen takes one-time payments only, with Visa and Mastercard.
-- **Your business must be in a country that Adyen takes:** most of Europe, the United Kingdom, the United States, Canada, Australia, New Zealand, Hong Kong or Singapore. The country cannot be changed later.
+- **Your business must be in a country that Adyen takes:** most of Europe, the United Kingdom, the United States, Canada, Australia, New Zealand, Hong Kong or Singapore.
+- **Your industry is not in the list?** Contact WebNesting support before you go on.
+- **Do you work under your own name?** Change the type of business on Adyen's pages. Adyen first treats every business as a company.
+- **Do you have more than one company?** Each one can have its own Adyen account. When you add Adyen to another company, WebNesting asks what you want. **Use the Account of** your other company sends the money to that company's bank account. **Add Another Business** gives this company its own account and its own bank account.
 - When Adyen has approved you, WebNesting turns on a daily payout. Your money then goes to your bank account each day.
-- **You left a step open at Adyen?** Connect Adyen again. You go on with the same account.
+- **You left a step open at Adyen?** Connect Adyen again, or select **Open Adyen Again** under **Settings** > **Integrations**. You go on with the same account.
 - **Adyen stopped your account?** Customers can no longer pay with it, and refunds still work. Connect Adyen again to see what it needs.
 - **Refunds:** make them in WebNesting. Then our fee always goes back in proportion.
 
