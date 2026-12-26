@@ -1,6 +1,6 @@
 # Accessibility guide
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-26 8:45am
 
 Accessibility means making sure everyone can use your website, regardless of how they browse the web. Some visitors use screen readers, some navigate with a keyboard instead of a mouse, and some have difficulty seeing certain colors. This guide explains what accessibility is, why it matters, and how you can make your WebNesting site welcoming to all visitors.
 
@@ -226,6 +226,14 @@ Every other visitor needs a way to stop motion that keeps going. Your site gives
 ## Form accessibility
 
 If your site includes forms, make sure every form field has a visible label. Placeholder text alone is not enough, as it disappears when visitors start typing. A visible label above or beside each field ensures that all visitors -- including those using screen readers -- can understand what information is being requested.
+
+---
+
+## Your accessibility statement
+
+You can tell visitors how accessible your site is, and how to ask for help. Write it in **Site Settings**, **Legal**, **Policies**, in the **Accessibility statement** box. Then show it on a page with the **Legal text** component. See **[Add your terms and privacy policy](add-your-terms-and-privacy-policy.md#write-an-accessibility-statement)**.
+
+WebNesting does not write, check or certify your statement. Some laws require one. Ask a lawyer which rules apply to you.
 
 ---
 

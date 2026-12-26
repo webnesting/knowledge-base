@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-24 10:00am
+**Last verified:** 2026-12-26 8:45am
 
 Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -126,12 +126,13 @@ This is the name that appears in browser tabs and in search engine results for p
 
 - With `{{ page.title }}` in it, every page uses it, and each page shows its own name there.
 - Without `{{ page.title }}`, only your homepage uses it. Every other page shows its title and your site name, for example "About Us | Smith & Co. Accounting".
+- While you leave this title and the name of your homepage as a new site starts with them, your homepage shows your site name and your city and region, for example "Smith & Co. Accounting | Portland, OR". With no city and no region filled in, it shows your homepage's name and your site name, for example "Homepage | Smith & Co. Accounting". A title or a homepage name you wrote yourself always stays.
 
 1. On the **SEO Defaults** page, find the **Title** field.
 2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting -- Tax Services in Portland."
 3. Save your changes.
 
-You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. **Without Data** shows the name of each field instead. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one.
+You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. **Without Data** shows the name of each field instead. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one. To name your service and your place, type `Tax Services, {{ business.place }} | {{ site.name }}`. It shows as "Tax Services, Portland, OR | Smith & Co. Accounting". When a value is blank, the comma, dash or bar beside it goes too, so with no city and no region this one shows as "Tax Services | Smith & Co. Accounting".
 
 A title or description shows the same words to every visitor. `{{ user.first_name or "friend" }}` shows "friend" here, in search results too.
 
@@ -175,7 +176,7 @@ Your homepage can tell search engines who you are, so Google can show your busin
 
 1. On the **SEO Defaults** page, find the **Your business in search results** section.
 2. Leave **Show my business details in Google search** on. Turn it off to share nothing from this section with search engines.
-3. Under **Kind of business**, choose the kind that fits you: **Company or organization**, **Local business**, **Restaurant, cafe or bar**, **Hair or beauty salon**, **Medical or dental clinic**, **Plumber**, **Hotel, inn or rental stay**, **Place of worship**, **School or training provider** or **Nonprofit or charity**. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
+3. Under **Kind of business**, choose the kind that fits you. The list has 42 kinds, such as **Restaurant or cafe**, **Dentist**, **Electrician**, **Lawyer or law firm**, **Real estate agent**, **Shop or store** and **Online shop**. Type in the list to find yours. Choose **Local business** if customers visit you or you serve your area and no other kind fits.
 4. Add your **Logo**. Without one, search engines use your site logo, then your site icon. A square picture at least 112 pixels wide works best.
 5. Fill in your **Phone number**, **Email address** and address. Your site shows them, and search engines get them too. Pick your **Country** from the list, which shows country names in your language. Leave a field blank to share nothing for it.
 6. Under **Opening hours**, switch on each day you are open and set the times.
@@ -387,7 +388,7 @@ The scripts you add in [Code from Other Services](#code-from-other-services), an
 
 ## Legal policies
 
-The **Legal** card on the Site Settings page holds one page, **Policies**. You write your own terms of use, privacy policy, cookie policy and refund policy there. WebNesting does not write them for you, so all four boxes start empty. If you are unsure what a policy should say, ask a lawyer.
+The **Legal** card on the Site Settings page holds one page, **Policies**. You write your own terms of use, privacy policy, cookie policy, refund policy and accessibility statement there. WebNesting does not write them for you, so all five boxes start empty. If you are unsure what a policy should say, ask a lawyer.
 
 1. Open **Site Settings**, then click **Policies** under **Legal**.
 2. Type your text in the box for each policy you need. The toolbar has paragraph or heading, bold, italic, links, bulleted and numbered lists, and clear formatting.

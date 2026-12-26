@@ -1,6 +1,6 @@
 # Show your business info and counts
 
-**Last verified:** 2026-11-30 3:12am
+**Last verified:** 2026-12-26 9:01am
 
 Type your phone number, email, address and opening hours once in **Site Settings**. Any page can then show them. When you change them in **Site Settings**, every page that shows them changes too.
 
@@ -26,11 +26,18 @@ The text shows your detail. A value you left blank shows nothing.
 | Business phone | Your phone number |
 | Business email | Your email address |
 | Street address, City, State or region, Postal code, Country | One part of your address each |
+| City and region | Your city and your state or region together, such as `Raleigh, NC`. With one of them blank, only the other. |
 | Full address (one line) | Your address on one line, such as `1 Main Street, Raleigh, NC, 27601, US` |
 | Opening hours | One line of text. Days in a row with the same times share a part, and a semicolon separates the parts, such as `Mon–Fri 9:00 AM–12:00 PM, 1:00 PM–5:00 PM; Sat 10:00 AM–2:00 PM` |
 | Hours note | The note you wrote, such as `Closed on public holidays` |
 | Year founded | The year you started, such as `1998` |
 | Years in business | The years from that year to this one. The number grows each year with no edit from you. |
+
+## Use a detail in a page title
+
+The same values work in the **SEO Title** and **SEO Description** of a page, and in **Title** and **Description** under **SEO Defaults**. Click **Insert Field** above the box and pick one.
+
+Type `Plumber, {{ business.place }} | {{ business.name }}` and search results show `Plumber, Raleigh, NC | Acme Plumbing`. When a value is blank, the comma, dash or bar beside it goes too. With no city and no region, this one shows `Plumber | Acme Plumbing`.
 
 ## Show how many you have
 
@@ -61,6 +68,7 @@ The number counts every record the list matches, including those past its limit.
 - Today's row is shaded, has a colored bar at its start and the word **Today**, and its times are bold. Today is the day in your site's time zone, so a visitor in another country sees your day. To set the zone, open **Site Settings**, click **Site Configuration**, and scroll to **Timezone**. With no zone there, your workspace's zone applies.
 - On a page, a phone, email or address block has a small label above it (**Phone**, **Email** or **Address**), in the language of the page. In a header or footer the value shows without a label.
 - The **Opening hours** text value leaves closed days out.
+- The **Phone bar** on phones dials the same number. See [Phone bar](../dashboard/themes-and-customization.md#phone-bar).
 - A phone number with an extension, such as `+1 555 010 0123 ext. 2`, shows as you typed it, and a tap dials the main number. A number with capital letters, such as `1-800-FLOWERS`, dials too. Words beside a number, such as `0800 Hotline`, show with no link. The box keeps your phone number exactly as you typed it, up to 40 characters. A tap dials it when we can read the number for sure. If you type two numbers in one box, or a number we cannot read for sure, it shows as typed with no link.
 - You pick the **Country** from a list in **Site Settings**, and pages show its two-letter code, such as `US`. A country saved as text, such as `United Kingdom`, shows as saved until you pick one.
 - Neighboring days with the same times share one line, such as `Mon–Fri`.

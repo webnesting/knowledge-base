@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-12-26 8:15am
+**Last verified:** 2026-12-26 9:01am
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
@@ -223,6 +223,10 @@ Written content.
 - **Customer reviews** -- Cards that show what your customers say.
   - It starts with three cards.
   - For each one, type the quote under **What they said**, the **Name**, the **Job or company**, the **Stars** (0 to 5, in half steps such as 4.5) and a **Photo**.
+  - Use real reviews only, in the customer's own words.
+  - You can also show a **Job type or town**, such as "Kitchen remodel, Raleigh", and **Where the review is from**, such as Google. Each shows on its own small line under the job. Leave a box empty to show nothing.
+  - Put the address of the review in **Link to the review** and visitors can click where it is from to open it. A web address opens in a new tab.
+  - Reviews that come from your **Testimonials** list don't show these lines.
   - A number that is not in half steps, or is outside 0 to 5, is not accepted: the field tells you what to type. With no photo, the card shows the person's initials.
   - To make one quote carry a whole section, select the card and, under **Customer review** in **Settings**, set **Size** to **Large**.
   - The quote then shows in big type with a quote mark above it, centered, with no box, and the name and job sit small below it. **Normal** is the usual card in a box.
@@ -328,7 +332,7 @@ Written content.
   - Under **Text after the end**, type what shows in place of the numbers once the time has passed, such as "Doors are open!"; leave it empty to show nothing. The numbers count down on the page each second.
   - A visitor who reloads after the end, or whose browser has JavaScript off, still sees the right numbers or the right text.
   - A date with a time zone added to it, or a date that does not exist, is not accepted. It is in the **Marketing** group of the **Add** panel.
-- **Legal text**: One of your own policies, such as your privacy policy or terms of use, shown on a page. Under **Show**, pick **Terms of use**, **Privacy policy**, **Cookie policy** or **Refund policy**. It shows the text you wrote under **Settings**, **Legal**, **Policies**, and it changes when you change it there. If that policy is empty, visitors see nothing, and the editor tells you where to write it. It is in the **Site modules** group of the **Add** panel. See [Add your terms and privacy policy](add-your-terms-and-privacy-policy.md).
+- **Legal text**: One of your own policies, such as your privacy policy or terms of use, shown on a page. Under **Show**, pick **Terms of use**, **Privacy policy**, **Cookie policy**, **Refund policy** or **Accessibility statement**. It shows the text you wrote under **Settings**, **Legal**, **Policies**, and it changes when you change it there. If that policy is empty, visitors see nothing, and the editor tells you where to write it. It is in the **Site modules** group of the **Add** panel. See [Add your terms and privacy policy](add-your-terms-and-privacy-policy.md).
 - **Counter** -- A big number on a card that counts up when a visitor scrolls to it, such as "1,000+ happy customers".
   - Under **End number**, type the number it counts up to, with up to two decimal places.
   - Type a **Label** for the line under it, and, if you like, something **Before the number** (such as $) and **After the number** (such as +, % or k).

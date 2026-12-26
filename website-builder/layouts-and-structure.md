@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-26 8:15am
+**Last verified:** 2026-12-26 9:01am
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -250,11 +250,18 @@ The announcement bar is a short message in a bar above your header. Use it for a
 4. If you want a link, type it in **Link**. Use a web address that starts with `https://`, `mailto:` or `tel:`, or a page on your site like `/sale`.
 5. Type the **Link text**, up to 30 characters. If you leave it empty, the link reads **Learn more**.
 6. Turn **Visitors can close it** on or off.
-7. Publish the page.
+7. If the bar is only for a while, pick a date and time in **Show from**, **Show until** or both.
+8. Publish the page.
 
 The bar shows on the page in the builder as you type. Click the bar to open the header's **Settings**. While the message is empty, the bar shows a note in its place, and visitors see no bar. If a message or link needs a fix, the field says so under it.
 
 **When visitors close the bar.** A visitor who closes the bar does not see it again on that browser. When you change the message, every visitor sees the bar again. A change to the link or the link text does not bring it back. If you turn off **Visitors can close it**, the bar has no close button and every visitor sees it.
+
+**Showing it for a while.** With **Show from**, the bar comes at that time. With **Show until**, it goes at that time. You don't need to publish again: the bar comes and goes by itself, within about two minutes. Leave a box empty for no limit on that side.
+
+- The times are in your site's time zone.
+- The end must be after the start. If it is not, a note under **Show until** says so.
+- In the builder you always see the bar, so you can write it before it starts and change it after it ends.
 
 **Turning it off.** Turn off **Show an announcement bar** and publish. Your message, link and link text stay saved for the next time you turn it on.
 

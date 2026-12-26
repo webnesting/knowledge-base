@@ -1,6 +1,6 @@
 # Themes and customization
 
-**Last verified:** 2026-12-24 11:46pm
+**Last verified:** 2026-12-26 9:20am
 
 Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
@@ -424,7 +424,7 @@ The announcement bar is a part of your header. See [Announcement Bar](../website
 
 ## Back to top and page fades
 
-Two settings for your whole site sit on the **Theme** page, under your themes: **Back to top** and **Between pages**. To open them, go to **Site Settings**, then **Appearance**, then **Theme**. In the builder, the same two settings are in **Site design → Theme**.
+Three settings for your whole site sit on the **Theme** page, under your themes: **Back to top**, **Phone bar** and **Between pages**. To open them, go to **Site Settings**, then **Appearance**, then **Theme**. In the builder, **Back to top** and **Between pages** are also in **Site design → Theme**.
 
 ### Back to top button
 
@@ -434,9 +434,27 @@ It fades away while the visitor reads down the page, so it never covers the word
 
 A short page never shows it. The button takes the visitor back to the top of the page, and the keyboard moves to the top too.
 
+### Phone bar
+
+The phone bar is a bar at the bottom of the screen on phones. It holds a **Call** button and one button of your own, such as **Book a Visit**. Visitors see it on every page and can't close it. It is off until you turn it on, and it never shows on a computer.
+
+1. Under **Phone bar**, turn on **Show the phone bar**. It saves the moment you click it.
+2. Check that your phone number is in **Site Settings**, under **SEO Defaults**. If it is missing, a line under the setting links you there.
+3. If you want a button of your own, type its words in **Your button**, up to 30 characters.
+4. In **Where your button goes**, type a page such as `/contact`, or a web address that starts with `https://`.
+5. Click **Save**.
+
+**Call** dials the phone number in SEO Defaults. It is missing from the bar when there is no number, or when the number can't be dialed. With no number and no button of your own, visitors see no bar.
+
+The bar leaves room at the end of your page, so it never covers your footer. The **Back to top** button sits above it. While your cookie banner waits for an answer, the bar stays away. The bar doesn't show on your Coming Soon page or in the builder. If your site has a chat widget, its button can cover the end of the bar, so move that button up in the chat service's own settings.
+
+If your site has more than one language, **Call** is in each visitor's language. For your own button, pick a language in the **Language** switch at the top, type its words in **Your button** and click **Save**. Leave it empty to show the words of your main language.
+
+This is not the same as the header setting **Button on phones: In the phone bar**. That one keeps your header's button at the top of the screen, next to the menu button.
+
 ### Fade between pages
 
-Below **Back to top**, **Between pages** has one setting, **Fade smoothly between pages**. It also saves the moment you click it. See [Smooth Page Changes](../website-builder/animations-and-interactions.md#smooth-page-changes).
+Below **Phone bar**, **Between pages** has one setting, **Fade smoothly between pages**. It also saves the moment you click it. See [Smooth Page Changes](../website-builder/animations-and-interactions.md#smooth-page-changes).
 
 Under it, your home page shows on a computer and on a phone. While the fade is on, click **Play** to see a visitor move from Home to the first other page of your header menu, with the fade. It plays once by itself when you turn the fade on. Click **Back to Home** to start again. If your device asks for less motion, or your browser can't show the fade, the line under **Play** says so.
 

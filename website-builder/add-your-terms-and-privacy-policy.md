@@ -1,6 +1,6 @@
 # Add your terms and privacy policy
 
-**Last verified:** 2026-11-29 8:21pm
+**Last verified:** 2026-12-26 8:45am
 
 <!-- doc-ref-ignore: guide this step creates -->
 
@@ -12,10 +12,20 @@ WebNesting does not write your policies for you. The boxes start empty. If you a
 
 1. Open **Site Settings**.
 2. Under **Legal**, click **Policies**.
-3. Type your text in the box for each policy you need: **Terms of use**, **Privacy policy**, **Cookie policy** or **Refund policy**.
+3. Type your text in the box for each one you need: **Terms of use**, **Privacy policy**, **Cookie policy**, **Refund policy** or **Accessibility statement**.
 4. Click **Save Changes**.
 
 You can format the text and add links. If your site has more than one language, switch language at the top of the page and write each policy in that language.
+
+## Write an accessibility statement
+
+An accessibility statement tells visitors how accessible your site is, and how to ask for help. The **Accessibility statement** box is the last one on the **Policies** page, and it starts empty.
+
+Say how you help people with disabilities use your site, any problems you know of, and how to reach you.
+
+WebNesting does not write, check or certify your statement. Some laws require one. Ask a lawyer which rules apply to you.
+
+Show it on a page of its own, such as **Accessibility**, and link to that page in the footer. The next two parts say how.
 
 ## Show a policy on a page
 
@@ -23,7 +33,7 @@ You can format the text and add links. If your site has more than one language, 
 2. Open the page in the builder.
 3. Open the **Add** panel and search for **privacy**. The **Legal text** component appears. You can also find it in the **Site modules** group.
 4. Add it to the page.
-5. In its settings, under **Show**, pick the policy, such as **Privacy policy**. The text under it says where the policy comes from. Click **Edit Policies** there to change the text.
+5. In its settings, under **Show**, pick the policy, such as **Privacy policy** or **Accessibility statement**. The text under it says where the policy comes from. Click **Edit Policies** there to change the text.
 6. Publish the page.
 
 If the policy is empty, the editor shows a line that says where to write it. Visitors see nothing until you write the text.

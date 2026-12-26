@@ -1,6 +1,6 @@
 # SEO best practices
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-26 8:45am
 
 Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
 
@@ -47,6 +47,9 @@ The page title is one of the most important things search engines look at. It ap
 2. Include your main keyword or topic near the beginning of the title. For example, "Wedding Photography in Austin" is better than "Welcome to Our Site -- We Do Wedding Photography in Austin."
 3. Make it descriptive and compelling. Your title should make someone want to click on it.
 4. Give every page a unique title. Do not use the same title for multiple pages -- each page should clearly describe its own content.
+5. If you serve one area, name what you do and where. For example, "Emergency Plumber in Raleigh, NC | Acme Plumbing". To fill in the place for you, pick **City and region** from **Insert Field**. See **[Show your business info and counts](show-your-business-info-and-counts.md#use-a-detail-in-a-page-title)**.
+
+Until you name your homepage or write a title for it, search results show your site name and your city and region, such as "Acme Plumbing | Raleigh, NC". Fill in the **City** and **State or region** under **SEO Defaults** to get this. A title or a homepage name you wrote yourself always stays, so a homepage named "Emergency Plumber" shows "Emergency Plumber | Acme Plumbing".
 
 You can set the title for each page in the page properties panel. See **[Managing pages in the builder](page-management.md)** for step-by-step instructions. You can also set a default title for your entire site in **[Site settings](../dashboard/site-settings.md)**.
 
@@ -241,7 +244,7 @@ Your home page can tell Google your business name, logo, phone number, email, ad
 
 1. Go to **Site Settings** and select **SEO Defaults**.
 2. Find the **Your business in search results** section.
-3. Choose your **Kind of business**, such as **Restaurant, cafe or bar** or **Hair or beauty salon**.
+3. Choose your **Kind of business**, such as **Restaurant or cafe**, **Electrician** or **Lawyer or law firm**. Type in the list to find yours.
 4. Fill in your **Phone number**, **Email address**, address and **Opening hours**.
 5. Save your changes.
 

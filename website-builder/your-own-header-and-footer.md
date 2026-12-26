@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-12-24 10:00am
+**Last verified:** 2026-12-26 9:01am
 
 Your site's header and footer usually use one of the layouts in the builder's **Site design → Header & footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 
@@ -76,7 +76,7 @@ Header and footer widgets have their own group in **Add**, **Header & Footer Wid
 
 Footers work the same way.
 
-**Settings** of your own header or footer shows only what still works there: its words, colors, sizes, width, background picture, announcement bar and phone menu. To change its layout, its menus or what it shows, use **Edit Header** or **Edit Footer**. **Button on phones** has two choices there, **In the phone menu** and **In the phone bar**. To move the button inside the phone menu, open the header with **Edit Header** and move its component.
+**Settings** of your own header or footer shows only what still works there: its words, colors, sizes, width, background picture, announcement bar and phone menu. To change its layout, its menus or what it shows, use **Edit Header** or **Edit Footer**. The announcement bar keeps its start and end dates. **Button on phones** has two choices there, **In the phone menu** and **In the phone bar**. To move the button inside the phone menu, open the header with **Edit Header** and move its component.
 
 ## Copy your own header into a new one
 

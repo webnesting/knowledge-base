@@ -1,6 +1,6 @@
 # Site checks
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-26 8:42am
 
 Site checks look at a page each time you save it. They find problems that hurt visitors or search ranking, such as a missing page title or a picture with no description. You choose how strict they are. At one end they say nothing. At the other they hold back a page that has a problem.
 
@@ -64,6 +64,14 @@ Site Audit also shows how fast the page loaded after your last publish, under "S
 5. Check the dot. It updates a few seconds after the save.
 
 Each problem says what is wrong and how to fix it. Many take one edit, such as adding a title or describing a picture. To describe a picture, select it and fill in **Alt text**, or switch on **This picture is decorative** when it only adds looks.
+
+### Sample words are still on the page
+
+Ready-made sections come with sample words, such as a sample review or a sample phone number. This problem means that visitors still see some of them. It also finds "lorem ipsum" and addresses at example.com.
+
+The problem names the words it found. Write your own words there, or remove that part of the page. At Standard this is a small problem, so it does not hold up a publish. At Strict it stops the publish.
+
+The checks know only the most common sample words. Read the page yourself before you publish it for the first time.
 
 ---
 
