@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-16 6:08pm
 
-You run ads on a platform and you want it to count each signup your ads bring in. WebNesting has a built-in setting for seven platforms: Meta, Reddit, Google Ads, TikTok, LinkedIn, Pinterest and Microsoft Ads. If your platform is on that list, use the built-in setting. It needs no code. See "Track signups from your ads".
+You run ads on a platform and you want it to count each signup your ads bring in. WebNesting has a built-in setting for seven platforms: Meta, Reddit, Google Ads, TikTok, LinkedIn, Pinterest and Microsoft Ads. If your platform is on that list, use the built-in setting. It needs no code. See [Track signups from your ads](track-signups-from-your-ads.md).
 
 For any other platform, use one of the two ways below.
 

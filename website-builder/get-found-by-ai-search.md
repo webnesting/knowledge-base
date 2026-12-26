@@ -1,6 +1,6 @@
 # Get found by AI search
 
-**Last verified:** 2026-12-19 9:15pm
+**Last verified:** 2026-12-26 2:36pm
 
 AI assistants such as ChatGPT, Claude, Gemini and Perplexity answer questions by reading websites. This guide shows the settings that help them read yours, and the settings that keep a crawler out. No setting guarantees that an assistant names your site.
 

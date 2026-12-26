@@ -1,8 +1,8 @@
 # Adding components
 
-**Last verified:** 2026-12-26 9:01am
+**Last verified:** 2026-12-26 2:36pm
 
-Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
+Components are the building blocks of your website. Every piece of content on your page (text, images, buttons, sections, and more) is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
 ---
 
@@ -10,7 +10,7 @@ Components are the building blocks of your website. Every piece of content on yo
 
 Think of components like pieces of furniture in a room. Each one serves a purpose and can be placed wherever you need it. A text component holds your words. An image component shows a picture. A button component gives visitors something to click.
 
-You combine these components to create complete pages. A typical page might have a header at the top, some text and images in the middle, and a footer at the bottom -- each one is a separate component.
+You combine these components to create complete pages. A typical page might have a header at the top, some text and images in the middle, and a footer at the bottom: each one is a separate component.
 
 ---
 
@@ -187,10 +187,10 @@ The **Add** panel groups blocks by what you want to do: Layout, Text, Media, Int
 
 The boxes that hold and organize everything else. Using them correctly also helps screen readers and search engines understand your page.
 
-- **Content area** -- The primary content area, used once per page.
+- **Content area**: The primary content area, used once per page.
 - **Unique to page content container**: the spot in a layout where each page's own content goes. A layout needs one while its pages have content. You rarely add it to a page.
-- **Section** -- A major division of your page.
-- **Blank box** -- An empty box with no meaning of its own, for grouping or spacing other blocks.
+- **Section**: A major division of your page.
+- **Blank box**: An empty box with no meaning of its own, for grouping or spacing other blocks.
 - **Element**: A box you can turn into any of 24 HTML elements, such as a quote, a list, a figure or a link. In its settings, **Element type** is a list you can search; each type has one plain line that says what it is for, and a note under it says which element your page gets. For the type **Link**, a **Link** field takes the page or address it opens. For a heading type (Heading 1 to 6), **Looks like** sets how big it looks, apart from its level: a Heading 2 can look like a Heading 4 and keep its place in your page's heading order. Changing **Element type** keeps the look you chose. **Custom attributes** adds your own name and value pairs to the element, for styling hooks and screen readers: names that start with `aria-` or `data-`, and `role`, `title` and `lang`. A Date or time can also take `datetime`. A name the builder can't use (such as `id`, `class`, `style` or `onclick`) shows why under its row, and is never saved. Each row has its own **Remove** button.
 - **Card**: a self-contained block combining an image, heading, description, and button.
   - Under **Card** in **Settings**, set **Style** to **Top line** for a card with no box: a thin line runs along the top, with the title, text and button below it. Choose **Strong top line** for a thick line in your primary color.
@@ -206,21 +206,21 @@ The boxes that hold and organize everything else. Using them correctly also help
   - **Space between cards** sets the space between cards side by side. **Space between rows of cards** sets the space between rows.
   - **Space between cards on a phone** sets the space between stacked cards on a phone.
   - For cards of different heights, select the group and set **Layout**, then **Arrange**, to **Masonry**: each card goes into the shortest column, in your order ([Masonry Cards](layouts-and-structure.md#masonry-cards)).
-- **Divider** -- A horizontal line that visually separates content on your page.
-- **Spacer** -- An empty block that adds a gap between two sections. Pick its **Height** from the list: the steps run from small to large and follow your theme's spacing. For a different height on a phone or tablet, pick that screen size at the top of the builder, open **Styles**, choose the **Visual** tab and pick a **Height** step from 1 to 10. Screen readers skip a Spacer. In the editor it shows as a faint striped box so you can select it; visitors see only the gap.
-- **Header** and **Footer** -- The top and bottom regions of a layout.
+- **Divider**: A horizontal line that visually separates content on your page.
+- **Spacer**: An empty block that adds a gap between two sections. Pick its **Height** from the list: the steps run from small to large and follow your theme's spacing. For a different height on a phone or tablet, pick that screen size at the top of the builder, open **Styles**, choose the **Visual** tab and pick a **Height** step from 1 to 10. Screen readers skip a Spacer. In the editor it shows as a faint striped box so you can select it; visitors see only the gap.
+- **Header** and **Footer**: The top and bottom regions of a layout.
 
 ### Text
 
 Written content.
 
 - **Inline Text**: A rich text area with a floating formatting toolbar. This is the one you will reach for most often.
-- **Markdown Block** -- A text area that uses Markdown formatting.
-- **HTML** -- A block where you can paste raw HTML, useful for embedding third-party widgets.
-- **Alert** -- A highlighted message box, good for notices, warnings, or tips.
-- **Code block** -- Code that visitors can read and copy. Paste your code, pick its language from the list, and turn on **Show a Copy button** if you want one. Tags and scripts you paste show as text and never run on your page.
-- **Progress bar** -- A bar that shows how far along something is, such as a goal, a skill or a fundraiser. Give it a **Label** and type how full it is, from 0 to 100. Under **More options**, pick its color (Primary, Success, Warning or Danger) and choose whether the percent shows. A number outside 0 to 100 is not accepted: the field tells you to type one in range. Screen readers read the label and the value. It is in the **Marketing** group of the **Add** panel.
-- **Customer reviews** -- Cards that show what your customers say.
+- **Markdown Block**: A text area that uses Markdown formatting.
+- **HTML**: A block where you can paste raw HTML, useful for embedding third-party widgets.
+- **Alert**: A highlighted message box, good for notices, warnings, or tips.
+- **Code block**: Code that visitors can read and copy. Paste your code, pick its language from the list, and turn on **Show a Copy button** if you want one. Tags and scripts you paste show as text and never run on your page.
+- **Progress bar**: A bar that shows how far along something is, such as a goal, a skill or a fundraiser. Give it a **Label** and type how full it is, from 0 to 100. Under **More options**, pick its color (Primary, Success, Warning or Danger) and choose whether the percent shows. A number outside 0 to 100 is not accepted: the field tells you to type one in range. Screen readers read the label and the value. It is in the **Marketing** group of the **Add** panel.
+- **Customer reviews**: Cards that show what your customers say.
   - It starts with three cards.
   - For each one, type the quote under **What they said**, the **Name**, the **Job or company**, the **Stars** (0 to 5, in half steps such as 4.5) and a **Photo**.
   - Use real reviews only, in the customer's own words.
@@ -256,7 +256,7 @@ Written content.
   - To put a small picture before a plan name, select the plan and open **Icon** in **Settings**, then pick **Icon list** or **My SVG file**. The default is no icon.
   - Under **Label position**, **Right corner** moves the label to a small flag at the top right of the highlighted plan.
   - **Center** keeps it on the middle of the top edge. All plans in a row are the same height, so the buttons line up. On a narrow screen the plans stack. It is in the **Marketing** group of the **Add** panel.
-- **Image comparison** -- Two pictures with a divider that visitors drag to reveal one or the other, such as a before and an after.
+- **Image comparison**: Two pictures with a divider that visitors drag to reveal one or the other, such as a before and an after.
   - Under **Pictures**, choose a **Before picture** and an **After picture** from your media library.
   - Use two pictures of the same shape; if they differ, the second is cropped to fit the first. Under each picture, its details take their own alt text, title and caption. An empty box uses what the file says in **Files**.
   - Under **More options**, choose where the divider starts (a quarter, half or three quarters) and type your own **Before label** and **After label**, up to 30 characters each.
@@ -299,14 +299,14 @@ Written content.
   - Under **More options**, type a **Link** to make the icon a link, such as `https://example.com`, `/contact`, `mailto:hi@example.com` or `tel:+15551234567`.
   - Under **Description for screen readers**, say where the link goes, such as "Call us".
   - An icon with no link and no description is skipped by screen readers. A link with no description is read by the icon's name. It is in the **Media** group of the **Add** panel.
-- **Share buttons** -- A row of icon buttons that let a visitor share the page they are on.
+- **Share buttons**: A row of icon buttons that let a visitor share the page they are on.
   - It starts with five: **X**, **Facebook**, **LinkedIn**, **Email** and **Copy link**. Under **Show**, tick the buttons you want; ticking none is not accepted. Set the **Size** (**Small**, **Medium** or **Large**). Each button shares the web address and the title of the page it sits on.
   - The **X**, **Facebook** and **LinkedIn** buttons open that network's own share page in a new tab, and **Email** opens the visitor's mail app with the title and the link filled in.
   - Nothing loads from X, Facebook or LinkedIn until a visitor presses one of their buttons.
   - **Copy link** copies the page address and shows "Link copied".
   - If the visitor's browser cannot copy, it shows the address so they can copy it by hand.
   - Screen readers read each button by name, such as "Share on LinkedIn". It is in the **Marketing** group of the **Add** panel.
-- **Table of contents** -- A list of links to the headings on your page, so visitors can jump to a section. <!-- qc-ignore: seeded-copy-tells until 2027-01-31 owner marketing — the " -- " is this list's own separator, every component line uses it -->
+- **Table of contents**: A list of links to the headings on your page, so visitors can jump to a section.
   - Under **Title**, type the words above the list, such as "On this page"; leave it empty to show no title.
   - Under **Headings to list**, choose **Main headings only (H2)** or **Main headings and sub headings (H2 and H3)**.
   - The list is made on your published page from the headings you wrote, so in the editor it shows a sample list with a note, and the real list appears on the live page.
@@ -326,21 +326,21 @@ Written content.
   - The pages come from each page's **Parent** setting, in the order your pages have under **Pages**.
   - Under **Title**, type the words above the list; leave it empty to show the section's top page above a section list.
   - A page with nothing to list shows nothing to visitors, and in the editor it says why. A title over 80 characters is not accepted. It is in the **Site modules** group of the **Add** panel.
-- **Countdown timer** -- A countdown to a date and time, such as a launch, a sale or an event.
+- **Countdown timer**: A countdown to a date and time, such as a launch, a sale or an event.
   - Under **Count down to**, pick the date and time. It is read in your site's time zone, and the panel shows which zone that is, so visitors anywhere see the same countdown.
   - Under **Show**, choose which of **Days**, **Hours**, **Minutes** and **Seconds** appear; the largest one you pick counts all the time above it, so with **Days** off the hours can pass 23.
   - Under **Text after the end**, type what shows in place of the numbers once the time has passed, such as "Doors are open!"; leave it empty to show nothing. The numbers count down on the page each second.
   - A visitor who reloads after the end, or whose browser has JavaScript off, still sees the right numbers or the right text.
   - A date with a time zone added to it, or a date that does not exist, is not accepted. It is in the **Marketing** group of the **Add** panel.
-- **Legal text**: One of your own policies, such as your privacy policy or terms of use, shown on a page. Under **Show**, pick **Terms of use**, **Privacy policy**, **Cookie policy**, **Refund policy** or **Accessibility statement**. It shows the text you wrote under **Settings**, **Legal**, **Policies**, and it changes when you change it there. If that policy is empty, visitors see nothing, and the editor tells you where to write it. It is in the **Site modules** group of the **Add** panel. See [Add your terms and privacy policy](add-your-terms-and-privacy-policy.md).
-- **Counter** -- A big number on a card that counts up when a visitor scrolls to it, such as "1,000+ happy customers".
+- **Legal text**: One of your own policies, such as your privacy policy or terms of use, shown on a page. Under **Show**, pick **Terms of use**, **Privacy policy**, **Cookie policy**, **Refund policy** or **Accessibility statement**. It shows the text you wrote under **Site Settings**, **Legal**, **Policies**, and it changes when you change it there. If that policy is empty, visitors see nothing, and the editor tells you where to write it. It is in the **Site modules** group of the **Add** panel. See [Add your terms and privacy policy](add-your-terms-and-privacy-policy.md).
+- **Counter**: A big number on a card that counts up when a visitor scrolls to it, such as "1,000+ happy customers".
   - Under **End number**, type the number it counts up to, with up to two decimal places.
   - Type a **Label** for the line under it, and, if you like, something **Before the number** (such as $) and **After the number** (such as +, % or k).
   - Under **More options**, set **How long the count takes** (from 0.5 to 10 seconds) and the **Thousands separator** (**Comma**, **Period**, **Space** or **None**).
   - A number with more than two decimals, or a time outside 0.5 to 10 seconds, is not accepted: the field tells you what to type.
   - A visitor with scripts turned off, or with reduced motion turned on in their device, sees the end number at once and nothing counts.
   - In the editor the card always shows the end number. It is in the **Marketing** group of the **Add** panel.
-- **Popup** -- A box that opens over your page, such as a sign-up note or an offer.
+- **Popup**: A box that opens over your page, such as a sign-up note or an offer.
   - Drag in the blocks you want inside it, such as text, a picture or a button. Under **Title**, type the words at the top.
   - Under **Open it**, choose **When a visitor clicks a button** (then type the **Button text**), **When the page loads**, or **When a visitor is about to leave**.
   - The last one works for visitors on a computer, when the pointer moves up to the browser's tabs; phones and tablets never see it.
@@ -353,7 +353,7 @@ Written content.
   - For each one, type the **Name**, the **Job title** and a few lines under **About them**, and pick a **Photo**. With no photo, the card shows their initials. Under **Photo shape**, choose **Round** or **Square**.
   - Under **Links**, choose **Add link**, pick a network (such as LinkedIn, Instagram or X, or a website), and type a handle such as @maria or a link that starts with https://. Each link shows as an icon under their name.
   - A link the field cannot use is not accepted: it tells you what to type. It is in the **Marketing** group of the **Add** panel.
-- **Table** -- A table of rows and columns, such as a plan comparison or a price list.
+- **Table**: A table of rows and columns, such as a plan comparison or a price list.
   - It starts with four rows and three columns, with a header row. Click a cell and type.
   - Drop any component on a cell, such as a button or an image, to put it in that cell. In **Layers**, drop it between two rows, and it gets a row of its own.
   - Under **Rows** and **Columns**, type how many you want; taking some away removes the last ones and what is in them, and **Undo** brings them back.
@@ -379,7 +379,7 @@ Visual content.
   - The box shows a suggestion made from your styles: press **Use suggestion** to keep it, or type your own, such as `(min-width: 768px) 50vw, 100vw`.
   - A value you keep is used as written and does not follow later layout changes. Clear the box to go back to automatic.
 - **Frame** (Image and Video, in **Settings** under **Shape**): **None** shows the picture or video as it is. **Screen** puts it in a device-style frame with a thin border and a soft shadow. **Screen with glow** adds a soft glow in your accent color behind the frame. The glow never makes the page wider on a phone.
-- **Slideshow** -- A rotating set of images that transitions between slides.
+- **Slideshow**: A rotating set of images that transitions between slides.
 - **Video**: A video from your files. Under **Video file**, pick a video from **My Media** or upload one there. Add a cover image if you want one, then pick a shape.
   - A link to YouTube or Vimeo does not play. If the component still has an old link, your page shows no video there.
   - The settings panel shows the address, so you can find that video, upload it and pick it.
@@ -387,7 +387,7 @@ Visual content.
   - A visitor who prefers less motion never sees it play on its own.
   - When **Play on its own** is on, **Only while on screen** pauses the video once it scrolls out of view and plays it again when it returns.
   - A visitor who pauses it stays in charge: it does not restart.
-  - Turn off **Show the player controls** and the video shows one small pause button while it plays. Before it plays, the cover has one play button.
+  - Turn off **Show player controls** and the video shows one small pause button while it plays. Before it plays, the cover has one play button.
   - A 1:1 or 9:16 video stops at about the height of a computer screen and sits in the middle of its column.
 - **Video background**: A looping video behind your headline, text and buttons, such as at the top of a page. It fills the width of the page. Change that under **Width**.
   - Add it, then drop a heading, text or a button inside it. Under **Video file**, pick a video from **My Media**.
@@ -434,7 +434,7 @@ Visual content.
   - The card shows "View on" and the network's name, and the link opens in a new tab. The address must start with https:// or http://. With no photo, the card shows the poster's initials.
   - If you delete a picked file, make it private in your media, or the virus scan holds it back, the card shows without it, and the editor says why a picture or video is missing.
   - A post over 5000 characters, a name over 120 characters or a handle over 60 characters is not accepted. It is in the **Media** group of the **Add** panel.
-- **Audio** -- A player for one audio file, such as a podcast trailer, a song or a recorded message.
+- **Audio**: A player for one audio file, such as a podcast trailer, a song or a recorded message.
   - Under **Audio file**, choose **Choose from My Media** and pick an audio file, such as an MP3, or upload one in the media window.
   - Type a **Title** to show over the player, or leave it empty to show only the player.
   - Under **More options**, turn **Repeat** on to play it again from the start when it ends. It never plays on its own: a visitor presses play.
@@ -479,8 +479,8 @@ Visual content.
 
 Blocks a visitor can click or open.
 
-- **Button** -- A clickable button linking to another page, a section of your site, or an external website. Under **Button width**, choose **Auto** (the button is as wide as its label, and the default), **Full** (the button fills the row) or **Full on phones** (full width on a phone, label width on larger screens). A group of buttons shares one choice. Buttons you placed before keep their look, because **Auto** is how they always showed.
-- **File download** -- A button that gives visitors a file from your media, such as a menu, a price list or a brochure.
+- **Button**: A clickable button linking to another page, a section of your site, or an external website. Under **Button width**, choose **Auto** (the button is as wide as its label, and the default), **Full** (the button fills the row) or **Full on phones** (full width on a phone, label width on larger screens). A group of buttons shares one choice. Buttons you placed before keep their look, because **Auto** is how they always showed.
+- **File download**: A button that gives visitors a file from your media, such as a menu, a price list or a brochure.
   - Under **File**, choose **Choose from My Media** and pick any file, or upload one in the media window.
   - Type the **Button text**, or leave it empty to use the file's name.
   - The button shows a small label with the file's type and size, such as "PDF · 2.4 MB". It is read from your media, so a file you replace shows its new size.
@@ -489,7 +489,7 @@ Blocks a visitor can click or open.
   - A button text over 80 characters is not accepted: the field tells you what to fix. Visitors get the real file when they click.
   - If you delete the file, make it private in your media, or the virus scan holds it back, nothing shows on your published page, and the editor shows a note that says why.
   - On a narrow screen a long button text wraps onto more lines instead of being cut.
-- **Accordion Item** -- An expandable section visitors can open and close. Good for FAQs: select the **Accordion** that holds your items and turn on **Mark as FAQ for search engines** in its settings, so Google can show your questions in search results.
+- **Accordion Item**: An expandable section visitors can open and close. Good for FAQs: select the **Accordion** that holds your items and turn on **Mark as FAQ for search engines** in its settings, so Google can show your questions in search results.
 - **Tabs**: panels that visitors switch between with a row of tab names.
   - It starts with three tabs, each holding a text block.
   - Select a tab in **Layers** to edit its panel, and rename it under **Tab name**.
@@ -505,13 +505,13 @@ Blocks a visitor can click or open.
 
 ### Marketing
 
-- **Email Signup** -- A newsletter signup form for collecting subscribers. Requires the Marketing product.
+- **Email Signup**: A newsletter signup form for collecting subscribers. Requires the Marketing product.
 
 ### Site modules
 
 The parts that frame every page, and blocks that show content from your site's modules. Blocks from a module only appear when that module is enabled.
 
-- **Site logo** -- Your logo and site name, linking to your home page. In its settings, **Show** picks the logo and name, only the logo, or only the name. Change the logo itself in **Site Settings**.
+- **Site logo**: Your logo and site name, linking to your home page. In its settings, **Show** picks the logo and name, only the logo, or only the name. Change the logo itself in **Site Settings**.
 - **Site menu**: one of your site's menus. In its settings, **Which menu** picks the menu and **Levels shown** says how many levels of pages show (1 shows only the top items).
   - Click the menu on your page and its toolbar sets the **Submenu style**: **Flat** shows only the top items, **Dropdown** opens the pages under an item in a short list below it, and **Mega menu** opens a wide panel below your header with the item's pages in columns, or a menu panel you pick (see [Mega Menus](site-navigation.md#mega-menus)).
   - **Open on the page** opens one item's list or panel in the builder so you can see it. Edit the pages of a menu in **Pages**.
@@ -525,18 +525,18 @@ The parts that frame every page, and blocks that show content from your site's m
 - **Menu button**: the button that opens your menu on smaller screens.
   - Drop a **Site menu** (or a button, or some text) into it.
   - In its settings, **Show it on** picks the screens that show the button (phones, tablets and phones, laptops, tablets and phones, or every screen); wider screens show the menu itself. **Menu slides in from** picks the side.
-  - Leave it on **Header side** to use the side your header's phone menu uses. **Button shows** picks three lines or the word Menu.
+  - Leave it on **Header's side** to use the side your header's phone menu uses. **Button shows** picks three lines or the word Menu.
   - While you work on it, the builder shows your page at phone width with the menu open, so you can drop blocks into it.
-- **Site details** -- One of your site's details: your social links, your footer details, your copyright line (with this year and your business name), your extra footer text, the text under your logo or your footer's button.
+- **Site details**: One of your site's details: your social links, your footer details, your copyright line (with this year and your business name), your extra footer text, the text under your logo or your footer's button.
   - In its settings, **Show** picks which one. Your social links come from **Site Settings**.
   - The footer details, extra text, text under the logo and button are the words you typed in your footer's **Settings**.
   - The footer details, extra text, text under the logo and button are in the **Show** list only when the component sits inside your header or footer, because they read that part's own **Settings**.
   - If the detail is empty, your page shows nothing there, and the builder shows a note that says where to add it.
 - **Light / dark switch**: a sun and moon button that lets each visitor pick light or dark mode. It shows on your site once **Show a light / dark switch** is on in **Site Settings → Appearance → Color Mode** (see [Light and Dark Mode](../dashboard/themes-and-customization.md#light-and-dark-mode)).
-- **Breadcrumbs** -- A trail of links showing where the visitor is (for example: Home > Services > Web Design).
-- **Site Map** -- An automatically generated list of all the pages on your site.
-- **Article List / Article Detail** -- Articles from your Articles module. In the Article Detail settings, turn on **Show publish date** or **Show writer** to print the date or the article's Author under the title. Both start off.
-- **Event List / Event Detail** -- Events from your Events module. The Event Detail shows a **Dates and tickets** list when the event has more than one date or a ticket to buy.
+- **Breadcrumbs**: A trail of links showing where the visitor is (for example: Home > Services > Web Design).
+- **Site Map**: An automatically generated list of all the pages on your site.
+- **Article List / Article Detail**: Articles from your Articles module. In the Article Detail settings, turn on **Show publish date** or **Show writer** to print the date or the article's Author under the title. Both start off.
+- **Event List / Event Detail**: Events from your Events module. The Event Detail shows a **Dates and tickets** list when the event has more than one date or a ticket to buy.
 - **Product List / Product Detail**: Products from your Store module. The Product List shows your products as cards in a grid, three across on a wide screen. Each card has the product's photo, name, price and a **More info** button that opens the product's page. Prices show in the currency of your store.
 - **Cart Icon**, **Checkout Button** and **My Orders**: these blocks are not in the **Add** panel yet. They come when the store's cart and checkout open, which is when you can connect a payment provider to your website. See [How shoppers buy](../content-modules/products-and-ecommerce.md#how-shoppers-buy).
 - **Form**: Embeds a form from your Forms module. Requires the Forms module.
@@ -547,9 +547,9 @@ The parts that frame every page, and blocks that show content from your site's m
   - When the visitor sends the first form, the second takes its place, with shared answers such as the email already filled in. Each form keeps its own answers and its own thank-you message.
   - The first form's redirect is skipped, so the second form can show.
   - Only the first form counts as a signup for your ad platforms, Tag Manager and Google Analytics.
-- **Login Form**, **Registration Form**, **Forgot Password Form**, **Reset Password Form**, **Account Security** and **Two-Factor Code Form** -- The pages a visitor uses to sign up, sign in, reset a password and manage their account on your site.
+- **Login Form**, **Registration Form**, **Forgot Password Form**, **Reset Password Form**, **Account Security** and **Two-Factor Code Form**: The pages a visitor uses to sign up, sign in, reset a password and manage their account on your site.
 
-> **Tip:** If you do not see the module blocks, the related module is not enabled. You can enable modules from the **Modules** section of your site menu.
+> **Tip:** If you do not see the module blocks, the related module is not enabled. A site owner or Admin turns modules on in **Site Settings** > **Modules**.
 
 ### Synced sections
 
@@ -610,19 +610,19 @@ An unusual place is allowed, but it can confuse search engines or screen readers
 
 ## Nesting components inside other components
 
-Some components can hold other components inside them. These are called **containers**. Sections, containers, and other layout components all work this way.
+Some components can hold other components inside them. Sections, blank boxes and other layout components all work this way.
 
 For example, you might:
 
 - Put a text block and an image inside a section
-- Place multiple cards inside a container to create a row of cards
+- Place multiple cards inside a blank box to create a row of cards
 - Add buttons and text blocks inside a card
 
 To nest a component:
 
 1. Drag the component from the **Add** panel.
-2. Drop it **inside** an existing container component on the Canvas.
-3. You will see a visual guide indicating that the component will be placed inside the container (rather than above or below it).
+2. Drop it **inside** a section or blank box on the Canvas.
+3. You will see a visual guide indicating that the component will be placed inside the box (rather than above or below it).
 
 This nesting is how you create structured, professional-looking page layouts.
 

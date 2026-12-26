@@ -1,8 +1,8 @@
 # Themes and customization
 
-**Last verified:** 2026-12-26 9:20am
+**Last verified:** 2026-12-26 2:36pm
 
-Your site's theme controls its overall look and feel -- the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
+Your site's theme controls its overall look and feel: the colors, fonts, spacing, and visual style that make your site uniquely yours. Changing your theme can completely transform how your website looks without affecting any of your content.
 
 ---
 
@@ -79,15 +79,6 @@ Cards and link rows have large rounded corners, and labels are apricot. In dark 
 
 It suits cooks, makers, coaches and freelancers who want one page about themselves. It comes with four ready-made sections: a cover with your name, one line about you and a portrait, a list of link rows, three cards for your latest work, and a band for your next date with a button to book.
 
-> **Tip:** You can open any theme full screen on your own pages before you switch. Take your time and try them all to see which one fits your brand best.
-
-Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are made dark; the others, Marginalia included, are made light. Your site shows the mode its theme was made in until you pick one (see [Light and Dark Mode](#light-and-dark-mode)).
-
-## Where to find your theme
-
-1. In the site menu, open **Site Settings** and click **Site Settings**.
-2. Under **Appearance**, click **Theme**.
-
 ### Loud Paper
 
 A poster look on an off-white paper page, with black text, black lines and square corners. Headings are tall, narrow capitals, and the text uses a typewriter font. Coral red fills the top bar and the buttons in a call-to-action section, and links turn coral when you point at them.
@@ -98,12 +89,21 @@ It comes with three ready-made sections: a flavor lineup of outlined cards with 
 
 Pastel wash is soft pink, blue and yellow ink that drifts slowly, and you can pause it. Both have a darker version in dark mode.
 
+> **Tip:** You can open any theme full screen on your own pages before you switch. Take your time and try them all to see which one fits your brand best.
+
+Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are made dark; the others, Marginalia included, are made light. Your site shows the mode its theme was made in until you pick one (see [Light and Dark Mode](#light-and-dark-mode)).
+
+## Where to find your theme
+
+1. In the site menu, open **Site Settings** and click **Site Settings**.
+2. Under **Appearance**, click **Theme**.
+
 You can also get there from **Site Configuration**: its **Design** section has a link to the Theme page.
 
 The Theme page shows two groups:
 
-- **Built-in themes** -- the designs that come with WebNesting.
-- **Your themes** -- themes you made from a built-in one, with your own colors and shapes.
+- **Built-in themes**: the designs that come with WebNesting.
+- **Your themes**: themes you made from a built-in one, with your own colors and shapes.
 
 When WebNesting makes a theme for your site alone, a group called **Made for this site** appears between the two. Only your site sees those themes. The Site design panel in the builder has the same groups.
 
@@ -127,8 +127,8 @@ You pick your first look when you create a site, so your site opens already look
 4. Under **Pick a theme**, click a theme to open it as a live site. You can search, or show one **Style** only. Pick your **Site type** and the themes made for it come first.
 5. Click **Use This Theme** in the window that opens.
 6. Under **What your site starts with**, choose one:
-   - **Starter pages** -- your site gets pages with sample text, ready for you to change.
-   - **Just the look** -- your site gets the theme's colors and fonts, and starts with one empty home page.
+   - **Starter pages**: your site gets pages with sample text, ready for you to change.
+   - **Just the look**: your site gets the theme's colors and fonts, and starts with one empty home page.
 7. Click **Create Site** (or **Create Website** in the pop-up).
 
 Click the heart beside a theme's name to like it. Themes you like come first.
@@ -175,9 +175,9 @@ The editor has three tabs: **Colors**, **Fonts**, and **Sizes and shapes**.
 - **Primary color**: buttons, links and highlights. Your visitors notice this color the most.
 - **Secondary color**: lines, icons and small details.
 - **Tertiary color**: a third color for buttons, badges and sections. A theme that sets none shows a standard third color until you change it.
-- **Page background** -- the color behind everything on the page.
-- **Card background** -- cards, the header and boxes.
-- **Text color** -- paragraphs and labels.
+- **Page background**: the color behind everything on the page.
+- **Card background**: cards, the header and boxes.
+- **Text color**: paragraphs and labels.
 
 To change one, click its colored square. In the color picker you can drag to find a shade, or type your brand's exact color code (for example, `#1d4e89`). The color changes as you pick it. Press **Enter** or click outside the picker to close it.
 
@@ -314,8 +314,8 @@ If you try to leave the editor with changes you have not saved, WebNesting asks 
 
 On the Theme page, open the **⋮** menu on one of your own themes:
 
-- **Rename** -- give the theme a new name.
-- **Delete** -- remove the theme. You cannot delete the theme your site uses. Switch to another theme first.
+- **Rename**: give the theme a new name.
+- **Delete**: remove the theme. You cannot delete the theme your site uses. Switch to another theme first.
 
 You can also rename a theme from the **⋮** menu at the top of the editor.
 
@@ -368,22 +368,22 @@ Pick the type of header at the top of every page, and the type of footer at the 
 2. Open **Site design** and click **Header & footer**.
 3. Under **Header**, open **Layout** and pick one. The page shows it at once:
 
-   - **Logo left** -- your logo on the left, your menu on the right.
-   - **Menu split around the logo** -- your logo in the middle, with your menu split on both sides.
-   - **Logo above menu** -- your logo on top, your menu in a row under it.
-   - **Logo and menu button** -- your logo and a menu button. The menu opens in a side panel.
-   - **Menu left, logo centered** -- your menu on the left, your logo in the middle, your buttons on the right.
-   - **Menu in the middle** -- your logo on the left, your menu in the middle, your button on the right.
+   - **Logo left**: your logo on the left, your menu on the right.
+   - **Menu split around the logo**: your logo in the middle, with your menu split on both sides.
+   - **Logo above menu**: your logo on top, your menu in a row under it.
+   - **Logo and menu button**: your logo and a menu button. The menu opens in a side panel.
+   - **Menu left, logo centered**: your menu on the left, your logo in the middle, your buttons on the right.
+   - **Menu in the middle**: your logo on the left, your menu in the middle, your button on the right.
    - **Three rows**: small links across the top, then your menu, your logo in the middle and your buttons, then a row of your shop categories. It suits an online store.
 ![Drawings of the seven header layouts with the site name, and the Glass switch under them](../images/dashboard/themes-header-layouts.png)
 
 4. To make your header see-through over the top of your page, turn on **Glass**. It works with every layout, and with a header of your own. The header stays see-through until it sticks to the top of the screen, then it turns into a frosted bar. The page in the builder shows it at once. See [A see-through Glass header](../website-builder/layouts-and-structure.md#a-see-through-glass-header).
 5. Under **Footer**, open **Layout** and pick one:
 
-   - **Three columns** -- your logo, social links and details on the left, and your menu in columns beside them, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
-   - **Centered** -- everything centered: your logo, your menu in short rows, then your social links.
-   - **Large, with all menus** -- your logo across the top. Under it, every menu item heads its own column with its pages under it, and your second menu gets a column too. Good for sites with many pages.
-   - **Simple** -- one bar with your copyright line and your social links. If you show a menu here, it shows its top pages in one row, without their sub-pages.
+   - **Three columns**: your logo, social links and details on the left, and your menu in columns beside them, with each page's sub-pages under it. A long menu with many sub-pages fits better in **Large, with all menus**.
+   - **Centered**: everything centered: your logo, your menu in short rows, then your social links.
+   - **Large, with all menus**: your logo across the top. Under it, every menu item heads its own column with its pages under it, and your second menu gets a column too. Good for sites with many pages.
+   - **Simple**: one bar with your copyright line and your social links. If you show a menu here, it shows its top pages in one row, without their sub-pages.
 ![Drawings of the four footer layouts with the site name](../images/dashboard/themes-footer-layouts.png)
 
 6. Click **Save Changes**. Your site shows the new layouts at once.
@@ -473,9 +473,9 @@ When you change a color, the sections, buttons, alerts and code blocks that use 
 1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Color Mode**.
 3. Under **How your site looks**, pick one:
-   - **Light** -- light backgrounds and dark text, for every visitor.
-   - **Dark** -- dark backgrounds and light text, for every visitor.
-   - **Match each visitor's device** -- light or dark, the same as the visitor's phone or computer.
+   - **Light**: light backgrounds and dark text, for every visitor.
+   - **Dark**: dark backgrounds and light text, for every visitor.
+   - **Match each visitor's device**: light or dark, the same as the visitor's phone or computer.
 4. Click **Save Changes**.
 
 Under the choices, two pictures show your own home page in light mode and in dark mode. The mode your visitors see is marked **Visitors see this**.

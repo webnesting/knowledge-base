@@ -12,19 +12,19 @@ Your workspace home shows the numbers you check most, on one screen. If your wor
 
 Sign in and click your workspace. The home screen opens with cards. You may see:
 
-- **Workspace Overview** -- how many sites, members and products the workspace has
-- **Quick Actions** -- shortcuts such as **Create a Site** and **Invite Member**
-- **Marketing Stats** -- your contacts, campaigns, lists and active automations
+- **Workspace Overview**: how many sites, members and products the workspace has
+- **Quick Actions**: shortcuts such as **Create a Site** and **Invite Member**
+- **Marketing Stats**: your contacts, campaigns, lists and active automations
 - **Analytics - Traffic Chart**: pageviews, visitors, average duration and bounce rate for all your sites, or for one site you pick in the card's settings
-- **Helpdesk Stats** -- open tickets, unassigned tickets, tickets closed today and the average response time
-- **My Work** -- the tasks assigned to you
+- **Helpdesk Stats**: open tickets, unassigned tickets, tickets closed today and the average response time
+- **My Work**: the tasks assigned to you
 - **Upcoming Deadlines**: the tasks due soon, with the nearest date first
-- **Usage and Cost** -- your extra usage so far this month, what you paid this month, your next bill so far, your bill by product and a usage chart
-- **Website Bandwidth** -- the GB your websites sent this month, the free GB left, and your top sites and files
-- **Email Reputation** -- your bounce and complaint rates, your sending status and your daily sends
-- **API Usage** -- API requests, data transfer, active tokens and the latest token activity
-- **Media Library** -- how many files you have and how much storage they use, by file type
-- **Workspace Activity** -- the latest changes in your workspace and who made them
+- **Usage and Cost**: your extra usage so far this month, what you paid this month, your next bill so far, your bill by product and a usage chart
+- **Website Bandwidth**: the GB your websites sent this month, the free GB left, and your top sites and files
+- **Email Reputation**: your bounce and complaint rates, your sending status and your daily sends
+- **API Usage**: API requests, data transfer, active tokens and the latest token activity
+- **Media Library**: how many files you have and how much storage they use, by file type
+- **Workspace Activity**: the latest changes in your workspace and who made them
 
 Under the title, a row of chips shows your member and site counts and the products that are on, such as **Marketing**, **Helpdesk**, **Tasks**, **Internal Docs** and **API Access**.
 

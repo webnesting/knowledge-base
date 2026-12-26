@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-12-23 8:10am
+**Last verified:** 2026-12-26 2:58pm
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -13,7 +13,7 @@ These two actions do very different things:
 - **Save draft** stores your changes as a draft. Only you and your team can see your saved work. Your visitors will not see any changes until you publish.
 - **Publish** takes your saved work and makes it live on your website. Once you publish, anyone who visits your site will see the updated version.
 
-Think of it like writing a letter. Saving is like putting the letter in your desk drawer -- it is safe, but nobody else can see it. Publishing is like putting the letter in the mailbox -- now everyone can read it.
+Think of it like writing a letter. Saving is like putting the letter in your desk drawer: it is safe, but nobody else can see it. Publishing is like putting the letter in the mailbox; now everyone can read it.
 
 ---
 
@@ -81,7 +81,7 @@ If the report does not go, the box unticks and says "We couldn't send that. Try 
 
 > **Note:** **Publish** here is not **Go Live**. **Publish** saves your pages to your site. **Go Live** puts the whole site on the web and starts its plan. You find **Go Live** on the site's card or dashboard. Until the site is live, visitors cannot see it, and you check your changes with **Preview** or **Share**.
 
-Publishing saves and promotes everything at once -- your page and its shared header/footer are published together. You can also publish from an item's edit page, or from a list, one item or many at once. The saved design goes live with the item. If your role does not let you edit that design, the item goes live, the design stays a draft, and a message tells you.
+Publishing saves and promotes everything at once: your page and its shared header/footer are published together. You can also publish from an item's edit page, or from a list, one item or many at once. The saved design goes live with the item. If your role does not let you edit that design, the item goes live, the design stays a draft, and a message tells you.
 
 To have a page go live by itself at a later time, see [Schedule a page or a post to go live later](../content-modules/schedule-publishing.md).
 
@@ -95,7 +95,7 @@ All pages of your site share one set of styles. When you publish one page, saved
 
 If you see "We could not check if this also publishes saved style changes of other pages.", you can still publish. To check first, select **Cancel** and try again.
 
-No window opens when a page goes live at a time you set. Saved style changes of other pages can go live then too, so finish them first.
+When you set a time for a page to go live, the **Schedule** window names the other pages with saved style changes. Changes saved after that go live at that time too. A message in the bell then names the pages that changed.
 
 ### What happens when you publish
 
@@ -207,7 +207,7 @@ Your site does not have to be perfect to publish. You can always make updates an
 
 ### 4. Use drafts for big redesigns
 
-If you are making major changes to a live page, consider working on a separate draft page first. Once the new design is ready, you can swap it in. This way, your visitors never see a half-finished page.
+If you are making major changes to a live page, save them as a draft while you work. Your visitors keep seeing the published page until you select **Publish**, so they never see a half-finished page.
 
 ### 5. Keep a checklist
 
@@ -218,6 +218,8 @@ Before each publish, run through a quick mental checklist:
 - Does the page look good on phones?
 - Are images loading properly?
 - Is the page title and URL correct?
+
+Before the whole site goes live for the first time, use the **Launch Checklist** in your site menu. See [How to use the Launch Checklist](../getting-started/website-launch-checklist.md).
 
 ---
 
@@ -255,6 +257,6 @@ A change to your emails or email templates while WebNesting updates your workspa
 
 ### Can other people see my draft changes?
 
-Your **visitors** cannot -- they continue to see the last published version until you publish again.
+Your **visitors** cannot; they continue to see the last published version until you publish again.
 
 Your **teammates** can. The draft belongs to the site, so anyone on your team with builder access opens the same draft you saved. If you are both in the builder on the same page at the same time, you see each other's edits live.

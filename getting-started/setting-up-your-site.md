@@ -1,10 +1,10 @@
 # Setting up your site
 
-**Last verified:** 2026-12-24 11:46pm
+**Last verified:** 2026-12-26 2:36pm
 
 When you create a new WebNesting site, you give it a name and pick how it starts. This page walks you through each choice so you know exactly what to expect.
 
-The whole process takes about a minute. When it is done, your site has a name, a look, and -- if you want them -- ready-made pages to start changing.
+The whole process takes about a minute. When it is done, your site has a name, a look, and, if you want them, ready-made pages to start changing.
 
 ---
 
@@ -59,7 +59,7 @@ If nothing fits, select **Show Every Theme**.
 
 Click the heart beside a theme's name to like it. Themes you like come first. Themes you liked on the Themes page of WebNesting.com before you signed up or signed in from there are liked here too. A heart you give here does not show on WebNesting.com.
 
-If you picked a theme on WebNesting.com before you signed up or signed in, that theme is already picked. The line above the themes says "You picked <theme> on webnesting.com." You can still pick another one.
+If you picked a theme on WebNesting.com before you signed up or signed in, that theme is already picked. The line above the themes names the theme you picked on webnesting.com. You can still pick another one.
 
 ### What your site starts with
 
@@ -93,16 +93,16 @@ If you pick one of the ten kinds of business below under **Site type**, choose a
 - **Software or app**: Features, Pricing, FAQ and Contact.
 - **Nonprofit or charity**: Our mission, Programs, Get involved, Donate, About and Contact. The Donate page lists ways to give and example gift amounts. It makes no tax claim, so add your own tax status and payment details.
 - **Blog or news**: Articles, About, Subscribe and Contact, with four sample articles. The Article module turns on with the site, and the Subscribe page holds an email sign-up that you connect to your own list.
-- **Podcast**: Episodes, About, Subscribe and Contact. The Episodes page uses the Podcast episodes block, which also makes your RSS feed. The five sample episodes play a short sample sound. Replace each one with your own recording, and add a square cover picture, before you submit the feed to a podcast app.
+- **Podcast**: Episodes, About, Subscribe and Contact. The Episodes page uses the Podcast episodes component, which also makes your RSS feed. The five sample episodes play a short sample sound. Replace each one with your own recording, and add a square cover picture, before you submit the feed to a podcast app.
 - **Real estate**: Listings, Sell with us, About and Contact. The homes sit in one list, a collection called Home listings, with a price, size, status and photo for each. Change a home there and the Home and Listings pages follow. A home with the status "Sold" moves to the sold section. A home has no page of its own, so each card links to your Contact page.
 - **CV or resume**: Experience, Projects, About and Contact. It shows one person's work as a timeline and three project stories. Replace the name, roles and numbers with yours.
 - **Legal or accounting**: Services, Our team, About, FAQ and Contact. The Services and FAQ pages carry a note that the page gives general information and is not legal or financial advice. The example firm claims no license or title, so add your own credentials and the notices your profession requires.
 
-- **Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. Your site starts with the theme you pick and the pages that fit that kind of site. The home page shows your site's name and one line. Each other page has its title and its place in the menu, and is empty for your own words.
+**Online course**, **Online shop**, **Event or tickets**, **Coaching**, **Fitness or gym**, **Salon or spa**, **Job board** and **Community or forum** have no example site of their own yet. Your site starts with the theme you pick and the pages that fit that kind of site. The home page shows your site's name and one line. Each other page has its title and its place in the menu, and is empty for your own words.
 
 The names, prices and photos are examples. Replace them with your own.
 
-The sample photos come from Unsplash. You may keep them, and **Make it yours** says so. The example people have no photo of a face. Replace any photo that should show your own work, team or place. Open a photo in **Media** and click **(Unsplash License)** next to the credit to read the license.
+The sample photos come from Unsplash. You may keep them, and **Make it yours** says so. The example people have no photo of a face. Replace any photo that should show your own work, team or place. Open a photo in **Files** and click **(Unsplash License)** next to the credit to read the license.
 
 ### Products your kind of site suggests
 
@@ -143,7 +143,7 @@ Select **Done** to save your choices. Your site shows them right away. Select **
 
 ### If your look can't be applied
 
-Now and then a look can't be applied. Your site is still created, and it opens on the Default look. You see a notice that says so, with a **Try again in Appearance** link.
+Now and then a look can't be applied. Your site is still created, and it opens on the Default look. You see a notice that says so, with a **Try Again in Appearance** link.
 
 To try again:
 
@@ -219,7 +219,7 @@ Your site shows the new look right away. To change colors and fonts, see [Themes
 Your site is set up. Here are your next steps:
 
 - **[Navigating the dashboard](navigating-the-dashboard.md)**: Tour the dashboard and find each tool.
-- **Edit your pages** -- Open the builder to start replacing the sample content with your own text, images, and layout.
-- **Upload files** -- Click **Files** in the top bar and add your photos, graphics, and documents so they are ready to use on your pages.
+- **Edit your pages**: Open the builder to start replacing the sample content with your own text, images, and layout.
+- **Upload files**: Click **Files** in the top bar and add your photos, graphics, and documents so they are ready to use on your pages.
 
-> **Tip:** The sample content from your template is there to show you what is possible and give you a starting structure. Feel free to change everything -- the text, images, layout, and colors are all yours to customize.
+> **Tip:** The sample content from your template is there to show you what is possible and give you a starting structure. Feel free to change everything: the text, images, layout, and colors are all yours to customize.

@@ -63,7 +63,7 @@ Some providers want only the first part of a name, for example `www`. Others wan
 5. Save the record.
 6. Add the next record from the table in the same way. Leave **TTL** on its default or on **Auto**.
 7. If a record with the same **Type** and **Name** already exists, change it instead of adding a second one. A name can have only one CNAME. An existing record often points to a parked page.
-8. Go back to your site and select **Check now** on the **Domains** screen.
+8. Go back to your site and select **Check Now** on the **Domains** screen.
 
 ## Moving a site that is already live
 

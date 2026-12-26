@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-24 11:46pm
 
-WebNesting is in alpha. This checklist shows what you should be able to do in your first 30 minutes. Work through it in order. If a step does not work, or takes longer than it should, that is a finding: tell us with **Send feedback** (see the last section).
+WebNesting is in alpha. This checklist shows what you should be able to do in your first 30 minutes. Work through it in order. If a step does not work, or takes longer than it should, that is a finding: tell us with **Send Feedback** (see the last section).
 
 You are done when you can tick all six boxes.
 
@@ -10,7 +10,7 @@ You are done when you can tick all six boxes.
 
 ## The checklist
 
-1. **Sign up and verify your email.** Create your account, open the email we send you, and click the link. You land in your workspace.
+1. **Sign up and verify your email.** Create your account with the code from your invitation, open the email we send you, and click the link. You land in your workspace.
    *Done when:* you see your workspace home and no error messages. More in [Creating your account](../account/creating-your-account.md).
 
 2. **Create a site.** Select **Sites** in the left rail, then **Create Site**. Type a site name and select **Next**.

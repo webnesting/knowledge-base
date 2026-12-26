@@ -1,8 +1,8 @@
 # Responsive design
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
-Your visitors will view your website on all kinds of screens -- large desktop monitors, tablets, and small phone screens. Responsive design means your site automatically adjusts to look good on every device. This guide explains how WebNesting helps you create a site that works everywhere.
+Your visitors will view your website on all kinds of screens: large desktop monitors, tablets, and small phone screens. Responsive design means your site automatically adjusts to look good on every device. This guide explains how WebNesting helps you create a site that works everywhere.
 
 ---
 
@@ -111,9 +111,9 @@ Your new breakpoint is now the one you are styling at, and the preview moves to 
 
 In the breakpoint picker, your breakpoints are listed under **Your breakpoints**. A breakpoint with both widths gives three choices:
 
-- **≥ From** -- from its From width and wider.
-- **≤ Up to** -- up to its Up to width and narrower.
-- **From–Up to** -- only between the two.
+- **≥ From**: from its From width and wider.
+- **≤ Up to**: up to its Up to width and narrower.
+- **From–Up to**: only between the two.
 
 ### Changing or deleting a breakpoint
 

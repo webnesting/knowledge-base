@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-26 5:15am
 
-WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Seven products are available. Most are paid -- you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
+WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Seven products are available. Most are paid: you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
 ---
 
@@ -24,50 +24,50 @@ Build websites and put them on the web. **Websites is always on** and has no on/
 
 Email marketing with contacts, campaigns, and automations. When you enable Marketing, you get:
 
-- **Email campaigns** -- Create, design, and send email campaigns to your contacts
-- **Contact management** -- Organize your audience with lists and tags
-- **Email templates** -- Build beautiful emails with a visual editor
-- **Marketing automations** -- Set up automated emails triggered by form submissions, contact tags, and more
-- **Campaign analytics** -- Track opens, clicks, and engagement for every campaign
+- **Email campaigns**: Create, design, and send email campaigns to your contacts
+- **Contact management**: Organize your audience with lists and tags
+- **Email templates**: Build beautiful emails with a visual editor
+- **Marketing automations**: Set up automated emails triggered by form submissions, contact tags, and more
+- **Campaign analytics**: Track opens, clicks, and engagement for every campaign
 
 ### Helpdesk
 
 Ticket management for customer support. When you enable Helpdesk, you get:
 
-- **Ticket management** -- Create, assign, and track support tickets
-- **Team inbox** -- A shared inbox for managing incoming support requests
-- **Knowledge base** -- Write self-service articles so customers can find answers on their own
-- **SLA policies** -- Set response time targets to keep your team on track
-- **Canned responses** -- Save and reuse replies for common questions
-- **Tickets from your forms** -- Let a form on your website open a ticket each time someone fills it in
+- **Ticket management**: Create, assign, and track support tickets
+- **Team inbox**: A shared inbox for managing incoming support requests
+- **Knowledge base**: Write self-service articles so customers can find answers on their own
+- **SLA policies**: Set response time targets to keep your team on track
+- **Canned responses**: Save and reuse replies for common questions
+- **Tickets from your forms**: Let a form on your website open a ticket each time someone fills it in
 
 ### Tasks
 
 Project and task management for your team. When you enable Tasks, you get:
 
-- **Project organization** -- Group related work into projects
-- **Multiple views** -- Switch between Board (Kanban), List, Timeline, and Calendar views
-- **My Work** -- A personal hub showing all your assigned tasks across projects
-- **Time tracking** -- Log time spent on tasks and Helpdesk tickets, by hand or with a start/stop timer
-- **Milestones and tags** -- Mark key deadlines and organize tasks with tags
-- **Task comments** -- Discuss work and see activity history on every task
+- **Project organization**: Group related work into projects
+- **Multiple views**: Switch between Board (Kanban), List, Timeline, and Calendar views
+- **My Work**: A personal hub showing all your assigned tasks across projects
+- **Time tracking**: Log time spent on tasks and Helpdesk tickets, by hand or with a start/stop timer
+- **Milestones and tags**: Mark key deadlines and organize tasks with tags
+- **Task comments**: Discuss work and see activity history on every task
 
 ### Internal Docs
 
-A private wiki for your team -- how-tos, runbooks, and onboarding notes that only your workspace members can read. **Internal Docs is free and switched on by default**, so it's ready the moment you open your workspace. It has its own section in the sidebar, which lists your docs by category. A doc with no category is listed under **Uncategorized**. Click **Overview** at the top of its section for a dashboard of **Recently Updated Docs**, **Drafts**, **Stale Docs** (docs nobody has saved for 90 days or more; you can change that) and **Docs by Category**. You can turn it off any time to hide it, and turning it back on brings all your docs back exactly as they were -- nothing is ever deleted.
+A private wiki for your team: how-tos, runbooks, and onboarding notes that only your workspace members can read. **Internal Docs is free and switched on by default**, so it's ready the moment you open your workspace. It has its own section in the sidebar, which lists your docs by category. A doc with no category is listed under **Uncategorized**. Click **Overview** at the top of its section for a dashboard of **Recently Updated Docs**, **Drafts**, **Stale Docs** (docs nobody has saved for 90 days or more; you can change that) and **Docs by Category**. You can turn it off any time to hide it, and turning it back on brings all your docs back exactly as they were; nothing is ever deleted.
 
-- **A shared team wiki** -- Write and organize documentation in a familiar folder tree
-- **Always free** -- No plan to buy and no credits used
-- **Optional GitHub sync** -- Keep your docs in a GitHub repository and edit them in either place
+- **A shared team wiki**: Write and organize documentation in a familiar folder tree
+- **Always free**: No plan to buy and no credits used
+- **Optional GitHub sync**: Keep your docs in a GitHub repository and edit them in either place
 
 ### Bookings
 
 Let people book a time with you on your website. Bookings is **free and off by default**. On each website that takes bookings, the Bookings module takes 2 [module slots](modules-and-features.md#module-pricing). When you turn it on, you get:
 
-- **Services** -- What people can book, with a length and a price
-- **Staff and their hours** -- Who does the work and when they are free
-- **A calendar of appointments** -- See, move and cancel every appointment of your team, and mark who came
-- **Emails** -- A confirmation when somebody books, and reminders 24 hours and 1 hour before
+- **Services**: What people can book, with a length and a price
+- **Staff and their hours**: Who does the work and when they are free
+- **A calendar of appointments**: See, move and cancel every appointment of your team, and mark who came
+- **Emails**: A confirmation when somebody books, and reminders 24 hours and 1 hour before
 
 How to set it up: [Bookings & Appointments](bookings-and-appointments.md).
 
@@ -75,14 +75,14 @@ How to set it up: [Bookings & Appointments](bookings-and-appointments.md).
 
 Programmatic REST API access to your workspace for developers. When you enable API Access, you get:
 
-- **API tokens** -- Create scoped access tokens so external software, scripts, and integrations can read and update your content. A token works on the sites you choose for it, and does only what your role allows there. See [API access](modules-and-features.md#api-access-workspace-product) for how changes and deletes work
-- **Usage controls** -- Your API plan sets your requests and data each month. The Pro plan has a higher rate limit, and the Growth and Pro plans keep your audit log for 365 days
-- **API reference** -- The **API Reference (OpenAPI)** button on the API Access page opens a description of every request a token can make, in the standard OpenAPI format that coding tools and AI assistants can read
+- **API tokens**: Create scoped access tokens so external software, scripts, and integrations can read and update your content. A token works on the sites you choose for it, and does only what your role allows there. See [API access](modules-and-features.md#api-access-workspace-product) for how changes and deletes work
+- **Usage controls**: Your API plan sets your requests and data each month. The Pro plan has a higher rate limit, and the Growth and Pro plans keep your audit log for 365 days
+- **API reference**: The **API Reference (OpenAPI)** button on the API Access page opens a description of every request a token can make, in the standard OpenAPI format that coding tools and AI assistants can read
 
 - **Tickets, tasks, campaigns and settings**: A token can list and read Helpdesk tickets, reply to one, and change its status. It can list, read, create, update and complete tasks. It can read your contact lists and email campaigns, plus each campaign's send state and results report. It can also read and change the workspace name, description, time zone and picture, and the Helpdesk email notification switches. A token acts as the person who made it, so it can do only what that person's role allows. Each area needs its product turned on.
 - **Billing**: Tick **Billing** when you make a token to let it read your plan, invoices and saved cards. It can also change the billing contact and the default card, and make a link to a Stripe page where a person adds a card. The card number goes to Stripe on that page, so the token never sees it. You can give a token billing only if it covers the whole workspace and your role lets you see billing. Each billing change the token makes shows in the activity log with the token's name.
 
-> **Connecting an AI assistant (Claude, Cursor, or another MCP tool) is free and does not require API Access.** That is a separate, no-cost feature -- see [Connecting AI Tools](connecting-ai-tools.md).
+> **Connecting an AI assistant (Claude, Cursor, or another MCP tool) is free and does not require API Access.** That is a separate, no-cost feature: see [Connecting AI Tools](connecting-ai-tools.md).
 
 ---
 
@@ -184,13 +184,13 @@ A site add-on works differently, turning one off always takes effect right away 
 
 Once a product is off, its row shows a banner with:
 
-- **Turn back on** -- turns the product back on with its data, as long as it's before the deletion date. A paid product that has no plan does not show this button: choose a plan under the banner, and the product turns back on.
-- **Pay Invoice** -- stands there in place of **Turn back on** when the product is off because the last payment for its plan did not go through. Pay the invoice, and the product comes back at once with its data. If you cannot manage billing, the banner says whom to ask. The page of the product and the email say the same.
-- **Delete now** -- permanently deletes the product's data right away instead of waiting. You'll be asked to type your workspace name to confirm, because this can't be undone.
+- **Turn back on**: turns the product back on with its data, as long as it's before the deletion date. A paid product that has no plan does not show this button: choose a plan under the banner, and the product turns back on.
+- **Pay Invoice**: stands there in place of **Turn back on** when the product is off because the last payment for its plan did not go through. Pay the invoice, and the product comes back at once with its data. If you cannot manage billing, the banner says whom to ask. The page of the product and the email say the same.
+- **Delete now**: permanently deletes the product's data right away instead of waiting. You'll be asked to type your workspace name to confirm, because this can't be undone.
 - **Download a copy** makes a copy of the product's data (a spreadsheet file for each kind of record, plus attached files) and emails the workspace owner a download link that works for 7 days. If a file could not go in, `files-left-out.txt` in the copy names it and says why. Your contacts are not included. They stay in Contacts. You can download a copy any time the product is off, including right before you delete it.
   - **A copy of Tasks** holds only the hours you can see in the [Time Report](tasks-and-projects.md#time-report). The workspace owner and [executives](team-and-permissions.md#executives) get everyone's hours, so ask one of them when you need the full copy.
 
-> **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that -- turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception -- it is free, so its documents are kept for as long as you like. **Bookings** is free too, but its data is deleted after the 30 days.
+> **Important:** Disabling a product removes it from your workspace for everyone on your team once it's off. Its data is **permanently deleted after 30 days** after that; turn it back on before then if you want to keep it; turning it on after that starts it empty. Your contacts are never affected. **Internal Docs** is the exception: it is free, so its documents are kept for as long as you like. **Bookings** is free too, but its data is deleted after the 30 days.
 
 > **Helpdesk and your sites' knowledge bases:** once Helpdesk is off, the public knowledge base comes off each of your sites, but its articles are kept with the rest of your Helpdesk data. Turn Helpdesk back on and the knowledge base returns to your sites as it was; if the 30 days run out (or you choose **Delete now**), the articles are deleted along with your tickets.
 
@@ -202,7 +202,7 @@ Once a product is off, its row shows a banner with:
 
 > **Storage:** files the product stored (for example ticket attachments) still count toward your workspace storage until WebNesting deletes them.
 
-> **Websites** has no **Turn off** button -- it is always on, so the steps above don't apply to it.
+> **Websites** has no **Turn off** button; it is always on, so the steps above don't apply to it.
 
 ---
 

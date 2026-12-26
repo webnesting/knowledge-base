@@ -1,8 +1,8 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-26 3:52am
+**Last verified:** 2026-12-26 2:36pm
 
-You can connect an AI assistant — like Claude Desktop, Claude Code, or Cursor — directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
+You can connect an AI assistant, like Claude Desktop, Claude Code, or Cursor, directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
 This is free. Using an AI assistant does not put you on the paid API plan.
 
@@ -28,13 +28,13 @@ The exact button labels vary by app, but the flow is always the same:
 2. Paste the WebNesting address: `https://webnesting.app/mcp`.
 3. Your browser opens to **WebNesting**. Sign in the way you normally do (your browser may already have you signed in).
 4. You'll see a short approval screen titled **Connect {your AI app}**. It says the app wants to connect and act as you, with your account and your permissions. Check the web address beside the name: that is where your approval goes, and any app can choose its own name. An app on your own computer says so. Pick **which workspaces** the AI may access. Tick one or several. If you only have one workspace, it's selected for you.
-5. Click **Connect {your AI app}**. A page says **You're connected**, and you can return to your AI app, which is now linked. That's it — no token to copy, nothing to keep secret.
+5. Click **Connect {your AI app}**. A page says **You're connected**, and you can return to your AI app, which is now linked. That's it: no token to copy, nothing to keep secret.
 
 ![The approval screen, with its list of workspaces and the Example workspace ticked in orange](../images/dashboard/connecting-ai-tools-approval-screen.png)
 
 Changed your mind, or don't recognize the app asking? Click **Cancel** instead. You're sent back to the AI app, nothing is connected, and the app is told you said no.
 
-> **Tip:** start a new conversation in your AI app and ask "what can you do in WebNesting?" — it will tell you which workspaces and sites it can reach and what it's allowed to do.
+> **Tip:** start a new conversation in your AI app and ask "what can you do in WebNesting?"; it will tell you which workspaces and sites it can reach and what it's allowed to do.
 
 ---
 
@@ -42,7 +42,7 @@ Changed your mind, or don't recognize the app asking? Click **Cancel** instead. 
 
 The AI is signed in as **your** WebNesting account, so:
 
-- **It can only do what you can do.** If you can't edit a site, neither can the AI. If your access changes later, the AI's access changes with it — instantly.
+- **It can only do what you can do.** If you can't edit a site, neither can the AI. If your access changes later, the AI's access changes with it, instantly.
 - **It meets the same account and billing checks as you.** Your email address must be verified, as it must be for the dashboard. If a product's plan goes on hold for an unpaid invoice, the AI can still read that product but cannot change it, and it gives you the link to the **Billing** page.
 - **It only touches the workspaces you picked** when connecting, or later on **Connected Apps**. It can never reach a workspace you didn't select, and never one you're not a member of. You can also limit it to some of a workspace's sites.
 - **Your changes are labeled.** Anything the AI does shows up in your **Activity Log** marked with the app that made it and its address, for example "via Claude (claude.ai)", right next to changes you made yourself in the browser.
@@ -57,9 +57,9 @@ The AI is signed in as **your** WebNesting account, so:
 - Read your content, sites, contacts, usage, and billing summary. It is told your timezone and each site's, so when it tells you when something happened, it can say it in your time.
 - Tell you where your website bandwidth went this month, with the same numbers as the **Usage** page: the GB your sites sent so far, the GB for each site and the 10 files that sent the most. With an Enterprise contract, it also tells you the free GB you have left. It also tells you when video playback on your sites is paused for billing, and why. You need permission to view billing information, the same as for the Billing page.
 - Create and update content: pages, articles, events, products, and other module records. It needs your yes first when a change would delete or unlink items inside a record, such as some of an event's dates or a page's sub-pages, or would send a form's answers to a new email address or web address. It changes records of another module, such as the pages that use a layout, one at a time.
-- Turn on a content module for a site — but only after it shows you the monthly price and you say yes.
+- Turn on a content module for a site, but only after it shows you the monthly price and you say yes.
 - Delete a record, but only after it describes what will be removed and you confirm. If the record changes after you said yes, the AI has to show it to you again.
-- Work with your contacts, companies, lists and tags; your Marketing campaigns, automations and templates; your Helpdesk tickets and settings; your Tasks projects, tasks and time; and your Internal Docs — the same things you can do on those pages.
+- Work with your contacts, companies, lists and tags; your Marketing campaigns, automations and templates; your Helpdesk tickets and settings; your Tasks projects, tasks and time; and your Internal Docs: the same things you can do on those pages.
 - Change an element on a page, a layout, a synced section or an email that is built in the builder: its text, its settings, or its HTML. Anyone with that page open in the builder sees the change as it happens. They can revert it or pause AI edits on that page. While a page is paused, the AI can't change its elements and their styles, its text in any language, its settings, its custom code or the synced sections on it, and it tells you so.
 - Add, move, copy, group, ungroup and remove elements on a page, a layout, a synced section or an email built in the builder, one at a time, the way you do with the Add panel, by dragging, or with **Duplicate**, **Group**, **Ungroup** and **Delete**. A new element comes with the same starting content as one you drop in yourself. Removing an element needs your yes first, after the AI tells you what goes. Anyone with the page open sees each change at once and can revert it.
 - Fill a synced section and place it on your pages, even before the synced section's first publish. A placed synced section shows what you last published in it, and a change to the synced section shows everywhere it is placed. A synced section has one content for every place it is used.
@@ -92,9 +92,9 @@ The AI is signed in as **your** WebNesting account, so:
   - At **Strict**, your AI cannot publish a page with serious issues and no one is asked. To publish a layout, synced section or email, press **Publish** in the builder yourself.
 - Read your site's theme, make a custom theme from it with your own colors, and switch your site to a theme, after it tells you that the whole site's look changes and you say yes.
 - Do what the buttons on those pages do: add a contact to a list, assign or close a ticket, add an internal note, mark a task done, start a timer, copy a campaign, and more.
-- Send a campaign's test email — always to your own email address, never to anyone else.
+- Send a campaign's test email, always to your own email address, never to anyone else.
 - Send a campaign, schedule it, pick an A/B test's winning version, email a ticket reply, merge two tags, or remove a contact from a site, but only after it shows you exactly what will happen (who gets the email, what it says, what is removed) and you say yes. If the email or its list of people changes before it goes out, the AI shows you the new version and asks again.
-- Turn on a Marketing automation, change one that is already on, or change a campaign that is scheduled or sending. Each of these also needs your yes. While a campaign is scheduled or an automation is on, the AI also asks before it changes an email template, a list's rules, the sender or the Help Desk's automatic reply. It cannot edit the design of an email that a scheduled campaign or a running automation sends. It tells you to unschedule the campaign or turn the automation off first.
+- Turn on a Marketing automation, change one that is already on, or change a campaign that is scheduled or sending. Each of these also needs your yes. While a campaign is scheduled or an automation is on, the AI also asks before it changes an email template, a list's rules, the sender or the Helpdesk's automatic reply. It cannot edit the design of an email that a scheduled campaign or a running automation sends. It tells you to unschedule the campaign or turn the automation off first.
 - Set a contact who unsubscribed, or who never agreed, back to **Subscribed**, but only after it shows you when and why they left and you confirm that they asked to join again. It also asks before it marks a ticket solved when that emails the customer, and before it changes double opt-in or the address in your emails.
 - Read your Helpdesk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app and its address, for example "via Claude (claude.ai)".
 - Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as an ad platform token, is never shown to it. Plain words, such as your business name and your search title and description, change at once. Any other setting, such as a tracking ID, your site's status, the cookie banner or the time zone, needs your yes first. The AI shows you each setting's value now and its new value.
@@ -108,14 +108,14 @@ The AI is signed in as **your** WebNesting account, so:
   - It can also change a main site entry for one micro site, hide it there, show it again, or go back to the main site's version, like the row menu in a micro site's list.
   - It can also show you a picture of a micro site's page with that micro site's look, search one micro site, and copy the theme a micro site wears.
   - If your role works in only some micro sites, the AI works in only those.
-- Remove a redirect — but only after it shows you the rule and you say yes. A removed redirect cannot be brought back, but the AI can add it again.
+- Remove a redirect, but only after it shows you the rule and you say yes. A removed redirect cannot be brought back, but the AI can add it again.
 - Build your own collections on a site's **Custom Fields** page, such as "Menu Items" or "Team Members": create one, rename it, choose how its records list, and add or change its fields. Then it can add records to it, each with its own photo, and build a page that lists them, such as a menu page that shows every dish with its photo and price. When you change a record later, the page shows the change with no new publish.
-- Add fields of your own to contacts, companies, campaigns, Help Desk tickets, internal docs, projects and tasks, and fill them in on those records. This needs the workspace **Settings** permission, the same as the workspace **Custom Fields** page.
-- Remove a field or delete a whole collection — but only after it shows you what goes, and how many records the collection holds, and you say yes. The **Custom Fields** page cannot bring a removed field or a deleted collection back. A collection that belongs to a module, and the built-in workspace tables such as Contacts, cannot be deleted.
-- Create a new site — after it shows you the name and address and you say yes. Setting the site up takes a few minutes.
+- Add fields of your own to contacts, companies, campaigns, Helpdesk tickets, internal docs, projects and tasks, and fill them in on those records. This needs the workspace **Settings** permission, the same as the workspace **Custom Fields** page.
+- Remove a field or delete a whole collection, but only after it shows you what goes, and how many records the collection holds, and you say yes. A removed field does not come back. A deleted collection stays in the trash of the **Custom Fields** page for 30 days. A collection that belongs to a module, and the built-in workspace tables such as Contacts, cannot be deleted.
+- Create a new site, after it shows you the name and address and you say yes. Setting the site up takes a few minutes.
 - Add a picture to your **Files** from its web address. Ask for this only for a picture you have the right to use. The AI can give it alt text and put it in one of your folders or in one site's files. The same picture added twice is kept once.
 - Find the pictures in your **Files** that still need alt text, and change a picture: its alt text, title, description (the caption shown with it on your site), link (the page it opens), whether it is decorative (screen readers skip it) and where it crops from. The change shows on your site within a few seconds. It needs your permission to edit files, the same as changing them yourself.
-- Turn on a workspace product, such as Help Desk or Tasks — but only after it shows you the monthly price and you say yes.
+- Turn on a workspace product, such as Helpdesk or Tasks, but only after it shows you the monthly price and you say yes.
 - Tell WebNesting when the builder could not do what you asked. When your AI adds its own style rules, a Style or an HTML component, or cannot do something at all, it sends us a short report and tells you it did. The report names you, your site and your AI app, and goes only to WebNesting's support team. See [Telling us what the builder can't do](../website-builder/telling-us-what-the-builder-cannot-do.md).
 
 **It can't** (these always stay in your hands):
@@ -123,10 +123,10 @@ The AI is signed in as **your** WebNesting account, so:
 - Delete a site.
 - Change members, roles, or permissions.
 - Change billing or payment details.
-- Turn off a module or a workspace product (which would delete its data).
+- Turn off a module or a workspace product.
 - Disconnect an AI tool from your account.
 
-For any of those, the AI won't act — it will hand you a direct link to the right page in WebNesting so you can do it yourself.
+For any of those, the AI won't act: it will hand you a direct link to the right page in WebNesting so you can do it yourself.
 
 ---
 
@@ -156,7 +156,7 @@ Your AI can also read your theme's settings list (the colors, spacing, text size
 
 ## Using an AI app that only supports local connectors
 
-Some older AI apps can only connect to tools running on your own computer (a "stdio" connector) and can't add a web address directly. For those, a small free open-source helper called **`mcp-remote`** bridges the gap — it runs locally and forwards to `https://webnesting.app/mcp`, handling the sign-in for you. Most current apps (Claude Desktop, Claude Code, Cursor) support web connectors directly and don't need it.
+Some older AI apps can only connect to tools running on your own computer (a "stdio" connector) and can't add a web address directly. For those, a small free open-source helper called **`mcp-remote`** bridges the gap: it runs locally and forwards to `https://webnesting.app/mcp`, handling the sign-in for you. Most current apps (Claude Desktop, Claude Code, Cursor) support web connectors directly and don't need it.
 
 ---
 
@@ -235,4 +235,4 @@ No. Connecting an AI tool this way is free. The paid **API Access** plan is a se
 No. Each connection is signed in as the person who approved it, acting only as themselves. There's no way to connect an AI tool "as" someone else.
 
 **What if I leave the workspace?**
-The connection stops working — it only ever had your access, so when your access ends, so does the AI's.
+The connection stops working; it only ever had your access, so when your access ends, so does the AI's.

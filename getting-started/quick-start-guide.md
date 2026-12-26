@@ -1,6 +1,6 @@
 # Quick start guide
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:58pm
 
 Welcome to WebNesting! This guide will get you up and running in about 10 minutes. Follow these steps to set up your site, make your first edits, and publish your changes.
 
@@ -122,12 +122,13 @@ Until you publish, your changes are saved as drafts that only you and your team 
 
 You have set up your site, made your first edits, and published your changes. Here are some things to explore next:
 
-- **Explore modules** -- Turn on content modules like Articles, Events, or a Store under **Site Settings** > **Modules** in your site menu. These give your site powerful built-in features.
-- **Check your analytics** -- Once your site has some visitors, open the **Analytics** widget on your site's dashboard to see how your site is performing.
-- **Invite your team** -- Select **Settings** at the bottom of the left icon rail, then **Members & Permissions**, to add team members and control what they can access.
-- **Add more pages** -- Build out your site with additional pages. Use the pages panel in the builder to create and organize them.
-- **Customize your design** -- Open the **Styles** panel in the builder to fine-tune your colors, fonts, spacing, and more.
-- **Set up redirects** -- If you are replacing an old site, use **Site Settings** > **URLs and Redirects** to point old URLs to your new pages.
-- **Configure social links** -- Open **Site Settings** > **Site Settings**, then **Social Settings** under **Connections**, to add links to your social media profiles.
+- **See what is left**: Select **Launch Checklist** in your site menu. It lists the jobs before and after your site goes live. See [How to use the Launch Checklist](website-launch-checklist.md).
+- **Explore modules**: Turn on content modules like Articles, Events, or a Store under **Site Settings** > **Modules** in your site menu. These give your site powerful built-in features.
+- **Check your analytics**: Once your site has some visitors, open the **Analytics** widget on your site's dashboard to see how your site is performing.
+- **Invite your team**: Select **Settings** at the bottom of the left icon rail, then **Members & Permissions**, to add team members and control what they can access.
+- **Add more pages**: Build out your site with additional pages. Use the pages panel in the builder to create and organize them.
+- **Customize your design**: Open the **Styles** panel in the builder to fine-tune your colors, fonts, spacing, and more.
+- **Set up redirects**: If you are replacing an old site, use **Site Settings** > **URLs and Redirects** to point old URLs to your new pages.
+- **Configure social links**: Open **Site Settings** > **Site Settings**, then **Social Settings** under **Connections**, to add links to your social media profiles.
 
 For detailed guidance on any of these topics, check the other guides in our help center. You are off to a great start!

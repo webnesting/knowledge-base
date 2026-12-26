@@ -1,6 +1,6 @@
 # Automations for contacts
 
-**Last verified:** 2026-12-26 11:00am
+**Last verified:** 2026-12-26 2:36pm
 
 Automations for contacts let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -24,10 +24,10 @@ All automations of your workspace are on one page. Open **Automations** in the *
 
 Every automation follows the same pattern:
 
-1. **A trigger fires** -- Something happens that starts the automation, like a form submission or a new contact being added.
-2. **The contact enters the automation** -- The person connected to that event is enrolled in the workflow.
-3. **Steps run in order** -- Each step in the automation runs one after another. Steps can send emails, wait for a set time, check conditions, or update the contact's information.
-4. **The contact reaches the end** -- Once all steps have been completed, the contact exits the automation.
+1. **A trigger fires**: Something happens that starts the automation, like a form submission or a new contact being added.
+2. **The contact enters the automation**: The person connected to that event is enrolled in the workflow.
+3. **Steps run in order**: Each step in the automation runs one after another. Steps can send emails, wait for a set time, check conditions, or update the contact's information.
+4. **The contact reaches the end**: Once all steps have been completed, the contact exits the automation.
 
 Each contact can only be in an automation once at a time. If the same trigger fires again for a contact who is already enrolled, it will not create a duplicate enrollment.
 
@@ -42,13 +42,13 @@ To create a new automation:
 
    ![The Automations list with the + New Automation button](../images/dashboard/marketing-automation-list.png)
 
-3. Give your automation a title -- something descriptive like "Welcome Series" or "Post-Purchase Follow-Up."
+3. Give your automation a title, something descriptive like "Welcome Series" or "Post-Purchase Follow-Up."
 4. Choose a **Trigger Type** (the event that starts the automation).
 5. Click **Create Automation**. The new automation opens.
 6. Add your steps (emails, delays, conditions, and actions) on its **Workflow** tab. Click an action in the **Actions** list, or press Enter on it, to add it after the selected step. You can also drag an action onto the canvas.
 7. Save the automation.
 
-Your automation starts in a **Paused** state. It will not run until you activate it.
+Your automation starts as a **Draft**. It does not run until you click **Activate**.
 
 ---
 
@@ -58,21 +58,21 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 ### Available triggers
 
-- **Form Submitted** -- Runs when a visitor submits a form on your website that sends its answers to Marketing. Choose one form, or keep "Any form" to run it for every such form. If you have more than one site, the list shows the site next to each form. Great for sending a thank-you email after someone fills out a contact form, registration form, or survey.
+- **Form Submitted**: Runs when a visitor submits a form on your website that sends its answers to Marketing. Choose one form, or keep "Any form" to run it for every such form. If you have more than one site, the list shows the site next to each form. Great for sending a thank-you email after someone fills out a contact form, registration form, or survey.
 
-- **Contact Created** -- Runs when a new contact is added to your marketing database, regardless of how they were added (form signup, import, manual entry). Use this for universal welcome messages.
+- **Contact Created**: Runs when a new contact is added to your marketing database, regardless of how they were added (form signup, import, manual entry). Use this for universal welcome messages.
 
-- **Added to List** -- Runs when a contact is added to a specific mailing list. Ideal for list-specific welcome sequences -- for example, a different welcome series for your "Newsletter" list versus your "VIP Customers" list.
+- **Added to List**: Runs when a contact is added to a specific mailing list. Ideal for list-specific welcome sequences, for example, a different welcome series for your "Newsletter" list versus your "VIP Customers" list.
 
-- **Tagged** -- Runs when a specific tag is applied to a contact. Useful for actions that should happen whenever a contact reaches a certain status, like getting tagged as "VIP" or "Interested in Product X."
+- **Tagged**: Runs when a specific tag is applied to a contact. Useful for actions that should happen whenever a contact reaches a certain status, like getting tagged as "VIP" or "Interested in Product X."
 
-- **Date Field** -- Runs based on a date stored in a contact's profile, like a birthday or anniversary. Use this for automated birthday wishes, renewal reminders, or anniversary discounts. Pick the date, and set "Offset days" to start the automation some days after it (a positive number) or before it (a negative number).
+- **Date Field**: Runs based on a date stored in a contact's profile, like a birthday or anniversary. Use this for automated birthday wishes, renewal reminders, or anniversary discounts. Pick the date, and set "Offset days" to start the automation some days after it (a positive number) or before it (a negative number).
 
 - **Manual Enrollment**: no automatic trigger. You choose who enters, whenever you like. Useful for one-off workflows or situations where you want full control over who enters. See [Starting an automation by hand](#starting-an-automation-by-hand).
 
-- **Ticket Created** -- Runs when a Helpdesk ticket is created. This trigger is available when the Helpdesk product is enabled in your workspace. Use it to send a confirmation email to the customer or notify your team.
+- **Ticket Created**: Runs when a Helpdesk ticket is created. This trigger is available when the Helpdesk product is enabled in your workspace. Use it to send a confirmation email to the customer or notify your team.
 
-- **Ticket Resolved** -- Runs when a Helpdesk ticket is resolved. Available when the Helpdesk product is enabled. Great for sending satisfaction surveys or follow-up messages after a support issue is closed.
+- **Ticket Resolved**: Runs when a Helpdesk ticket is resolved. Available when the Helpdesk product is enabled. Great for sending satisfaction surveys or follow-up messages after a support issue is closed.
 
 - **Ticket Rated**: runs when a customer rates a Helpdesk ticket, or your team records a rating when closing one. Available when the Helpdesk product is enabled. The **Rating** choice picks which ratings start it: any rating, 1 or 2 stars, 3 stars, or 4 or 5 stars. Use it to reach out after a low rating or to ask a happy customer for a review.
 
@@ -80,7 +80,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Cart Abandoned**: runs when a customer starts a store checkout and leaves without paying. Use it to send a reminder with a link back to your store. If the person pays later, the reminder stops. This trigger does not run yet. It starts to work with the store's new checkout.
 
-- **Task Completed** -- Runs when a linked task is completed. Available when the Tasks product is enabled in your workspace. Use it to notify stakeholders or trigger next steps when a piece of work is finished.
+- **Task Completed**: Runs when a linked task is completed. Available when the Tasks product is enabled in your workspace. Use it to notify stakeholders or trigger next steps when a piece of work is finished.
 
 > **Ready-made store automations:** Turn on the Store in one of your sites first. The store triggers and these automations need it. Then, on the **Contacts** tab of the **Automations** page, click **Add Store Automations**. WebNesting adds two drafts, **Abandoned Cart Recovery** and **Post-Purchase Thank You**, with their emails. Read them, change the wording, and activate them when you are ready. In a store email, put `{{ trigger.store_url }}` in a paragraph to insert a link to your store.
 
@@ -138,7 +138,7 @@ Capital letters make no difference: "hello" matches "HELLO". For a date field, p
 
 #### See how contacts answered
 
-Open the automation and find **Condition results** on the **Workflow** tab. It lists the latest 50 checks with the contact, the step and the answer.
+Open the automation and find **Condition Results** on the **Workflow** tab. It lists the latest 50 checks with the contact, the step and the answer.
 
 ### Add tag
 
@@ -196,7 +196,7 @@ If you move to a plan without webhook steps, an automation that has one takes no
 
 #### See what was sent
 
-Open the automation and find **Webhook calls** on the **Workflow** tab. It lists the latest 50 tries with the contact, the address, the result and any error.
+Open the automation and find **Webhook Calls** on the **Workflow** tab. It lists the latest 50 tries with the contact, the address, the result and any error.
 
 > **Good to know:** WebNesting sends webhooks only to addresses on the public internet. It refuses an address on a private network or on your own computer, such as `localhost`.
 
@@ -212,8 +212,8 @@ Conditions are what make automations truly powerful. Instead of sending every co
 
 When a contact reaches a condition step, the automation checks whether the condition is true or false:
 
-- **If true** -- The contact follows the "yes" path and runs the steps you have placed there.
-- **If false** -- The contact follows the "no" path and runs those steps instead.
+- **If true**: The contact follows the "yes" path and runs the steps you have placed there.
+- **If false**: The contact follows the "no" path and runs those steps instead.
 
 ### Example: Ask contacts for missing details
 
@@ -234,13 +234,13 @@ When a contact reaches a condition step, the automation checks whether the condi
 When you are ready for an automation to start running:
 
 1. Open the automation.
-2. Switch its status from **Paused** to **Active**.
-3. If a step is not finished, a message names it, for example a **Send Email** step with no template. Finish the step, then switch to **Active** again.
+2. Click **Activate**.
+3. If a step is not finished, a message names it, for example a **Send Email** step with no template. Finish the step, then click **Activate** again.
 4. The automation will start processing new trigger events immediately.
 
 Automations run every five minutes, and each run moves a person one step forward. So a flow of three steps with no wait takes up to 15 minutes. While an automation is **Active**, you cannot save a change that leaves a step unfinished. Pause it first, or finish the step.
 
-Contacts who triggered the event before the automation was activated will not be enrolled retroactively -- only new trigger events are processed.
+Contacts who triggered the event before the automation was activated will not be enrolled retroactively; only new trigger events are processed.
 
 If an email in the automation has a private file that nobody shared, the automation can't start yet. The message names the step. See [Private files in an email](../content-modules/email-marketing.md#private-files-in-an-email).
 
@@ -261,7 +261,7 @@ A message tells you how many contacts started. A contact who is already in that 
 If you need to stop an automation temporarily:
 
 1. Open the automation.
-2. Switch its status from **Active** to **Paused**.
+2. Click **Pause**.
 3. New trigger events will no longer enroll contacts.
 
 Contacts who are already in the automation will remain where they are. They will not continue to the next step until you reactivate the automation.
@@ -270,7 +270,7 @@ Contacts who are already in the automation will remain where they are. They will
 
 A person stops part way when the automation was paused, an email step has no template, a step failed three times, or a webhook did not answer. They stay stopped until you choose what happens to them.
 
-When you switch the automation to **Active** and people are waiting, a window shows how many there are and since when the first one waits. You pick one of two choices. **Continue them (recommended)** puts each person back on the step where they stopped. **Take them out** ends their run, so they get no more steps from this automation.
+When you activate the automation and people are waiting, a window shows how many there are and since when the first one waits. You pick one of two choices. **Continue them (recommended)** puts each person back on the step where they stopped. **Take them out** ends their run, so they get no more steps from this automation.
 
 While people wait, the automation page shows a notice with how many, at which step and why. **Try Again** puts them back on their step. **Remove Them** takes them out. Fix the cause first, for example the missing template.
 
@@ -282,14 +282,14 @@ On the **Contacts** tab of the **Automations** page, open the menu on a row and 
 
 ### Editing an automation
 
-You can edit an automation at any time -- add steps, remove steps, change the trigger, or update email templates. If the automation is active, consider pausing it first to avoid unexpected behavior while you make changes.
+You can edit an automation at any time: add steps, remove steps, change the trigger, or update email templates. If the automation is active, consider pausing it first to avoid unexpected behavior while you make changes.
 
 1. Click on the automation you want to edit. It opens showing its details, with a **Details** tab and a **Workflow** tab. The **Workflow** tab lists each step with the email template, tag or list it uses, by name. If that template, tag or list was deleted, the step says so.
 
    ![The Workflow tab listing each step, with the Edit Workflow button](../images/dashboard/marketing-automation-workflow-steps.png)
 
 2. Click **Edit**. The fields become editable in place.
-3. Make your changes — rename it or update its description on the **Details** tab; add, remove, or reorder steps on the **Workflow** tab.
+3. Make your changes: rename it or update its description on the **Details** tab; add, remove, or reorder steps on the **Workflow** tab.
 4. Click **Save** (or **Cancel** to discard).
 
 > **Important:** If you change the trigger on an active automation, only new trigger events will use the updated trigger. Contacts already enrolled will continue through their remaining steps.
@@ -322,13 +322,13 @@ If your workspace has the **Helpdesk** or **Tasks** products enabled, you can cr
 
 ### Helpdesk triggers
 
-- **Ticket created** -- Automatically send a confirmation email when a customer submits a support request. You could also tag the contact as "Support Customer" for future reference.
-- **Ticket resolved** -- Send a satisfaction survey after a ticket is closed, or add the contact to a "Recent Support" list for follow-up.
+- **Ticket created**: Automatically send a confirmation email when a customer submits a support request. You could also tag the contact as "Support Customer" for future reference.
+- **Ticket resolved**: Send a satisfaction survey after a ticket is closed, or add the contact to a "Recent Support" list for follow-up.
 - **Ticket rated**: tag a contact who gave 1 or 2 stars so your team calls them, or thank a contact who gave 4 or 5 stars.
 
 ### Tasks triggers
 
-- **Task completed** -- Notify stakeholders when a task is finished, or trigger the next step in a multi-phase project. For example, when a "Design Review" task is completed, the automation could notify the client that their design is ready.
+- **Task completed**: Notify stakeholders when a task is finished, or trigger the next step in a multi-phase project. For example, when a "Design Review" task is completed, the automation could notify the client that their design is ready.
 
 These triggers only appear when the corresponding product is enabled in your workspace. If you disable a product, automations using its triggers will stop processing new enrollments.
 
@@ -340,9 +340,9 @@ These triggers only appear when the corresponding product is enabled in your wor
 
 Turning Marketing off from **Settings → Products** pauses everything it does in the background:
 
-- **Every automation pauses exactly where each contact was.** Nobody is skipped ahead or dropped -- when you turn Marketing back on, each contact simply continues from the step they were on.
+- **Every automation pauses exactly where each contact was.** Nobody is skipped ahead or dropped; when you turn Marketing back on, each contact simply continues from the step they were on.
 - **A campaign that was mid-send stops sending.** It's marked **Missed**, and the emails it already sent still count.
-- **Scheduled campaigns don't send while Marketing is off.** When you turn Marketing back on, any campaign whose send time already passed is marked **Missed while Marketing was off** instead of going out all at once at a surprise time -- open it to **send it now** or **reschedule** it for later.
+- **Scheduled campaigns don't send while Marketing is off.** When you turn Marketing back on, any campaign whose send time already passed is marked **Missed while Marketing was off** instead of going out all at once at a surprise time; open it to **send it now** or **reschedule** it for later.
 
 Your contacts, lists, tags, and templates are all kept, see [Workspace products](workspace-products.md#disabling-a-product) for the full 30-day turn-off flow, including **Delete now** and **Download a copy**.
 
@@ -350,8 +350,8 @@ Your contacts, lists, tags, and templates are all kept, see [Workspace products]
 
 ## Tips
 
-- **Start simple.** Your first automation should be straightforward -- a welcome email with a follow-up delay is a great starting point. Add complexity as you get comfortable.
-- **Name automations clearly.** Use descriptive names like "Welcome Series -- Newsletter" or "Post-Purchase Follow-Up" so you can find them easily later.
+- **Start simple.** Your first automation should be straightforward: a welcome email with a follow-up delay is a great starting point. Add complexity as you get comfortable.
+- **Name automations clearly.** Use descriptive names like "Welcome Series - Newsletter" or "Post-Purchase Follow-Up" so you can find them easily later.
 - **Use delays between emails.** Sending multiple emails in quick succession overwhelms contacts. Space them out by at least a day or two.
 - **Test before activating.** Make a copy with the **Manual Enrollment** trigger, turn it on, and start it for a test contact. Check that it does what you expect before you turn on the real one.
 - **Review enrollments regularly.** Check how contacts are moving through your automations, especially in the first few days after activation.

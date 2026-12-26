@@ -1,8 +1,8 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-26 8:15am
+**Last verified:** 2026-12-26 2:36pm
 
-The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them -- all from the same dashboard you use to manage the rest of your site.
+The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them, all from the same dashboard you use to manage the rest of your site.
 
 ---
 
@@ -10,9 +10,9 @@ The E-Commerce module turns your WebNesting website into an online store. You ca
 
 When you enable E-Commerce, you get three connected tools:
 
-- **Products** -- Create product listings with titles, descriptions, prices, images, and inventory tracking. A product can come in variants, such as sizes and colors.
-- **Orders** -- Record and manage your orders.
-- **Store Settings** -- Set your store's name, currency, tax and order numbers in one place.
+- **Products**: Create product listings with titles, descriptions, prices, images, and inventory tracking. A product can come in variants, such as sizes and colors.
+- **Orders**: Record and manage your orders.
+- **Store Settings**: Set your store's name, currency, tax and order numbers in one place.
 
 The **Add** panel in the builder also gets two blocks: **Product List** and **Product Detail**.
 
@@ -26,9 +26,9 @@ Before you can start selling, you need to turn on the E-Commerce module.
 
 1. Log in to your WebNesting dashboard.
 2. In the site menu, open **Site Settings** and click **Modules**.
-3. Find **Store** in the list of available modules and click **Turn on**.
-4. A window shows what it costs before anything happens.
-5. Click **Enable** to confirm. The module activates right away.
+3. Pick **Store** in the module list.
+4. Select **Review Changes**.
+5. Check the price in the window, then confirm. The module activates right away.
 
 Once enabled, **Store** appears in your site menu, below **Pages**, with links to **Products**, **Orders** and **Store Settings**.
 
@@ -105,6 +105,7 @@ A photo of your product. This is what customers see when browsing your store.
 The price before a sale. Your pages show it crossed out beside the price. Leave it empty when there is no sale.
 
 **Details**
+
 **Product Type**, **Vendor** and **Tags** help you sort your products. Separate tags with a comma. **Weight** is what a parcel with the product weighs. **Status** says whether the product is **For sale**, **Not ready** or **No longer sold**. Only a product that is **For sale** can be bought and shows in your product lists. The page of any other product says that it is not for sale. To take that page off your site too, use **Unpublish**.
 
 ### Options and variants
@@ -135,10 +136,10 @@ Your store counts the stock of a product when you fill in **Inventory**, or of a
 
 Shoppers see one of these on the product's page:
 
-- **In stock** -- 10 or more are left.
-- **Only 3 left** -- fewer than 10 are left.
-- **Out of stock** -- nothing is left.
-- **Backorder** -- nothing is left, but **Sell When Out of Stock** is on.
+- **In stock**: 10 or more are left.
+- **Only 3 left**: fewer than 10 are left.
+- **Out of stock**: nothing is left.
+- **Backorder**: nothing is left, but **Sell When Out of Stock** is on.
 
 The **Products** list has a **Stock** column with how many are left. For a product with variants, it counts all of them together. **Some sold out** means that only variants without a counted stock are left.
 
@@ -149,7 +150,7 @@ An order you add yourself does not lower the stock, so change the stock of the p
 1. In the site menu, open **Store**, then select **Products**.
 2. Find the product you want to update in the list.
 3. Click on the product to open it in the editor.
-4. Make your changes -- update the price, description, images, or any other field.
+4. Make your changes: update the price, description, images, or any other field.
 5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 ### Organizing products
@@ -166,8 +167,8 @@ Your products appear in a list in your dashboard. You can browse through them an
 
 Like other content in WebNesting, products can be saved as drafts or published.
 
-- **Draft** -- The product is saved in your dashboard but not visible to customers on your website.
-- **Published** -- The product is live on your site and customers can see it.
+- **Draft**: The product is saved in your dashboard but not visible to customers on your website.
+- **Published**: The product is live on your site and customers can see it.
 
 Use drafts when you are still working on a product listing. When it is ready, open the product and select **Publish**, or choose **Publish** from the ⋮ menu on its row in the list. **Unpublish** in the same menu takes it offline again.
 
@@ -214,23 +215,23 @@ Three fields say where an order is. Each one changes without the others.
 
 **Status** is the order itself:
 
-- **Open** -- You are still working on it. A new order starts here.
-- **Archived** -- You are done with it.
-- **Canceled** -- The order does not go ahead. Canceling an order does not refund it.
+- **Open**: You are still working on it. A new order starts here.
+- **Archived**: You are done with it.
+- **Canceled**: The order does not go ahead. Canceling an order does not refund it.
 
 **Payment** is the money:
 
-- **Not paid yet** -- No money arrived.
-- **Authorized** -- The payment is approved, but not taken yet.
-- **Paid** -- You have the money.
-- **Partly refunded** or **Refunded** -- Some or all of the money went back.
-- **Voided** -- The payment was called off before it was taken.
+- **Not paid yet**: No money arrived.
+- **Authorized**: The payment is approved, but not taken yet.
+- **Paid**: You have the money.
+- **Partly refunded** or **Refunded**: Some or all of the money went back.
+- **Voided**: The payment was called off before it was taken.
 
 **Fulfillment** is the goods:
 
-- **Not fulfilled yet** -- Nothing went out.
-- **Partly fulfilled** -- Some items went out.
-- **Fulfilled** -- The customer has everything they bought.
+- **Not fulfilled yet**: Nothing went out.
+- **Partly fulfilled**: Some items went out.
+- **Fulfilled**: The customer has everything they bought.
 
 ### Updating an order
 
@@ -306,9 +307,9 @@ Do you have a list of cookies? Add this line when your cart is open:
 
 Good communication keeps customers happy and reduces support requests:
 
-- **Confirm receipt** -- Your store sends no email about an order by itself. Send the customer a message that you have it.
-- **Provide updates** -- Let customers know when their order goes out, including any tracking information.
-- **Handle issues promptly** -- If there is a problem with an order (out of stock, shipping delay), reach out to the customer right away rather than waiting.
+- **Confirm receipt**: Your store sends no email about an order by itself. Send the customer a message that you have it.
+- **Provide updates**: Let customers know when their order goes out, including any tracking information.
+- **Handle issues promptly**: If there is a problem with an order (out of stock, shipping delay), reach out to the customer right away rather than waiting.
 
 > **Tip:** A quick, friendly message goes a long way. Customers appreciate knowing that a real person is handling their order.
 
@@ -378,7 +379,7 @@ To show your products to visitors, you add product components to your pages usin
 
 ### Adding a product list to a page
 
-A Product List shows a collection of your products -- perfect for a "Shop" or "Products" page.
+A Product List shows a collection of your products, perfect for a "Shop" or "Products" page.
 
 1. Open the page where you want to display products in the **Website Builder**.
 2. Open the **Add** panel.
@@ -394,7 +395,7 @@ Visitors will see your products laid out in a browsable format with titles, imag
 
 ### Adding a product detail to a page
 
-A Product Detail component shows all the information for a single product. This is used on individual product pages -- the pages that open when a customer clicks on a product from the list.
+A Product Detail component shows all the information for a single product. This is used on individual product pages, the pages that open when a customer clicks on a product from the list.
 
 1. Open the product's individual page in the **Website Builder**.
 2. Open the **Add** panel.

@@ -87,21 +87,21 @@ Lists every workspace you belong to. Click a workspace to open it. From inside a
 
 These are three different places, and it's helpful to understand the difference.
 
-**Account Portal** -- This is where you manage personal details that apply to you as a person:
+**Account Portal**: This is where you manage personal details that apply to you as a person:
 
 - Your personal profile
 - Your account security
 - The AI tools you connected
 - The list of workspaces you belong to
 
-**Workspace** -- A workspace groups one or more websites together with a shared team, billing, and usage. From a workspace you can:
+**Workspace**: A workspace groups one or more websites together with a shared team, billing, and usage. From a workspace you can:
 
 - See and create websites
 - View billing and usage across all sites in the workspace
 - Manage team members and roles
 - Use workspace-level products like Marketing, Helpdesk, Tasks, and Contacts
 
-**Site Dashboard** -- This is where you manage one specific website. When you open a site's dashboard, you can:
+**Site Dashboard**: This is where you manage one specific website. When you open a site's dashboard, you can:
 
 - Add and edit content
 - Change the design and layout

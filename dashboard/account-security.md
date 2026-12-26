@@ -428,7 +428,7 @@ Your websites, your workspaces and your plans stay as they are.
 
 1. Select your avatar (top right), then **Manage Account**, then the **Profile** card.
 2. Enter the new address in **Email**, then select **Save Changes**.
-3. A window shows the address you sign in with now and after the change. Enter your password, then select **Change Email Address**.
+3. A window shows the address you sign in with now and after the change. Enter your password, then select **Send the Link**.
 4. Open the email that WebNesting sends to the new address, and select **Use This Address**. If you are signed out, sign in with your current address first.
 
 Until you open that link, nothing changes. You sign in with your current address, and all your email goes there. Your workspaces stay open the whole time. After you open the link, you sign in with the new address.

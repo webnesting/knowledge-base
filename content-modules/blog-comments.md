@@ -20,7 +20,7 @@ By default comments are on, and a new comment waits until you approve it.
 
 The **Comments** block shows the comments and the form.
 
-If you turn on the Article module now, the page design for your articles has the block already. If you had the module before, add the block one time:
+If you turn on the Articles module now, the page design for your articles has the block already. If you had the module before, add the block one time:
 
 1. In the site menu, open **Pages** and click **Articles**.
 2. Click **Settings** at the top of the list.

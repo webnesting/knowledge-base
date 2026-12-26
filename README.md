@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-20 4:16am
+**Last verified:** 2026-12-26 2:58pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -9,13 +9,13 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | Guide | Description |
 |-------|-------------|
 | [Creating your account](account/creating-your-account.md) | Sign up, verify your email, and get started |
-| [Your account portal](account/your-account-portal.md) | Tour of your account portal, profile, sites, usage, billing, and security |
+| [Your account portal](account/your-account-portal.md) | Tour of your account portal: profile, security, notifications, your data and your workspaces |
 | [Creating a website](account/creating-a-website.md) | Create a new website and launch its admin dashboard |
 | [Managing your websites](account/managing-your-websites.md) | View, access, edit, and delete your websites |
 | [Usage and billing](account/usage-and-billing.md) | Understand pricing, view usage, pay bills, and manage costs |
 | [Getting help](account/getting-help.md) | Reach Support, when a person answers, and what to put in your message |
 | [Asking for a refund](account/asking-for-a-refund.md) | Find the invoice, ask Support, and see how a refund reaches you |
-| [Closing your workspace or account](account/closing-your-account.md) | Save what you need, then ask Support to close a workspace or your account |
+| [Closing your workspace or account](account/closing-your-account.md) | Save what you need, ask Support to close a workspace, or delete your account yourself |
 | [Moving a site to someone else](account/moving-a-site-to-someone-else.md) | Add a team member or ask Support to transfer a workspace |
 | [Requesting a copy of your data](account/requesting-your-data.md) | Download your data yourself or ask Support for a copy |
 | [Reporting abuse, and reports about your content](account/reports-about-content.md) | Report content that breaks the rules, and read a decision email about your content |
@@ -28,6 +28,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Quick start guide](getting-started/quick-start-guide.md) | Get up and running in 10 minutes: setup, first edits, and publishing |
 | [Your first 30 minutes](getting-started/alpha-first-30-minutes.md) | Six things to try in your first 30 minutes, and how to tell us what went wrong |
 | [Setting up your site](getting-started/setting-up-your-site.md) | Choose a theme, pick colors, apply a template, and configure your site |
+| [How to use the Launch Checklist](getting-started/website-launch-checklist.md) | See what is left to do before and after your site goes live, and share the work with your team |
 | [Navigating the dashboard](getting-started/navigating-the-dashboard.md) | Tour of the dashboard, sidebar navigation, and where to find everything |
 | [Your workspace home](getting-started/your-workspace-home.md) | The workspace home cards and a five-minute daily check of tickets, tasks, email results and your site |
 | [Troubleshooting](getting-started/troubleshooting.md) | Solutions for common issues like login problems, missing changes, and slow loading |
@@ -58,7 +59,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Account security](dashboard/account-security.md) | Passwords, two-factor authentication, SSO, and keeping your account safe |
 | [Activity logs](dashboard/activity-logs.md) | View a history of changes made to your site |
 | [Workspace products](dashboard/workspace-products.md) | Enable and manage workspace products (Marketing, Helpdesk, Tasks, Internal Docs, Bookings, API Access) |
-| [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub — one page for all your connected apps |
+| [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub: one page for all your connected apps |
 | [Send events with webhooks](dashboard/send-events-to-your-own-address-with-webhooks.md) | Send a signed message to your own address when a contact, invoice or page changes |
 | [Connecting an AI tool](dashboard/connecting-ai-tools.md) | Connect Claude, ChatGPT, Cursor, or another AI assistant to your workspace |
 | [Connecting your email](dashboard/connecting-your-email.md) | Bring customer email into the Helpdesk, and send replies and campaigns from your own address |

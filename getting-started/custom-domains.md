@@ -58,7 +58,7 @@ To connect a custom domain, you will need:
 - **A registered domain name.** You can buy one from any domain registrar, such as GoDaddy, Namecheap, Cloudflare or Squarespace Domains.
 - **Access to your domain registrar's DNS settings.** This is the control panel where you manage your domain. You will need to sign in to your registrar's website to make changes.
 
-> **Tip:** If you are not sure who your domain registrar is, search for your domain at [who.is](https://who.is) -- it shows where the domain is registered.
+> **Tip:** If you are not sure who your domain registrar is, search for your domain at [who.is](https://who.is). It shows where the domain is registered.
 
 The steps at the registrar are in [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md). Step-by-step guides with the exact buttons: [GoDaddy](connect-your-domain/godaddy.md), [Namecheap](connect-your-domain/namecheap.md), [Cloudflare](connect-your-domain/cloudflare.md), [Squarespace Domains](connect-your-domain/squarespace-domains.md), [IONOS](connect-your-domain/ionos.md) and [Porkbun](connect-your-domain/porkbun.md).
 

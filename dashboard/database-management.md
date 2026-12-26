@@ -42,7 +42,7 @@ Each row shows the name of the table, a short line about what it holds, and how 
 
 Enter a name for the table first. Then add the fields that say what each record holds.
 
-### Step 1 -- Name your table
+### Step 1: Name your table
 
 1. Go to **Site Settings → Custom Fields** in your site menu.
 2. Click **+ New Table**.
@@ -106,38 +106,38 @@ When you add a field, you choose the kind of answer it holds. Here is what each 
 
 **Text types:**
 
-- **Text** -- A single line of text. Good for names, titles, short labels, and any brief piece of information.
-- **Long Text** -- A larger text area for longer content. Good for descriptions, notes, or summaries.
-- **Formatted Text** -- A rich text field with formatting options like bold, italic, links, and lists. Best for content that needs formatting, like bios or detailed descriptions.
-- **Markdown** -- A text field that uses Markdown formatting. Similar to rich text, but uses a different writing style.
-- **Email** -- An email address.
+- **Text**: A single line of text. Good for names, titles, short labels, and any brief piece of information.
+- **Long Text**: A larger text area for longer content. Good for descriptions, notes, or summaries.
+- **Formatted Text**: A rich text field with formatting options like bold, italic, links, and lists. Best for content that needs formatting, like bios or detailed descriptions.
+- **Markdown**: A text field that uses Markdown formatting. Similar to rich text, but uses a different writing style.
+- **Email**: An email address.
 
 **Image:**
 
-- **Image (Single)** -- Lets you attach one picture from your files. Perfect for profile photos, product images, or logos.
-- **Image (Multiple)** -- Lets you attach several pictures, such as a gallery.
+- **Image (Single)**: Lets you attach one picture from your files. Perfect for profile photos, product images, or logos.
+- **Image (Multiple)**: Lets you attach several pictures, such as a gallery.
 
 **Choice:**
 
-- **Dropdown** -- Pick one value from a dropdown list. Turn on **More than one answer** to pick several.
-- **Radio Buttons** -- Pick one value from a short list shown all at once. With **More than one answer** on, it shows as a dropdown list where you pick several.
-- **Checkbox** -- A yes-or-no box.
+- **Dropdown**: Pick one value from a dropdown list. Turn on **More than one answer** to pick several.
+- **Radio Buttons**: Pick one value from a short list shown all at once. With **More than one answer** on, it shows as a dropdown list where you pick several.
+- **Checkbox**: A yes-or-no box.
 
 **Date and time types:**
 
-- **Date** -- A calendar date, like a birthday or event date.
-- **Date & Time** -- A date and time together, like a meeting scheduled for a specific hour.
-- **Timestamp** -- A precise moment in time. Useful for tracking when something happened.
-- **Time** -- Just a time of day, without a date.
-- **Year** -- Just a year, like 2025.
+- **Date**: A calendar date, like a birthday or event date.
+- **Date & Time**: A date and time together, like a meeting scheduled for a specific hour.
+- **Timestamp**: A precise moment in time. Useful for tracking when something happened.
+- **Time**: Just a time of day, without a date.
+- **Year**: Just a year, like 2025.
 
 **Number:**
 
-- **Number** -- A numeric value. Good for quantities, prices, ratings, or any countable item.
+- **Number**: A numeric value. Good for quantities, prices, ratings, or any countable item.
 
 **Link:**
 
-- **Link to Another Record** -- Links this field to another table. See "Linking tables" below for details.
+- **Link to Another Record**: Links this field to another table. See "Linking tables" below for details.
 
 > **Tip:** If you are unsure which type to choose, "Text" works for most simple fields. You can always adjust your table structure later.
 
@@ -166,7 +166,7 @@ You can change your table's settings and its fields at any time.
 4. Change the name or the description.
 5. Click **Save Table**.
 
-The parent table is chosen when you create a table and cannot be changed afterwards -- entries already filed under it would be left without a home. If you need a different arrangement, create the table again with the parent you want.
+The parent table is chosen when you create a table and cannot be changed afterwards; entries already filed under it would be left without a home. If you need a different arrangement, create the table again with the parent you want.
 
 ### Changing a field
 
@@ -222,15 +222,15 @@ A link connects one table to another. For example, you might want each blog arti
 
 A field with the type **Link to Another Record** links two tables. There are two directions a link can go:
 
-- **Other records link to this one** -- This table contains items that belong to the related table. Think of it as "this table owns entries in the other table." For example, a "Category" table might "have" many products.
-- **This links to another record** -- This table's entries are owned by entries in the related table. For example, a "Product" might "belong to" a category.
+- **Other records link to this one**: This table contains items that belong to the related table. Think of it as "this table owns entries in the other table." For example, a "Category" table might "have" many products.
+- **This links to another record**: This table's entries are owned by entries in the related table. For example, a "Product" might "belong to" a category.
 
 **More than one answer** decides whether a record links to one record or to several:
 
-- **Other records link to this one** + **Single** -- This table has one related entry (for example, a page has one author).
-- **Other records link to this one** + **Multiple** -- This table has many related entries (for example, a category has many products).
-- **This links to another record** + **Single** -- This entry belongs to one item in the other table.
-- **This links to another record** + **Multiple** -- This entry can belong to many items in the other table.
+- **Other records link to this one** + **Single**: This table has one related entry (for example, a page has one author).
+- **Other records link to this one** + **Multiple**: This table has many related entries (for example, a category has many products).
+- **This links to another record** + **Single**: This entry belongs to one item in the other table.
+- **This links to another record** + **Multiple**: This entry can belong to many items in the other table.
 
 ### Adding a link
 
@@ -283,9 +283,9 @@ The trash lists only tables you may delete, so built-in tables never show there.
 
 Your tables and the content modules work together. A new table becomes a kind of content you can use on your whole site. Here is what that means:
 
-- **Your table appears in the dashboard menu** -- Once created, you can manage entries for your table just like you manage pages, articles, or any other content.
-- **You can display table data on your pages** -- Use the builder to add components that pull in and display data from your custom tables.
-- **Links bring everything together** -- By connecting tables to each other (and to built-in modules), you create a web of related content that keeps your site organized and flexible.
+- **Your table appears in the dashboard menu**: Once created, you can manage entries for your table just like you manage pages, articles, or any other content.
+- **You can display table data on your pages**: Use the builder to add components that pull in and display data from your custom tables.
+- **Links bring everything together**: By connecting tables to each other (and to built-in modules), you create a web of related content that keeps your site organized and flexible.
 
 An AI tool you connect to WebNesting can also create tables, add and change fields, and add entries for you. See [Connecting an AI tool](connecting-ai-tools.md).
 

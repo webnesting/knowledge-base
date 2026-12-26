@@ -2,7 +2,7 @@
 
 **Last verified:** 2026-12-26 4:55am
 
-WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
+WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines, all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
 ---
 
@@ -10,7 +10,7 @@ WebNesting Tasks helps you and your team organize work, track progress, and stay
 
 Tasks is a workspace product that adds project management tools to your workspace. Once enabled, you can create projects to organize related work, add tasks within those projects, assign them to team members, and track progress from start to finish.
 
-You do not need a project for every task. Tasks can also stand on their own as personal items -- quick to-dos or one-off items that do not belong to a larger effort.
+You do not need a project for every task. Tasks can also stand on their own as personal items: quick to-dos or one-off items that do not belong to a larger effort.
 
 > **Tip:** Tasks is a workspace product, which means it is available across your entire workspace and all team members with the right permissions can use it. See [Workspace products](workspace-products.md) for how to enable it.
 
@@ -45,18 +45,18 @@ To delete a project, open the **⋮** menu in the corner of its card, choose **D
 
 Every project has one of three statuses:
 
-- **Active** -- The project is currently being worked on. This is the default status for new projects.
-- **Completed** -- The project is finished. You can mark a project as completed when all work is done.
-- **Archived** -- The project is no longer active but you want to keep it for reference. Archived projects are hidden from your main project list but can be viewed when you need them. To archive a project, open the **⋮** menu in the corner of its card and choose **Archive**. A message then tells you it is in the Archived list. To bring one back, pick **Archived** in the status list at the top of Projects, open the **⋮** menu in the corner of its card and choose **Restore**. It moves back to Active. A completed project has **Restore** too.
+- **Active**: The project is currently being worked on. This is the default status for new projects.
+- **Completed**: The project is finished. You can mark a project as completed when all work is done.
+- **Archived**: The project is no longer active but you want to keep it for reference. Archived projects are hidden from your main project list but can be viewed when you need them. To archive a project, open the **⋮** menu in the corner of its card and choose **Archive**. A message then tells you it is in the Archived list. To bring one back, pick **Archived** in the status list at the top of Projects, open the **⋮** menu in the corner of its card and choose **Restore**. It moves back to Active. A completed project has **Restore** too.
 
 ### Project settings
 
 Each project has its own settings page. Open the project and click the **gear icon** (**Project Settings**) at the top right, next to the view switcher. The page has four tabs:
 
-- **General** -- The project's name, description, color, which view it **Opens in** (Board, List, Timeline, or Calendar), **Start date** and **Target date**, its **Project status** (Active, Completed, or Archived), and the **Teams** it belongs to. Click **Save** when you're done.
-- **Statuses** -- The steps tasks in this project move through. See [Customizing Statuses and Categories](#customizing-statuses-and-categories).
-- **Milestones** -- The project's key dates. See [Milestones](#milestones).
-- **Custom Fields** -- Extra fields that appear only on this project's tasks. See [Custom Fields](#custom-fields).
+- **General**: The project's name, description, color, which view it **Opens in** (Board, List, Timeline, or Calendar), **Start date** and **Target date**, its **Project status** (Active, Completed, or Archived), and the **Teams** it belongs to. Click **Save** when you're done.
+- **Statuses**: The steps tasks in this project move through. See [Customizing Statuses and Categories](#customizing-statuses-and-categories).
+- **Milestones**: The project's key dates. See [Milestones](#milestones).
+- **Custom Fields**: Extra fields that appear only on this project's tasks. See [Custom Fields](#custom-fields).
 
 ---
 
@@ -88,7 +88,7 @@ One of the most powerful features of Tasks is the ability to see your work in di
 
 ### Board view
 
-The Board view shows your tasks as cards arranged in columns by status -- similar to a Kanban board. Each column represents a status (like To Do, In Progress, or Done), and you drag tasks from one column to the next as work progresses. On a project's board you also choose the order inside a column: drop a card above another one, and it stays there for everyone.
+The Board view shows your tasks as cards arranged in columns by status, similar to a Kanban board. Each column represents a status (like To Do, In Progress, or Done), and you drag tasks from one column to the next as work progresses. On a project's board you also choose the order inside a column: drop a card above another one, and it stays there for everyone.
 
 ![The Board view with a column for each status](../images/dashboard/tasks-and-projects-board-view.png)
 
@@ -151,6 +151,8 @@ My Work is your personal task hub. Click **My Work** in the Tasks sidebar to ope
 
 The **Tasks** **Overview** page also has a **My Work** card with your next tasks, plus **Upcoming Deadlines** and **Recent Projects**. It is your **Tasks Overview** dashboard: change its widgets, or use another dashboard instead. See [Dashboards and Reports](dashboards-and-reports.md#choose-the-helpdesk-tasks-and-marketing-overviews).
 
+When a group holds many tasks, the list shows the first ones and says how many there are. Press **Load More** under the group to see the next ones. The number beside a group's name, the filters and the sort order always count every task.
+
 My Work is the best place to start your day. Open it to see everything on your plate, then dive into individual projects as needed.
 
 > **Tip:** My Work pulls tasks from all projects, so you never have to jump between projects to figure out what you should be working on next.
@@ -163,11 +165,11 @@ Every task has several properties you can set to keep your work organized.
 
 ### Status
 
-Each task has a status that shows where it is in your workflow -- for example **To Do**, **In Progress**, or **Done**. Every status belongs to a **category**, and each category **counts as** one of three things:
+Each task has a status that shows where it is in your workflow, for example **To Do**, **In Progress**, or **Done**. Every status belongs to a **category**, and each category **counts as** one of three things:
 
-- **Open** -- Still being worked on. Open tasks show in your task lists, My Work, and Unclaimed.
-- **Done** -- Finished, and the work was completed. Done tasks count toward a project's progress.
-- **Closed** -- Finished without being completed, like "won't do" or a duplicate.
+- **Open**: Still being worked on. Open tasks show in your task lists, My Work, and Unclaimed.
+- **Done**: Finished, and the work was completed. Done tasks count toward a project's progress.
+- **Closed**: Finished without being completed, like "won't do" or a duplicate.
 
 To change a task's status, click the status badge on the task and select a new status. You can also drag the task to a different column in the Board view.
 
@@ -188,15 +190,15 @@ The steps below work the same in both places. Tickets of the Helpdesk use the **
 3. On the **Statuses** page of your workspace, choose under **Where it can be used** whether tasks, tickets or both use it.
 4. Click **Create Status**.
 
-**To change the order**, drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere -- the status menu on a task, the board's columns, and filters -- so put the categories still being worked on before the finished ones.
+**To change the order**, drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere: the status menu on a task, the board's columns, and filters, so put the categories still being worked on before the finished ones.
 
-**To change a status**, open the menu on its row and choose **Edit**. If you move a status into a category that counts differently, every task in that status moves with it -- for example, moving "Waiting for Feedback" into a category that counts as Closed closes those tasks.
+**To change a status**, open the menu on its row and choose **Edit**. If you move a status into a category that counts differently, every task in that status moves with it, for example, moving "Waiting for Feedback" into a category that counts as Closed closes those tasks.
 
 **To choose where new tasks start**, open the menu on a status and choose **Start New Tasks Here**. The list marks it with **New tasks start here**. A status that counts as Done or Closed can't be the start, and the start can't move to such a category.
 
 **To delete a status**, open the menu on its row and choose **Delete**. If tasks still have it, pick the status they go to first. Deleted tasks count too. If no other status can take them, the question says what to do first. The status marked **New tasks start here** can't be deleted, and two statuses in one list can't have the same name.
 
-**Categories** are shared across your whole workspace, so they are edited only in **Settings > Statuses**, where each category has its statuses under it. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as** -- Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
+**Categories** are shared across your whole workspace, so they are edited only in **Settings > Statuses**, where each category has its statuses under it. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as**: Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
 
 If you also use the Helpdesk, one status can serve both: turn on **Helpdesk** and **Tasks** under **Where it can be used**. Turning a product off hides the status from its menus there. What already has the status keeps it.
 
@@ -206,10 +208,10 @@ If the other product already has a status with the same name, choose **Merge the
 
 Priority tells your team how urgent a task is. There are four levels:
 
-- **Urgent** -- Needs immediate attention
-- **High** -- Important and should be done soon
-- **Normal** -- Standard priority (the default)
-- **Low** -- Can wait, no rush
+- **Urgent**: Needs immediate attention
+- **High**: Important and should be done soon
+- **Normal**: Standard priority (the default)
+- **Low**: Can wait, no rush
 
 ### Assigning tasks
 
@@ -263,7 +265,7 @@ When a teammate has the same task open, their picture shows at the top of the ta
 
 ### Deleting a task
 
-To remove a task entirely, open it, open the three-dot menu at the top and click **Delete Task**. You'll be asked to confirm — deleting a task also removes its subtasks, comments, and dependencies, and can't be undone. If you only want to hide a finished task, move it to a Done status instead.
+To remove a task entirely, open it, open the three-dot menu at the top and click **Delete Task**. You'll be asked to confirm; deleting a task also removes its subtasks, comments, and dependencies, and can't be undone. If you only want to hide a finished task, move it to a Done status instead.
 
 ---
 
@@ -281,7 +283,7 @@ To add a subtask:
 
 A task that already exists moves under this one. It keeps its own project and status.
 
-To take a subtask back out, open the **⋮** menu on its row and choose **Remove from Subtasks** -- it becomes a task of its own again (nothing is deleted).
+To take a subtask back out, open the **⋮** menu on its row and choose **Remove from Subtasks**; it becomes a task of its own again (nothing is deleted).
 
 > **Tip:** Use a subtask for a step that needs its own assignee, status and due date. Write small steps as a list in the task's description.
 
@@ -297,7 +299,7 @@ To add a dependency:
 
 1. Open the task that is waiting on another task and click **+ Link Task**.
 2. Choose **Blocked by** (something must finish first) or **Blocks** (another task is waiting on this one).
-3. Pick **A task that already exists** -- you can search every task in your workspace, in any project -- or **A new task** to create one right there, then click **Link Task** (or **Create and Link**).
+3. Pick **A task that already exists** (you can search every task in your workspace, in any project) or **A new task** to create one right there, then click **Link Task** (or **Create and Link**).
 
 Linked tasks appear just like subtasks, under **Blocked by** and **Blocks** headings: each row shows the task's status, project, priority, assignee, and due date, and you can change them right there or tick the circle to complete it. Click a task's name to open it. To unlink one, open the **⋮** menu on its row and choose **Remove Dependency**.
 
@@ -305,7 +307,7 @@ A link shows on both tasks. If you set that one task **blocks** another, the oth
 
 If you move to a plan without linked tasks, the links you already have stay on the task, and everyone can still read them. You can remove a link, but not add a new one.
 
-You can also block a task on a **whole project**. In step 2, choose **Waits on a whole project** and pick one — the task stays blocked until every task in that project is done. It appears under **Blocked by** with a running "N of M done" count that turns green once the project is finished.
+You can also block a task on a **whole project**. In step 2, choose **Waits on a whole project** and pick one; the task stays blocked until every task in that project is done. It appears under **Blocked by** with a running "N of M done" count that turns green once the project is finished.
 
 Dependencies are especially useful in the Timeline view, where you can see how tasks connect and how delays in one task might affect others downstream.
 
@@ -315,7 +317,7 @@ Dependencies are especially useful in the Timeline view, where you can see how t
 
 ## Milestones
 
-Milestones are key deadlines or checkpoints within a project. They mark important moments -- like the end of a phase, a client review, or a launch date.
+Milestones are key deadlines or checkpoints within a project. They mark important moments, like the end of a phase, a client review, or a launch date.
 
 Unlike tasks, milestones do not represent work to be done. They represent a point in time that your project is working toward.
 
@@ -327,7 +329,7 @@ Milestones belong to one project. To add a milestone:
 
 ![The Milestones tab with the name box and the list of milestones](../images/dashboard/tasks-and-projects-project-milestones.png)
 
-To mark a milestone as reached, click the diamond next to its name -- it turns into a check mark and the name is crossed out. Click it again to reopen it. Open the **⋮** menu at the end of a milestone's row and choose **Edit** or **Delete** to change or remove it. While you edit, **Save** keeps the change, and **Cancel** or the Esc key drops it. A milestone whose date has passed while it's still open shows its date in red.
+To mark a milestone as reached, click the diamond next to its name; it turns into a check mark and the name is crossed out. Click it again to reopen it. Open the **⋮** menu at the end of a milestone's row and choose **Edit** or **Delete** to change or remove it. While you edit, **Save** keeps the change, and **Cancel** or the Esc key drops it. A milestone whose date has passed while it's still open shows its date in red.
 
 Milestones appear on the Timeline view as markers, making it easy to see how your tasks relate to upcoming deadlines.
 
@@ -339,18 +341,18 @@ Milestones appear on the Timeline view as markers, making it easy to see how you
 
 Custom fields let you track extra details on tasks, like a budget, a client name, or a link to a design file. They appear in the details sidebar when you open a task.
 
-- **Fields for every task** -- Go to **Settings → Custom Fields** and click **Tasks**. Projects have a row there too, for fields on the project itself.
-- **Fields for one project only** -- Open the project, click the **gear icon**, and choose the **Custom Fields** tab. These fields show only on that project's tasks, so a "Budget" field for one client project doesn't clutter everyone else's tasks.
+- **Fields for every task**: Go to **Settings → Custom Fields** and click **Tasks**. Projects have a row there too, for fields on the project itself.
+- **Fields for one project only**: Open the project, click the **gear icon**, and choose the **Custom Fields** tab. These fields show only on that project's tasks, so a "Budget" field for one client project doesn't clutter everyone else's tasks.
 
 To add a field, click **+ Add Field**, give it a name, choose its type (text, number, date, dropdown, and more), and click **Create Field**. Two projects can each have a field with the same name, but a project field can't share a name with a field every task already has.
 
-> **Note:** Adding or changing custom fields requires permission to change workspace settings. If you don't have it, you'll see a short note instead of the field editor -- ask a workspace owner or admin.
+> **Note:** Adding or changing custom fields requires permission to change workspace settings. If you don't have it, you'll see a short note instead of the field editor; ask a workspace owner or admin.
 
 ---
 
 ## Time tracking
 
-Time tracking lets your team log the hours they spend on tasks -- and on Helpdesk tickets, if you use the Helpdesk (see [Helpdesk](helpdesk.md)). This is useful for understanding how long work actually takes, billing clients for hours worked, or improving future estimates.
+Time tracking lets your team log the hours they spend on tasks, and on Helpdesk tickets, if you use the Helpdesk (see [Helpdesk](helpdesk.md)). This is useful for understanding how long work actually takes, billing clients for hours worked, or improving future estimates.
 
 ### Logging time
 
@@ -369,7 +371,7 @@ The total stands at the right of **Time Tracked**. With an **Estimate**, you see
 
 **Whose time you see:** the total counts the time of everybody. The entries below it follow the same rule as the [Time Report](#time-report): you see your own, a team head also sees those of their teams, and the workspace owner and [executives](team-and-permissions.md#executives) see all of them. When the total holds time you can't see, a short line under it says so.
 
-You can change or delete the time **you** logged. Workspace admins can also change the time of other people whose hours they see -- useful for fixing a timesheet before invoicing. An admin who doesn't head a team and isn't an executive sees and changes only their own time, unless their team lets its members see each other's hours.
+You can change or delete the time **you** logged. Workspace admins can also change the time of other people whose hours they see, useful for fixing a timesheet before invoicing. An admin who doesn't head a team and isn't an executive sees and changes only their own time, unless their team lets its members see each other's hours.
 
 ### Using the timer
 
@@ -401,10 +403,10 @@ Open **Home** in the sidebar and click **Time Report** under **Reports** to see 
 
 - **Totals** at the top: total, billable, and non-billable hours, and the number of entries.
 - **By Project** and **By Person** break the hours down. Time on tasks that aren't in a project shows as **No project**, and time on Helpdesk tickets as its own **Helpdesk tickets** row. Time on tasks in projects you cannot open is one row, **Private project**. Without Tasks there is no **By Project** list.
-- **Also in the totals** -- hours on tickets and work you cannot open. You see how many hours and whose they are, but not what the work is. The line shows only when there are such hours.
+- **Also in the totals**: hours on tickets and work you cannot open. You see how many hours and whose they are, but not what the work is. The line shows only when there are such hours.
 - **Time Entries** lists every entry, newest first. Click a task or ticket name to open it, or use the **⋮** menu to edit or delete an entry you're allowed to change.
 
-The report opens on **This month**. Click **Filters** to change the **Period** (this week, last week, this month, last month, the last 30 days, this year, all time, or your own dates), or to narrow it to one **Project**, one **Person** (when you see more than your own hours), only billable or non-billable time, or -- if you use the Helpdesk -- **Logged on** tasks only or Helpdesk tickets only. Filters apply as you pick them, and they're kept in the page address, so you can bookmark a report or send the link to a teammate.
+The report opens on **This month**. Click **Filters** to change the **Period** (this week, last week, this month, last month, the last 30 days, this year, all time, or your own dates), or to narrow it to one **Project**, one **Person** (when you see more than your own hours), only billable or non-billable time, or, if you use the Helpdesk, **Logged on** tasks only or Helpdesk tickets only. Filters apply as you pick them, and they're kept in the page address, so you can bookmark a report or send the link to a teammate.
 
 Click **Export CSV** to download every entry the report is showing as a spreadsheet (date, person, project, task or ticket, hours, billable, and notes), for invoicing or payroll. The download always includes every matching entry, not just the page on screen. Hours on work you cannot open stand at the end of the file, added up for each person, so the file has the same total as the page.
 
@@ -419,8 +421,8 @@ Add the **Time Report** widget from **+ Add Widget** to see the same hours witho
 Open **Capacity** under **Reports** in the Tasks sidebar to see how many hours each person has free, for six weeks at a time. The arrows go to earlier and later weeks, and **This Week** brings you back.
 
 - **Weekly hours** is what a person can take on in a week, from 1 to 168. Type a number next to the name. Empty the field to remove the limit; the page then shows the booked hours only. The workspace owner and executives can change these hours for everyone, and a team head for the people in their teams. For everybody else the field is off, and the **i** beside it says why.
-- **Free, Full or over** -- each week says how many hours are left, or how many are too many. An overfull week is red.
-- **No estimate or due date** -- a task without one of them has no place in a week. The list says how many such tasks each person has.
+- **Free, Full or over**: each week says how many hours are left, or how many are too many. An overfull week is red.
+- **No estimate or due date**: a task without one of them has no place in a week. The list says how many such tasks each person has.
 
 A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates.
 
@@ -428,8 +430,8 @@ A Helpdesk ticket that the person logged time on has its own row in that week. C
 
 Two gray lines at the end of a week show the hours of work you cannot open. You see how many hours, but not what the work is:
 
-- **Tickets you cannot open** -- the time the person logged on Helpdesk tickets that you do not have access to.
-- **Work you cannot open** -- the hours of tasks that are not shared with you.
+- **Tickets you cannot open**: the time the person logged on Helpdesk tickets that you do not have access to.
+- **Work you cannot open**: the hours of tasks that are not shared with you.
 
 Both count as booked, so nobody looks more free than they are.
 
@@ -467,11 +469,11 @@ Every task has a comment section where you and your team can discuss the work, s
 
 To add a comment, open a task and scroll to the comments section. Type your message and click **Comment**. Comments appear in chronological order so everyone can follow the conversation.
 
-To change or remove a comment you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. Editing opens the comment in place — make your change and click **Save**, and the comment is marked **edited** so everyone knows it changed. Deleting asks you to confirm first and can't be undone. You can only edit or delete your own comments; if you @-mention someone new while editing, they're notified.
+To change or remove a comment you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. Editing opens the comment in place; make your change and click **Save**, and the comment is marked **edited** so everyone knows it changed. Deleting asks you to confirm first and can't be undone. You can only edit or delete your own comments; if you @-mention someone new while editing, they're notified.
 
 ### Activity log
 
-Each task also has an activity log that automatically records every change made to the task -- who changed the status, when the priority was updated, when a subtask was added, and so on. The activity log gives you a complete history of the task without anyone needing to write it down.
+Each task also has an activity log that automatically records every change made to the task: who changed the status, when the priority was updated, when a subtask was added, and so on. The activity log gives you a complete history of the task without anyone needing to write it down.
 
 > **Tip:** Use comments for discussion and questions. The activity log handles the record-keeping automatically, so you do not need to manually document every status change.
 
@@ -479,7 +481,7 @@ Each task also has an activity log that automatically records every change made 
 
 ## Cloning a project
 
-If you have a project structure you want to reuse -- for example, a recurring client onboarding process or a monthly reporting workflow -- you can clone an existing project.
+If you have a project structure you want to reuse (for example, a recurring client onboarding process or a monthly reporting workflow) you can clone an existing project.
 
 When you clone a project, a new project is created with the same setup: its description, color, and default view, its statuses, its milestones, and its own custom fields. Tasks are not copied, so the new project starts empty and ready for the new round of work.
 

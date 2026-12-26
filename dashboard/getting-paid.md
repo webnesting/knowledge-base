@@ -123,6 +123,8 @@ You cannot delete a website while people still pay it every month or year. Stop 
 
 Select **Remove From This Company** on the account. The company's websites stop taking payments with it. The account stays connected to your workspace, so you can use it again later.
 
+To disconnect the account from your whole workspace, go to **Settings** > **Integrations**. This stops new payments only. **Monthly and yearly payments that already run go on**, and WebNesting no longer hears about them. Stop them first, on the **Payments** page of each website.
+
 ## If something goes wrong
 
 - **You do not see Payment methods on the company's page.** The part shows only for your own companies, and only if you have permission. Ask an admin of your workspace.

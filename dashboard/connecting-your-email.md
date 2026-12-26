@@ -254,6 +254,8 @@ A Gmail or IMAP inbox can bring in the email you already have. The emails become
 - Just after you connect the account, click **Import the Last 30 Days** or **Choose Dates**. **Skip for Now** leaves it for later.
 - Later, open the **⋮** menu on the row of the inbox and choose **Import Older Mail**.
 
+An Outlook inbox cannot bring in older mail. New mail comes in from the moment you connect it.
+
 An import is quiet. Nobody gets an email about the old messages, and they start no SLA timers or automations. Conversations older than the time you choose come in closed.
 
 The window shows how many emails it could not read, as **not read**. Click **Import Again** to go through the same dates once more. Emails that are already here are not added twice.

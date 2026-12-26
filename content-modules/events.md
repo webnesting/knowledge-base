@@ -1,6 +1,6 @@
 # Events
 
-**Last verified:** 2026-12-26 7:30am
+**Last verified:** 2026-12-26 2:36pm
 
 The Events module lets you create and manage event listings on your website. Whether you host workshops, classes, concerts, conferences, or community meetups, this module gives you the tools to promote your events and share all the important details with your visitors.
 
@@ -8,7 +8,7 @@ The Events module lets you create and manage event listings on your website. Whe
 
 ## What the events module is
 
-The Events module is an event management system built right into your website. When you turn it on, you can create event listings that include everything your visitors need to know -- the event title, description, dates and times, images, and even ticket information.
+The Events module is an event management system built right into your website. When you turn it on, you can create event listings that include everything your visitors need to know: the event title, description, dates and times, images, and even ticket information.
 
 Events appear on your website just like any other page, but with all the extra details that make event pages useful: dates, times, and links to tickets. Event listings show the next date first. Past events come after the upcoming ones, with the latest first. Visitors will see upcoming events first.
 
@@ -22,9 +22,9 @@ Before you can start creating events, you need to turn on the module.
 
 1. Log in to your WebNesting dashboard.
 2. In the site menu, open **Site Settings** and click **Modules**.
-3. Find **Event** in the list of available modules and click **Turn on**.
-4. A window shows what it costs before anything happens.
-5. Click **Enable** to confirm. The module activates right away.
+3. Pick **Events** in the module list.
+4. Select **Review Changes**.
+5. Check the price in the window, then confirm. The module activates right away.
 
 Once enabled, **Events** appears in your site menu, below **Pages**. The **Add** panel in the builder also gets **Event List** and **Event Detail** blocks. You are ready to start creating events.
 
@@ -92,8 +92,8 @@ A featured image represents your event visually. It appears on the event page an
 
 Like articles, events have a draft and published status.
 
-- **Draft** -- The event is saved but not visible on your website. Use this while you are still finalizing details.
-- **Published** -- The event is live and visible to your visitors.
+- **Draft**: The event is saved but not visible on your website. Use this while you are still finalizing details.
+- **Published**: The event is live and visible to your visitors.
 
 To publish:
 
@@ -106,7 +106,7 @@ You can also choose **Publish** from the ⋮ menu on the event's row in the list
 
 ## Managing event showings
 
-A showing is a specific date and time when your event takes place. Many events happen more than once -- for example, a workshop that runs every Saturday for a month, or a performance with matinee and evening shows. Showings let you list all of these dates and times under a single event.
+A showing is a specific date and time when your event takes place. Many events happen more than once, for example, a workshop that runs every Saturday for a month, or a performance with matinee and evening shows. Showings let you list all of these dates and times under a single event.
 
 ### Adding a showing
 
@@ -114,18 +114,18 @@ A showing is a specific date and time when your event takes place. Many events h
 2. On the **Event** tab, find the showings. Until you add one, it says "No showings added yet."
 3. Select **+ Add Showing**.
 4. Fill in the details:
-   - **Date & Time** -- Choose the date and time the event takes place.
-   - **End Date & Time** -- Choose when it ends.
-   - **All Day** -- Select **Yes** if the event runs all day and does not have a specific start time. Select **No** if there is a set start time.
-   - **Venue Name** and **Venue Address** -- Say where it is. For an event on the internet, set **Online Event** to **Yes**.
-   - **Capacity** -- The most people for this showing, if you sell tickets on your site.
+   - **Date & Time**: Choose the date and time the event takes place.
+   - **End Date & Time**: Choose when it ends.
+   - **All Day**: Select **Yes** if the event runs all day and does not have a specific start time. Select **No** if there is a set start time.
+   - **Venue Name** and **Venue Address**: Say where it is. For an event on the internet, set **Online Event** to **Yes**.
+   - **Capacity**: The most people for this showing, if you sell tickets on your site.
 5. Save your event.
 
 ### Adding multiple showings
 
 You can add as many showings as you need. Just repeat the steps above for each date and time.
 
-For example, if your "Holiday Craft Fair" runs on December 10, 11, and 12, you would create three showings -- one for each date.
+For example, if your "Holiday Craft Fair" runs on December 10, 11, and 12, you would create three showings: one for each date.
 
 ### Editing a showing
 
@@ -159,14 +159,14 @@ You can sell tickets on your own website, for money or for free, or link to anot
 2. Open the **Primary Ticket** tab, or find the **Tickets** list inside a showing on the **Event** tab.
 3. Select **+ Add Ticket**.
 4. Fill in the ticket details:
-   - **Title** -- The name of the ticket type. For example, "General Admission," "VIP Pass," or "Early Bird."
-   - **Description** -- A short explanation of what the ticket includes.
-   - **On Sale Start** -- The date and time when tickets become available for purchase.
-   - **On Sale End** -- The date and time when ticket sales close.
-   - **Where people get it** -- **Sell on my site**, or **Link to another seller**.
-   - **Link** -- The web address where visitors buy the ticket, when another seller sells it.
-   - **Price** -- What one ticket costs on your site. Enter 0 for a free ticket.
-   - **Image** -- An optional image for the ticket.
+   - **Title**: The name of the ticket type. For example, "General Admission," "VIP Pass," or "Early Bird."
+   - **Description**: A short explanation of what the ticket includes.
+   - **On Sale Start**: The date and time when tickets become available for purchase.
+   - **On Sale End**: The date and time when ticket sales close.
+   - **Where people get it**: **Sell on my site**, or **Link to another seller**.
+   - **Link**: The web address where visitors buy the ticket, when another seller sells it.
+   - **Price**: What one ticket costs on your site. Enter 0 for a free ticket.
+   - **Image**: An optional image for the ticket.
 5. Save your event.
 
 ![The Primary Ticket tab with Title, Description, On Sale Start, On Sale End and Link](../images/content-modules/events-primary-ticket.png)
@@ -175,9 +175,9 @@ You can sell tickets on your own website, for money or for free, or link to anot
 
 You can create more than one ticket type for an event. This is useful when you offer different levels of access or pricing. For example:
 
-- General Admission -- $25
-- VIP with Meet and Greet -- $75
-- Student Discount -- $15
+- General Admission: $25
+- VIP with Meet and Greet: $75
+- Student Discount: $15
 
 ### Editing and removing tickets
 
@@ -218,7 +218,7 @@ To rename or delete a category, select **View All Event Categories** under the e
 1. In the site menu, select **Events**.
 2. Find the event you want to update in the list.
 3. Click on the event to open it in the editor.
-4. Make your changes to any field -- title, description, showings, tickets, or image.
+4. Make your changes to any field: title, description, showings, tickets, or image.
 5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 ### Deleting an event
@@ -245,7 +245,7 @@ To show your events to visitors, you add event components to your pages using th
 
 ### Adding an event list to a page
 
-An Event List displays a collection of your events -- perfect for an "Events" or "What's On" page.
+An Event List displays a collection of your events, perfect for an "Events" or "What's On" page.
 
 1. Open the page where you want to display events in the **Website Builder**.
 2. Open the **Add** panel.

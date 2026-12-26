@@ -2,13 +2,13 @@
 
 **Last verified:** 2026-12-23 1:55am
 
-Sometimes you need to change a page's web address, or you want to point an old address to a new one. Redirects make sure that anyone who visits the old address is automatically sent to the right place -- no dead ends, no error pages.
+Sometimes you need to change a page's web address, or you want to point an old address to a new one. Redirects make sure that anyone who visits the old address is automatically sent to the right place, no dead ends, no error pages.
 
 ---
 
 ## What redirects are and why you would use them
 
-A redirect is like a forwarding address for a web page. When someone visits the old address, they are automatically sent to the new one. This happens instantly and silently -- the visitor may not even notice.
+A redirect is like a forwarding address for a web page. When someone visits the old address, they are automatically sent to the new one. This happens instantly and silently; the visitor may not even notice.
 
 Here are some common reasons to use redirects:
 
@@ -32,9 +32,9 @@ You can see all the redirects currently set up on your site. On a free site that
 ![The URLs and Redirects page with a list of redirects, each with its old address, target and type](../images/dashboard/url-redirects.png)
 
 3. You will see the **Active Redirects** list, showing:
-   - **From** -- The old address that visitors might try to visit.
-   - **Target** -- Where they will be sent instead.
-   - **Type** -- Whether the redirect is a silent alias, permanent, temporary, or gone. A rule that covers a whole section of your site also shows "and everything under it" below its path.
+   - **From**: The old address that visitors might try to visit.
+   - **Target**: Where they will be sent instead.
+   - **Type**: Whether the redirect is a silent alias, permanent, temporary, or gone. A rule that covers a whole section of your site also shows "and everything under it" below its path.
 
 ---
 
@@ -50,7 +50,7 @@ Setting up a new redirect takes just a minute.
 
 ### Setting From (the old address)
 
-This is the address you want to redirect away from -- the old or incorrect URL.
+This is the address you want to redirect away from, the old or incorrect URL.
 
 1. In the **From** field, enter the path of the old page. You only need the part after your domain name. For example, if the full address was `example.com/old-page`, just enter `/old-page`.
 
@@ -67,7 +67,7 @@ A rule for one exact address always wins over a rule that covers a whole section
 This is where visitors will be sent when they visit the old address.
 
 1. Open the **To** menu. You can pick:
-   - **A page on your site:** Choose it from the list -- your Homepage and every other page appears there by name.
+   - **A page on your site:** Choose it from the list: your Homepage and every other page appears there by name.
    - **An external website:** Choose **External URL**, then enter the full web address, like `https://www.example.com/page`. The address must start with `https://` or `http://`, and it can be at most 255 characters long. WebNesting refuses an address such as `example.com/page` and tells you why.
    - **An address on this site:** Choose **An address on this site**, then type the path, like `/fr/menu`. Use it to send visitors to a page in one language, or to an address that is not a page. The path starts with `/` and keeps its own language prefix. This target needs a 301 or 302 redirect. WebNesting refuses a target that would loop back to the old address and asks you to choose another.
 
@@ -75,13 +75,13 @@ This is where visitors will be sent when they visit the old address.
 
 WebNesting offers four types. Here is what each one means in plain terms:
 
-- **Alias** -- The old address quietly shows the page in place, without sending the visitor anywhere. The web address in their browser stays exactly as they typed it. Use this when you want an old address to keep working indefinitely and don't want the URL to change on screen -- for example, keeping a memorable short address alive alongside the real page.
+- **Alias**: The old address quietly shows the page in place, without sending the visitor anywhere. The web address in their browser stays exactly as they typed it. Use this when you want an old address to keep working indefinitely and don't want the URL to change on screen, for example, keeping a memorable short address alive alongside the real page.
 
-- **Permanent (301)** -- Use this when a page has moved for good and will not be coming back to the old address. The visitor's browser is sent to the new page, and this tells search engines to update their records and transfer the old page's search ranking to the new page. **This is the right choice most of the time when a page has genuinely moved.**
+- **Permanent (301)**: Use this when a page has moved for good and will not be coming back to the old address. The visitor's browser is sent to the new page, and this tells search engines to update their records and transfer the old page's search ranking to the new page. **This is the right choice most of the time when a page has genuinely moved.**
 
-- **Temporary (302)** -- Use this when the change is only for a short while. For example, if you are redesigning a page and want to send visitors somewhere else during the update, a temporary redirect is appropriate. Search engines will keep the old address in their records.
+- **Temporary (302)**: Use this when the change is only for a short while. For example, if you are redesigning a page and want to send visitors somewhere else during the update, a temporary redirect is appropriate. Search engines will keep the old address in their records.
 
-- **Gone (410)** -- Use this when a page was removed on purpose and has no replacement. Visitors see your site's "Page Not Found" page, and search engines learn the page is gone for good, so they drop it sooner than they would after a plain "not found". A Gone rule has no destination, so the **To** menu disappears when you choose it.
+- **Gone (410)**: Use this when a page was removed on purpose and has no replacement. Visitors see your site's "Page Not Found" page, and search engines learn the page is gone for good, so they drop it sooner than they would after a plain "not found". A Gone rule has no destination, so the **To** menu disappears when you choose it.
 
 1. Select **Alias**, **301 - Permanently Moved**, **302 - Temporarily Moved**, or **410 - Gone (removed on purpose)**.
 

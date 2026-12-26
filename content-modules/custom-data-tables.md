@@ -1,8 +1,8 @@
 # Custom data tables
 
-**Last verified:** 2026-12-25 4:42am
+**Last verified:** 2026-12-26 2:36pm
 
-Custom data tables let you store and organize any kind of information on your website. Think of them like spreadsheets -- you create a table, set up fields for the information you want to track, and then add rows of data. That data can then be displayed on your website however you like.
+Custom data tables let you store and organize any kind of information on your website. Think of them like spreadsheets: you create a table, set up fields for the information you want to track, and then add rows of data. That data can then be displayed on your website however you like.
 
 This is one of the most flexible features in WebNesting. While modules like Articles and Events give you ready-made tools for specific content types, custom data tables let you create your own content types for anything you can imagine.
 
@@ -19,7 +19,7 @@ Imagine you need a "Team Members" section on your website. You want to show each
 
 That is it. No coding, no complicated setup. Just a simple table of information that shows up on your site.
 
-Custom data tables work the same way for any type of structured information -- testimonials, FAQs, portfolio items, partner logos, service descriptions, and more.
+Custom data tables work the same way for any type of structured information: testimonials, FAQs, portfolio items, partner logos, service descriptions, and more.
 
 ---
 
@@ -27,14 +27,14 @@ Custom data tables work the same way for any type of structured information -- t
 
 Use a custom data table whenever you have a collection of similar items that you want to display on your website. Here are some common examples:
 
-- **Team members** -- Name, photo, job title, bio
-- **Testimonials** -- Customer quote, customer name, star rating
-- **Frequently asked questions** -- Question, answer
-- **Portfolio items** -- Project image, title, description, link
-- **Partner or client logos** -- Logo image, company name, website link
-- **Service listings** -- Service name, description, price
-- **Locations** -- Location name, address, phone number, hours
-- **Awards or certifications** -- Award name, date, description, image
+- **Team members**: Name, photo, job title, bio
+- **Testimonials**: Customer quote, customer name, star rating
+- **Frequently asked questions**: Question, answer
+- **Portfolio items**: Project image, title, description, link
+- **Partner or client logos**: Logo image, company name, website link
+- **Service listings**: Service name, description, price
+- **Locations**: Location name, address, phone number, hours
+- **Awards or certifications**: Award name, date, description, image
 
 If your content fits a repeating pattern (the same set of details for each item), a custom data table is the right tool.
 
@@ -46,13 +46,13 @@ If your content fits a repeating pattern (the same set of details for each item)
 
 Here is how to set up a custom data table from scratch.
 
-### Step 1 -- Go to Custom Fields
+### Step 1: Go to Custom Fields
 
 1. Log in to your WebNesting dashboard.
 2. In the site menu, open **Site Settings** and click **Custom Fields**.
 3. You will see a list of all existing data tables.
 
-### Step 2 -- Create a new table
+### Step 2: Create a new table
 
 1. Select **+ New Table**.
 2. Enter a **Name**. This is what people see in lists and menus. Use a clear, descriptive name like "Team Members," "Testimonials," or "FAQ."
@@ -64,7 +64,7 @@ Here is how to set up a custom data table from scratch.
 
 > **Tip:** Use a singular name for your table (like "Team Member" instead of "Team Members"). WebNesting will handle the plural form automatically where needed.
 
-### Step 3 -- Add fields
+### Step 3: Add fields
 
 Fields say what each entry in your table holds. Think of fields as the headers in a spreadsheet: they describe what goes in each cell.
 
@@ -115,7 +115,7 @@ For longer text that might be several lines, but does not need fancy formatting.
 *Use it for:* Short descriptions, notes, addresses.
 
 **Formatted Text**
-For rich, formatted text. This gives you a full text editor with formatting tools -- bold, italics, headings, bullet points, links, and more.
+For rich, formatted text. This gives you a full text editor with formatting tools: bold, italics, headings, bullet points, links, and more.
 
 *Use it for:* Biographies, detailed descriptions, article content, answers to FAQ questions.
 
@@ -132,7 +132,7 @@ For an email address.
 ### Number
 
 **Number**
-For any numeric value -- quantities, prices, ratings, years, percentages, or any other number. A number can have up to 4 decimal places, so a price of 14.99 or a rating of 4.5 is kept exactly as you type it. A whole number shows without decimals: 5 shows as 5, not 5.0000.
+For any numeric value: quantities, prices, ratings, years, percentages, or any other number. A number can have up to 4 decimal places, so a price of 14.99 or a rating of 4.5 is kept exactly as you type it. A whole number shows without decimals: 5 shows as 5, not 5.0000.
 
 A Number field holds up to 11 digits before the decimal point (up to 99,999,999,999.9999). If you enter a number with more than 4 decimal places, or a larger number, the record is not saved and the field tells you why. Nothing is rounded without telling you.
 
@@ -200,8 +200,8 @@ For example, if you have a "Team Member" table and a "Department" table, you cou
 *Use it for:* Connecting entries across different tables (team members to departments, products to categories, articles to authors).
 
 When you choose this type, you will also select:
-- **Links To** -- the table to connect to.
-- **Direction** -- which side holds the link:
+- **Links To**: the table to connect to.
+- **Direction**: which side holds the link:
   - **This links to another record** is set for you, and it is right for most links. For example, each team member links to one department.
   - **Other records link to this one** is the other side. For example, a department shows the team members that link to it.
 
@@ -307,10 +307,10 @@ Here are some practical examples of how to set up common custom data tables. Use
 Display your team on an "About Us" or "Our Team" page.
 
 **Fields to create:**
-- **Name** (Text) -- The person's full name.
-- **Photo** (Image (Single)) -- A professional headshot.
-- **Job Title** (Text) -- Their role at the company.
-- **Bio** (Rich Text (WYSIWYG)) -- A short paragraph about them.
+- **Name** (Text): The person's full name.
+- **Photo** (Image (Single)): A professional headshot.
+- **Job Title** (Text): Their role at the company.
+- **Bio** (Formatted Text): A short paragraph about them.
 
 **How to use it:** Add an entry for each team member. Display the table on your "About" page so visitors can see who they will be working with.
 
@@ -321,13 +321,13 @@ Display your team on an "About Us" or "Our Team" page.
 Show quotes from happy customers to build trust with new visitors.
 
 **Fields to create:**
-- **Quote** (Textarea) -- What the customer said.
-- **Author** (Text) -- The customer's name.
-- **Rating** (Number) -- A star rating from 1 to 5.
+- **Quote** (Long Text): What the customer said.
+- **Author** (Text): The customer's name.
+- **Rating** (Number): A star rating from 1 to 5.
 
 **How to use it:** Add an entry for each testimonial you have received. Display them on your homepage, a dedicated "Testimonials" page, or alongside relevant product or service pages.
 
-> **Tip:** Ask your best customers for a testimonial. Most people are happy to give one if you ask -- especially if you have done good work for them.
+> **Tip:** Ask your best customers for a testimonial. Most people are happy to give one if you ask, especially if you have done good work for them.
 
 ---
 
@@ -336,8 +336,8 @@ Show quotes from happy customers to build trust with new visitors.
 Answer common questions so visitors can find answers without contacting you.
 
 **Fields to create:**
-- **Question** (Text) -- The question people often ask.
-- **Answer** (Rich Text (WYSIWYG)) -- A clear, helpful answer.
+- **Question** (Text): The question people often ask.
+- **Answer** (Formatted Text): A clear, helpful answer.
 
 **How to use it:** Add your most frequently asked questions as entries. Display them on a "FAQ" page or at the bottom of relevant service pages. This saves you time answering the same questions over and over.
 
@@ -348,10 +348,10 @@ Answer common questions so visitors can find answers without contacting you.
 Showcase your best work to impress potential clients.
 
 **Fields to create:**
-- **Image** (Image (Single)) -- A photo or screenshot of the project.
-- **Title** (Text) -- The name of the project.
-- **Description** (Rich Text (WYSIWYG)) -- What the project was about and what you did.
-- **Link** (Text) -- A web address where people can see the project (optional).
+- **Image** (Image (Single)): A photo or screenshot of the project.
+- **Title** (Text): The name of the project.
+- **Description** (Formatted Text): What the project was about and what you did.
+- **Link** (Text): A web address where people can see the project (optional).
 
 **How to use it:** Add an entry for each project you want to highlight. Display them on a "Portfolio" or "Our Work" page with a grid or card layout.
 
@@ -362,9 +362,9 @@ Showcase your best work to impress potential clients.
 List all the services you offer in one organized place.
 
 **Fields to create:**
-- **Service Name** (Text) -- The name of the service.
-- **Description** (Rich Text (WYSIWYG)) -- What the service includes.
-- **Price** (Number) -- The cost of the service (optional).
+- **Service Name** (Text): The name of the service.
+- **Description** (Formatted Text): What the service includes.
+- **Price** (Number): The cost of the service (optional).
 
 **How to use it:** Add an entry for each service. Display them on your "Services" page so visitors can quickly see everything you offer and how much it costs.
 

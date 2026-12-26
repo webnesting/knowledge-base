@@ -27,7 +27,7 @@ The list has one row for each kind of record in your workspace:
 
 Use **Filters** to narrow the list. **Product** comes first and offers only the products you have on. The others are **Has fields**, **Kind** (all tables, in a group, or not in a group) and **Group**.
 
-**Contacts** and **Companies**, and the tables of each product you have on, such as **Helpdesk Tickets** and **Tasks**, came with your workspace. You can add your own fields to them, but you cannot rename or delete them -- other parts of the product depend on them existing.
+**Contacts** and **Companies**, and the tables of each product you have on, such as **Helpdesk Tickets** and **Tasks**, came with your workspace. You can add your own fields to them, but you cannot rename or delete them; other parts of the product depend on them existing.
 
 ---
 
@@ -61,24 +61,24 @@ To remove a field, open the **⋮** menu on its row and choose **Delete Field**.
 
 ## Creating your own table
 
-When the information you want to keep does not belong on a contact, a ticket or a task, make a table for it -- a supplier list, a stock list, a register of equipment.
+When the information you want to keep does not belong on a contact, a ticket or a task, make a table for it: a supplier list, a stock list, a register of equipment.
 
 1. Go to **Settings → Custom Fields**.
 2. Click **+ New Table**.
-3. Enter a **Name** -- what you will see in menus and lists, like "Suppliers".
+3. Enter a **Name**: what you will see in menus and lists, like "Suppliers".
 4. Add a **Description** if it helps your team know what belongs in it.
 5. Optionally pick a **Group** to keep it with related tables (see below).
 6. Click **Create Table**.
 
 Its page opens so that you can add fields.
 
-To change a table's name, description or group later, open the table and click **Edit Table**, change what you need and click **Save Table**. You can also open the **⋮** menu on its row and choose **Table Settings**. To remove it, open the **⋮** menu on its row and choose **Delete**. Tables that came with your workspace offer neither -- only the ones you created.
+To change a table's name, description or group later, open the table and click **Edit Table**, change what you need and click **Save Table**. You can also open the **⋮** menu on its row and choose **Table Settings**. To remove it, open the **⋮** menu on its row and choose **Delete**. Tables that came with your workspace offer neither; only the ones you created.
 
 ---
 
 ## Table groups
 
-Once you have a few tables of your own, groups keep the related ones together. A group is just a label -- it does not change what a table holds or who can see it.
+Once you have a few tables of your own, groups keep the related ones together. A group is just a label; it does not change what a table holds or who can see it.
 
 **To make a group:**
 
@@ -115,10 +115,13 @@ Nothing. The value is filled in when someone makes a new record. An older record
 **Can a field hold more than one answer?**
 Yes. Turn on **More than one answer** for a **Dropdown** or **Radio Buttons** field, and people can pick several choices. The answers you already have stay. To turn it off again, first leave one answer in each record. With several answers, **No two the same** is off.
 
+**How do I find a record in a long list?**
+A field that links to another record shows the first 100 by name. Start typing in the search box of the list, and WebNesting searches all of them. You can find a contact by name or by email.
+
 **Why does a field say "This field links to a record that you don't have access to"?**
 The field links to a kind of record that your role may not open, for example a project. The link stays as it is when you save. Ask an admin of your workspace if you need to see it.
 
-**I deleted a group by mistake -- can I get it back?**
+**I deleted a group by mistake. Can I get it back?**
 Make a new group with the same name and the old group comes back, with the name and description you type now.
 
 **Who can change the fields?**

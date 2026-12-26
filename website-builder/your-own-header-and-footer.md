@@ -1,6 +1,6 @@
 # Your own header and footer
 
-**Last verified:** 2026-12-26 9:01am
+**Last verified:** 2026-12-26 2:36pm
 
 Your site's header and footer usually use one of the layouts in the builder's **Site design → Header & footer**. You can build your own header or footer in the builder and show it on every page instead. This guide covers making one, changing it, and going back to a standard layout.
 

@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-26 10:15am
+**Last verified:** 2026-12-26 2:36pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -12,7 +12,7 @@ Contacts are your audience database in WebNesting. Every person who submits a fo
 
 Think of Contacts as your digital address book for everyone who interacts with your business. Each contact record stores a person's name, email address, phone number, and any other details you want to track. Contacts are the foundation that ties together your forms, email marketing, and Helpdesk features.
 
-Contacts live at the workspace level, which means they are shared across all the websites in your workspace. A customer who fills out a form on one of your sites and submits a support ticket on another is still one contact -- not two separate records.
+Contacts live at the workspace level, which means they are shared across all the websites in your workspace. A customer who fills out a form on one of your sites and submits a support ticket on another is still one contact, not two separate records.
 
 ---
 
@@ -23,18 +23,18 @@ You can create contacts one at a time directly from your workspace dashboard.
 1. Go to the **Contacts** section in your workspace sidebar.
 2. Click **+ Add Contact**.
 3. Fill in the contact details:
-   - **Email** (required) -- The contact's email address. This is the primary identifier for every contact, so each email address can only appear once.
-   - **First Name** -- The contact's first name.
-   - **Last Name** -- The contact's last name.
-   - **Phone** -- A phone number.
-   - **Company** -- The company this contact is associated with (if any).
+   - **Email** (required): The contact's email address. This is the primary identifier for every contact, so each email address can only appear once.
+   - **First Name**: The contact's first name.
+   - **Last Name**: The contact's last name.
+   - **Phone**: A phone number.
+   - **Company**: The company this contact is associated with (if any).
 4. If you use Marketing, answer **Can this person get marketing email?** This answer is required:
-   - **Yes, they agreed** -- the contact is **Subscribed** and can get your workspace-wide campaigns.
-   - **Not yet** -- the contact is **Pending** and gets no marketing email until they agree to it.
+   - **Yes, they agreed**: the contact is **Subscribed** and can get your workspace-wide campaigns.
+   - **Not yet**: the contact is **Pending** and gets no marketing email until they agree to it.
 5. If you use Marketing and have lists, pick one in **Add to List** to put the contact on it right away. This is optional.
 6. Set the contact's status:
-   - **Active** -- The contact is current and engaged.
-   - **Inactive** -- The contact is no longer active but you want to keep their record.
+   - **Active**: The contact is current and engaged.
+   - **Inactive**: The contact is no longer active but you want to keep their record.
 7. Save the contact.
 
 > **Warning:** Choose **Yes, they agreed** only when the person asked to hear from you. Adding someone's address is not the same as them agreeing.
@@ -56,12 +56,12 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 3. Click **Choose CSV File** and pick your file. The first row of your file must hold the column names, not a person. The rest is on one page. To take another file, click **Change**.
 4. Look at the **Columns** line. WebNesting matches your columns to contact fields: email, first name, last name, phone, company and your custom fields. When all of them match, click **Check** to see them. When one does not match, the columns open by themselves. Pick a field for it, or leave it on **Do not import**.
 5. If you use Marketing, answer **Can these people get marketing email?** This answer is required, and it counts for everyone in the file:
-   - **Yes, they all agreed** -- the contacts are **Subscribed** and can get your workspace-wide campaigns. A person who stopped your marketing email before stays unsubscribed.
-   - **No, or I am not sure** -- new contacts are **Pending** and get no marketing email until they agree to it.
+   - **Yes, they all agreed**: the contacts are **Subscribed** and can get your workspace-wide campaigns. A person who stopped your marketing email before stays unsubscribed.
+   - **No, or I am not sure**: new contacts are **Pending** and get no marketing email until they agree to it.
 6. Choose what happens **if someone is already in your contacts**, by their email address:
-   - **Skip** -- their contact stays as it is.
-   - **Update** -- new details are added. Fields that are not in your file stay as they are.
-   - **Overwrite** -- their details are replaced with the ones in your file.
+   - **Skip**: their contact stays as it is.
+   - **Update**: new details are added. Fields that are not in your file stay as they are.
+   - **Overwrite**: their details are replaced with the ones in your file.
 7. To put everyone on a list or give them tags, pick those too. Both are optional. You cannot pick a segment, because its rules decide who is in it.
 8. Click **Import**. The button says how many contacts it imports.
 
@@ -74,7 +74,7 @@ With **Update** or **Overwrite**, WebNesting keeps the old and the new values of
 For the smoothest import experience:
 
 - Make sure your file has a header row with column names (like "Email," "First Name," "Last Name").
-- The email column is required -- rows without a valid email address will be skipped.
+- The email column is required: rows without a valid email address will be skipped.
 - Save your file in CSV format. Most spreadsheet applications (Excel, Google Sheets, Numbers) can export to CSV.
 - For a custom **Date & Time** field, write each value as year-month-day and a 24-hour time, like `2026-09-24 14:30`. It's read in your own timezone. The window tells you how many values it can't read, and those are left empty.
 - For a custom choice field with **More than one answer**, put a comma between the answers, like `Small, Large`.
@@ -108,18 +108,18 @@ Below that, small boxes show the numbers that matter for this person, such as **
 
 ### Tabs
 
-- **Activity** -- everything that happened with this person, newest first: notes your team wrote, what an import changed, forms they sent on your sites, sites and lists they joined, lists they left, when they agreed to get email and when they unsubscribed (with their reason, if they wrote one), campaign emails they were sent, opened or clicked, automations they entered and the emails those sent, bounces and spam reports, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
-- **Notes** -- notes your team keeps about this person. Write a note in the box and click **Add Note**. Type **@** to mention a teammate; they get a notification with a link to this contact. Only your team sees notes. You can edit or delete your own notes.
-- **Tickets** (if you use the Helpdesk) -- this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
-- **Tasks** (if you use Tasks) -- tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.
+- **Activity**: everything that happened with this person, newest first: notes your team wrote, what an import changed, forms they sent on your sites, sites and lists they joined, lists they left, when they agreed to get email and when they unsubscribed (with their reason, if they wrote one), campaign emails they were sent, opened or clicked, automations they entered and the emails those sent, bounces and spam reports, tickets they opened and tasks about them. Each entry links to the ticket or task where there is one. Use **Show** at the right of the tabs to see only one kind, for example only **Helpdesk**. Click **Load more** at the bottom to go further back.
+- **Notes**: notes your team keeps about this person. Write a note in the box and click **Add Note**. Type **@** to mention a teammate; they get a notification with a link to this contact. Only your team sees notes. You can edit or delete your own notes.
+- **Tickets** (if you use the Helpdesk): this person's tickets with their status. Click **+ New Ticket** to write to them; the new ticket is already addressed to them.
+- **Tasks** (if you use Tasks): tasks about this person. Click **+ New Task** to create one; it is already linked to them. A task linked to a contact shows the contact under **Contact** on the task, with a link back here.
 
 ### Changing their details
 
 The right side shows when the contact was added, how (form submission, CSV import, site signup, and so on) and their last activity. Under that are their details:
 
-- **Email**, **First Name**, **Last Name** and **Phone** -- click the field, type, then press Enter or click outside it to save. Press Esc to undo what you typed.
-- **Company** -- pick a company, or **No company** to unlink it.
-- **Status** -- Active or Inactive.
+- **Email**, **First Name**, **Last Name** and **Phone**: click the field, type, then press Enter or click outside it to save. Press Esc to undo what you typed.
+- **Company**: pick a company, or **No company** to unlink it.
+- **Status**: Active or Inactive.
 - Any **custom fields** your workspace has.
 
 Each change saves as soon as you make it. There is no separate Edit or Save button.
@@ -130,10 +130,10 @@ This section holds the settings that decide what you may send this person.
 
 **Email Marketing** (if you use Marketing):
 
-- **Subscribed** -- the contact receives your workspace-wide marketing emails.
-- **Unsubscribed** -- the contact opted out of marketing emails, or marked one of your emails as spam.
-- **Bounced** -- the contact's email address is not deliverable.
-- **Pending** -- the contact has not opted in to workspace-wide email. A contact you add by hand with **Not yet**, and a contact from a form, start here. The contact's page says so in one short line.
+- **Subscribed**: the contact receives your workspace-wide marketing emails.
+- **Unsubscribed**: the contact opted out of marketing emails, or marked one of your emails as spam.
+- **Bounced**: the contact's email address is not deliverable.
+- **Pending**: the contact has not opted in to workspace-wide email. A contact you add by hand with **Not yet**, and a contact from a form, start here. The contact's page says so in one short line.
 
 One short line under each choice says what it means. Point at the info icon beside the name to read more.
 
@@ -149,12 +149,12 @@ When a contact marks one of your emails as spam, WebNesting sets them to **Unsub
 
 ### Sites this person belongs to
 
-When someone creates an account on one of your websites, they appear in your Contacts, and their page shows a **Sites** section: which sites they belong to, when they joined, when they last signed in, and whether they opted in to marketing email on each site. Site opt-ins are separate from the workspace-wide email marketing setting above -- a campaign sent to one site's audience reaches the people who opted in on that site.
+When someone creates an account on one of your websites, they appear in your Contacts, and their page shows a **Sites** section: which sites they belong to, when they joined, when they last signed in, and whether they opted in to marketing email on each site. Site opt-ins are separate from the workspace-wide email marketing setting above: a campaign sent to one site's audience reaches the people who opted in on that site.
 
-- **Remove from this site** takes away their account on that one site and leaves the rest alone.
+- **Remove from This Site** takes away their account on that one site and leaves the rest alone.
 - Removing them from their **last** site erases the whole contact for good, the same as **Erase for Good** below. The window then names what goes and asks you to type their email first.
 
-You can also filter your contact list by site. **Export CSV** always downloads exactly what the list is showing -- the same filters, search, and sort order -- and confirms what the file held ("Downloaded contacts.csv -- 23 contacts matching your filters"). The file includes each contact's email, name, phone, company, status, tags, sites, and when they were added -- in your own timezone (the one on your profile, or your workspace's), which the column heading names, for example **Created (America/New_York)**.
+You can also filter your contact list by site. **Export CSV** always downloads exactly what the list is showing: the same filters, search, and sort order, and confirms what the file held ("Downloaded contacts.csv: 23 contacts matching your filters"). The file includes each contact's email, name, phone, company, status, tags, sites, and when they were added, in your own timezone (the one on your profile, or your workspace's), which the column heading names, for example **Created (America/New_York)**.
 
 ### Merging two records of the same person
 
@@ -236,9 +236,9 @@ If WebNesting cannot reach one of your sites, the note says the erase stopped, a
 
 Add the **Contacts Growth** widget to your workspace dashboard with **+ Add Widget**. Click the calendar icon at its top to pick the period (the last 7, 14, 30 or 90 days). Open its settings to pick what it shows:
 
-- **Totals** -- all your contacts, how many were added in the period (next to the period before), and how many are inactive.
-- **New contacts per day** -- a chart of contacts added each day.
-- **Where they came from** -- new contacts grouped by how they arrived: a form on your site, a CSV import, the Helpdesk, or added by hand.
+- **Totals**: all your contacts, how many were added in the period (next to the period before), and how many are inactive.
+- **New contacts per day**: a chart of contacts added each day.
+- **Where they came from**: new contacts grouped by how they arrived: a form on your site, a CSV import, the Helpdesk, or added by hand.
 
 The widget only appears for people who can view contacts.
 
@@ -272,8 +272,8 @@ New segments can't be created from the Lists page yet, so new lists are always m
 1. Go to **Contacts → Lists**.
 2. Click **+ Add List**.
 3. Fill in the list details:
-   - **Title** (required) -- A descriptive name for the list, like "Monthly Newsletter" or "Product Launch Invites."
-   - **Description** -- An internal note to help you remember what this list is for.
+   - **Title** (required): A descriptive name for the list, like "Monthly Newsletter" or "Product Launch Invites."
+   - **Description**: An internal note to help you remember what this list is for.
 4. Click **Create List**.
 
 ### Finding, opening and copying a list
@@ -301,9 +301,9 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
 1. Go to **Settings > Tags** in the menu of your workspace.
 2. Click **+ Add Tag**.
 3. Fill in the tag details:
-   - **Name** (required) -- A short, descriptive label like "VIP" or "Hot Lead."
-   - **Color** (optional) -- It starts gray. Pick one of the six dots, or the **+** for any other color, to make this tag easy to spot when viewing your contact list.
-   - **Where it can be used** -- Every product is on. Turn one off to hide the tag from its menus. Anything that already has the tag keeps it.
+   - **Name** (required): A short, descriptive label like "VIP" or "Hot Lead."
+   - **Color** (optional): It starts gray. Pick one of the six dots, or the **+** for any other color, to make this tag easy to spot when viewing your contact list.
+   - **Where it can be used**: Every product is on. Turn one off to hide the tag from its menus. Anything that already has the tag keeps it.
 4. Click **Create Tag**.
 
 Two tags can't have the same name.
@@ -345,14 +345,14 @@ Companies let you associate contacts with the organizations they belong to. This
 
 Each company record can store:
 
-- **Name** -- The company name.
-- **Mailing address** -- The company's physical address.
-- **Website** -- The company's web address, like example.com or https://example.com.
-- **Domain** -- The company's website domain (like "example.com").
-- **Phone** -- A company phone number.
-- **Industry** -- The industry the company operates in.
-- **Size** -- The approximate number of employees.
-- **Notes** -- Anything your team should know.
+- **Name**: The company name.
+- **Mailing address**: The company's physical address.
+- **Website**: The company's web address, like example.com or https://example.com.
+- **Domain**: The company's website domain (like "example.com").
+- **Phone**: A company phone number.
+- **Industry**: The industry the company operates in.
+- **Size**: The approximate number of employees.
+- **Notes**: Anything your team should know.
 
 ### Creating a company
 
@@ -407,7 +407,7 @@ Companies have custom fields too. Click **Companies** in the same list to add on
 
 Once created, custom fields appear whenever you create or edit a contact. The data is stored on each contact record and can be used for filtering and organizing your contact list.
 
-Custom fields also work with form integrations -- you can map a form field to a custom field so that the information flows directly into your contact records when visitors submit forms.
+Custom fields also work with form integrations; you can map a form field to a custom field so that the information flows directly into your contact records when visitors submit forms.
 
 ---
 
@@ -427,14 +427,14 @@ If you have the Marketing product enabled, your contacts become the audience for
 
 - Send campaigns to specific lists or segments of contacts.
 - Track who opened your emails, clicked links, and engaged with your content.
-- Manage subscription preferences -- subscribed, unsubscribed, bounced, and pending statuses.
+- Manage subscription preferences: subscribed, unsubscribed, bounced, and pending statuses.
 - Set up automated emails triggered by contact actions.
 
 Each person's engagement with your marketing is recorded on the contact record. The timeline lists the campaign emails from the last 13 months. The email totals on the contact page count every email ever sent.
 
 ### Helpdesk
 
-If you have the Helpdesk product enabled, contacts are automatically linked to their support tickets. When a customer submits a ticket, you can see their full history -- previous tickets, form submissions, and marketing engagement -- all in one place.
+If you have the Helpdesk product enabled, contacts are automatically linked to their support tickets. When a customer submits a ticket, you can see their full history: previous tickets, form submissions, and marketing engagement, all in one place.
 
 ---
 
@@ -454,12 +454,12 @@ If more people match than the results can show, a **View all** link stands under
 
 Filters let you narrow down your contact list by specific criteria:
 
-- **Status** -- Show only Active or Inactive contacts.
-- **List** -- Show only contacts on a specific list or segment.
-- **Tag** -- Show only contacts with a specific tag applied.
-- **Company** -- Show only contacts associated with a specific company.
-- **Date** -- Filter by when the contact was created or last updated.
-- **Email Marketing** (if you use Marketing) -- Show only **Subscribed**, **Pending** or **Unsubscribed** contacts.
+- **Status**: Show only Active or Inactive contacts.
+- **List**: Show only contacts on a specific list or segment.
+- **Tag**: Show only contacts with a specific tag applied.
+- **Company**: Show only contacts associated with a specific company.
+- **Date**: Filter by when the contact was created or last updated.
+- **Email Marketing** (if you use Marketing): Show only **Subscribed**, **Pending** or **Unsubscribed** contacts.
 - **Stage**: show only contacts at one or more stages: Subscriber, Lead, Qualified or Customer.
 - **Lead Score**: show only contacts with at least a chosen score.
 
@@ -495,7 +495,7 @@ A paid store order moves a contact to **Customer** only when that email address 
 
 - **Keep email addresses clean.** Since the email address is the unique identifier for each contact, make sure email addresses are correct before importing. Typos create duplicate records that are hard to clean up later.
 
-- **Use tags generously.** Tags are lightweight and flexible. Create tags for any characteristic that helps you understand your audience -- interests, lead quality, event attendance, purchase history, or anything else relevant to your business.
+- **Use tags generously.** Tags are lightweight and flexible. Create tags for any characteristic that helps you understand your audience: interests, lead quality, event attendance, purchase history, or anything else relevant to your business.
 
 - **Start with a few manual lists.** Create lists for your most important groups first. Tags let you mark contacts in more flexible ways as you learn more about your audience.
 
@@ -503,7 +503,7 @@ A paid store order moves a contact to **Customer** only when that email address 
 
 - **Review your contacts regularly.** Periodically check for bounced emails, inactive contacts, and outdated information. A clean, up-to-date contact database leads to better email deliverability and more accurate reporting.
 
-- **Use companies for B2B relationships.** If you work with businesses, linking contacts to companies helps you see the full picture -- all the people you interact with at each organization.
+- **Use companies for B2B relationships.** If you work with businesses, linking contacts to companies helps you see the full picture: all the people you interact with at each organization.
 
 - **Define custom fields early.** Think about what information is important to your business and set up custom fields before you start collecting contacts. It is easier to collect the right data from the start than to go back and fill in missing information later.
 
@@ -513,7 +513,7 @@ A paid store order moves a contact to **Customer** only when that email address 
 
 ## Contacts overview
 
-Click **Contacts** in the left bar, then **Overview**. You see your total contacts, how many were added lately next to the period before, a chart of new contacts per day, where they came from, recent contacts (when Marketing is on) and recent workspace activity. You can add, remove and resize widgets, or pick another dashboard with **⋯ → Use as Contacts Overview**. See [Dashboards and Reports](dashboards-and-reports.md).
+Click **Contacts** in the left bar, then **Overview**. You see your total contacts, how many were added lately next to the period before, a chart of new contacts per day, where they came from, recent contacts (when Marketing is on) and recent workspace activity. You can add, remove and resize widgets, or pick another dashboard with **⋮ → Use as Contacts Overview**. See [Dashboards and Reports](dashboards-and-reports.md).
 
 ## Where to go next
 

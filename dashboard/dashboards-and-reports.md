@@ -1,6 +1,6 @@
 # Dashboards
 
-**Last verified:** 2026-12-24 11:46pm
+**Last verified:** 2026-12-26 2:36pm
 
 A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace.
 
@@ -61,7 +61,7 @@ A template is a dashboard with its widgets already chosen. The templates are **W
 ## Share a dashboard
 
 1. Open the dashboard.
-2. Click the **⋯** menu at the top right, then **Rename and Share**.
+2. Click the **⋮** menu at the top right, then **Rename and Share**.
 3. Under **Who can see it**, choose who sees it:
    - **A team**: pick the team. Members of that team, and of every team under it, see it. A team head also sees it when the team is under a team they lead. The workspace owner sees every team's dashboards. You can pick a team you belong to or a team under a team you lead; the workspace owner can pick any team.
    - **Everyone in the workspace**: every member sees it. You need permission to change each product whose widgets are on it.
@@ -72,7 +72,7 @@ Each person sees only the widgets their role allows. A widget they cannot open s
 ## Choose the dashboard your workspace opens on
 
 1. Open the dashboard.
-2. Click the **⋯** menu, then **Set as My Home**.
+2. Click the **⋮** menu, then **Set as My Home**.
 
 The workspace name at the top of the **Home** menu now opens it, so it leaves the list under the name. Your choice is only yours. With no choice, your own **Workspace Overview** opens. When you choose another dashboard, **Workspace Overview** shows in the list like any other.
 
@@ -86,7 +86,7 @@ Each product's menu starts with **Overview**: Helpdesk, Tasks, Marketing, Contac
 ![The menu at the end of a row on the Reports page with Set as My Home, the Use as choices and Rename and Share](../images/dashboard/dashboards-row-menu.png)
 
 The menu offers only the products you can use, and only when that product is on in your workspace. Your choice changes only that product's **Overview**, and only for you.
-- **Go back:** on your own **Helpdesk Overview**, click **⋯**, then **Use as Helpdesk Overview**. If the dashboard you chose is deleted, unshared or hidden from your menu, your own overview opens again.
+- **Go back:** on your own **Helpdesk Overview**, click **⋮**, then **Use as Helpdesk Overview**. If the dashboard you chose is deleted, unshared or hidden from your menu, your own overview opens again.
 - **Change it:** you change an overview's widgets like any dashboard. If someone else made it, the page says so, and only they can change it.
 - **Who sees them:** a dashboard tagged with a product shows only to people who can use that product. If your role does not include the Helpdesk, you see no Helpdesk dashboards anywhere.
 
@@ -95,7 +95,7 @@ The menu offers only the products you can use, and only when that product is on 
 The **Home** menu shows every dashboard you can see, apart from your home: **Personal**, then one group per team, then **Workspace**. A group with nothing in it has no heading.
 
 1. Click **All dashboards** in the **Home** menu.
-2. Find the dashboard on the **Reports** page and click its **⋯** menu.
+2. Find the dashboard on the **Reports** page and click its **⋮** menu.
 3. Click **Hide from Menu**.
 
 The dashboard stays on the **Reports** page, and you can still open it there. Click **Show in Menu** to bring it back. Hiding a dashboard changes only your menu. Your own home and your product overviews have no **Hide from Menu**, **Delete** or move choices. A dashboard you made has them.

@@ -1,6 +1,6 @@
 # Accessibility guide
 
-**Last verified:** 2026-12-26 8:45am
+**Last verified:** 2026-12-26 2:36pm
 
 Accessibility means making sure everyone can use your website, regardless of how they browse the web. Some visitors use screen readers, some navigate with a keyboard instead of a mouse, and some have difficulty seeing certain colors. This guide explains what accessibility is, why it matters, and how you can make your WebNesting site welcoming to all visitors.
 
@@ -29,7 +29,7 @@ Running the audit before you publish is the quickest way to catch issues while y
 
 Web accessibility means designing your website so that people with disabilities can use it effectively. This includes visitors who are blind or have low vision, people who are deaf or hard of hearing, people with motor disabilities who cannot use a mouse, and people with cognitive disabilities.
 
-But accessibility does not only help people with disabilities. It makes your site easier to use for everyone -- older visitors, people on slow internet connections, and people browsing on small phone screens all benefit from a well-structured, accessible site.
+But accessibility does not only help people with disabilities. It makes your site easier to use for everyone: older visitors, people on slow internet connections, and people browsing on small phone screens all benefit from a well-structured, accessible site.
 
 Following these guidelines helps your site meet the Web Content Accessibility Guidelines (WCAG), the international standard for web accessibility.
 
@@ -84,7 +84,7 @@ In **Files**, choose **Missing Alt Text** in the file type list. It shows every 
 
 ### Decorative images
 
-Some images are purely decorative -- they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in **Files**, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
+Some images are purely decorative; they add visual interest but do not convey important information. For example, a swirling background pattern or a decorative border. For these, tick **This image is decorative (no alt text needed)** in the picture's details in **Files**, or in the box that asks when you choose it. Screen readers then skip the picture on every page that shows it, and **Missing Alt Text** no longer lists it.
 
 To mark a picture decorative on one page only, select it in the builder and switch on **This picture is decorative** under **Picture details**. The picture keeps its alt text in **Files** and other pages still use it.
 
@@ -100,10 +100,10 @@ Headings are not just a way to make text bigger. They create a structure for you
 
 Headings come in four levels, from Heading 1 (the largest and most important) to Heading 4 (the smallest). Here is how to use them:
 
-- **Heading 1** -- The main title of the page. Use it once per page for the primary topic.
-- **Heading 2** -- Major sections of the page. Use these to divide your content into big topics.
-- **Heading 3** -- Subsections within a Heading 2 section. Use these for smaller topics within a larger section.
-- **Heading 4** -- A further subsection, if needed. Most pages will not need to go beyond Heading 3.
+- **Heading 1**: The main title of the page. Use it once per page for the primary topic.
+- **Heading 2**: Major sections of the page. Use these to divide your content into big topics.
+- **Heading 3**: Subsections within a Heading 2 section. Use these for smaller topics within a larger section.
+- **Heading 4**: A further subsection, if needed. Most pages will not need to go beyond Heading 3.
 
 ### How to set heading levels
 
@@ -125,7 +125,7 @@ For a full guide to the text toolbar, see **[Editing content](editing-content.md
 
 ## Color contrast
 
-Color contrast is the difference in brightness between your text and its background. When contrast is low -- like light gray text on a white background -- many visitors will struggle to read it, including people with low vision and people with color blindness.
+Color contrast is the difference in brightness between your text and its background. When contrast is low, like light gray text on a white background, many visitors will struggle to read it, including people with low vision and people with color blindness.
 
 ### Why contrast matters
 
@@ -154,7 +154,7 @@ Links are how visitors move between pages on your site and out to other websites
 
 ### Why link text matters
 
-Screen readers can pull up a list of all the links on a page so visitors can jump directly to the one they need. If every link says "click here" or "read more," that list becomes useless -- the visitor has no idea where each link goes.
+Screen readers can pull up a list of all the links on a page so visitors can jump directly to the one they need. If every link says "click here" or "read more," that list becomes useless: the visitor has no idea where each link goes.
 
 ### Good vs. poor link text
 
@@ -225,7 +225,7 @@ Every other visitor needs a way to stop motion that keeps going. Your site gives
 
 ## Form accessibility
 
-If your site includes forms, make sure every form field has a visible label. Placeholder text alone is not enough, as it disappears when visitors start typing. A visible label above or beside each field ensures that all visitors -- including those using screen readers -- can understand what information is being requested.
+If your site includes forms, make sure every form field has a visible label. Placeholder text alone is not enough, as it disappears when visitors start typing. A visible label above or beside each field ensures that all visitors, including those using screen readers, can understand what information is being requested.
 
 ---
 

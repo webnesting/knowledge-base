@@ -1,6 +1,6 @@
 # Site navigation
 
-**Last verified:** 2026-11-27 2:48pm
+**Last verified:** 2026-12-26 2:36pm
 
 Navigation is how visitors find their way around your website. Good navigation helps people quickly get to the pages they need, whether they are browsing on a desktop or a phone. This guide covers how navigation works in WebNesting, how to control which pages appear in your menus, and tips for creating a clear, easy-to-use navigation structure.
 
@@ -88,7 +88,7 @@ To go back, pick **Top pages**. A section of your site with its own menu still s
 
 1. Open the page properties by clicking the **gear icon** on the page's row in the **Pages** panel.
 2. Find the **Menu Visibility** checkboxes.
-3. Check the footer option you want -- **Footer**, **Footer Secondary**, or **Footer Important**.
+3. Check the footer option you want: **Footer**, **Footer Secondary**, or **Footer Important**.
 4. Save your changes.
 
 ### What belongs in the footer
@@ -204,9 +204,9 @@ In a header of your own, **Edit Panel** opens the menu panel on its own page in 
 
 ### How visitors use it
 
-- **With a mouse** -- Point at an item for a moment and its panel opens. Moving the pointer into the panel keeps it open. Move away, click somewhere else on the page or press Escape to close it.
-- **With a keyboard** -- Press Tab to reach the arrow beside an item, then press Enter or Space to open its panel. The Down arrow moves into the panel and the Up arrow moves back. The Left and Right arrows move between the top items. Escape closes the panel and puts you back on the arrow.
-- **On a phone** -- The panel opens as a section under its item inside the phone menu, one column wide. Tap the arrow beside an item to open or close its section.
+- **With a mouse**: Point at an item for a moment and its panel opens. Moving the pointer into the panel keeps it open. Move away, click somewhere else on the page or press Escape to close it.
+- **With a keyboard**: Press Tab to reach the arrow beside an item, then press Enter or Space to open its panel. The Down arrow moves into the panel and the Up arrow moves back. The Left and Right arrows move between the top items. Escape closes the panel and puts you back on the arrow.
+- **On a phone**: The panel opens as a section under its item inside the phone menu, one column wide. Tap the arrow beside an item to open or close its section.
 
 With **Menu in the middle**, **Menu split around the logo** or **Logo above menu**, the panel's columns sit in the middle of the panel, under your centered menu. With the other layouts they start at the left, under your logo.
 

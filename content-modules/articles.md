@@ -1,6 +1,6 @@
 # Articles and blog posts
 
-**Last verified:** 2026-12-26 3:52am
+**Last verified:** 2026-12-26 2:36pm
 
 The Articles module gives your website a full blog and news section. Use it to share company updates, how-to guides, industry news, or anything else you want to write about. Articles are one of the best ways to keep your website fresh and attract new visitors.
 
@@ -8,7 +8,7 @@ The Articles module gives your website a full blog and news section. Use it to s
 
 ## What the articles module is
 
-Think of the Articles module as your own built-in blogging tool. Once you turn it on, you get everything you need to write, organize, and publish blog posts or news articles -- all without leaving your WebNesting dashboard.
+Think of the Articles module as your own built-in blogging tool. Once you turn it on, you get everything you need to write, organize, and publish blog posts or news articles, all without leaving your WebNesting dashboard.
 
 Each article you create gets its own page on your website, complete with a title, featured image, and the full article text. Each article automatically gets a URL based on its title. You can customize the URL slug when creating or editing the article. Your visitors can browse all your articles in one place, or you can display them on any page of your site.
 
@@ -22,15 +22,15 @@ Before you can start writing articles, you need to turn on the Articles module.
 
 1. Log in to your WebNesting dashboard.
 2. In the site menu, open **Site Settings** and click **Modules**.
-3. Find **Article** in the list of available modules and click **Turn on**.
-4. A window shows what it costs before anything happens.
-5. Click **Enable** to confirm. The module activates right away.
+3. Pick **Articles** in the module list.
+4. Select **Review Changes**.
+5. Check the price in the window, then confirm. The module activates right away.
 
 Once enabled, **Articles** appears under **Pages** in your site menu. This is where you create and manage all your articles. The **Add** panel in the builder also gets **Article List** and **Article Detail** blocks.
 
 ![The site menu with Articles under Pages](../images/content-modules/articles-site-menu.png)
 
-> **Tip:** Enabling the Articles module takes just a few seconds. There is no setup or configuration needed -- you can start writing your first article as soon as you confirm.
+> **Tip:** Enabling the Articles module takes just a few seconds. There is no setup or configuration needed; you can start writing your first article as soon as you confirm.
 
 ---
 
@@ -66,9 +66,9 @@ You can categorize your article by type. This helps organize your content and ca
 ![The Article Settings group with Article Type and Author](../images/content-modules/articles-article-settings.png)
 
 3. Choose one of the following:
-   - **Article** -- A general article or post.
-   - **News Article** -- A news story or current events piece.
-   - **Blog Posting** -- A personal or informal blog entry.
+   - **Article**: A general article or post.
+   - **News Article**: A news story or current events piece.
+   - **Blog Posting**: A personal or informal blog entry.
 
 > **Tip:** If you are not sure which type to choose, "Article" works well as a general-purpose option.
 
@@ -76,12 +76,12 @@ You can categorize your article by type. This helps organize your content and ca
 
 Your article has two text areas for content:
 
-**Preview** -- This is a short summary or teaser of your article. It shows up in article lists and search results to give readers a quick idea of what the article is about. Keep it to a sentence or two. When you share the article on social media or in a chat, the preview card shows the article's featured image and this text. If you write a search description for the page, that description shows instead.
+**Preview**: This is a short summary or teaser of your article. It shows up in article lists and search results to give readers a quick idea of what the article is about. Keep it to a sentence or two. When you share the article on social media or in a chat, the preview card shows the article's featured image and this text. If you write a search description for the page, that description shows instead.
 
 1. Find the **Preview** field.
 2. Write a brief summary of your article. This is what visitors see before they click to read the full post.
 
-**Full article** -- This is the main body of your article where you write everything you want to say.
+**Full article**: This is the main body of your article where you write everything you want to say.
 
 1. Find the **Article** field.
 2. Use the text editor to write your content. You can format text with bold, italics, headings, bullet points, links, and more.
@@ -107,7 +107,7 @@ A featured image appears at the top of your article and in article lists. It is 
 You can credit any of your team members as the author of an article.
 
 1. On the **Article** tab, open the **Article Settings** group and find the **Author** dropdown.
-2. Choose the person from the list. It shows everyone on your team who has access to this website -- invite someone under **Team** first if the person you want is not listed.
+2. Choose the person from the list. It shows everyone on your team who has access to this website: invite someone under **Team** first if the person you want is not listed.
 
 ### Choosing a category and tags
 
@@ -146,8 +146,8 @@ Each category and each tag has its own page on your site. The page shows the nam
 
 Every new article starts as a draft, which means only you can see it. When you are ready for the world to see it, you publish it.
 
-- **Draft** -- The article is saved but not visible to your website visitors. Use this while you are still working on it.
-- **Published** -- The article is live on your website and anyone can read it.
+- **Draft**: The article is saved but not visible to your website visitors. Use this while you are still working on it.
+- **Published**: The article is live on your website and anyone can read it.
 
 To publish:
 
@@ -171,7 +171,7 @@ Need to fix a typo or update your content? Editing is easy.
 1. In the site menu, open **Pages**, then select **Articles**.
 2. Find the article you want to update in the list.
 3. Click on the article to open it in the editor.
-4. Make your changes to any field -- title, content, image, or type.
+4. Make your changes to any field: title, content, image, or type.
 5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
 The article list shows **Draft**, **Published** or **Unpublished Changes** for each article, and the editor shows the same mark. **Unpublished Changes** also means a design you saved in the builder and did not publish. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
@@ -244,7 +244,7 @@ Creating articles in your dashboard is just the first step. To show them to your
 
 ### Adding an article list to a page
 
-An Article List shows a collection of your articles on a page -- perfect for a blog page, news page, or homepage section.
+An Article List shows a collection of your articles on a page, perfect for a blog page, news page, or homepage section.
 
 1. Open the page where you want to display articles in the **Website Builder**.
 2. Open the **Add** panel.
@@ -260,7 +260,7 @@ Your visitors will see your articles as a row of cards, each with a preview. The
 
 ### Adding an article detail to a page
 
-An Article Detail component displays the full content of a single article. This is used on individual article pages -- the pages that open when a visitor clicks on an article from the list.
+An Article Detail component displays the full content of a single article. This is used on individual article pages, the pages that open when a visitor clicks on an article from the list.
 
 1. Open the article's individual page in the **Website Builder**.
 2. Open the **Add** panel.
@@ -297,7 +297,7 @@ Here are some practical tips to help your articles connect with readers and attr
 
 ### Write for your audience
 
-Think about who will be reading your articles. Use language they understand and topics they care about. If you run a bakery, write about baking tips -- not technical jargon.
+Think about who will be reading your articles. Use language they understand and topics they care about. If you run a bakery, write about baking tips, not technical jargon.
 
 ### Use clear, descriptive titles
 
@@ -317,6 +317,6 @@ Consistency matters more than frequency. Whether you publish once a week or once
 
 ### Include a call to action
 
-At the end of each article, tell your readers what to do next. "Contact us to learn more," "Browse our products," or "Read our next article" -- give them a clear next step.
+At the end of each article, tell your readers what to do next. "Contact us to learn more," "Browse our products," or "Read our next article"; give them a clear next step.
 
 > **Tip:** Do not worry about making every article perfect. It is better to publish something good and improve over time than to wait forever for the perfect post. You can always go back and edit articles later.

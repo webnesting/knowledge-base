@@ -1,8 +1,8 @@
 # SEO best practices
 
-**Last verified:** 2026-12-26 8:45am
+**Last verified:** 2026-12-26 2:36pm
 
-Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required -- just a willingness to put in a little effort on each page you create.
+Search engine optimization (SEO) is one of the most powerful ways to bring visitors to your website. This guide covers practical, easy-to-follow steps you can take right inside WebNesting to help your site show up in Google and other search engines. No technical background required, just a willingness to put in a little effort on each page you create.
 
 ---
 
@@ -29,7 +29,7 @@ Running the audit before you publish is the quickest way to catch issues while y
 
 ## What is SEO and why does it matter?
 
-SEO is the practice of making your website easier for search engines to find, understand, and recommend to people. When someone searches for a topic related to your business, good SEO helps your site appear higher in the results -- which means more visitors and more potential customers.
+SEO is the practice of making your website easier for search engines to find, understand, and recommend to people. When someone searches for a topic related to your business, good SEO helps your site appear higher in the results, which means more visitors and more potential customers.
 
 It is important to know that SEO is a long-term strategy. You will not see results overnight. Search engines need time to discover your pages, evaluate your content, and decide where to rank you. The good news is that the steps in this guide are straightforward, and the results build over time. Every improvement you make today helps your site perform better in the months ahead.
 
@@ -44,9 +44,9 @@ The page title is one of the most important things search engines look at. It ap
 ### Tips for strong page titles
 
 1. Keep your title under 60 characters. Anything longer may get cut off in search results.
-2. Include your main keyword or topic near the beginning of the title. For example, "Wedding Photography in Austin" is better than "Welcome to Our Site -- We Do Wedding Photography in Austin."
+2. Include your main keyword or topic near the beginning of the title. For example, "Wedding Photography in Austin" is better than "Welcome to Our Site - We Do Wedding Photography in Austin."
 3. Make it descriptive and compelling. Your title should make someone want to click on it.
-4. Give every page a unique title. Do not use the same title for multiple pages -- each page should clearly describe its own content.
+4. Give every page a unique title. Do not use the same title for multiple pages: each page should clearly describe its own content.
 5. If you serve one area, name what you do and where. For example, "Emergency Plumber in Raleigh, NC | Acme Plumbing". To fill in the place for you, pick **City and region** from **Insert Field**. See **[Show your business info and counts](show-your-business-info-and-counts.md#use-a-detail-in-a-page-title)**.
 
 Until you name your homepage or write a title for it, search results show your site name and your city and region, such as "Acme Plumbing | Raleigh, NC". Fill in the **City** and **State or region** under **SEO Defaults** to get this. A title or a homepage name you wrote yourself always stays, so a homepage named "Emergency Plumber" shows "Emergency Plumber | Acme Plumbing".
@@ -76,7 +76,7 @@ You can set meta descriptions in the page properties panel (see **[Managing page
 
 ## Using headings properly
 
-Headings are the titles and subtitles you add to your page content. They do more than just make text look bigger -- they help search engines understand the structure and topics of your page.
+Headings are the titles and subtitles you add to your page content. They do more than just make text look bigger; they help search engines understand the structure and topics of your page.
 
 ### How to use headings well
 
@@ -109,7 +109,7 @@ For detailed instructions, see **[Editing content](editing-content.md)**.
 ### Tips for writing good alt text
 
 1. Describe what is actually in the image. "A golden retriever playing fetch in a park" is much better than "dog" or "image1."
-2. Keep it concise -- one to two sentences at most.
+2. Keep it concise: one to two sentences at most.
 3. Do not start with "Image of" or "Photo of." Screen readers already announce that it is an image.
 4. If the image is purely decorative (like a background pattern), you can leave the alt text empty. But for any image that communicates information, always add a description.
 
@@ -143,7 +143,7 @@ The way your pages are organized matters. A clear, logical structure helps searc
 Think of your site like a book. Your homepage is the cover, your main sections are chapters, and individual pages are pages within those chapters.
 
 1. Use parent and child page relationships to create a clear hierarchy. For example, a "Services" parent page with child pages for each service.
-2. Keep your structure shallow -- most pages should be reachable within two or three clicks from the homepage.
+2. Keep your structure shallow: most pages should be reachable within two or three clicks from the homepage.
 3. Make sure every important page is linked from your navigation menu.
 
 ### Link between related pages
@@ -175,7 +175,7 @@ Search engines notice when a site is actively maintained. Revisit your pages eve
 
 Keywords are the words and phrases people type into search engines. Include them in your content, but do so naturally. Write for your visitors first, search engines second.
 
-For example, if you run a bakery in Seattle, you might naturally use phrases like "fresh bread in Seattle" or "custom cakes for Seattle weddings." That is good. Repeating "Seattle bakery" in every sentence is not -- search engines recognize that as keyword stuffing and may penalize your site for it.
+For example, if you run a bakery in Seattle, you might naturally use phrases like "fresh bread in Seattle" or "custom cakes for Seattle weddings." That is good. Repeating "Seattle bakery" in every sentence is not; search engines recognize that as keyword stuffing and may penalize your site for it.
 
 ### Keep content scannable
 
@@ -284,7 +284,7 @@ You set up Search Console on Google's website. To prove the site is yours, Googl
 
 ![The SEO Defaults page scrolled to Advanced, with the Code for every page's head box ringed](../images/website-builder/seo-defaults-advanced.png)
 
-> **Tip:** Check your analytics at least once a month. Look for trends -- which pages are growing in traffic, and which ones might need a refresh.
+> **Tip:** Check your analytics at least once a month. Look for trends: which pages are growing in traffic, and which ones might need a refresh.
 
 ---
 
@@ -306,7 +306,7 @@ Images without alt text are invisible to search engines and inaccessible to visi
 
 ### Keyword stuffing
 
-Repeating the same keyword over and over does not help your ranking -- it hurts it. Search engines are sophisticated enough to understand your content without you forcing the same phrase into every sentence. Write naturally.
+Repeating the same keyword over and over does not help your ranking; it hurts it. Search engines are sophisticated enough to understand your content without you forcing the same phrase into every sentence. Write naturally.
 
 ### Ignoring mobile visitors
 

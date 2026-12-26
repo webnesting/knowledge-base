@@ -1,6 +1,6 @@
 # Animations and interactions
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
 Make your page feel alive when someone scrolls, without writing any code. This guide covers the animations you can add to any block in the builder. Every effect on a block lives in one place: **Motion**, in the **Styles** panel.
 
@@ -214,7 +214,7 @@ A loop keeps a block moving gently, with no start or end. Use it for a small tou
 ### Keep a block moving
 
 1. Click the block, then open **Motion** in **Styles**.
-2. Under **Keep it moving**, pick **Float**, **Pulse** or **Spin**. Pick **None** to stop it.
+2. Under **Keep it moving**, pick **Float**, **Pulse**, **Spin** or **Marquee**. Pick **None** to stop it.
 3. Click **Publish**.
 
 - **Float** lifts the block up and down a little.
@@ -224,7 +224,7 @@ A loop keeps a block moving gently, with no start or end. Use it for a small tou
 
 A loop works with any effect you set above it. It is for decoration, so use it on a block, not on text people need to read.
 
-Every loop has a small pause button in the top corner of its block, so a visitor can stop the movement. You can change how visitors stop it (see **Choose How Visitors Stop Motion** below). The button shows on top of the block and does not push anything aside. On a touch screen it is big enough for a finger (44 px). A very small block, such as a badge, is mostly covered by it, so put the loop on a larger block that holds the badge.
+Every loop has a small pause button in the top corner of its block, so a visitor can stop the movement. You can change how visitors stop it (see [Choose how visitors stop motion](#choose-how-visitors-stop-motion)). The button shows on top of the block and does not push anything aside. On a touch screen it is big enough for a finger (44 px). A very small block, such as a badge, is mostly covered by it, so put the loop on a larger block that holds the badge.
 
 ### Add a scrolling logo strip
 
@@ -360,7 +360,7 @@ The first block inside the section stays on screen, under your header, while vis
 
 ### Move what is inside
 
-While the section holds its content, link the look of a block inside it to the scroll. Follow [Link a Style to the Scroll](#link-a-style-to-the-scroll) for that block. Under **Plays**, the line says "Its section, Our story, holds its content while scrolling, so the section's scroll moves it." The section's scroll moves the block: it starts when the section begins to hold, and it ends when the section lets go.
+While the section holds its content, link the look of a block inside it to the scroll. Follow [Link a style to the scroll](#link-a-style-to-the-scroll) for that block. Under **Plays**, the line says "Its section, Our story, holds its content while scrolling, so the section's scroll moves it." The section's scroll moves the block: it starts when the section begins to hold, and it ends when the section lets go.
 
 ### Visitors who ask for less motion
 

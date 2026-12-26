@@ -1,8 +1,8 @@
 # Helpdesk
 
-**Last verified:** 2026-12-26 4:55am
+**Last verified:** 2026-12-26 2:36pm
 
-The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers -- all from your WebNesting workspace.
+The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
 ---
 
@@ -30,13 +30,13 @@ Click **Helpdesk** in your workspace sidebar. The Helpdesk menu has **Overview**
 
 The columns are:
 
-- **Title** -- What the ticket is about
-- **#** -- The ticket number
-- **Status** -- Where the ticket is in the support process (for example, Open or In Progress)
-- **Priority** -- How urgent the ticket is
-- **Assigned To** -- Which team member is handling it
-- **Contact** -- The customer who wrote in
-- **Received** -- When the ticket was submitted
+- **Title**: What the ticket is about
+- **#**: The ticket number
+- **Status**: Where the ticket is in the support process (for example, Open or In Progress)
+- **Priority**: How urgent the ticket is
+- **Assigned To**: Which team member is handling it
+- **Contact**: The customer who wrote in
+- **Received**: When the ticket was submitted
 
 ![The Tickets list with the Open, Unclaimed, Closed and All tabs above it](../images/dashboard/helpdesk-ticket-list.png)
 
@@ -44,16 +44,16 @@ Under each ticket title, small gray text shows the first lines of the customer's
 
 The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Due** (on a plan with SLA policies), **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back. The menu stays open until you click outside it or press Esc.
 
-You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, channel, assignee, team or date. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
+You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, channel, assignee, team, tag or date. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
 
 The **Channel** filter shows the tickets that came by email, from any form on your website, or from one form. Type a form's name to find it. A form you deleted stays in the list as long as it has tickets. Under **Other** you find the tickets from the web, the emails your team started (**Outbound**), the tickets your team wrote by hand (**Manual**) and the ones an AI app made.
 
 Above the list, quick tabs let you switch what you're looking at with one click:
 
-- **Open** -- Tickets still being worked
-- **Unclaimed** -- Open tickets that no one has picked up yet
-- **Closed** -- Resolved tickets
-- **All** -- Every ticket, regardless of status
+- **Open**: Tickets still being worked
+- **Unclaimed**: Open tickets that no one has picked up yet
+- **Closed**: Resolved tickets
+- **All**: Every ticket, regardless of status
 
 When you open the Helpdesk, you land on **Open** so you see live work first.
 
@@ -73,28 +73,28 @@ If you find yourself applying the same filters often, you can save them as a vie
 
 There are several ways a ticket can be created:
 
-- **From the inbox** -- Click **+ New Ticket** at the top of the ticket list. You write the first message to a customer, and it opens a ticket.
-- **By email** -- When a customer emails one of your Helpdesk inboxes, a ticket opens in your list. See [Connecting your email](connecting-your-email.md).
-- **From a form on your website** -- A form on your site can open a ticket each time someone fills it in. See [Turning a Form on Your Site Into a Ticket](#turning-a-form-on-your-site-into-a-ticket).
+- **From the inbox**: Click **+ New Ticket** at the top of the ticket list. You write the first message to a customer, and it opens a ticket.
+- **By email**: When a customer emails one of your Helpdesk inboxes, a ticket opens in your list. See [Connecting your email](connecting-your-email.md).
+- **From a form on your website**: A form on your site can open a ticket each time someone fills it in. See [Turning a Form on Your Site Into a Ticket](#turning-a-form-on-your-site-into-a-ticket).
 
 ### Ticket fields
 
 When you click **+ New Ticket**, you fill in:
 
-- **To** -- The customer. Search for a contact, or type an email address. A new ticket goes to one person. You can copy other people when you reply
-- **Subject** -- A short summary of the issue
-- **Message** -- What you want to tell the customer
-- **Internal note** -- Tick this to save a note for your team only. The **To** line then says **Not emailed**
+- **To**: The customer. Search for a contact, or type an email address. A new ticket goes to one person. You can copy other people when you reply
+- **Subject**: A short summary of the issue
+- **Message**: What you want to tell the customer
+- **Internal note**: Tick this to save a note for your team only. The **To** line then says **Not emailed**
 
 Click **Send** to email the customer, or **Save as Draft** to keep it for later. Any custom fields you added for tickets are in the sidebar, under **Tags**.
 
 When the ticket is open, set these in its sidebar:
 
-- **Status** -- The current stage of the ticket (new tickets start as Open)
-- **Priority** -- How urgent the ticket is (Urgent, High, Normal, or Low)
-- **Assigned To** -- The team member responsible for resolving the ticket
-- **Teams** -- The team that should handle this ticket
-- **Tags** -- Labels to help organize and categorize tickets
+- **Status**: The current stage of the ticket (new tickets start as Open)
+- **Priority**: How urgent the ticket is (Urgent, High, Normal, or Low)
+- **Assigned To**: The team member responsible for resolving the ticket
+- **Teams**: The team that should handle this ticket
+- **Tags**: Labels to help organize and categorize tickets
 
 ---
 
@@ -106,28 +106,28 @@ Once a ticket is in the inbox, you and your team can manage it through its lifec
 
 Every ticket has a status that shows where it is in the support process:
 
-- **Open** -- The ticket has been received but work has not started yet
-- **In Progress** -- A team member is actively working on the ticket
-- **Pending** -- The ticket is waiting on something (for example, a response from the customer or information from another team)
-- **Resolved** -- The issue has been addressed and the solution has been provided
-- **Closed** -- The ticket is complete and no further action is needed
+- **Open**: The ticket has been received but work has not started yet
+- **In Progress**: A team member is actively working on the ticket
+- **Pending**: The ticket is waiting on something (for example, a response from the customer or information from another team)
+- **Resolved**: The issue has been addressed and the solution has been provided
+- **Closed**: The ticket is complete and no further action is needed
 
 To change a ticket's status, open the ticket and select the new status from the status dropdown. Update the status as you make progress so your team always knows where things stand.
 
 ### Customizing statuses and categories
 
-Every status belongs to a **category**, and each category **counts as** one of three things: **Open** (still being worked on -- shows in the Open tab and your team's counts), **Done** (resolved), or **Closed** (finished without being resolved, like a duplicate). Tickets whose status counts as Done or Closed appear in the **Closed** tab.
+Every status belongs to a **category**, and each category **counts as** one of three things: **Open** (still being worked on: shows in the Open tab and your team's counts), **Done** (resolved), or **Closed** (finished without being resolved, like a duplicate). Tickets whose status counts as Done or Closed appear in the **Closed** tab.
 
 Tickets and tasks share one page for this: open **Settings > Statuses** in the menu of your workspace. The list shows each category with its statuses under it. To see only the statuses of the Helpdesk, click **Filters** and pick **Helpdesk** under **Product**.
 
-- **Add a status** -- click **+ Add Status** at the top, or **Add Status** beside a category. Name it (for example "Waiting on Customer"), pick its **Category**, and choose a color: one of the six dots, or the **+** for any other color.
-- **Where it can be used** -- turn on **Helpdesk**, **Tasks** or both. Turning a product off hides the status from its menus. Tickets and tasks that already have it keep it.
-- **Reorder statuses** -- drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere: the status menu on a ticket, the ticket list, and the **Tickets by Status** dashboard widget.
-- **Choose where new tickets start** -- open the menu on a status and choose **Start New Tickets Here**. The list marks it with **New tickets start here**. A status that counts as Done or Closed can't be the start, and the start can't move to such a category.
-- **Merge two statuses with the same name** -- for example an **In Progress** for tickets and another one for tasks. Edit the one you want to keep and turn on the other product. If its name is taken there, choose **Merge the Two**. A window says what moves to the status you keep. Automations, forms and SLA rules keep working. You can't undo a merge.
-- **Edit a status** -- open the menu on its row and choose **Edit**. Moving a status into a category that counts differently moves every ticket in it too. Two statuses can't have the same name.
-- **Delete a status** -- open the menu on its row and choose **Delete**. If tickets or tasks still have it, pick the status they go to first. Deleted tickets and tickets in **Filtered** count too. If no other status is used in the same products, the question says what to do first. The status marked **New tickets start here** can't be deleted.
-- **Categories** -- click **+ Add Category** to create one, give it a color, and choose what it **counts as**. Rename, recolor, or change an existing one from the menu on its row. A category that still has statuses can't be deleted. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
+- **Add a status**: click **+ Add Status** at the top, or **Add Status** beside a category. Name it (for example "Waiting on Customer"), pick its **Category**, and choose a color: one of the six dots, or the **+** for any other color.
+- **Where it can be used**: turn on **Helpdesk**, **Tasks** or both. Turning a product off hides the status from its menus. Tickets and tasks that already have it keep it.
+- **Reorder statuses**: drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere: the status menu on a ticket, the ticket list, and the **Tickets by Status** dashboard widget.
+- **Choose where new tickets start**: open the menu on a status and choose **Start New Tickets Here**. The list marks it with **New tickets start here**. A status that counts as Done or Closed can't be the start, and the start can't move to such a category.
+- **Merge two statuses with the same name**: for example an **In Progress** for tickets and another one for tasks. Edit the one you want to keep and turn on the other product. If its name is taken there, choose **Merge the Two**. A window says what moves to the status you keep. Automations, forms and SLA rules keep working. You can't undo a merge.
+- **Edit a status**: open the menu on its row and choose **Edit**. Moving a status into a category that counts differently moves every ticket in it too. Two statuses can't have the same name.
+- **Delete a status**: open the menu on its row and choose **Delete**. If tickets or tasks still have it, pick the status they go to first. Deleted tickets and tickets in **Filtered** count too. If no other status is used in the same products, the question says what to do first. The status marked **New tickets start here** can't be deleted.
+- **Categories**: click **+ Add Category** to create one, give it a color, and choose what it **counts as**. Rename, recolor, or change an existing one from the menu on its row. A category that still has statuses can't be deleted. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
 
 ![The Statuses page with each category and its statuses under it](../images/dashboard/helpdesk-settings-statuses.png)
 
@@ -135,10 +135,10 @@ Tickets and tasks share one page for this: open **Settings > Statuses** in the m
 
 Priority tells your team how urgently a ticket needs attention:
 
-- **Urgent** -- Critical issue that needs immediate attention
-- **High** -- Important issue that should be addressed soon
-- **Normal** -- Standard request with no special urgency
-- **Low** -- Minor issue that can be handled when time allows
+- **Urgent**: Critical issue that needs immediate attention
+- **High**: Important issue that should be addressed soon
+- **Normal**: Standard request with no special urgency
+- **Low**: Minor issue that can be handled when time allows
 
 You can set or change the priority when creating a ticket or at any time while managing it.
 
@@ -146,8 +146,8 @@ You can set or change the priority when creating a ticket or at any time while m
 
 You can assign a ticket to a specific team member or to a team:
 
-- **Individual assignment** -- Assign the ticket to one person who will be responsible for resolving it
-- **Team assignment** -- Assign the ticket to a team (like "Billing Support" or "Technical Support") so anyone on that team can pick it up
+- **Individual assignment**: Assign the ticket to one person who will be responsible for resolving it
+- **Team assignment**: Assign the ticket to a team (like "Billing Support" or "Technical Support") so anyone on that team can pick it up
 
 To assign a ticket, open it and use the **Assigned To** and **Teams** fields in the sidebar.
 
@@ -161,11 +161,11 @@ Tags are labels you can attach to tickets to categorize and organize them. For e
 
 You make them in **Settings > Tags** in the menu of your workspace. Contacts, tickets and tasks share one set of tags, so a tag you make there can also go on a contact or a task. On the same page you rename, merge or delete a tag. Under **Where it can be used** you turn a tag off for a product: it is then gone from the menus there, and what already has it keeps it.
 
-Tags make it easy to spot patterns. Add the **Tags** column to the ticket list to see them. If you notice many tickets tagged "Billing," you might want to update your billing help articles in the knowledge base.
+Tags make it easy to spot patterns. Add the **Tags** column to the ticket list to see them. To see only the tickets with a tag, click **Filters** and pick it under **Tags**. If you pick more than one, the list shows the tickets that have any of them. If you notice many tickets tagged "Billing," you might want to update your billing help articles in the knowledge base.
 
 ### Watchers
 
-If you want to follow a ticket without being assigned to it, you can add yourself as a watcher with the **Watch** button on the ticket. It then reads **Watching**, and the ticket is listed under **Watching** in the Helpdesk menu. Watchers receive updates when the ticket changes -- new comments, status changes, or reassignments -- so they can stay informed without being responsible for resolving the ticket.
+If you want to follow a ticket without being assigned to it, you can add yourself as a watcher with the **Watch** button on the ticket. It then reads **Watching**, and the ticket is listed under **Watching** in the Helpdesk menu. Watchers receive updates when the ticket changes: new comments, status changes, or reassignments, so they can stay informed without being responsible for resolving the ticket.
 
 ### Seeing who else has a ticket open
 
@@ -270,22 +270,22 @@ Once a reply is sent, you can't edit or delete it, so the ticket always matches 
 
 You can send files with a reply, just like in Gmail or Outlook. Click **Attach** at the bottom of the box and choose:
 
-- **From your computer** — upload files straight from your computer. They're kept private in your workspace's Files (in the Helpdesk folder) and emailed with your reply.
-- **From Files** — pick files already in your workspace's [Files](media-library.md), including private ones.
+- **From your computer**: upload files straight from your computer. They're kept private in your workspace's Files (in the Helpdesk folder) and emailed with your reply.
+- **From Files**: pick files already in your workspace's [Files](media-library.md), including private ones.
 
 Attached files appear in a row under your message, each with its size. Click the **×** on a file to remove it before sending. When you hit Reply, the files are emailed to the customer as real attachments and appear in the ticket conversation. A reply can even be attachments-only, with no text.
 
 A few things to know:
 
 - Files on one reply are limited to **7 MB in all**. A file that is too large stays in the row and says **Not attached**, with the reason. For bigger files, share a link instead.
-- Once a reply is sent, its attachments can't be removed (the email has already left) — though deleting the file from Files later removes the stored copy.
+- Once a reply is sent, its attachments can't be removed (the email has already left): though deleting the file from Files later removes the stored copy.
 - Attachments start uploading the moment you add them, and each file shows how far it is. **Reply** waits until your files are ready.
 - A reply you did not send stays on its own ticket. Open another ticket, or close this one, and your text and files are there when you come back. Select **Discard** above the box to remove them. A new ticket you did not finish is kept the same way.
 - Your text is kept until you close the browser tab. The browser asks first. A message with files is also saved as a **draft** in the conversation: send, edit (from its **⋮** menu), or discard it there. Only the person who wrote a draft can send or discard it, since it goes out under their name.
 
 ### Ticket files (internal)
 
-The ticket sidebar has a **Files** section for attaching workspace files to the ticket itself — reference material, logs, screenshots for your team. These are internal only and are **never emailed** to the customer. Remove one anytime with the **×** next to it.
+The ticket sidebar has a **Files** section for attaching workspace files to the ticket itself: reference material, logs, screenshots for your team. These are internal only and are **never emailed** to the customer. Remove one anytime with the **×** next to it.
 
 ### Change a ticket's title
 
@@ -332,7 +332,7 @@ When a parent has open children, the box **Close the N child tickets too** appea
 
 ### Linked tasks
 
-If your workspace also has **Tasks**, you can turn a ticket into work for your team. Click **Link** in the ticket, choose **Create a Task**, pick a project, and click **Create** -- the task is named after the ticket and linked to it. Linked tasks show in the ticket just like a task's subtasks: status, project, priority, assignee, and due date, which you can change right there, or tick the circle to complete the task. Click a task's name to open it.
+If your workspace also has **Tasks**, you can turn a ticket into work for your team. Click **Link** in the ticket, choose **Create a Task**, pick a project, and click **Create**; the task is named after the ticket and linked to it. Linked tasks show in the ticket just like a task's subtasks: status, project, priority, assignee, and due date, which you can change right there, or tick the circle to complete the task. Click a task's name to open it.
 
 If the task is there already, click **Link**, choose **Existing Task**, and find it by name. A task belongs to one ticket: the list says when another ticket has it. To undo a link, open the menu on the task's row and choose **Remove Link**. The task itself stays.
 
@@ -340,10 +340,10 @@ Linked tickets show first, and linked tasks under them. The **Link** button work
 
 ### Time on tickets
 
-The ticket sidebar has a **Time Tracked** section with the total at the right, so you can record how long a ticket took -- handy for billing support hours or seeing where your team's time goes.
+The ticket sidebar has a **Time Tracked** section with the total at the right, so you can record how long a ticket took, handy for billing support hours or seeing where your team's time goes.
 
 - Click **+ Log Time**. In the window, enter the hours and the day, optionally a note, tick **Billable** if it should be billed, and click **Log Time**.
-- Or click **Start Timer** and work the ticket. The button shows the running clock. Click it again to stop -- the Log Time window opens with the time filled in for you to save. The timer ends when you log its time or choose **Discard**.
+- Or click **Start Timer** and work the ticket. The button shows the running clock. Click it again to stop; the Log Time window opens with the time filled in for you to save. The timer ends when you log its time or choose **Discard**.
 
 The total counts everybody's time. Under it you see your own entries, and those of the people whose hours you may see, as in the [Time Report](tasks-and-projects.md#time-report). The last three show; **Show All** opens the rest. You can change or delete your own time; workspace admins can also change the entries of others that they see. Ticket time also appears in the [Time Report](tasks-and-projects.md#time-report), under **Reports** in the **Home** menu. The report of your ticket time comes with time tracking, on Helpdesk Growth and Pro: see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). With **Tasks** on, ticket time is its own **Helpdesk tickets** group there, and you can filter the report to tickets only. See [Tasks and projects](tasks-and-projects.md) for more on the timer and the report.
 
@@ -355,9 +355,9 @@ Teams let you organize your support staff into groups based on their specialties
 
 ### Why use teams
 
-- **Route tickets to the right people** -- Assign tickets to a team so the right group sees them
-- **Shared responsibility** -- Any member of a team can pick up tickets assigned to that team
-- **Better organization** -- Filter your inbox by team to see only the tickets relevant to your group
+- **Route tickets to the right people**: Assign tickets to a team so the right group sees them
+- **Shared responsibility**: Any member of a team can pick up tickets assigned to that team
+- **Better organization**: Filter your inbox by team to see only the tickets relevant to your group
 
 ### Creating a team
 
@@ -373,9 +373,9 @@ Once created, you can assign tickets to the team. Any member of that team can vi
 
 Three widgets show a team's work on your workspace dashboard. Add them from **+ Add Widget**, then open the widget's settings and pick a **Team**. The list holds only the teams you can see, and **My team** is the default.
 
-- **Team Workload** -- the open tickets and tasks each teammate has. A product that you may not open, or that your workspace does not use, is left out.
-- **Team Inbox** -- tickets and tasks sent to the team that nobody has taken yet, and the ones you are watching. Each number opens the matching list.
-- **Team Activity** -- the latest ticket and task activity of the team, with a link to the full activity page.
+- **Team Workload**: the open tickets and tasks each teammate has. A product that you may not open, or that your workspace does not use, is left out.
+- **Team Inbox**: tickets and tasks sent to the team that nobody has taken yet, and the ones you are watching. Each number opens the matching list.
+- **Team Activity**: the latest ticket and task activity of the team, with a link to the full activity page.
 
 ---
 
@@ -387,8 +387,8 @@ SLA stands for Service Level Agreement. In the Helpdesk, SLA policies let you se
 
 Each SLA policy defines two types of time targets:
 
-- **Response time** -- How quickly your team should send the first reply to a new ticket. For example, you might set a goal of responding to all Urgent tickets within one hour.
-- **Resolution time** -- How quickly the ticket should be fully resolved. For example, Normal priority tickets might have a resolution target of 24 hours.
+- **Response time**: How quickly your team should send the first reply to a new ticket. For example, you might set a goal of responding to all Urgent tickets within one hour.
+- **Resolution time**: How quickly the ticket should be fully resolved. For example, Normal priority tickets might have a resolution target of 24 hours.
 
 The right side of a ticket shows the time that counts now. Until someone answers, it is **First Answer Due**. After the first answer, it is **Resolution Due**. A time that has passed is red.
 
@@ -402,7 +402,7 @@ The right side of a ticket shows the time that counts now. Until someone answers
 6. Read the line under the times. It shows what your times mean for a ticket that arrives on a Friday afternoon, and it changes as you type.
 7. Click **Save Policy**.
 
-Your workspace starts with a **Default SLA** policy that already gives the most pressing tickets tighter targets -- Urgent tickets are due for a reply in 1 hour and a resolution in 4, and High tickets in 2 hours and 8.
+Your workspace starts with a **Default SLA** policy that already gives the most pressing tickets tighter targets: Urgent tickets are due for a reply in 1 hour and a resolution in 4, and High tickets in 2 hours and 8.
 
 ![The SLA Policies tab with the Default SLA policy and its Edit Targets button](../images/dashboard/helpdesk-settings-sla-policies.png)
 
@@ -421,7 +421,7 @@ SLA targets can be counted in business hours rather than around the clock. This 
 1. Go to the **Business Hours** tab in the Helpdesk settings.
 2. Click **+ Add Schedule**.
 3. Under **Schedule name**, name your schedule (e.g. "Standard support hours").
-4. Under **Time zone**, pick the time zone these hours are in -- the times you enter are read in that zone, wherever your customers happen to be. **Use the workspace time zone** (the default) follows your workspace's timezone, so the hours move with it if you change it.
+4. Under **Time zone**, pick the time zone these hours are in; the times you enter are read in that zone, wherever your customers happen to be. **Use the workspace time zone** (the default) follows your workspace's timezone, so the hours move with it if you change it.
 5. Under **Opening hours**, toggle each day on or off and set the opening and closing times.
 6. Under **Days you're closed**, pick a date, type a name such as Christmas Day, and click **Add**. Each date can be on the list once. A closed day pauses the clock the same way a weekend does.
 7. Save the schedule.
@@ -436,7 +436,7 @@ A schedule cannot be deleted while an SLA policy counts its time with it. Its ro
 
 When you create or edit an SLA policy, turn on **Only count time while we're open** and choose which schedule the policy should follow from the dropdown. Every schedule you create on the Business Hours tab appears in that list.
 
-If you leave **Only count time while we're open** switched off, the SLA clock runs around the clock — overnight, weekends and holidays included.
+If you leave **Only count time while we're open** switched off, the SLA clock runs around the clock, overnight, weekends and holidays included.
 
 > **Tip:** Even if you do not enforce SLAs strictly, setting response time goals gives your team a clear benchmark and helps you spot when tickets are taking too long.
 
@@ -468,7 +468,7 @@ Click the name of a response. It opens beside the list, where you can change it 
 
 ### Using a canned response
 
-When replying to a ticket, open the **Canned Responses** menu at the bottom of the reply box and pick a response. Type in the menu's search box to find one by its name or its shortcut. The response text goes into your reply with any placeholders already filled in from that ticket -- the customer's name, the ticket number, your name -- so what you see is what will be sent. You can still edit it before sending.
+When replying to a ticket, open the **Canned Responses** menu at the bottom of the reply box and pick a response. Type in the menu's search box to find one by its name or its shortcut. The response text goes into your reply with any placeholders already filled in from that ticket: the customer's name, the ticket number, your name, so what you see is what will be sent. You can still edit it before sending.
 
 > **Note:** Picking a canned response replaces whatever is already in the reply box, so choose the response first and add your own words after.
 
@@ -506,20 +506,20 @@ Articles nest under other pages the way pages do. Use a parent page, such as a "
 
 ## Turning a form on your site into a ticket
 
-A form on your website -- a contact form, a support request form, a "get a quote" form -- can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
+A form on your website (a contact form, a support request form, a "get a quote" form) can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
 
 This is set per form, and it is off until you switch it on. Turning it on for your contact form does not affect your newsletter signup.
 
 ![The Routing tab of a form, with the Create a Helpdesk Ticket option ringed below Create a Contact](../images/dashboard/form-workspace-routing.png)
 
 1. In the site menu, open **Forms** and click **Forms**.
-2. Open the form you want (or click **+ New Form** and then **Create Draft** -- the Routing tab only appears once a form has been created).
+2. Open the form you want (or click **+ New Form** and then **Create Draft**; the Routing tab only appears once a form has been created).
 3. Open the **Routing** tab.
 4. Switch on **Create a Helpdesk Ticket**.
 5. Two more options appear: **Assign to Team**, so the ticket lands with the right group, and **Priority**, which sets how urgently it starts. Leaving both alone sends it to your default queue at normal priority.
 6. Click **Publish Changes** (**Publish** on a form that is not live yet).
 
-Seeing **Assign to Team** and **Priority** after the save is your confirmation -- those two only show while the switch is on.
+Seeing **Assign to Team** and **Priority** after the save is your confirmation; those two only show while the switch is on.
 
 **The ticket shows its form.** In the ticket's sidebar, the form's name stands under **Channel**. Click it to open the form. Tickets that came in before December 2026 show the name without a link.
 
@@ -698,9 +698,9 @@ The sidebar then shows the rating as **Satisfaction**, for example 4/5, with the
 
 The **Customer Satisfaction (CSAT)** widget adds up every rating on tickets closed in the period you choose. Add it to your workspace dashboard with **+ Add Widget**, then pick the period (the last 7, 14, 30 or 90 days) with the calendar icon at the top of the widget. Open its settings to choose what it shows:
 
-- **Score and responses** -- the average rating out of 5, how many customers rated, and the share who gave 4 or 5 stars, each next to the same figure for the period before.
-- **Score trend** -- a line of the average rating for each day.
-- **Ratings by stars** -- how many ratings each star level got.
+- **Score and responses**: the average rating out of 5, how many customers rated, and the share who gave 4 or 5 stars, each next to the same figure for the period before.
+- **Score trend**: a line of the average rating for each day.
+- **Ratings by stars**: how many ratings each star level got.
 
 With no ratings in the period, the widget says so instead of showing a score.
 
@@ -710,8 +710,8 @@ With no ratings in the period, the widget says so instead of showing a score.
 
 Three Helpdesk widgets give you reports. Add any of them from **+ Add Widget** on your workspace dashboard or your Helpdesk Overview, and use the calendar icon at the top of the widget to choose the period.
 
-- **Ticket Volume** -- tickets opened and resolved each day, with the totals next to the period before. Choose **Split tickets by** to see the same tickets by channel, priority or team.
-- **Response & Resolution Times** -- the average time to a first reply, the average time to close a ticket, and, when your plan has SLA policies, the share of tickets that met their SLA. Tick only the figures you want.
-- **Customer Satisfaction (CSAT)** -- described above.
+- **Ticket Volume**: tickets opened and resolved each day, with the totals next to the period before. Choose **Split tickets by** to see the same tickets by channel, priority or team.
+- **Response & Resolution Times**: the average time to a first reply, the average time to close a ticket, and, when your plan has SLA policies, the share of tickets that met their SLA. Tick only the figures you want.
+- **Customer Satisfaction (CSAT)**: described above.
 
 A figure shows a dash when no ticket in the period has the data yet, for example no reply sent. These widgets only appear if your workspace has the Helpdesk and you can view tickets.

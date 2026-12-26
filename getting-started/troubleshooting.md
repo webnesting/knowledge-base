@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-25 3:57pm
+**Last verified:** 2026-12-26 2:36pm
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -22,7 +22,7 @@ If you are having trouble signing in to your WebNesting dashboard, try these ste
 When you first create your account, WebNesting sends a verification email. If you have not verified your account yet, you will not be able to log in.
 
 1. Check your email inbox for a verification message from WebNesting.
-2. If you do not see it, check your spam or junk folder -- it sometimes ends up there.
+2. If you do not see it, check your spam or junk folder; it sometimes ends up there.
 3. Click the verification link in the email.
 4. Try logging in again.
 
@@ -162,7 +162,7 @@ The builder's responsive preview is the best way to catch mobile issues before t
 
 ## Can't find a module or feature
 
-You are looking for a feature -- like a blog, events calendar, or online store -- but it does not appear in your dashboard.
+You are looking for a feature, like a blog, events calendar, or online store, but it does not appear in your dashboard.
 
 ### Module not enabled
 
@@ -170,13 +170,14 @@ Many features in WebNesting are provided by modules that you need to turn on.
 
 1. Open your site menu, open **Site Settings**, and select **Modules**.
 2. Browse the list of available modules.
-3. Find the one you need and select **Turn on**, then **Enable**.
-4. Once enabled, the module's item will appear in your site menu, and its blocks will become available in the builder.
+3. Pick the one you need, select **Review Changes** and confirm.
+4. Once enabled, the module's item will appear in your site menu, and its components become available in the builder.
+
 For more details, see [Modules and features](../dashboard/modules-and-features.md).
 
 ### Feature requires a different module
 
-Some features are part of a specific module. For example, product listings require the Store module, and blog posts require the Article module.
+Some features are part of a specific module. For example, product listings require the Store module, and blog posts require the Articles module.
 
 1. If you are not sure which module provides the feature you need, browse the **Modules** section and read the description of each one.
 2. Enable the module that matches the feature you are looking for.
@@ -194,7 +195,7 @@ When you update your domain's DNS records, the changes can take time to spread a
 
 1. After making DNS changes, wait up to 48 hours for full propagation.
 2. During this time, your site may work on some networks but not others.
-3. Be patient -- this is a one-time wait. Once DNS propagation is complete, your domain will work reliably.
+3. Be patient: this is a one-time wait. Once DNS propagation is complete, your domain will work reliably.
 
 ### DNS records may be incorrect
 
@@ -203,7 +204,7 @@ If your domain is still not working after 48 hours, double-check that your DNS r
 1. Log in to your domain registrar (the company where you purchased your domain).
 2. Open the **Domains** screen of your site. It lists the records to add.
 3. Compare each record at your registrar with that list. The type, name and value must match exactly.
-4. Save any corrections. Select **Check now** on the **Domains** screen, then allow time for the changes to take effect.
+4. Save any corrections. Select **Check Now** on the **Domains** screen, then allow time for the changes to take effect.
 
 Step-by-step guides: [Connect a domain from another registrar](connect-a-domain-from-another-registrar.md), with a guide for GoDaddy, Namecheap, Cloudflare, Squarespace Domains, IONOS and Porkbun.
 
@@ -322,10 +323,10 @@ If you have tried the steps in this guide and are still stuck, our support team 
 
 When reaching out, the more information you provide, the faster we can help.
 
-1. **Your site URL** -- so we can look at your specific site.
-2. **A description of the issue** -- what is happening and what you expected to happen.
-3. **Screenshots** -- a picture is worth a thousand words. Capture what you see on your screen.
-4. **Steps you have already tried** -- let us know what you have done so far so we do not repeat the same troubleshooting.
+1. **Your site URL**: so we can look at your specific site.
+2. **A description of the issue**: what is happening and what you expected to happen.
+3. **Screenshots**: a picture is worth a thousand words. Capture what you see on your screen.
+4. **Steps you have already tried**: let us know what you have done so far so we do not repeat the same troubleshooting.
 
 ### How to reach us
 

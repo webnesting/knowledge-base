@@ -1,6 +1,6 @@
 # Site checks
 
-**Last verified:** 2026-12-26 8:42am
+**Last verified:** 2026-12-26 2:36pm
 
 Site checks look at a page each time you save it. They find problems that hurt visitors or search ranking, such as a missing page title or a picture with no description. You choose how strict they are. At one end they say nothing. At the other they hold back a page that has a problem.
 

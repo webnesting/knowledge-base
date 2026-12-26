@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-25 12:22pm
+**Last verified:** 2026-12-26 2:36pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -24,7 +24,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 2. Click **+ Invite Member**.
 3. Enter the person's email address. If you leave the box with a typo, such as a missing @, a note appears under it and goes away once the address is right.
 4. Optionally, pick one or more roles. Each role card explains what it lets the person do, and you can change roles later from their member page.
-5. Optionally, add a personal message -- it goes out in the invitation email, in your words.
+5. Optionally, add a personal message: it goes out in the invitation email, in your words.
 6. Click **Send Invitation**.
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
@@ -67,7 +67,7 @@ Roles determine what a team member can do on your site. Each role comes with a s
 
 ### Workspace owner
 
-The workspace owner has full, unrestricted access to everything. This is the person who created the workspace. Owner access cannot be limited or revoked, and the owner does not need a role assigned -- full access is always granted automatically.
+The workspace owner has full, unrestricted access to everything. This is the person who created the workspace. Owner access cannot be limited or revoked, and the owner does not need a role assigned; full access is always granted automatically.
 
 What the owner can do:
 - Access all content, settings, and features
@@ -80,9 +80,9 @@ What the owner can do:
 
 Every workspace starts with three built-in roles. They are in the **Built-in roles** box on the **Roles** tab of the **Members & Permissions** page.
 
-- **Admin** -- Full access to the workspace and every site within it.
-- **Member** -- Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
-- **Viewer** -- Can look at all content, but change nothing.
+- **Admin**: Full access to the workspace and every site within it.
+- **Member**: Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
+- **Viewer**: Can look at all content, but change nothing.
 
 ### Executives
 
@@ -141,11 +141,11 @@ Each row on a role's page is one area, such as Pages, Articles or Files. Each ro
 
 To set a right by itself, click the name of the row. Its five checkboxes open:
 
-- **Browse** -- see the list of items, such as all pages on your site. For website content, the list shows the name, the web address and the status of each item. The other details need **Read**.
-- **Read** -- open one item and read it.
-- **Edit** -- change an item that exists.
-- **Add** -- make a new item, such as a new blog post.
-- **Delete** -- remove an item, such as an uploaded file.
+- **Browse**: see the list of items, such as all pages on your site. For website content, the list shows the name, the web address and the status of each item. The other details need **Read**.
+- **Read**: open one item and read it.
+- **Edit**: change an item that exists.
+- **Add**: make a new item, such as a new blog post.
+- **Delete**: remove an item, such as an uploaded file.
 
 A row with another mix than the four choices says **Custom**.
 
@@ -187,7 +187,7 @@ After you invite someone to your site, you can assign them one or more roles:
 4. The **Assign Roles** window lists all available roles. Check the roles you want to assign to this person.
 5. Click **Save**.
 
-A team member can have multiple roles. Their permissions are combined -- they get all the permissions from every role assigned to them.
+A team member can have multiple roles. Their permissions are combined: they get all the permissions from every role assigned to them.
 
 > **Tip:** If you do not pick a role when you invite someone, they get the **Member** role. You can change this at any time.
 
@@ -197,15 +197,15 @@ A team member can have multiple roles. Their permissions are combined -- they ge
 
 Separately from the roles you create, every workspace member has one of three membership levels:
 
-- **Owner** — The person who created the workspace. Has full, unrestricted access to everything. Cannot be removed or restricted.
-- **Admin** — Can manage workspace settings and most features. Access can be customized with permission roles.
-- **Member** — Standard team member. Access is controlled entirely by their assigned permission roles.
+- **Owner**: The person who created the workspace. Has full, unrestricted access to everything. Cannot be removed or restricted.
+- **Admin**: Can manage workspace settings and most features. Access can be customized with permission roles.
+- **Member**: Standard team member. Access is controlled entirely by their assigned permission roles.
 
 ### Accepting or declining invitations
 
 When you receive a workspace invitation:
 - Click **Accept Invitation** in the email. The page says which workspace invites you.
-- **New to WebNesting?** The link opens account creation with your email already filled in — the invitation is tied to that address, so leave it as it is. Enter your name and a password, then confirm your email from the message we send you. Once it's confirmed, you're in the workspace with the roles assigned to you.
+- **New to WebNesting?** The link opens account creation with your email already filled in; the invitation is tied to that address, so leave it as it is. Enter your name and a password, then confirm your email from the message we send you. Once it's confirmed, you're in the workspace with the roles assigned to you.
 - **Already have an account?** The page says **Join** and the name of the workspace. Select **Sign In** there. The invitation is waiting on your account page and in your workspaces list, where you can **Accept** or **Decline**.
 - If you decline, the invitation is removed and you will not have access.
 - **The link no longer works?** An invitation ends after 7 days, after you used it, or when somebody takes it back. The page then says that it ended. Ask the person who invited you to send it again.
@@ -225,8 +225,8 @@ Workspace owners and admins can see all pending invitations on the **Members** t
 
 Permissions can be set at two levels:
 
-- **Workspace-wide** — Applies across all sites in your workspace (default)
-- **Per-site** — Applies only to a specific site
+- **Workspace-wide**: Applies across all sites in your workspace (default)
+- **Per-site**: Applies only to a specific site
 
 When editing permissions for a role, use the list at the top right to switch between workspace-wide permissions and site-specific permissions. Workspace-wide, the rows stand in the boxes **Workspace**, **Workspace modules** and **Workspace data**. A product needs at least **View** in each box. A row that is on names the rows that are still missing. For one site, the boxes are **Admin sections**, **Content modules**, **Builder access** and **Reports**. This is useful when you want a team member to have full access to one site but limited access to another.
 
@@ -239,7 +239,7 @@ When the site you pick has micro sites, a **Where this role can work** list show
 1. Pick the site in the list at the top right.
 2. Open **Where this role can work**.
 3. Pick **Main site**, the micro sites the role may work in, or both.
-4. Select **Save**.
+4. Select **Save Permissions**.
 
 A role with every place picked has no limit, and every role starts that way. Save needs at least one place picked. To stop a role working on the site, set its permissions on that site to **None**.
 
@@ -295,19 +295,19 @@ Sometimes you need to give a specific person different access than their role al
 
 The page looks like the page of a role. Each row has one switch with five choices:
 
-- **Inherit** — The person has what their roles give them. Every row starts here.
-- **None** — The person does not see it at all, even if their roles include it.
-- **View** — The person can look at it, but change nothing.
-- **Edit** — The person can look, change and add, but not delete.
-- **Full** — The person can do everything, also delete.
+- **Inherit**: The person has what their roles give them. Every row starts here.
+- **None**: The person does not see it at all, even if their roles include it.
+- **View**: The person can look at it, but change nothing.
+- **Edit**: The person can look, change and add, but not delete.
+- **Full**: The person can do everything, also delete.
 
 Every choice except **Inherit** counts for this person, whatever their roles say.
 
 To set each right by itself, select the name of the row. It opens **Browse**, **Read**, **Edit**, **Add** and **Delete**, and each one has three choices:
 
-- **Inherit** — Use what their roles say.
-- **Allow** — The person can do it, even if their roles do not include it.
-- **Deny** — The person cannot do it, even if their roles include it.
+- **Inherit**: Use what their roles say.
+- **Allow**: The person can do it, even if their roles do not include it.
+- **Deny**: The person cannot do it, even if their roles include it.
 
 A row with a mix that the switch has no word for shows **Custom**.
 
@@ -332,7 +332,7 @@ Billing permission also decides who can agree to a charge. A member without it c
 
 ## Roles also control AI assistants
 
-If someone on your team connects an AI assistant to your workspace, it signs in as **them** and works with **their** permissions -- never its own. It can only do what that person can do.
+If someone on your team connects an AI assistant to your workspace, it signs in as **them** and works with **their** permissions, never its own. It can only do what that person can do.
 
 So the role you give someone is also the limit on what their AI assistant can reach. A support role that covers Helpdesk and nothing else gives their assistant exactly that much, and nothing more.
 
@@ -344,16 +344,16 @@ It also means your changes take effect straight away. If you take a permission a
 
 ## Organizing teams
 
-Teams group teammates so work can be routed to the right people — a ticket or task assigned to a team shows up for everyone in it. Teams can sit inside other teams (for example, **Frontend** and **Backend** inside **Engineering**). Manage them from **Settings > Teams** in your workspace sidebar.
+Teams group teammates so work can be routed to the right people: a ticket or task assigned to a team shows up for everyone in it. Teams can sit inside other teams (for example, **Frontend** and **Backend** inside **Engineering**). Manage them from **Settings > Teams** in your workspace sidebar.
 
 ![The Teams page with a list of teams, their member counts and a menu on each row](../images/dashboard/team-and-permissions-teams.png)
 
-- **Add a team** — click **+ Add Team**. To add one inside an existing team, open that team's **⋮** menu and choose **Add Sub-Team**.
-- **See the sub-teams** — a team with teams inside it has a small button with their number after its name. Click it to open or close them.
-- **Put teams in order** — drag a team by its grip (**⋮⋮** on the left of the row) up or down. The order you set is the order teams appear everywhere.
-- **Move a team inside another** — drag it to the right to place it inside the team above it, or to the left to move it back out.
+- **Add a team**: click **+ Add Team**. To add one inside an existing team, open that team's **⋮** menu and choose **Add Sub-Team**.
+- **See the sub-teams**: a team with teams inside it has a small button with their number after its name. Click it to open or close them.
+- **Put teams in order**: drag a team by its grip (**⋮⋮** on the left of the row) up or down. The order you set is the order teams appear everywhere.
+- **Move a team inside another**: drag it to the right to place it inside the team above it, or to the left to move it back out.
 - **Prefer not to drag?** **Move Up** and **Move Down** in a team's **⋮** menu move it one place. On a keyboard, go to the grip and press the arrow keys: up and down change the place, right and left move the team inside another one or back out.
-- **From a team's own page** — open a team and change its **Parent team**, then click **Save Changes**.
+- **From a team's own page**: open a team and change its **Parent team**, then click **Save Changes**.
 
 Every change saves right away. A team can't be placed inside itself or one of its own sub-teams.
 
@@ -415,9 +415,9 @@ Here are some best practices for keeping your site safe when working with a team
 
 - **Review your team regularly.** Check your team member list from time to time. Remove access for anyone who no longer needs it, such as former employees or contractors whose projects are complete.
 
-- **Be careful with Delete permissions.** Deleting content is permanent. Only give Delete permissions to team members you trust to make those decisions.
+- **Be careful with Delete permissions.** Deleted content goes to the trash for 30 days, and some things cannot be brought back. Only give Delete permissions to team members you trust to make those decisions.
 
-- **Remove access promptly.** When someone leaves your team, revoke their access right away. Do not wait until later. This also covers any AI assistant they had connected -- removing the person is what revokes it. They also leave all their teams. If you invite them again later, add them to their teams again, and choose them as head again if they should be one.
+- **Remove access promptly.** When someone leaves your team, revoke their access right away. Do not wait until later. This also covers any AI assistant they had connected; removing the person is what revokes it. They also leave all their teams. If you invite them again later, add them to their teams again, and choose them as head again if they should be one.
 
 - **Use workspace-level roles for multi-site teams.** If your team works across multiple sites, set permissions at the workspace level so you only need to manage access in one place.
 

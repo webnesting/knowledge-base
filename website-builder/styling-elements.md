@@ -1,19 +1,19 @@
 # Styling elements
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
-Every element on your page -- text, images, buttons, sections -- can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
+Every element on your page (text, images, buttons, sections) can be customized to look exactly the way you want. This guide walks you through the styling tools in WebNesting's Website Builder.
 
 ---
 
 ## What is the Styles panel?
 
-The **Styles** panel is the **Styles** panel, opened from the icon rail on the right side of the builder. It controls how things look -- colors, spacing, size, shadows, and more.
+You open the **Styles** panel from the icon rail on the right side of the builder. It controls how things look: colors, spacing, size, shadows, and more.
 
 The top of the **Styles** panel has two tabs. Both change the same styles, so you can switch between them at any time:
 
-- **Visual** -- every setting, in sections you can expand, such as Typography, Spacing, Border and Motion. The settings most people need also have one-tap choices from your theme. You do not need to know CSS. See [Choices From Your Theme](#choices-from-your-theme).
-- **CSS** -- the element's CSS, as rules you can type in. It takes any CSS. See [The CSS Tab: Any CSS for One Element](#the-css-tab-any-css-for-one-element).
+- **Visual**: every setting, in sections you can expand, such as Typography, Spacing, Border and Motion. The settings most people need also have one-tap choices from your theme. You do not need to know CSS. See [Choices From Your Theme](#choices-from-your-theme).
+- **CSS**: the element's CSS, as rules you can type in. It takes any CSS. See [The CSS Tab: Any CSS for One Element](#the-css-tab-any-css-for-one-element).
 
 A style you set in one tab shows in the other. In a website's builder, the **Site stylesheet** button (the page icon) beside the tabs holds your own CSS for the whole site, a layout or a page. See [Your Own CSS](#your-own-css).
 
@@ -65,10 +65,10 @@ The choices show in a website's builder. The email builder has none, because man
 
 **Space inside**, **Space around** and **Hover lift** also have a label next to their name:
 
-- **Theme default** -- nothing is set here. The element looks the way your theme makes it.
-- **Same as Default** -- on the **Hover**, **Focus** or **Pressed** look, nothing is set for that look, so it uses the **Default** look's choice.
-- **From** and a screen size, such as **From Base** (Base means all screen sizes) -- the value is set for another screen size and applies at the size you are viewing too.
-- **Custom** -- the value is not one of the choices, for example spacing that is different on each side. It is kept as written. Pick a choice to replace it.
+- **Theme default**: nothing is set here. The element looks the way your theme makes it.
+- **Same as Default**: on the **Hover**, **Focus** or **Pressed** look, nothing is set for that look, so it uses the **Default** look's choice.
+- **From** and a screen size, such as **From Base** (Base means all screen sizes): the value is set for another screen size and applies at the size you are viewing too.
+- **Custom**: the value is not one of the choices, for example spacing that is different on each side. It is kept as written. Pick a choice to replace it.
 
 When a setting shows a value from your theme, it says so. For example, a size picked from the choices is named "Large text" with "from your theme" after it, a shadow reads "Soft shadow · from your theme", and the spacing diagram shows the step number.
 
@@ -203,16 +203,16 @@ An element can look different while a visitor points at it, while it has focus, 
 
 The four looks:
 
-- **Default** — how it looks most of the time.
-- **Hover** — while the pointer is over it.
-- **Focus** — while it has focus: a field someone types in, or a link or button reached with the keyboard.
-- **Pressed** — while it is clicked or tapped.
+- **Default**: how it looks most of the time.
+- **Hover**: while the pointer is over it.
+- **Focus**: while it has focus: a field someone types in, or a link or button reached with the keyboard.
+- **Pressed**: while it is clicked or tapped.
 
 While a look other than **Default** is on, a line under the element's toolbar reads, for example, "Showing the Hover look". It tells you the page shows a look you picked, not a change to the page. It goes when you click **Default** or select another element.
 
 A dot on a look means it already has styles. When you select another element, the **Styles** panel goes back to **Default**. When you change the screen size, it stays on the look you picked, so you can style a hover look for phones only.
 
-A change to spacing, size, display or text size can move the rest of the page when the look changes. The **Styles** panel says so under those settings: "Changes the layout on hover — the page can jump."
+A change to spacing, size, display or text size can move the rest of the page when the look changes. The **Styles** panel says so under those settings: "Changes the layout on hover, so the page can jump."
 
 While a look other than **Default** is on, two shortcuts show under the row:
 
@@ -252,7 +252,7 @@ Pick a theme color instead of a color code. When you change the theme's colors l
 
 ### Color contrast
 
-When choosing text colors, make sure your text is easy to read against its background. Dark text on a light background or light text on a dark background works best. Avoid putting light gray text on a white background, for example -- your visitors will struggle to read it.
+When choosing text colors, make sure your text is easy to read against its background. Dark text on a light background or light text on a dark background works best. Avoid putting light gray text on a white background, for example; your visitors will struggle to read it.
 
 > **Tip:** If your text seems hard to read, try increasing the contrast. Use very dark colors (close to black) on light backgrounds, or very light colors (close to white) on dark backgrounds.
 
@@ -295,15 +295,15 @@ Choose **Color** under **Add a layer**. A color layer covers every layer below i
 
 Each image or gradient layer has its own settings:
 
-- **Size** -- **Auto**, **Cover** (fill the element), **Contain** (show all of it), or a size you type, such as `200px` or `50% auto`.
-- **Position** -- Drag the dot in the square pad, or pick one of the nine spots beside it, such as **Top right**.
-- **Repeat** -- **Repeat**, **Across**, **Down** or **Once**.
+- **Size**: **Auto**, **Cover** (fill the element), **Contain** (show all of it), or a size you type, such as `200px` or `50% auto`.
+- **Position**: Drag the dot in the square pad, or pick one of the nine spots beside it, such as **Top right**.
+- **Repeat**: **Repeat**, **Across**, **Down** or **Once**.
 
 Under **More layer options**:
 
-- **Scrolling** -- **Scroll** moves with the element, **Fixed** stays still while the page scrolls, and **Local** scrolls with the element's own content.
-- **Starts at** and **Painted to** -- Whether the layer starts at, and is painted up to, the element's **Border**, **Padding** or **Content**. **Painted to: Text** shows the layer only through the element's text.
-- **Blend** -- How the layer mixes with the layers below it, such as **Multiply** or **Screen**.
+- **Scrolling**: **Scroll** moves with the element, **Fixed** stays still while the page scrolls, and **Local** scrolls with the element's own content.
+- **Starts at** and **Painted to**: Whether the layer starts at, and is painted up to, the element's **Border**, **Padding** or **Content**. **Painted to: Text** shows the layer only through the element's text.
+- **Blend**: How the layer mixes with the layers below it, such as **Multiply** or **Screen**.
 
 ### Working with several layers
 
@@ -374,7 +374,7 @@ Spacing controls how much room an element has around and inside it. Think of it 
 
 ### Two types of spacing
 
-- **Padding** is the space *inside* an element, between its edge and its content. Imagine the cushioning inside a picture frame -- it pushes the content away from the border.
+- **Padding** is the space *inside* an element, between its edge and its content. Imagine the cushioning inside a picture frame: it pushes the content away from the border.
 - **Margin** is the space *outside* an element, between it and the things around it. Imagine the gap between two picture frames hanging on a wall.
 
 ### How to adjust spacing
@@ -412,8 +412,8 @@ Size controls how wide and tall an element is.
 
 ### Understanding units
 
-- **Pixels (px)** -- An exact, fixed size. Use pixels when you want something to be a specific size no matter what. For example, "200px" will always be 200 pixels wide.
-- **Percent (%)** -- A size relative to the parent container. If you set something to "50%", it will take up half of its parent's width. Great for flexible, responsive layouts.
+- **Pixels (px)**: An exact, fixed size. Use pixels when you want something to be a specific size no matter what. For example, "200px" will always be 200 pixels wide.
+- **Percent (%)**: A size relative to the parent container. If you set something to "50%", it will take up half of its parent's width. Great for flexible, responsive layouts.
 - **rem** and **em**: a size that grows with the text size. **rem** follows the page's base text size. **em** follows the text size of the element itself.
 - **vw** and **dvw**: a share of the screen's width. **100vw** is the full width of the screen.
 - **Auto**: the browser picks the size from the content. This is often the default and works well in most cases. Pick it with the **Keyword values** button next to the unit.
@@ -570,12 +570,12 @@ Shadows add depth to your elements, making them look like they are lifted off th
 2. In the **Styles** panel, find the **Box Shadow** section (or **Text Shadow** for the shadow behind text).
 3. Click **Add Box Shadow**. The new shadow appears as a row in the list, and its settings open below the list.
 4. Adjust the shadow settings:
-   - **The square pad** -- Drag the dot to move the shadow. You can also click the pad and use the arrow keys; hold Shift to move 10 at a time.
-   - **X** and **Y** -- How far the shadow moves left or right, and up or down.
-   - **Blur** -- How soft or sharp the shadow edges are. Higher blur makes a softer shadow.
-   - **Spread** -- How large the shadow is overall.
-   - **Side** -- **Outset** puts the shadow outside the element; **Inset** puts it inside.
-   - **Color** -- The color of the shadow (usually a semi-transparent black or gray).
+   - **The square pad**: Drag the dot to move the shadow. You can also click the pad and use the arrow keys; hold Shift to move 10 at a time.
+   - **X** and **Y**: How far the shadow moves left or right, and up or down.
+   - **Blur**: How soft or sharp the shadow edges are. Higher blur makes a softer shadow.
+   - **Spread**: How large the shadow is overall.
+   - **Side**: **Outset** puts the shadow outside the element; **Inset** puts it inside.
+   - **Color**: The color of the shadow (usually a semi-transparent black or gray).
 
 ### Working with several shadows
 
@@ -607,19 +607,19 @@ The Display and Layout controls determine how an element arranges the items insi
 
 In the **Styles** panel, the **Layout** section shows display buttons:
 
-- **Block** -- The element takes up the full width available and stacks on top of the next element. This is the default behavior for most elements.
-- **Flex** -- Items inside the element can be arranged side by side or with flexible spacing. Great for navigation bars, card rows, and any horizontal layout.
-- **Grid** -- Items inside the element are arranged in a structured grid of rows and columns. Perfect for image galleries, feature grids, and evenly spaced layouts.
-- **None** -- Hides the element completely.
+- **Block**: The element takes up the full width available and stacks on top of the next element. This is the default behavior for most elements.
+- **Flex**: Items inside the element can be arranged side by side or with flexible spacing. Great for navigation bars, card rows, and any horizontal layout.
+- **Grid**: Items inside the element are arranged in a structured grid of rows and columns. Perfect for image galleries, feature grids, and evenly spaced layouts.
+- **None**: Hides the element completely.
 
 ### Using flex layout
 
 When you choose Flex, a gear icon appears. Click it to open additional layout options:
 
-1. **Direction** -- Choose whether items flow left-to-right (row) or top-to-bottom (column).
-2. **Wrap** -- Choose whether items wrap to the next line when they run out of space, or if they squeeze together.
-3. **Justify** -- Controls how items are spread out along the main direction (start, center, end, space between, etc.).
-4. **Align** -- Controls how items line up in the other direction (top, center, bottom, stretch).
+1. **Direction**: Choose whether items flow left-to-right (row) or top-to-bottom (column).
+2. **Wrap**: Choose whether items wrap to the next line when they run out of space, or if they squeeze together.
+3. **Justify**: Controls how items are spread out along the main direction (start, center, end, space between, etc.).
+4. **Align**: Controls how items line up in the other direction (top, center, bottom, stretch).
 
 ### Using grid layout
 
@@ -631,7 +631,7 @@ When you choose Grid, a gear icon appears with grid-specific options:
 
 ### Gap (spacing between items)
 
-When using Flex or Grid, you can set the **Gap** -- the space between each item. This is different from margin because it only adds space between items, not around the outside.
+When using Flex or Grid, you can set the **Gap**: the space between each item. This is different from margin because it only adds space between items, not around the outside.
 
 1. Find the **Gap** control in the Layout section.
 2. Drag the slider or type a number.
@@ -696,7 +696,7 @@ If you have made changes and want to start fresh, you can clear individual style
 2. In the popover that appears, look for preset buttons.
 3. Click the **0px** preset to remove spacing, or use the clear button to reset the value entirely.
 
-> **Tip:** Clearing a style does not delete the element -- it just removes your customization, letting the default or theme style show through.
+> **Tip:** Clearing a style does not delete the element; it just removes your customization, letting the default or theme style show through.
 
 ---
 
@@ -837,9 +837,9 @@ The **Styles** panel can do most things with its controls. For anything it canno
 
 Pick where the CSS applies with the switch at the top:
 
-- **Whole site** -- every page of your site.
-- **This layout** -- every page that uses the same layout as the page you are editing. The line under the switch names the layout and counts its pages. If you delete a layout, its CSS and that CSS's history are deleted with it.
-- **This page** -- only the page you are editing.
+- **Whole site**: every page of your site.
+- **This layout**: every page that uses the same layout as the page you are editing. The line under the switch names the layout and counts its pages. If you delete a layout, its CSS and that CSS's history are deleted with it.
+- **This page**: only the page you are editing.
 
 Your CSS comes after the **Styles** panel's own styles: first the whole site's, then the layout's, then the page's. So when two rules match the same element equally, the later one wins.
 
@@ -859,9 +859,9 @@ What you type saves as a draft by itself. Visitors do not see it until you publi
 
 CSS that can load or run code is removed when it saves. This keeps your site safe. Under the editor, a list with a warning sign names each part removed and why. For example:
 
-- `@import` -- it loads another style sheet from outside this field.
-- `</style>` -- it would end the style sheet early and let what follows run as page code.
-- `expression(`, `behavior:` and `-moz-binding:` -- they run script in old browsers.
+- `@import`: it loads another style sheet from outside this field.
+- `</style>`: it would end the style sheet early and let what follows run as page code.
+- `expression(`, `behavior:` and `-moz-binding:`: they run script in old browsers.
 - A `url(` that points somewhere other than a web address or an image.
 
 Everything else stays exactly as you typed it.
@@ -882,7 +882,7 @@ When your site or the page also loads code from other services, a line under the
 
 ## Breakpoint indicators
 
-Some properties in the **Styles** panel show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). You will learn more about this in the Responsive Design guide.
+Some properties in the **Styles** panel show small colored dots or badges. These tell you that the property has different values set for different screen sizes (desktop, tablet, mobile). See [Responsive design](responsive-design.md).
 
 ---
 

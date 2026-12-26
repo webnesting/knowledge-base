@@ -1,8 +1,8 @@
 # Modules and features
 
-**Last verified:** 2026-12-26 10:15am
+**Last verified:** 2026-12-26 2:36pm
 
-Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
+Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone: each one adds new abilities to your site.
 
 Your site starts with the basics: pages, media uploads, and user management. When you need more, you enable a module, and new tools appear in your dashboard right away.
 
@@ -345,19 +345,19 @@ The notice goes away when a message gets through.
 
 **Contacts who were deleted.** When a person you deleted writes in again, the same contact comes back. It keeps every opt-out it had, and it is not made subscribed again.
 
-> **Tip:** When both Forms and Email Marketing are enabled, form submissions automatically flow into your marketing contacts. This is one of the easiest ways to grow your email list.
+> **Tip:** With Forms and Email Marketing both on, a form that has **Create a Contact** switched on adds each person to your contacts. This is one of the easiest ways to grow your email list.
 
 ### API access (workspace product)
 
 **Monthly cost:** Free, or $19, $49 or $129 a month by the requests and data you need
 
-API Access is a **workspace product**, not a site module -- you enable it once at the workspace level and it covers every site in the workspace. It gives you access tokens for the REST API, so your own code and other systems can read and write your content programmatically.
+API Access is a **workspace product**, not a site module; you enable it once at the workspace level and it covers every site in the workspace. It gives you access tokens for the REST API, so your own code and other systems can read and write your content programmatically.
 
 What you can do with it:
 
-- **Read content** -- Pull pages, articles, products, events, and other content from your sites into external applications.
-- **Write content** -- Create or update content from external tools, such as syncing product information from an inventory system.
-- **Integrate with other platforms** -- Connect WebNesting to CRM systems, marketing tools, custom mobile apps, or other business software.
+- **Read content**: Pull pages, articles, products, events, and other content from your sites into external applications.
+- **Write content**: Create or update content from external tools, such as syncing product information from an inventory system.
+- **Integrate with other platforms**: Connect WebNesting to CRM systems, marketing tools, custom mobile apps, or other business software.
 
 A token works on the sites you choose when you make it. It acts as the person who made it, so it can do only what that person's role allows on those sites.
 
@@ -385,12 +385,12 @@ Accounts let visitors create an account on your site and sign in. It is off unti
 
 What you get when you turn it on:
 - Starter pages created for you with the forms already on them: **Login**, **Register**, **Forgot Password**, **Reset Password**, **Account** (security settings and leaving the site), and **Sign-in Code** (for two-factor sign-in)
-- Every one of those forms is a **website builder component**, so you can move it to any page you like, rename the pages, and redesign everything — sign-in redirects and the links in confirmation emails follow your pages automatically. The sign-up form includes an email opt-in checkbox for your marketing
+- Every one of those forms is a **website builder component**, so you can move it to any page you like, rename the pages, and redesign everything: sign-in redirects and the links in confirmation emails follow your pages automatically. The sign-up form includes an email opt-in checkbox for your marketing
 - The option to restrict any page to signed-in visitors only
 - Everyone who signs up appears in your **Contacts**, alongside the people who fill in your forms
 
 A few things worth knowing:
-- **One account works across all your websites.** If you run several sites in the same workspace, a person signs up once and uses the same password everywhere -- but they still have to confirm by email before they can sign in to each additional site, so one site's audience never quietly becomes another's.
+- **One account works across all your websites.** If you run several sites in the same workspace, a person signs up once and uses the same password everywhere, but they still have to confirm by email before they can sign in to each additional site, so one site's audience never quietly becomes another's.
 - **Sign-ups cost nothing.** People who sign up are contacts, and contacts are unlimited on every plan.
 - **Turning it off leaves your pages alone.** Your Login and Register pages stay exactly as you designed them; visitors just can't sign in any more. Nobody is removed from your contacts.
 - **It stays on while a member pays.** If members pay you for a [membership](memberships.md#turn-off-memberships), stop their payments first. The window lists them.
@@ -403,7 +403,7 @@ When you turn on a module, a few things happen right away:
 
 1. **New menu items appear.** You will see new items in your site menu for managing the module's content.
 2. **New page types become available.** In the website builder, you can create pages that use the module's features (like product pages or blog post pages).
-3. **The module takes its slots.** A module uses 1 slot and a store uses 4. If your plan has the slots free, nothing is charged. If it does not, **Settings** > **Products** shows the price of the extra slots before you confirm.
+3. **The module takes its slots.** Most modules use 1 slot. Bookings uses 2, and Courses and a store use 4 each. If your plan has the slots free, nothing is charged. If it does not, add slots in **Settings** > **Products**. It shows the price before you confirm.
 
 There is no setup process or waiting time. Modules are ready to use the instant you enable them.
 

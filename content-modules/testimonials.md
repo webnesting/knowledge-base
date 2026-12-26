@@ -8,12 +8,12 @@ Testimonials hold what your customers say about you, with their name, role and p
 
 **Testimonials** is in your site menu, next to Pages. Every site has it, and it needs no setup.
 
-The first time you open it, the list is empty. It says **No testimonials yet** and shows an **Add testimonial** button.
+The first time you open it, the list is empty. It says **No testimonials yet** and shows an **Add Testimonial** button.
 
 ## Adding a testimonial
 
 1. In the site menu, click **Testimonials**.
-2. Click **Add testimonial**. Once you have testimonials, the button at the top of the list reads **+ New testimonial**.
+2. Click **Add Testimonial**. Once you have testimonials, the button at the top of the list reads **+ New Testimonial**.
 3. Type **What they said**, in the person's own words.
 4. Type the person's **Name**. Add their **Job title** and **Company** if you want them shown.
 5. Click a star to set a **Rating** from 1 to 5, or leave the stars empty for no rating. **Clear** removes a rating.

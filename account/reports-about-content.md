@@ -1,6 +1,6 @@
 # Reporting abuse, and reports about your content
 
-**Last verified:** 2026-12-20 4:16am
+**Last verified:** 2026-12-26 1:40pm
 
 ## What it is
 
@@ -23,6 +23,10 @@ A person on our team reads each report and makes a decision. We then email the r
 6. Send the form.
 
 A report about the sexual abuse or exploitation of a child does not ask for your name or email. Only the team that handles reports can read its details.
+
+### An intimate image shared without consent
+
+Does a site we host show an intimate image of you that you did not agree to share? Pick **An intimate image shared without consent** in the form. We remove the image no later than 48 hours after we get a complete request, nights, weekends and holidays included. The Acceptable Use Policy lists what a complete request needs. Do not send us the image.
 
 ### If your content was reported
 

@@ -8,7 +8,7 @@ FAQs hold the questions your visitors ask most, with your answers. You write eac
 
 **FAQs** is in your site menu, next to Pages. Every site has it, and it needs no setup.
 
-The first time you open it, the list is empty. It says **No questions yet** and shows an **Add question** button.
+The first time you open it, the list is empty. It says **No questions yet** and shows an **Add Question** button.
 
 ## Adding a question
 

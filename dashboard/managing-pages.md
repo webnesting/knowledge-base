@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-25 3:57pm
+**Last verified:** 2026-12-26 2:36pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -116,8 +116,8 @@ When you duplicate a page, the copy gets its scripts too if you have the **Custo
 
 Every page has a status that controls whether your visitors can see it.
 
-- **Draft** -- The page is only visible to you in the dashboard. Visitors to your website cannot see it. Use drafts when you are still working on a page and it is not ready yet.
-- **Published** -- The page is live on your website and anyone can visit it.
+- **Draft**: The page is only visible to you in the dashboard. Visitors to your website cannot see it. Use drafts when you are still working on a page and it is not ready yet.
+- **Published**: The page is live on your website and anyone can visit it.
 
 ### How to change a page's status
 
@@ -133,7 +133,7 @@ To take a published page offline:
 
 > **Keep a page off your site until launch:** unpublish it. The page keeps its draft, shows "page not found" to visitors, and stays out of your menus and sitemap. Publish it when you are ready, and it stays published.
 
-> **Tip:** If you need to make big changes to a live page, consider switching it to draft first. Make your updates, then publish it again when everything looks right.
+> **Tip:** You can make big changes to a live page without taking it offline. Your visitors keep seeing the published version until you select **Publish** again.
 
 ---
 
@@ -161,6 +161,17 @@ You can also start from the **Pages** list: open the ⋮ menu on the parent page
 The new page appears indented under its parent. See [Managing pages in the builder](../website-builder/page-management.md#creating-a-child-page-sub-page) for the full steps.
 
 The child page's URL will update to reflect the hierarchy. For example, the "Web Design" page might have the address `example.com/services/web-design`.
+
+### Publishing a child page
+
+A child page can go live only when its parent page is live. If the parent was never published, WebNesting tells you its name. Your changes to the child page are saved as a draft.
+
+1. Publish the parent page.
+2. Publish the child page.
+
+To publish both at once, check them in the **Pages** list and choose **Publish**. The order does not matter.
+
+It works the same way back. Before you unpublish a parent page, unpublish the live pages under it or move them. The message names them.
 
 ### Giving a section its own header menu
 
@@ -240,7 +251,7 @@ The copy has the same sections, look, search settings and custom code as the pag
 
 ## Publishing your site in more than one language
 
-A page is one page in every language. It has one layout, and each language has its own text. You turn on more languages with the **Language** module and add them in **Languages** in the site menu. See [Site settings](site-settings.md#languages).
+A page is one page in every language. It has one layout, and each language has its own text. You turn on more languages with the **Languages** module and add them in **Languages** in the site menu. See [Site settings](site-settings.md#languages).
 
 ### Choose the language you work in
 
@@ -327,13 +338,13 @@ A page in the Trash keeps its address. If you give that address to another page,
 
 ### Pages that cannot be deleted or moved
 
-Some pages are essential to your site working properly -- your homepage, your "page not found" page, and other built-in pages. These are protected: you will not be able to delete or unpublish them, so they cannot be removed by accident.
+Some pages are essential to your site working properly: your homepage, your "page not found" page, and other built-in pages. These are protected: you will not be able to delete or unpublish them, so they cannot be removed by accident.
 
 Your **Page Not Found** page shows when someone opens an address that does not exist. It starts with your header and footer, a short message and a button to your home page. You can edit it in the builder like any other page.
 
 A part of your site with its own header and footer can have its own Page Not Found page. Add a page under that part's top page, and make its address the top page's address plus `-404`. For example, a page at `personal` gets its own with a child page at `personal-404`. Visitors who open a missing address in that part of your site then see this page, with that part's header and footer. Set **Show on Search Engines** to **No** on it.
 
-Their web address is fixed as well. When you open one of these pages, the **Page URI** field shows its current value with a note that it can't be changed, and you can't nest the page under another page (which would change its address). Everything else about the page -- its title, layout, content, and search settings -- can still be edited as usual.
+Their web address is fixed as well. When you open one of these pages, the **Page URI** field shows its current value with a note that it can't be changed, and you can't nest the page under another page (which would change its address). Everything else about the page (its title, layout, content, and search settings) can still be edited as usual.
 
 ### Restoring a deleted page
 
@@ -352,13 +363,13 @@ To remove a page from the Trash for good, choose **Permanently Delete** in the s
 
 A page stays in the Trash for 30 days. After that, WebNesting deletes it permanently. Each page in the Trash shows the date, for example "Permanently deleted on 18 Jan 2027". Restore the page before that date to keep it. Articles, events and every other kind of entry in a Trash follow the same 30 days.
 
-> **Tip:** If you are unsure about deleting a page, switch it to draft status instead. Visitors no longer see it, and it stays in your normal page list with no end date.
+> **Tip:** If you are unsure about deleting a page, choose **Unpublish** instead. Visitors no longer see it, and it stays in your normal page list with no end date.
 
 ---
 
 ## Opening a page in the Website Builder
 
-The builder is where you design and edit the actual content of your pages -- adding text, images, buttons, sections, and more.
+The builder is where you design and edit the actual content of your pages: adding text, images, buttons, sections, and more.
 
 1. In the site menu on the left, click **Website Builder** (at the bottom of the panel).
 2. Once the builder opens, click **Pages** in the icon rail on the right.
@@ -367,4 +378,4 @@ The builder is where you design and edit the actual content of your pages -- add
 
 From the builder, you can visually add and arrange content. When you are finished, save your work.
 
-> **Tip:** You never need to come back here to switch pages -- the builder's Pages panel lets you jump between pages, and create new ones, without leaving it.
+> **Tip:** You never need to come back here to switch pages: the builder's Pages panel lets you jump between pages, and create new ones, without leaving it.

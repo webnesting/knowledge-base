@@ -1,8 +1,8 @@
 # Activity logs
 
-**Last verified:** 2026-12-25 12:25pm
+**Last verified:** 2026-12-26 2:36pm
 
-Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
+Activity logs keep a record of everything that happens on your site. Every time someone makes a change, whether it is editing a page, updating settings, or managing team members, it is recorded in the activity log.
 
 ![The site dashboard with the Activity Log widget circled in orange, listing recent page changes with who made them and when](../images/dashboard/activity-log.png)
 
@@ -94,14 +94,14 @@ The workspace activity log captures everything that happens at the workspace lev
 - **Workspace settings**: each change to the workspace name, description, picture or time zone has its own entry with the old and the new value, for example: Changed the workspace name from "Harbor Studio" to "Harbor Studio Ltd". The log never shows a password or other secret
 - **Connected AI apps**: when someone allows an AI app to act in the workspace, and when that connection ends. Anyone who can see **API Access** sees these entries
 - **Logged time**: when someone logs, changes or deletes time on a task or a ticket. You see these entries only for people whose hours you can see in the [Time Report](tasks-and-projects.md#time-report)
-- **Site management** — Creating new sites
-- **Team changes** — Inviting members, removing members, updating member details
-- **Invitation activity** — Revoking pending invitations
-- **Role management** — Creating, updating, or deleting permission roles
-- **Permission changes** — Updating role permissions, member role assignments, permission overrides
-- **Product changes** — Enabling or disabling workspace products (Marketing, Helpdesk, Tasks)
-- **Payments** — One line for each payment, with its amount, for example: Paid invoice #61. A payment that did not go through says that it was started and not finished
-- **Contact lists and tags** — Adding a contact to a list or taking it off, and tagging or untagging a contact. Each entry names the contact and the list or tag
+- **Site management**: Creating new sites
+- **Team changes**: Inviting members, removing members, updating member details
+- **Invitation activity**: Revoking pending invitations
+- **Role management**: Creating, updating, or deleting permission roles
+- **Permission changes**: Updating role permissions, member role assignments, permission overrides
+- **Product changes**: Enabling or disabling workspace products (Marketing, Helpdesk, Tasks)
+- **Payments**: One line for each payment, with its amount, for example: Paid invoice #61. A payment that did not go through says that it was started and not finished
+- **Contact lists and tags**: Adding a contact to a list or taking it off, and tagging or untagging a contact. Each entry names the contact and the list or tag
 
 In addition to workspace-level events, the log also shows activity from all your individual sites, giving you a single view of everything happening across your workspace.
 
@@ -122,7 +122,7 @@ Each entry shows:
 Click any entry to open it. It shows:
 - **What changed**: the old and the new value of each field. Older entries do not have this part. You see this part only when you may open the item. For a contact, only the workspace owner and admins see the old and the new value, for 90 days. Everyone else sees which fields changed
 - Who did it, when, and from which browser and device
-- A button that opens the item, such as **View Ticket**
+- A button that opens the item, such as a ticket
 
 With the keyboard, press Tab until the entry's time is selected, then press Enter. Press Enter again to close it.
 
@@ -130,11 +130,11 @@ With the keyboard, press Tab until the entry's time is selected, then press Ente
 
 The workspace activity log includes several filters to help you find specific activity:
 
-- **Person** — See what one person did. The list also has the Support User and **The system**, for things that happen on their own
-- **Source** — Filter by workspace-level activity or activity from a specific site
-- **Resource** — Filter by the type of content (for example, only show page changes or only show permission changes)
-- **When** — Choose **Any time**, **Today**, **Last 7 days**, **Last 30 days** or **Custom** (a start and an end date). The dates are your own days, in the timezone on your profile — the same days the list shows next to each entry.
-- **Search** — Type keywords to search across all activity entries
+- **Person**: See what one person did. The list also has the Support User and **The system**, for things that happen on their own
+- **Source**: Filter by workspace-level activity or activity from a specific site
+- **Resource**: Filter by the type of content (for example, only show page changes or only show permission changes)
+- **When**: Choose **Any time**, **Today**, **Last 7 days**, **Last 30 days** or **Custom** (a start and an end date). The dates are your own days, in the timezone on your profile, the same days the list shows next to each entry.
+- **Search**: Type keywords to search across all activity entries
 
 To open the filters, click **Filters** at the top right of the page.
 
@@ -146,7 +146,7 @@ Filters apply the moment you pick them, so there is nothing to submit. If you us
 
 ### Real-time updates
 
-The workspace activity log updates in real time. When a team member makes a change anywhere in your workspace, the new entry appears automatically — you do not need to refresh the page.
+The workspace activity log updates in real time. When a team member makes a change anywhere in your workspace, the new entry appears automatically; you do not need to refresh the page.
 
 ---
 
@@ -156,7 +156,7 @@ Recent activity also appears in the notification bell at the top of your workspa
 
 Click the bell icon to see recent activity. It opens on **For You**, and the red number on the bell counts only the new notices there. **All** has its own number. **For You** lists what is meant for you: a ticket somebody assigned to you, a comment that mentions you, a task that is due today, the number of your late tasks, a form a visitor sent, or a payment that failed. When you read a line, it stays new for your teammates until they read it too. You get the line about a form only when your email address is on that form and your role can open its entries. A busy form gives you one line for the hour, not one for each message. Something in **For You** is not listed a second time as team activity. A change to content names the person and the item, for example **Ana** updated Summer Sale. The line under it says what the item is and on which site: Product · Shop. When the same thing happens more than once, it is one line with the number of times. Click a notification to open the item. If someone deleted the item, you go to its list instead.
 
-The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell -- you get a confirmation right where you made them -- but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
+The bell only shows what **other people** did (plus things that happen on their own, like an incoming ticket). Your own changes don't ring the bell: you get a confirmation right where you made them, but they are always in the full activity log. A teammate who opens an email or downloads a file of a ticket doesn't ring it either. Neither do visitors who sign in to your site.
 
 While you edit a site in the builder, a pop-up shows only for activity on that site. Activity on your other sites and on the workspace still goes to the bell, where it counts as new, but it does not pop up over your work.
 

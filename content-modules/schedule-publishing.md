@@ -1,6 +1,6 @@
 # Schedule a page or a post to go live later
 
-**Last verified:** 2026-12-24 10:10am
+**Last verified:** 2026-12-26 1:45pm
 
 Pick a date and a time, and your draft goes live by itself. You can do this for pages, articles, events, products and the other content your site publishes.
 
@@ -14,6 +14,8 @@ Pick a date and a time, and your draft goes live by itself. You can do this for 
 A bar at the top of the editor now shows when it goes live and who set the time. The list shows a **Scheduled** label with the date.
 
 Until then, visitors see no change. Changes you save before that time go live too, so you can keep working on the draft. That includes the page's design in the website builder. If the person who set the time may not edit the design, the page goes live without the new design, and a message in the bell says so.
+
+All pages of your site share one set of styles. So saved style changes of your other pages go live at that time too. The **Schedule** window names the pages that have such changes now. If other pages changed when your page went live, a message in the bell names them.
 
 > **Note:** The site checks run first, so your page can appear a short while after the time you picked.
 

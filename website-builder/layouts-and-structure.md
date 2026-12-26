@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-26 9:01am
+**Last verified:** 2026-12-26 2:36pm
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -12,11 +12,13 @@ A great website is built on a solid structure. Before you add text, images, and 
 
 Every page in WebNesting is made up of layers, like a sandwich:
 
-- **Header** -- The top of your page. This usually holds your logo, navigation menu, and any content that should appear at the very top of every page.
-- **Main Content** -- The middle section where most of your page content lives. This is where you add sections, text, images, and other components.
-- **Footer** -- The bottom of your page. This typically holds contact information, links, copyright notices, and social media icons.
+- **Header**: The top of your page. This usually holds your logo, navigation menu, and any content that should appear at the very top of every page.
+- **Main Content**: The middle section where most of your page content lives. This is where you add sections, text, images, and other components.
+- **Footer**: The bottom of your page. This typically holds contact information, links, copyright notices, and social media icons.
 
 The header and footer usually stay the same across all pages on your site. The main content area is where each page gets its own unique content.
+
+The **Content area** block represents the primary content area of your page. Most pages use one **Content area** between the header and footer. Layouts include one by default.
 
 ### Choosing what your header and footer show
 
@@ -29,8 +31,8 @@ Every header and footer layout can show every part. The layout only decides wher
 
 The header's parts:
 
-- **Logo** -- your logo picture, your site's name, or both (**Image and text**, **Image**, **Text**), in three sizes. **Text** starts as your site's name; type other words to replace it. Upload the picture in **Site Settings → Content → Site Images**. If you pick **Image** and have no picture yet, your site's name shows instead. **Logo links to** is the page the logo opens, such as `/shop`; leave it empty for your home page.
-- **Menus** -- the main menu and a second, smaller menu. Pick which of your menus each one shows, how many levels show, and whether the pages under an item open in a list (**Dropdown**) or a wide panel (**Mega menu**). Under each menu you pick, **Edit this menu's pages** opens your Pages list showing only the pages in that menu. Open a page's settings there to add it to a menu or take it out.
+- **Logo**: your logo picture, your site's name, or both (**Image and text**, **Image**, **Text**), in three sizes. **Text** starts as your site's name; type other words to replace it. Upload the picture in **Site Settings → Content → Site Images**. If you pick **Image** and have no picture yet, your site's name shows instead. **Logo links to** is the page the logo opens, such as `/shop`; leave it empty for your home page.
+- **Menus**: the main menu and a second, smaller menu. Pick which of your menus each one shows, how many levels show, and whether the pages under an item open in a list (**Dropdown**) or a wide panel (**Mega menu**). Under each menu you pick, **Edit this menu's pages** opens your Pages list showing only the pages in that menu. Open a page's settings there to add it to a menu or take it out.
 - **Links and switches**: your social links, the language switcher and the light and dark switch. Your social profiles are in **Site Settings → Connections → Social Settings**. On a wide screen they sit with your second menu in a small row of their own, apart from the main menu. Your layout puts that row across the top of the header or above the main menu. When the menu folds behind its button, on phones and tablets or where a long menu does not fit, the second menu, the language links and the social links move into the menu with it.
 - **Button**: a button with your own words and link, such as "Book a call".
   - It can open in a new tab.
@@ -45,13 +47,13 @@ The header's parts:
   - On a narrow phone it gets narrower, and your logo keeps its room.
 - **Cart icon**: this switch is not in the header's **Settings** yet. It comes when the store's cart opens, which is when you can connect a payment provider to your website. The icon then opens the shopper's cart and shows how many items are in it. It needs the **Store** module, and it is off to start with.
 - **Category row**: a row of links across the foot of the header, such as your shop's categories. **Three rows** shows it to start with. For any other layout, turn on **Show the category row**. It shows the top pages of your **Header category menu**; pick another menu under **Which menu**. On phones, its links move into the menu, under your main menu.
-- **Top bar** -- a thin bar above the header with a short message, a phone number, an email address and your social links. Your whole message always shows: when it does not fit on one line, it wraps and the bar gets taller. On tablets and phones, a bar with a message leaves out the social links, which are still in your footer. On phones, the phone number and email address show as icons.
+- **Top bar**: a thin bar above the header with a short message, a phone number, an email address and your social links. Your whole message always shows: when it does not fit on one line, it wraps and the bar gets taller. On tablets and phones, a bar with a message leaves out the social links, which are still in your footer. On phones, the phone number and email address show as icons.
 - **Announcement bar**: a short message in your theme's primary color, above everything else. See [Announcement bar](#announcement-bar).
 
 With **Dropdown** or **Mega menu**, **Page details** decides what each page under an item shows:
 
-- **Simple** -- each page shows its name. A page with a **Page Icon** shows it small, beside its name.
-- **Icon and description** -- each page shows its **Page Icon** and its **Menu Description** under its name, as on many software sites. Set both in each page's settings (see [Page management](page-management.md#menu-description)). The top items never show a description.
+- **Simple**: each page shows its name. A page with a **Page Icon** shows it small, beside its name.
+- **Icon and description**: each page shows its **Page Icon** and its **Menu Description** under its name, as on many software sites. Set both in each page's settings (see [Page management](page-management.md#menu-description)). The top items never show a description.
 
 With **Mega menu**, three more settings fill each wide panel:
 
@@ -70,8 +72,8 @@ The card has the picture, the page's name and its description, and sits beside t
 
 With **Dropdown** and three or more levels, **Third level opens** decides where the pages under a page in the list go:
 
-- **Under its item** -- they open in place, under their page.
-- **Beside its item** -- they open in a list next to their page, on the side with room. Rest the mouse on a page to open its list. With the keyboard, the right arrow opens a list, the left arrow closes it, and Escape goes back one level. On a phone, the pages still open under their item.
+- **Under its item**: they open in place, under their page.
+- **Beside its item**: they open in a list next to their page, on the side with room. Rest the mouse on a page to open its list. With the keyboard, the right arrow opens a list, the left arrow closes it, and Escape goes back one level. On a phone, the pages still open under their item.
 
 Both settings change the page in the builder at once.
 
@@ -79,8 +81,8 @@ The header's **Settings** also has **Phone menu opens from**: **Right**, **Left*
 
 When your menu has pages under its items, **Phone menu sub-pages** decides how they show in the phone menu:
 
-- **Under the item** -- the pages open in a list under their item. This is how the phone menu has always worked.
-- **Slide in** -- tap the arrow next to an item, and its pages slide in on their own. A **Back** button at the top names the item and takes you back. Pages under those pages slide in the same way.
+- **Under the item**: the pages open in a list under their item. This is how the phone menu has always worked.
+- **Slide in**: tap the arrow next to an item, and its pages slide in on their own. A **Back** button at the top names the item and takes you back. Pages under those pages slide in the same way.
 
 Both settings change the page in the builder at once. Open the phone view and tap the menu button to try them.
 
@@ -102,7 +104,7 @@ The phone menu shows its parts in this order: your main menu, the category row, 
 
 The footer's parts:
 
-- **Logo and text** -- the logo, as in the header, and a short text under it.
+- **Logo and text**: the logo, as in the header, and a short text under it.
 - **Menus**: the footer menu, a second menu and your legal links (such as Privacy and Terms). A menu with pages under its items shows each item as a heading with its pages below it, in columns that line up at the top. A menu with no pages under its items spreads its links into even columns. The second menu sits under the first, past a thin line. **On phones** decides how a menu with headings shows on a phone:
   - **Fold into sections**: each heading becomes a button that opens and closes its pages. The footer stays short, and every link is one tap away.
   - **Headings only**: only the headings show. Visitors reach the pages under them from each heading's own page.
@@ -110,12 +112,12 @@ The footer's parts:
 
   **Second menu look** is **Links** or **Buttons**. **Buttons** makes the first link your theme's button and the second its outline button; the rest stay links. Put your most important page first in the menu, such as Donate. Your header's second menu has the same looks.
 - **Email sign-up**: **Show an email sign-up** adds a box where visitors type their email to join your list, with a heading and a short text of your own. It shows while your workspace has the Marketing product on.
-- **Details** -- your footer details (such as your address), the copyright line and an extra line of text. **Name in the copyright line** shows a name of your choice, such as your own on a personal site. Leave it empty to use your business name from Site Settings. Under **Extra text position**, choose **Left** to put the extra line first in the bottom bar, where a copyright line usually sits, or **Right** to keep it at the end.
+- **Details**: your footer details (such as your address), the copyright line and an extra line of text. **Name in the copyright line** shows a name of your choice, such as your own on a personal site. Leave it empty to use your business name from Site Settings. Under **Extra text position**, choose **Left** to put the extra line first in the bottom bar, where a copyright line usually sits, or **Right** to keep it at the end.
 - **Locations**: turn it on to list your offices or stores. Under **Your locations**, add up to six. Each has a **Name**, an **Address** and an optional **Phone**. Each line of the address shows on its own line, and visitors tap a phone number to call it. The locations sit side by side where they fit, after your footer details. In the **Three columns** layout, three or more locations get a row of their own.
 - **Award logos**: turn it on to show small logos, such as a license or an award. Under **Your award logos**, add up to six. Each has a **Picture**, a **Description** and an optional **Link**, such as the page that confirms the logo. Leave **Description** empty to use the picture's description from your media library. A logo with no description stays off your live site, because screen readers need words to read. The builder shows such a logo faded, with a note.
 - **Legal text**: a short paragraph of fine print, such as your license number or a note about prices. It sits with your award logos, above the copyright line.
-- **Links and switches** -- your social links, the language switcher and the light and dark switch.
-- **Button** -- a button with your own words and link.
+- **Links and switches**: your social links, the language switcher and the light and dark switch.
+- **Button**: a button with your own words and link.
 
 A part with nothing in it shows nothing on your site. In a footer you made your own, a **Site details** block can show **Locations (footer)**, **Award logos (footer)** or **Legal text (footer)**.
 
@@ -136,10 +138,10 @@ Each header and footer can have its own colors, lines, sizes and text style. The
 
 What you can change:
 
-- **Colors** -- the background, the text and its hover color, the menu links, the site name, the icons and small text. The header also has the drop-down menu, the phone menu and the top bar, and a header with Glass on has **Text before scrolling**. The footer also has the bottom strip with your copyright line.
-- **Border and shadow** -- the color and thickness of the line under the header (or above the footer), and a shadow: **None**, **Soft**, **Medium** or **Strong**.
-- **Size and spacing** -- the header's **Bar height** (on phones too) and the space at the sides. The footer has the space between its columns, the space at the sides and the size of the social icons.
-- **Text** -- the menu's text size and weight, and **Menu letters**: **As typed**, **CAPITALS** or **Each Word**. Also the site name's size and weight.
+- **Colors**: the background, the text and its hover color, the menu links, the site name, the icons and small text. The header also has the drop-down menu, the phone menu and the top bar, and a header with Glass on has **Text before scrolling**. The footer also has the bottom strip with your copyright line.
+- **Border and shadow**: the color and thickness of the line under the header (or above the footer), and a shadow: **None**, **Soft**, **Medium** or **Strong**.
+- **Size and spacing**: the header's **Bar height** (on phones too) and the space at the sides. The footer has the space between its columns, the space at the sides and the size of the social icons.
+- **Text**: the menu's text size and weight, and **Menu letters**: **As typed**, **CAPITALS** or **Each Word**. Also the site name's size and weight.
 
 Leave a box empty, or pick **Same as the theme**, to use your theme's value. A color picked from your theme's list also changes in dark mode. A color you mix yourself stays the same in light and dark mode.
 
@@ -153,15 +155,6 @@ Leave a box empty, or pick **Same as the theme**, to use your theme's value. A c
 The header's and footer's words take a color that reads on the color layer. The header's picture does not show while **Glass** is on. The picture shows behind a header or footer you made your own too.
 
 The picture fills your header at its own height. For a large picture across the top of the first screen, start your page with a section that has a large picture, and turn on **Glass** so your header sits over it.
-
-How it works:
-
-- **The picture and the bar fit the first screen**, on phones and on wide screens. An announcement bar or a top bar sits above the picture, and the picture gets shorter to make room for it.
-- **Your logo and menu take a color that reads on the picture's color layer.**
-- **When visitors scroll**, the picture scrolls away first. Then the bar at its foot does what you picked under **When visitors scroll**, as with **Logo above menu**. With **Stays as is**, the bar stays at the top at its full size.
-- **Without a picture**, the header looks like **Logo above menu**.
-- **Glass does not apply**, so its setting does not show.
-- **Your picture loads first**, before the rest of the page, so the page does not feel slow.
 
 ### A see-through Glass header
 
@@ -232,10 +225,10 @@ On a large screen, you choose how far your header's logo, menu and buttons sprea
 
 1. In the builder, click your header (or your footer). **Settings** opens.
 2. Under **Content width**, pick one:
-   - **The theme's own** -- the header and the footer line up with your page, unless your theme sets another width.
-   - **Line up with the page** (header only) -- the logo and the menu start and end where your page's sections do, whatever your theme sets. If a menu is a little too long, its words move closer together. If it still does not fit, it moves behind the menu button; **Full screen** gives it more room.
-   - **Full screen** -- the content spreads to the sides of the screen, however wide it is.
-   - **Custom** -- type the **Largest width** in pixels, from 480 to 3840.
+   - **The theme's own**: the header and the footer line up with your page, unless your theme sets another width.
+   - **Line up with the page** (header only): the logo and the menu start and end where your page's sections do, whatever your theme sets. If a menu is a little too long, its words move closer together. If it still does not fit, it moves behind the menu button; **Full screen** gives it more room.
+   - **Full screen**: the content spreads to the sides of the screen, however wide it is.
+   - **Custom**: type the **Largest width** in pixels, from 480 to 3840.
 3. The page in the builder changes at once. Publish the page.
 
 This works with every header and footer layout, and with a header or footer you made your own from a layout. Each layout keeps its own choice, so a landing page can have a full-screen header while the rest of your site lines up with the page. On a phone, the header and footer always fit the screen.
@@ -283,13 +276,11 @@ To go back, pick **Follow the site design** again.
 
 **Make This the Site Default.** While a header shows another layout than the rest of your site, its toolbar has **Make This the Site Default** (the star). Click it to make that layout your site's header. The builder asks first, because your visitors see the change at once, without Publish. Every page that follows the site then shows it, and this header goes back to **Follow the site design**. The footer works the same way. You need permission to change Site Settings to see this button.
 
-The **Content area** block represents the primary content area of your page. Most pages use one **Content area** between the header and footer. Layouts include one by default.
-
 ---
 
 ## Choosing a page layout
 
-When you create a new page (or edit an existing one), you choose a **layout**. The layout determines the overall structure of the page -- where the header, footer, and main content area are placed, and whether there are sidebars or other structural elements.
+When you create a new page (or edit an existing one), you choose a **layout**. The layout determines the overall structure of the page: where the header, footer, and main content area are placed, and whether there are sidebars or other structural elements.
 
 Your layout acts like a blueprint. Once you choose it, you fill in the main content area with your own components.
 
@@ -346,7 +337,7 @@ The blocks in the **Layout** group of the **Add** panel are the building blocks 
 
 ### Sections
 
-A **Section** is a full-width horizontal band that stretches across your page. Think of sections as chapters in a book -- each one covers a different topic or area of your page.
+A **Section** is a full-width horizontal band that stretches across your page. Think of sections as chapters in a book: each one covers a different topic or area of your page.
 
 Common uses for sections:
 - A hero area at the top of your page with a big headline and image
@@ -409,7 +400,7 @@ A **Divider** is a simple horizontal line that separates content visually. Use d
 2. Under **Layout**, find the **Divider** block.
 3. Drag it between the elements you want to separate.
 
-#### Changing the Line
+#### Changing the line
 
 1. Click the divider and open **Styles**.
 2. At the bottom of the screen, press **Inside** and pick **hr**.
@@ -453,7 +444,7 @@ Text fills the column it is in. For shorter lines, such as long reading text on 
 
 ## Creating multi-column layouts
 
-One of the most common things you will want to do is place content side by side -- like text next to an image, or three feature cards in a row.
+One of the most common things you will want to do is place content side by side, like text next to an image, or three feature cards in a row.
 
 ### Method 1: Side-by-side (flex) layout
 
@@ -493,7 +484,7 @@ This is perfect for an "About" section or a feature highlight.
 2. Add a Blank box inside the section.
 3. Add an Inline Text block and an Image block inside the box.
 4. Select the box and set its display to **Flex**.
-5. Both items will sit side by side -- text on the left, image on the right.
+5. Both items will sit side by side: text on the left, image on the right.
 
 > **Tip:** To control how much space each item takes, select each item individually and set its width to a percentage. For example, set the text to 60% and the image to 40%.
 
@@ -544,7 +535,7 @@ On a computer, both side columns stay on screen while a visitor scrolls the text
 
 #### Space between and before columns
 
-The **Columns layout** panel has more settings. The part after the next one explains **Last row**.
+The **Columns layout** panel has more settings. **Last row** has [its own part](#last-row) below.
 
 - **Columns stack**, on the Element that holds your columns, sets where the columns stack in one column, one under the other.
   - **On phones**, the default, stacks them on a phone. With **2 columns**, **3 columns** or **4 columns**, that is a screen narrower than 576px. With **Set widths**, it is a screen narrower than 768px. A tablet then shows them side by side.
@@ -612,7 +603,7 @@ For example:
 - That box contains an **Inline Text** block and an **Image**.
 - Or that box contains two more **Blank boxes**, each with their own content.
 
-You can nest components several levels deep. The structure works like a family tree -- each component can have children, and those children can have their own children.
+You can nest components several levels deep. The structure works like a family tree: each component can have children, and those children can have their own children.
 
 ### How to nest components
 

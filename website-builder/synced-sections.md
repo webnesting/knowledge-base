@@ -1,6 +1,6 @@
 # Synced sections
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
 A synced section is one section that you use on many pages. You change it once and every page that shows it follows. This guide covers how to make one, add it to pages, change it everywhere, stop syncing it and delete it.
 

@@ -1,6 +1,6 @@
 # Getting help
 
-**Last verified:** 2026-12-21 10:36am
+**Last verified:** 2026-12-26 1:40pm
 
 This guide shows how to reach Support, when a person answers, and what to put in your message.
 
@@ -38,6 +38,8 @@ You may get an automatic note that says we received your message. That note is n
 ## What the promise covers
 
 The promise covers the first answer to each new request. It leaves out spam, automated mail, and a message that breaks the Acceptable Use Policy. Later replies in the same conversation have no set time, and we answer them as fast as we can.
+
+One kind of report does not wait for a business day: an intimate image shared without consent. See [Reporting abuse](reports-about-content.md).
 
 We do not promise a time to fix a problem, or a particular result. We have no live chat and no phone line.
 

@@ -1,6 +1,6 @@
 # Show your business info and counts
 
-**Last verified:** 2026-12-26 9:01am
+**Last verified:** 2026-12-26 2:36pm
 
 Type your phone number, email, address and opening hours once in **Site Settings**. Any page can then show them. When you change them in **Site Settings**, every page that shows them changes too.
 

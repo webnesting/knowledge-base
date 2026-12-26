@@ -1,8 +1,8 @@
 # Managing pages in the builder
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
-The builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized -- all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
+The builder is where you design and edit your pages visually. But it is also where you can switch between pages, create new ones, and manage how they are organized, all without leaving the builder. This guide covers everything you need to know about working with pages inside the builder.
 
 ---
 
@@ -56,7 +56,7 @@ If one of your pages can't be saved while you work in Canvas View, a message nam
 
 The page you are currently editing is highlighted in the list so you always know which one you are working on. If it is a sub-page, the pages above it are open in the list.
 
-> **Tip:** In Canvas View you can skip switching altogether -- add several pages as frames and edit them side by side on one canvas.
+> **Tip:** In Canvas View you can skip switching altogether: add several pages as frames and edit them side by side on one canvas.
 
 ---
 
@@ -73,7 +73,7 @@ If your site has parent and child pages (for example, a "Services" page with sub
 
 Child pages are indented beneath their parent, making it easy to see how your site is organized. You can expand multiple levels to see deeply nested pages.
 
-If you delete a page that has child pages, the child pages will move up to the top level of your page hierarchy.
+If you delete a page that has child pages, the child pages will move up to the top level of your page hierarchy. They keep their web addresses.
 
 ---
 
@@ -139,7 +139,7 @@ Type only the page's own part, with no slash. For a page under **About**, type `
 
 ### Choosing a layout
 
-Layouts control the overall structure of your page -- where the header appears, where the main content goes, and what the footer looks like. Every page is assigned a layout.
+Layouts control the overall structure of your page: where the header appears, where the main content goes, and what the footer looks like. Every page is assigned a layout.
 
 1. Open the page properties.
 2. Find the **Layout** field. It is searchable, so you can type to filter a long list.
@@ -147,7 +147,7 @@ Layouts control the overall structure of your page -- where the header appears, 
 4. Select the layout you want. As you pick, the page behind the window previews under the new layout so you can see the change before committing.
 5. Click **Save** to make it real, or **Cancel** to put everything back exactly as it was.
 
-> **Tip:** If the layout you want does not exist yet, just type a new name into the Layout picker -- it will be created for you when you save. A new layout is empty: its pages have no header, menu or footer until you add them. To add them, open the page in the builder and choose **Layout** at the top.
+> **Tip:** If the layout you want does not exist yet, just type a new name into the Layout picker; it will be created for you when you save. A new layout is empty: its pages have no header, menu or footer until you add them. To add them, open the page in the builder and choose **Layout** at the top.
 
 ### Menu visibility
 
@@ -156,12 +156,12 @@ You can control which navigation menus include a link to this page.
 1. Open the page properties.
 2. Find the **Menu Visibility** checkboxes.
 3. Check or uncheck the menus where you want this page to appear:
-   - **Header** -- The main navigation at the top of your site
-   - **Header Secondary** -- A secondary navigation area in the header
-   - **Footer** -- The navigation in your site's footer
-   - **Footer Secondary** -- A secondary footer navigation area
-   - **Footer Important** -- A highlighted footer section
-   - **Include on Sitemap** -- Whether this page appears in your sitemap for search engines
+   - **Header**: The main navigation at the top of your site
+   - **Header Secondary**: A secondary navigation area in the header
+   - **Footer**: The navigation in your site's footer
+   - **Footer Secondary**: A secondary footer navigation area
+   - **Footer Important**: A highlighted footer section
+   - **Include on Sitemap**: Whether this page appears in your sitemap for search engines
 4. Save your changes.
 
 The **Sub-Menu** setting, just above **Menu Visibility**, has two choices: **Normal** and **Children**. **Children** shows this page's own pages in the header menu, on this page and every page under it.
@@ -314,9 +314,9 @@ The page will reload with the new layout applied. Your content will be placed wi
 
 Each layout controls which areas appear on the page:
 
-- **Header** -- The top section of your page, often containing your logo and navigation menu. This is shared across all pages that use the same layout.
-- **Content Area** -- The main body of the page where your unique content goes. This is where you add and arrange your components.
-- **Footer** -- The bottom section of your page, often containing links, contact information, and copyright text. Like the header, this is shared across pages using the same layout.
+- **Header**: The top section of your page, often containing your logo and navigation menu. This is shared across all pages that use the same layout.
+- **Content Area**: The main body of the page where your unique content goes. This is where you add and arrange your components.
+- **Footer**: The bottom section of your page, often containing links, contact information, and copyright text. Like the header, this is shared across pages using the same layout.
 
 When you edit a page in the builder, you are mainly working in the content area. The header and footer come from the layout and are consistent across all pages that share it.
 
@@ -328,11 +328,11 @@ When you edit a page in the builder, you are mainly working in the content area.
 
 The top toolbar runs across the top of the builder. The full tour of it is in the [Builder overview](builder-overview.md#the-top-toolbar). The parts that matter for pages:
 
-- **Page**, **Layout** and **Unlocked** -- Choose whether you edit the page, its shared layout (the header and footer), or everything at once. The part you do not edit is dimmed and locked: you cannot select, type in, drag or right-click anything there. You can still scroll over it. When you press a locked part, a message above the **Messages** button says why, with a button to edit that part. You cannot delete a part of a layout while pages have their own content in it. See [Why can't I delete this part of my layout?](layouts-and-structure.md#why-cant-i-delete-this-part-of-my-layout)
+- **Page**, **Layout** and **Unlocked**: Choose whether you edit the page, its shared layout (the header and footer), or everything at once. The part you do not edit is dimmed and locked: you cannot select, type in, drag or right-click anything there. You can still scroll over it. When you press a locked part, a message above the **Messages** button says why, with a button to edit that part. You cannot delete a part of a layout while pages have their own content in it. See [Why can't I delete this part of my layout?](layouts-and-structure.md#why-cant-i-delete-this-part-of-my-layout)
 - **Undo** and **Redo**.
-- **Mobile**, **Tablet**, **Laptop**, **Desktop** and **Auto** -- Preview the page at different screen widths. Click one to resize the editing area and see how your page adapts.
-- **Saved** pill -- Shows whether your changes are saved. It reads **Unsaved** or **Saving…** while a save is due or running.
-- **Preview** -- Hides the editing tools so you see the page as a visitor does.
+- **Mobile**, **Tablet**, **Laptop**, **Desktop** and **Auto**: Preview the page at different screen widths. Click one to resize the editing area and see how your page adapts.
+- **Saved** pill: Shows whether your changes are saved. It reads **Unsaved** or **Saving…** while a save is due or running.
+- **Preview**: Hides the editing tools so you see the page as a visitor does.
 - **Save draft** and **Publish**: save your work as a draft, or publish the page to your site. **Publish** does not put the site on the web: a site you are still building has no public address until you use **Go Live** on the Sites page. Until then, use **Preview** or **Share** to see published pages.
 
 > **Tip:** Always check your page at the smallest screen size before publishing. Mobile visitors often make up a large portion of your site traffic, so you want to make sure everything is easy to read and use on a phone.

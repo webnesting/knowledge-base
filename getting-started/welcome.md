@@ -8,7 +8,7 @@ Thanks for choosing WebNesting! This guide will help you get comfortable with th
 
 ## What is WebNesting?
 
-WebNesting is a platform that lets you build, design, and manage professional websites -- all from your browser. No need to write code, install software, or deal with hosting. Everything is handled for you.
+WebNesting is a platform that lets you build, design, and manage professional websites, all from your browser. No need to write code, install software, or deal with hosting. Everything is handled for you.
 
 Whether you are creating a website for your business, your portfolio, or a personal project, WebNesting gives you the tools to get it done.
 
@@ -18,23 +18,23 @@ Whether you are creating a website for your business, your portfolio, or a perso
 
 Here is a quick look at what the platform offers:
 
-- **Create your website** -- Start from a theme, with or without example pages
-- **Add and manage pages** -- Create as many pages as you need (Home, About, Contact, Services, and more)
-- **Design your pages visually** -- Drag and drop components onto your page and arrange them however you like
-- **Customize your look** -- Choose a theme, pick your colors, and add your logo
-- **Browse themes before you sign up** -- Open Themes on webnesting.com to see every theme live on a real demo site, in Light or Dark, on a computer or a phone, then click Use theme to start with it
-- **Edit text and images directly** -- Click on any text or image on your page and change it right there
-- **Manage your content** -- Organize blog posts, team members, products, and other content types using built-in modules
-- **Upload and organize media** -- Store your images and files in **Files**
-- **Control who has access** -- Set permissions for team members who help manage your site
-- **Track how your site is doing** -- View visitor stats and site health from your dashboard
+- **Create your website**: Start from a theme, with or without example pages
+- **Add and manage pages**: Create as many pages as you need (Home, About, Contact, Services, and more)
+- **Design your pages visually**: Drag and drop components onto your page and arrange them however you like
+- **Customize your look**: Choose a theme, pick your colors, and add your logo
+- **Browse themes before you sign up**: Open Themes on webnesting.com to see every theme live on a real demo site, in Light or Dark, on a computer or a phone, then click Use theme to start with it
+- **Edit text and images directly**: Click on any text or image on your page and change it right there
+- **Manage your content**: Organize blog posts, team members, products, and other content types using built-in modules
+- **Upload and organize media**: Store your images and files in **Files**
+- **Control who has access**: Set permissions for team members who help manage your site
+- **Track how your site is doing**: View visitor stats and site health from your dashboard
 - **Go live when you are ready.** Build and preview your site free, then put it on the web with **Go Live**.
 
 ---
 
 ## The two main areas
 
-WebNesting has two main workspaces. Each one is designed for a different part of managing your site.
+You work in two main areas. Each one is designed for a different part of managing your site.
 
 ### The dashboard
 

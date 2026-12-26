@@ -1,6 +1,6 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-24 11:46pm
+**Last verified:** 2026-12-26 2:58pm
 
 WebNesting builds your site from a few choices: its name, your logo, your kind of business and a theme. The site gets a look, your logo and its colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
@@ -59,6 +59,8 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 - Products you did not turn on stay off.
 
 Until you publish, your site's **Dashboard** starts with the **First Steps** widget. It has three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. You can move, resize or remove it like any other widget. To get it back, select **+ Add Widget**. It leaves by itself when the site goes live.
+
+Under the three steps, the widget says how much of your site's checklist is done. Select **Open Launch Checklist** to see the whole list. See [How to use the Launch Checklist](website-launch-checklist.md).
 
 After the site goes live, the **Site Health** widget lists what your site still needs. Its first line is **Domain**: select **Connect your domain** to give the site its own web address.
 

@@ -1,6 +1,6 @@
 # Telling us what the builder can't do
 
-**Last verified:** 2026-12-23 11:58am
+**Last verified:** 2026-12-26 2:36pm
 
 Sometimes the builder has no block, setting or theme option for what you want. Then you, or the AI app you connected, may add your own code to get it: your own style rules, a Style, or an HTML component. That works, but your page now depends on code you have to look after yourself.
 

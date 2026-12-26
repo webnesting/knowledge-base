@@ -40,7 +40,7 @@ The list on **Settings** > **Email** shows only the records your setup needs.
 | TXT | `_dmarc.example.com` | Tells inboxes what to do with mail that fails the checks. This is called DMARC. | Recommended. Your list shows it. |
 | MX | A subdomain such as `help.example.com` | Sends mail written to that subdomain into your Helpdesk. | Receiving support mail on your own subdomain |
 
-Add the values exactly as your list shows them. When you select **Verify Now**, the list marks each record as found or missing.
+Add the values exactly as your list shows them. When you select **Check Now**, the list marks each record as found or missing.
 
 ## Records to keep
 
@@ -60,7 +60,7 @@ Some providers add your domain to the end of the name for you. If you type `www.
 
 ## How long it takes
 
-Most records show within 5 to 30 minutes. Some take up to 48 hours. Select **Verify Now** on the email list, or **Check Now** on the **Domains** screen of your site, to look again.
+Most records show within 5 to 30 minutes. Some take up to 48 hours. Select **Check Now** on the email list, or on the **Domains** screen of your site, to look again.
 
 An email domain you start and do not finish is removed after 14 days. You get a reminder after 12 days. A domain whose records are all there stays, also when you added them late. A domain that was verified once stays when its records break. See [When the records are not finished](../dashboard/connecting-your-email.md#when-the-records-are-not-finished).
 

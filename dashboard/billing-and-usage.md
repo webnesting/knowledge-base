@@ -229,7 +229,7 @@ With two or more paid plans, you also get the multi-product discount: your highe
 
 The **Billing** page has a **From WebNesting** section on the **Current Period** tab. It has one line for each free period, discount, special price, bonus and credit, with the reason and the date it starts, ends or was added. **Your unused days** is money you paid for an add-on that a bigger plan now includes; it comes off your next bill. When a bill used a part of a credit, its line says how much is left. A credit that is used up leaves the list. A promotion that ended this month stays until the month closes. If you have an Enterprise contract, it also says when the contract starts or ends, which plans it includes and which of your products it does not. **Your Plans** names a free period or a discount beside the plan it is for.
 
-The **Usage** page has a card **Extras from WebNesting**. It lists the bonuses and discounts you have now, and when they end. For bonus units it says how many you used. **Show ended** opens the ones that ended this month. WebNesting emails everyone who manages billing when something is given, and 7 days before it ends.
+The **Usage** page has a card **Extras from WebNesting**. It lists the bonuses and discounts you have now, and when they end. For bonus units it says how many you used. A link such as **Show 2 ended** opens the ones that ended this month. WebNesting emails everyone who manages billing when something is given, and 7 days before it ends.
 
 Apart from your credits, the Usage page shows counts, not prices.
 

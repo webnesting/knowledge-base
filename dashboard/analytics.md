@@ -1,8 +1,8 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-24 8:30am
+**Last verified:** 2026-12-26 2:36pm
 
-Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from -- all from your dashboard.
+Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from, all from your dashboard.
 
 ---
 
@@ -10,9 +10,9 @@ Analytics help you understand how people find and use your website. WebNesting i
 
 WebNesting gives you two ways to track your website traffic:
 
-1. **Built-in analytics** -- WebNesting's own tracking system, included with your site at no extra cost. This runs automatically and shows data right in your dashboard.
+1. **Built-in analytics**: WebNesting's own tracking system, included with your site at no extra cost. This runs automatically and shows data right in your dashboard.
 
-2. **Google Analytics integration** -- If you already use Google Analytics, you can connect it to your dashboard and see that data alongside your WebNesting analytics.
+2. **Google Analytics integration**: If you already use Google Analytics, you can connect it to your dashboard and see that data alongside your WebNesting analytics.
 
 ![The Analytics widget on a dashboard, showing a traffic chart for all sites](../images/dashboard/analytics-traffic-chart.png)
 
@@ -53,17 +53,19 @@ Your analytics dashboard shows key numbers about your website's performance. To 
 
 4. Select the calendar button at the top of the widget to pick the dates: last 7 days, 30 days, 90 days or 12 months. The line under the numbers says which dates they are for and when they were last updated. All views update together, about every five minutes.
 
+> **Tip:** You can also type `analytics`, or the name of a report such as `Top pages`, in the search at the top. Select the result, and your dashboard opens with that report in view. If the widget is not on your dashboard yet, it is added for you.
+
 Here is what each metric means:
 
-**Pageviews** -- The total number of pages viewed on your site. If one person visits three pages, that counts as three pageviews.
+**Pageviews**: The total number of pages viewed on your site. If one person visits three pages, that counts as three pageviews.
 
-**Visitors** -- The number of unique people who visited your site. If one person visits multiple pages, they are counted as one visitor.
+**Visitors**: The number of unique people who visited your site. If one person visits multiple pages, they are counted as one visitor.
 
-**Sessions** -- The number of individual visits to your site. If someone visits your site in the morning and again in the evening, that counts as two sessions.
+**Sessions**: The number of individual visits to your site. If someone visits your site in the morning and again in the evening, that counts as two sessions.
 
-**Bounce Rate** -- The percentage of visitors who left your site after viewing only one page. A lower bounce rate is generally better (see "Understanding Your Analytics" below).
+**Bounce Rate**: The percentage of visitors who left your site after viewing only one page. A lower bounce rate is generally better (see "Understanding Your Analytics" below).
 
-**Avg. Duration** -- How long visitors typically spend on your site per visit.
+**Avg. Duration**: How long visitors typically spend on your site per visit.
 
 > **Very busy sites:** when your site records more than 600 events in one minute, WebNesting keeps every page of 1 visit in 10 for the rest of that minute and counts each kept visit 10 times. Your totals are then close estimates instead of exact counts, and every chart and widget stays in proportion. Above 12,000 events in one minute, which only a flood of fake traffic reaches, WebNesting records nothing more for the rest of that minute, so that minute counts low.
 
@@ -102,12 +104,12 @@ Traffic Sources shows where your visitors come from before they arrive at your s
 3. Choose **Traffic Sources**.
 
 The widget is a table. Each type of source has its share of all visits, with a bar, and its number of visits:
-- **Direct** -- People who typed your website address directly into their browser, or used a bookmark.
-- **Organic Search** -- People who found your site through Google, Bing, or another search engine.
-- **Social** -- People who clicked a link to your site from a social media platform.
-- **Referral** -- People who clicked a link to your site from another website.
-- **Email** and **Paid** -- People who came from an email or an ad, when your link says so (see [Tag Your Links](#tag-your-links-to-see-where-visitors-come-from)).
-- **Unknown source** -- Signups that belong to no visit in the table, for example from a visitor who blocks tracking. They have a number of signups only.
+- **Direct**: People who typed your website address directly into their browser, or used a bookmark.
+- **Organic Search**: People who found your site through Google, Bing, or another search engine.
+- **Social**: People who clicked a link to your site from a social media platform.
+- **Referral**: People who clicked a link to your site from another website.
+- **Email** and **Paid**: People who came from an email or an ad, when your link says so (see [Tag Your Links](#tag-your-links-to-see-where-visitors-come-from)).
+- **Unknown source**: Signups that belong to no visit in the table, for example from a visitor who blocks tracking. They have a number of signups only.
 
 Under each type, you see each source by name and its number of visits, for example **facebook · social** or **google · search**. A **Campaigns** list at the bottom shows the visits for each campaign name you put on your links.
 
@@ -138,6 +140,8 @@ WebNesting keeps a visitor's tags for the whole visit, without cookies. If someo
 ### See where your signups come from
 
 The **Forms** widget on your dashboard shows which sources, campaigns and ads bring you signups.
+
+To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, ad, the site that sent the visitor, and the first page of the visit.
 
 1. Add the **Forms** widget to a dashboard ([how to add it](#see-your-form-results-on-the-dashboard)).
 2. Click the form icon at the top of the widget and pick your form.
@@ -211,8 +215,6 @@ The **Conversions** widget lists every form on your site as a goal. You set up n
 ### See your store orders
 
 If your site has a store, add the **Orders** widget. It shows the paid orders and the revenue for the dates you pick with the calendar icon at the top, the average order, and your latest orders. It compares them with the period before. An order you refunded in part counts at the amount you kept, and the latest orders show it as **Partly refunded** with the amount that went back.
-
-To see one signup's source, open it from the **Submissions** tab. The **Where they came from** section shows its source, medium, campaign, ad, the site that sent the visitor, and the first page of the visit.
 
 ### Device breakdown
 

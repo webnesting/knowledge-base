@@ -1,6 +1,6 @@
 # Place things freely
 
-**Last verified:** 2026-12-22 10:25pm
+**Last verified:** 2026-12-26 2:36pm
 
 Put a picture, a box or a block of text exactly where you want it in a section, even on top of another one, and keep the page looking right on a phone. The builder gives you three ways to do it.
 

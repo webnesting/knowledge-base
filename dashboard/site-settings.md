@@ -1,8 +1,8 @@
 # Site settings
 
-**Last verified:** 2026-12-26 8:45am
+**Last verified:** 2026-12-26 2:36pm
 
-Site Settings is where you control the behind-the-scenes details of your website -- things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
+Site Settings is where you control the behind-the-scenes details of your website: things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
 ---
 
@@ -24,10 +24,10 @@ Most settings have one short line of help. Where there is more to know, an info 
 
 ## Site timezone
 
-Your site's timezone decides which days this site counts in -- the days its analytics, form reports and published dates use -- and it is the clock your pages show dates and times in, like a post's publish date. To change it, open **Site Settings**, click **Site Configuration**, and scroll to the **Time Zone** section.
+Your site's timezone decides which days this site counts in: the days its analytics, form reports and published dates use, and it is the clock your pages show dates and times in, like a post's publish date. To change it, open **Site Settings**, click **Site Configuration**, and scroll to the **Time Zone** section.
 
-- **Use the workspace time zone** (the default for every new site) -- the site follows your workspace's timezone, and changes with it.
-- **A specific time zone** -- pick one when this site serves customers somewhere else, for example a client's site in another country.
+- **Use the workspace time zone** (the default for every new site): the site follows your workspace's timezone, and changes with it.
+- **A specific time zone**: pick one when this site serves customers somewhere else, for example a client's site in another country.
 
 Click **Save Changes** to apply it. Team members who haven't set a timezone on their own profile also see this site's times in it.
 
@@ -58,7 +58,7 @@ The **Site language** is the language your site is written in. You choose it whe
 
 **More languages**
 
-To add more languages, turn on the **Language** module. It is off by default. It takes no module slot. Your plan sets how many extra languages a site can have; see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). Open **Site Settings**, then **Modules**, and turn on **Language**.
+To add more languages, turn on the **Languages** module. It is off by default. It takes no module slot. Your plan sets how many extra languages a site can have; see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). Open **Site Settings**, then **Modules**, and turn on **Languages**.
 
 Then open **Languages** in the site menu. The list shows each language, with a **Main language** column. Click **+ New Language**, pick a language, and click **Create**. Each language other than the main one gets its own address, like `/fr`. The **Language** switch at the top then lists every language.
 
@@ -129,7 +129,7 @@ This is the name that appears in browser tabs and in search engine results for p
 - While you leave this title and the name of your homepage as a new site starts with them, your homepage shows your site name and your city and region, for example "Smith & Co. Accounting | Portland, OR". With no city and no region filled in, it shows your homepage's name and your site name, for example "Homepage | Smith & Co. Accounting". A title or a homepage name you wrote yourself always stays.
 
 1. On the **SEO Defaults** page, find the **Title** field.
-2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting -- Tax Services in Portland."
+2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting - Tax Services in Portland."
 3. Save your changes.
 
 You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. **Without Data** shows the name of each field instead. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one. To name your service and your place, type `Tax Services, {{ business.place }} | {{ site.name }}`. It shows as "Tax Services, Portland, OR | Smith & Co. Accounting". When a value is blank, the comma, dash or bar beside it goes too, so with no city and no region this one shows as "Tax Services | Smith & Co. Accounting".
@@ -146,14 +146,14 @@ This is the short summary that appears below your site's title in search engine 
 2. Write a brief, compelling description of your website (one to two sentences). The same `{{ site.name }}` and `{{ page.title }}` shortcuts work here.
 3. Save your changes.
 
-> **Tip:** Write a description between 120 and 160 characters. Include your most important keywords naturally -- do not stuff keywords in unnaturally.
+> **Tip:** Write a description between 120 and 160 characters. Include your most important keywords naturally; do not stuff keywords in unnaturally.
 
 ### Previewing how you appear in search
 
-Under the Title, Description and Image fields, **How it looks in search results** shows your site the way it appears in a search engine's results -- the web address, the title as a blue link, and the description underneath. It updates as you type, with `{{ site.name }}` and `{{ page.title }}` already filled in with their real values.
+Under the Title, Description and Image fields, **How it looks in search results** shows your site the way it appears in a search engine's results: the web address, the title as a blue link, and the description underneath. It updates as you type, with `{{ site.name }}` and `{{ page.title }}` already filled in with their real values.
 
 - Use **Preview for** to see a different page. Type a part of its name to find it. The title changes with each page's name wherever you used `{{ page.title }}`.
-- If a page has its own SEO title or description, the preview shows that instead, and says so -- the defaults only apply to pages without their own.
+- If a page has its own SEO title or description, the preview shows that instead, and says so; the defaults only apply to pages without their own.
 - Titles longer than 60 characters and descriptions longer than 155 are cut off with "…", as search results usually do.
 
 Search engines sometimes shorten or rewrite what they show, so treat the preview as a close guide rather than an exact promise.
@@ -217,7 +217,7 @@ A sitemap is a file that lists all the pages on your site (at `example.com/sitem
 Two on/off switches control how the addresses inside it are written:
 
 - **Use https links in your sitemap**: leave this on if your site uses a secure `https://` address (almost all do).
-- **Start sitemap links with "www."** -- turn this on only if your site's address includes `www.`
+- **Start sitemap links with "www."**: turn this on only if your site's address includes `www.`
 
 Pick the form that matches how visitors reach your site so search engines see one consistent address for every page. These two switches only apply while **Always use a secure address?** or **Should your address start with "www."?** on the **Site Configuration** page is set to **Either works**. Otherwise the sitemap follows that choice.
 
@@ -408,9 +408,9 @@ A policy shows on your site only where you place it. Add the **Legal text** comp
 
 On a free site that is not live yet, this section says "Works once your site is live." Save your IDs now, and tracking starts when you go live.
 
-- **Google Analytics ID** -- your GA4 measurement ID, from Google Analytics → **Admin** → **Data streams**. Type the part after `G-`; the box already shows the `G-`. WebNesting adds Google's tracking code to every page.
-- **Google Tag Manager container** -- your container ID, shown next to the container's name in Tag Manager. Type the part after `GTM-`. Click **Check** to ask Google whether that container exists and is published, and read the answer under the box -- an unpublished container does nothing on your site.
-- **Wait for the visitor before starting Google's tracking** -- makes your pages load faster. Google's tracking starts when the visitor scrolls, taps or presses a key, or after 10 seconds. Google does not count someone who leaves sooner. WebNesting's own analytics still does, while it is on.
+- **Google Analytics ID**: your GA4 measurement ID, from Google Analytics → **Admin** → **Data streams**. Type the part after `G-`; the box already shows the `G-`. WebNesting adds Google's tracking code to every page.
+- **Google Tag Manager container**: your container ID, shown next to the container's name in Tag Manager. Type the part after `GTM-`. Click **Check** to ask Google whether that container exists and is published, and read the answer under the box: an unpublished container does nothing on your site.
+- **Wait for the visitor before starting Google's tracking**: makes your pages load faster. Google's tracking starts when the visitor scrolls, taps or presses a key, or after 10 seconds. Google does not count someone who leaves sooner. WebNesting's own analytics still does, while it is on.
 
 If you set a Tag Manager container, the Google Analytics ID is not used: add Google Analytics inside Tag Manager instead, so your visitors aren't counted twice.
 
@@ -424,7 +424,7 @@ Forms need no Google keys. Every form has a hidden trap field and a quick check 
 
 ### WebNesting's built-in analytics
 
-WebNesting also has its own privacy-friendly visitor stats -- no Google account needed. Turn on **Enable first-party analytics** in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
+WebNesting also has its own privacy-friendly visitor stats: no Google account needed. Turn on **Enable first-party analytics** in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
 
 ---
 
@@ -660,7 +660,7 @@ WebNesting includes fields for the following social media platforms by default:
 - Instagram
 - Pinterest
 
-You can also add more platforms yourself — open **Add another network** at the bottom of the Social Settings page, and enter the network name and your handle or profile link, then click **Add** (or just **Save Changes** — it saves the new network along with your other changes). Each network name can only be used once. You only need to fill in the platforms you use. Leave the rest blank.
+You can also add more platforms yourself: open **Add another network** at the bottom of the Social Settings page, and enter the network name and your handle or profile link, then click **Add** (or just **Save Changes**; it saves the new network along with your other changes). Each network name can only be used once. You only need to fill in the platforms you use. Leave the rest blank.
 
 > **Tip:** A link works with or without the `https://` part, and a handle works with or without the `@`. Your site turns each one into a link to your profile.
 
@@ -693,6 +693,20 @@ The icons come from Lucide and the fonts from Google Fonts. Both are free for an
 
 > **Tip:** Upload your logo as a PNG file with a transparent background. This ensures it looks good on any background color. SVG format also works well for logos.
 
+### Setting a logo for dark mode
+
+A dark logo is hard to see on a dark page. If your site can show in dark mode, or has dark sections, add a second logo that is easy to see there. A light or white version of the same logo works best.
+
+1. On the **Site Images** page, find **Logo for dark mode**. It is next to **Logo**.
+2. Click to choose an image from **Files**, or upload a new one.
+3. Save your changes.
+
+Your header, your footer and a logo on a page now show this picture in dark mode and on dark sections. Everywhere else they show your normal logo. If you gave your header or footer a color of its own, it shows the logo that fits that color. Emails, search results and printed pages always use your normal logo.
+
+Leave **Logo for dark mode** empty to show your normal logo everywhere. You need a **Logo** first: a logo for dark mode does not show by itself.
+
+> **Tip:** Make both pictures the same shape and size, so your header looks the same in both modes.
+
 ### Setting your favicon
 
 A favicon is the tiny icon that appears in browser tabs next to your page title. It also shows up in bookmark lists and on mobile home screens.
@@ -705,13 +719,13 @@ A favicon is the tiny icon that appears in browser tabs next to your page title.
 
 ### Setting the fallback image
 
-The **Fallback image** is used wherever something has no picture of its own -- an empty slideshow or gallery slot, for example.
+The **Fallback image** is used wherever something has no picture of its own, an empty slideshow or gallery slot, for example.
 
 1. On the **Site Images** page, find **Fallback image**.
 2. Click to choose an image from **Files**, or upload a new one.
 3. Save your changes.
 
-The image that appears when someone shares a link to your site on social media is a separate setting -- see **Image** under [SEO Settings](#seo-settings) above.
+The image that appears when someone shares a link to your site on social media is a separate setting: see **Image** under [SEO Settings](#seo-settings) above.
 
 You can also add your own named images here with **Add** at the bottom of the page; your theme and content can then use them by name.
 
@@ -719,7 +733,7 @@ You can also add your own named images here with **Add** at the bottom of the pa
 
 ## Site configuration
 
-These settings control foundational aspects of how your website works -- its name, description, business name, visibility, and web address. They live on the **Site Configuration** page, under **Your site** in Site Settings.
+These settings control foundational aspects of how your website works: its name, description, business name, visibility, and web address. They live on the **Site Configuration** page, under **Your site** in Site Settings.
 
 ### Launching your site (visibility)
 
@@ -751,7 +765,7 @@ A secure address starts with `https://` instead of `http://`, and visitors see a
 
 1. Go to **Site Settings**, open **Your site**, and click **Site Configuration**.
 2. Find **Always use a secure address?**
-3. Click the **Always secure** card once your domain's certificate is active -- anyone who types `http://` is sent to `https://`. **Either works** leaves both forms reachable.
+3. Click the **Always secure** card once your domain's certificate is active; anyone who types `http://` is sent to `https://`. **Either works** leaves both forms reachable.
 4. Save your changes.
 
 > **Tip:** Once your certificate is active, always redirect to https. It protects your visitors, builds trust, and is favored by search engines.
@@ -808,7 +822,7 @@ Code does not run there. If you paste a script, or a tag with code inside it, We
 
 ### All Settings (power-user view)
 
-**All Settings**, under **Advanced**, lists every raw setting on your site in one place. Values there are saved as typed. Two kinds are not: a wrong tracking ID or social link is refused, and code in site messages and HTML blocks is removed -- so if a setting has its own page (SEO Defaults, Site Images, Social, Google), edit it there instead. Use All Settings for the custom values you have added yourself -- the **Add your own setting** form at the bottom of the page is where you add them.
+**All Settings**, under **Advanced**, lists every raw setting on your site in one place. Values there are saved as typed. Two kinds are not: a wrong tracking ID or social link is refused, and code in site messages and HTML blocks is removed, so if a setting has its own page (SEO Defaults, Site Images, Social, Google), edit it there instead. Use All Settings for the custom values you have added yourself: the **Add your own setting** form at the bottom of the page is where you add them.
 
 > **Tip:** After making changes to any settings, visit your live site in a new browser tab to confirm everything looks the way you expect.
 
@@ -830,14 +844,14 @@ A micro site can have its own theme. Open **Appearance**, then **Theme**, with t
 
 The Email page has a Sender name. A form notification comes from that name, so a micro site can send in its own name. If you leave it empty, the mail comes from the name of your site.
 
-Click **Save** to keep your changes. Saving in a micro site never changes the main site.
+Click **Save Changes** to keep your changes. Saving in a micro site never changes the main site.
 
 ## Custom domain
 
 When you go live, your website is available on a WebNesting address. A custom domain is a web address you own, like `www.example.com`.
 
-You connect a domain from the **Domains** screen. To open it, select **Connect your own domain** under **Web address** on the **Site Configuration** page. **Site Configuration** also decides how the address is written (see **Secure (HTTPS) Addresses** and **WWW Preferences** above). The steps, and what to expect at your domain registrar, are in [Connecting a custom domain](../getting-started/custom-domains.md).
+You connect a domain from the **Domains** screen. To open it, select **Connect your own domain** under **Web address** on the **Site Configuration** page. **Site Configuration** also decides how the address is written (see **Always use a secure address?** and **Should your address start with "www."?** above). The steps, and what to expect at your domain registrar, are in [Connecting a custom domain](../getting-started/custom-domains.md).
 
 ## Sites overview
 
-Click **Sites** in the left bar, then **Overview**. It shows visits, where visitors come from and which sources bring signups, form results, orders, site health and storage. With more than one site, each widget asks you to pick a site. A form or orders widget tells you when that site does not use forms or a store. Change the overview with **⋯ → Use as Sites Overview** on any dashboard. See [Dashboards and Reports](dashboards-and-reports.md).
+Click **Sites** in the left bar, then **Overview**. It shows visits, where visitors come from and which sources bring signups, form results, orders, site health and storage. With more than one site, each widget asks you to pick a site. A form or orders widget tells you when that site does not use forms or a store. Change the overview with **⋮ → Use as Sites Overview** on any dashboard. See [Dashboards and Reports](dashboards-and-reports.md).

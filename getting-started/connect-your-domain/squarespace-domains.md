@@ -56,7 +56,7 @@ Moving a site that is already live? Add the optional `_acme-challenge` CNAME fro
 ## Check it worked
 
 1. Wait. Squarespace says changes can take 24 to 48 hours. Many finish in 5 to 30 minutes.
-2. In WebNesting, select **Check now** on the **Domains** screen.
+2. In WebNesting, select **Check Now** on the **Domains** screen.
 3. Open your domain in a private window. You see your site with a padlock.
 
 If it still fails after 48 hours, read the [troubleshooting steps](../connect-a-domain-from-another-registrar.md#if-something-goes-wrong) or email Support at support@webnesting.com.

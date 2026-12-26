@@ -1,8 +1,8 @@
 # Files
 
-**Last verified:** 2026-12-25 1:19pm
+**Last verified:** 2026-12-26 1:30pm
 
-**Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
+**Files** is where every file in your workspace lives: images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
 ---
 
@@ -14,8 +14,8 @@ On your workspace home, click **Add Widget** and choose **Media Library**. It sh
 
 There are two ways to open **Files**:
 
-- **The Files button** — Click **Files** in the top bar of your workspace. It opens **Files** from anywhere, for organizing, uploading, and cleaning up.
-- **The picker** — Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), **Files** opens too, so you can pick a file. Its title then says what to choose, for example **Choose a Picture**, and it starts in the folder of the website you're working on.
+- **The Files button**: Click **Files** in the top bar of your workspace. It opens **Files** from anywhere, for organizing, uploading, and cleaning up.
+- **The picker**: Whenever you choose an image or file somewhere (in the website builder, in a page's settings, or when attaching files to a [Helpdesk](helpdesk.md) reply), **Files** opens too, so you can pick a file. Its title then says what to choose, for example **Choose a Picture**, and it starts in the folder of the website you're working on. Where you can pick several files, you can take them from different folders and websites: what you chose stays chosen while you move around. The number beside **Select** counts them all.
 
 Both show the same files and folders.
 
@@ -35,11 +35,11 @@ The first list narrows the view to one kind of file: **Images**, **Missing Alt T
 
 ## How your files are organized
 
-Everything starts at **All files** — the top of your workspace's file tree. Inside it you'll see:
+Everything starts at **All files**: the top of your workspace's file tree. Inside it you'll see:
 
-- **A folder for each of your sites**, with the site's name — files that belong to a specific website.
-- **Your own folders** — create as many as you like, nested however you like.
-- **Managed folders** (marked with a small lock) — folders WebNesting creates and manages for you:
+- **A folder for each of your sites**, with the site's name: files that belong to a specific website.
+- **Your own folders**: create as many as you like, nested however you like.
+- **Managed folders** (marked with a small lock): folders WebNesting creates and manages for you:
   - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. You see an attachment only if you can open its ticket. That means your role needs access to both **Helpdesk** and **Helpdesk Tickets**, unless someone shared the ticket with you. If your workspace has team visibility on, you also see only the tickets your teams allow. An attachment that someone moves to another folder no longer needs access to Helpdesk. The totals in **Files** count only those, and a site's logo or image setting can't use an attachment you can't see.
   - **Form Uploads**: files visitors upload through your forms, organized by form.
 
@@ -67,8 +67,8 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 - **Create a folder:** Click the **+** next to "Folders" in the sidebar. The new folder is created wherever you're currently browsing.
 - **Rename a folder:** Hover over the folder in the sidebar and click the pencil. Everything inside moves with it.
 - **Delete a folder:** Hover over the folder and click the ×. You'll be asked what should happen to the files inside:
-  - **Keep the files** — the folder disappears, and its files move up one level.
-  - **Delete the files too** — removes the folder and everything in it. The window lists the pages that use these files.
+  - **Keep the files**: the folder disappears, and its files move up one level.
+  - **Delete the files too**: removes the folder and everything in it. The window lists the pages that use these files.
 
   If the folder is empty, the window says "This folder is empty." and only asks you to confirm.
 
@@ -76,9 +76,9 @@ Each file can be up to 100 MB. A larger file is stopped before it uploads, and a
 
 ## Moving and renaming files
 
-- **Drag and drop:** Drag any file onto a folder — either a folder tile in the main area or a folder in the sidebar tree. Choose several files first to move them together.
+- **Drag and drop:** Drag any file onto a folder: either a folder tile in the main area or a folder in the sidebar tree. Choose several files first to move them together.
 - **The Move button:** Click a file, then click **Move** in the detail panel and pick a destination from the folder list.
-- **Rename:** Click a file, then click the pencil next to its filename in the detail panel. Renaming changes how the file appears in your library — links to it keep working.
+- **Rename:** Click a file, then click the pencil next to its filename in the detail panel. Renaming changes how the file appears in your library; links to it keep working.
 
 ### Working with several files at once
 
@@ -88,7 +88,7 @@ When you open **Files** from the top bar, you can choose more than one file:
 - Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
 - Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
 
-When you choose two or more files, a bar appears below them with **Move to Folder** and **Delete** for all of them. The **X** beside the number of files clears your selection. Another search or file type clears it too. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
+When you choose two or more files, a bar appears below them with **Move to Folder** and **Delete** for all of them. The **X** beside the number of files clears your selection. Another search, file type, folder or website clears it too. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
 
 ---
 
@@ -105,9 +105,9 @@ Click any file to open its detail panel, showing:
 - For a picture, **Link**: the page that opens when someone clicks the picture. Leave it empty for no link. If the link can't be used, a message under the box says so. Your other changes are still saved.
 - A line under the fields that says how your changes stand: "Changes save as you go.", "Saving…" and then "Saved". If a change can't be saved (for example, your connection dropped), it says "We couldn't save your changes. Check your connection, then try again." Click **Try Again** when you're back online.
 - The file's name, size, type, and upload date.
-- Where the file came from — for example "Email attachment (Helpdesk)" or "Form upload".
+- Where the file came from, for example "Email attachment (Helpdesk)" or "Form upload".
 - Its virus-scan status.
-- **Referenced by** — the Helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
+- **Referenced by**: the Helpdesk tickets or form submissions this file is attached to, with links to jump straight there.
 
 ### Change a picture everywhere, or in one place
 
@@ -154,10 +154,10 @@ The point saves when you let go of the dot. An **Image**, **Slideshow** or **Gal
 
 Every file is either **public** or **private**:
 
-- **Public** files can appear on your published websites — page images, backgrounds, downloads.
+- **Public** files can appear on your published websites: page images, backgrounds, downloads.
 - **Private** files (marked with a lock) are never publicly reachable, and your website shows nothing in their place. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
 
-When you're picking a file for a public page (for example in the website builder), private files are gray and have a warning sign — they can't be placed on a public site. Point at a gray file, or tap it, to read why you can't pick it. If a file you chose before became private, it stays chosen and shows gray with a check mark, until you choose another file, or remove it where it is used. Visitors see nothing in its place: no picture, no file name and no description. A link or button to it goes away too, and the words of a text link stay. A setting that needs a picture, such as a logo, lets you choose only pictures.
+When you're picking a file for a public page (for example in the website builder), private files are gray and have a warning sign; they can't be placed on a public site. Point at a gray file, or tap it, to read why you can't pick it. If a file you chose before became private, it stays chosen and shows gray with a check mark, until you choose another file, or remove it where it is used. Visitors see nothing in its place: no picture, no file name and no description. A link or button to it goes away too, and the words of a text link stay. A setting that needs a picture, such as a logo, lets you choose only pictures.
 
 In a marketing email you can share a private file. WebNesting asks first, and a link to the file works for 7 days. See [Private files in an email](../content-modules/email-marketing.md#private-files-in-an-email).
 
@@ -191,7 +191,7 @@ When the scan finds malware in a public file, the file becomes private and stops
 1. Click the file you want to delete.
 2. Click **Delete** in the detail panel and confirm.
 
-If the file is attached to a Helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking — but the file itself (and its storage usage) is gone.
+If the file is attached to a Helpdesk ticket or a form submission, WebNesting keeps a small record so the ticket or submission can show "Attachment was deleted" instead of breaking; but the file itself (and its storage usage) is gone.
 
 Before anything is deleted, the window lists where your sites use the file, for example **Used in 10 places**. Each line has the name of a page or entry and its website. It names up to five places and counts the rest. It also says how many unpublished drafts use the file. The same list shows when you delete several files or a folder.
 
@@ -267,11 +267,11 @@ The first large picture in the first section of a page loads first. The pictures
 
 ### Choose the right format
 
-- **JPEG** -- Best for photographs and complex images with many colors.
-- **PNG** -- Best for graphics, logos, and images that need transparent backgrounds.
-- **WebP** -- A modern format that offers excellent quality at smaller file sizes. WebNesting converts uploaded images to WebP automatically where possible.
-- **AVIF** -- The newest format, smaller again than WebP. You don't need to make AVIF files yourself: the copies WebNesting makes come in AVIF and WebP, and each browser loads the one it supports.
-- **SVG** -- Perfect for logos, icons, and simple graphics. For your safety, any scripts hidden inside an SVG are removed when you upload it — the image itself looks the same.
+- **JPEG**: Best for photographs and complex images with many colors.
+- **PNG**: Best for graphics, logos, and images that need transparent backgrounds.
+- **WebP**: A modern format that offers excellent quality at smaller file sizes. WebNesting converts uploaded images to WebP automatically where possible.
+- **AVIF**: The newest format, smaller again than WebP. You don't need to make AVIF files yourself: the copies WebNesting makes come in AVIF and WebP, and each browser loads the one it supports.
+- **SVG**: Perfect for logos, icons, and simple graphics. For your safety, any scripts hidden inside an SVG are removed when you upload it; the image itself looks the same.
 
 ### Compress very large files
 

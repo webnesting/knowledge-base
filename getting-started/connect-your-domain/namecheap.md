@@ -50,7 +50,7 @@ Moving a site that is already live? Add the optional `_acme-challenge` CNAME fro
 ## Check it worked
 
 1. Wait. Namecheap says an ALIAS record takes about 30 minutes. Other changes take 5 to 30 minutes, and some take up to 48 hours.
-2. In WebNesting, select **Check now** on the **Domains** screen.
+2. In WebNesting, select **Check Now** on the **Domains** screen.
 3. Open your domain in a private window. You see your site with a padlock.
 
 If it still fails after 48 hours, read the [troubleshooting steps](../connect-a-domain-from-another-registrar.md#if-something-goes-wrong) or email Support at support@webnesting.com.
