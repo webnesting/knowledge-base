@@ -48,7 +48,7 @@ This deletes your account and every workspace you own. It also removes you from 
 
 1. WebNesting emails you the deletion date. It is 14 days from the day you ask, or the day after a paid plan ends if that is later.
 2. Your workspaces keep working until that date. Their plans stop renewing, so no new bill comes.
-3. To change your mind, open **Your Data** and select **Cancel the Deletion**. You can cancel until the deletion starts. Plans that stopped renewing stay off until you turn them on again.
+3. To change your mind, open **Your Data** and select **Cancel the Deletion**. You can cancel until the deletion starts. Plans that stopped renewing stay off until you turn them on again. Can you not sign in, because somebody took your account? Write to Support: see [getting your account back](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
 4. On the deletion date, WebNesting deletes your account, the workspaces you own and its own customer record of you.
 5. WebNesting emails you when the deletion is done.
 

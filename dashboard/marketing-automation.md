@@ -1,6 +1,6 @@
 # Marketing automations
 
-**Last verified:** 2026-12-23 1:55am
+**Last verified:** 2026-12-25 6:09pm
 
 Marketing automations let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -103,6 +103,8 @@ A line joins one step to the next. To join two steps yourself, drag from the dot
 Sends an email to the contact using one of your saved email templates.
 
 - Choose which email template to send.
+- Type a subject in **Subject Override**, or leave it empty to use the template's title. **Insert Field** adds a person's name or another detail, such as the order number in an automation that starts on an order.
+- Click outside the subject to see an example, such as "Hi Jane". **Without Data** shows what a person with no name gets.
 - The email goes to the contact who is currently in the automation.
 - Make sure you have created the email template before adding this step. The automation does not start while the template has no design.
 - Choose your default company, with its name and mailing address, in **Marketing > Settings > Email Footer** first. Anti-spam law requires them in every marketing email.
@@ -178,7 +180,7 @@ Each request has the contact's email, name, phone and custom fields. It also nam
 
 Each request has an `X-WN-Signature` header. Your service can use it to confirm that the request came from your workspace:
 
-1. In the Webhook step's settings, under **Signing key**, click **Show**, then **Copy**.
+1. In the Webhook step's settings, under **Signing key**, click **Copy**. You do not have to show the key first.
 2. Give the key to the person or service that receives the requests.
 3. The receiver makes an HMAC-SHA256 of the raw request body with the key. The header holds `sha256=` followed by that value.
 
@@ -235,6 +237,8 @@ When you are ready for an automation to start running:
 Automations run every five minutes, and each run moves a person one step forward. So a flow of three steps with no wait takes up to 15 minutes. While an automation is **Active**, you cannot save a change that leaves a step unfinished. Pause it first, or finish the step.
 
 Contacts who triggered the event before the automation was activated will not be enrolled retroactively -- only new trigger events are processed.
+
+If an email in the automation has a private file that nobody shared, the automation can't start yet. The message names the step. See [Private files in an email](../content-modules/email-marketing.md#private-files-in-an-email).
 
 An automation with a **Send Email** step sends nothing until your default company has a name and a mailing address in **Marketing > Settings > Email Footer** (see [Send Email](#send-email)).
 

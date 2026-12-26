@@ -98,7 +98,7 @@ The page has two parts:
 
 Under the name you see the email address, the phone number and the company:
 
-- Click the copy icon next to the email to copy the address.
+- Click **Copy** beside the email to copy the address.
 - Click the phone number to call it from a device that can make calls.
 - Click the company to open its page.
 
@@ -207,15 +207,15 @@ Use **Erase for Good** when a person asks you to remove their data. You cannot u
 4. Type the person's email address.
 5. Click **Erase for Good**.
 
-WebNesting deletes the person's contact record, website login, lists, tags, marketing history and your team's notes about them at once. Next it deletes the form entries linked to their contact on every site in your workspace, and the files sent with those entries. This usually takes a few minutes, and the **Contacts** page shows a note while it runs.
+WebNesting deletes the person's contact record, website login, lists, tags, marketing history and your team's notes about them at once. Duplicates you merged into the contact go at the same time. Next it deletes the form entries linked to their contact on every site in your workspace, and the files sent with those entries. This usually takes a few minutes, and the **Contacts** page shows a note while it runs.
 
 Some data stays after the erase:
 
 - Helpdesk tickets no longer link to the contact, but their messages still show the person's name, email address and words. To delete them for good, email Support and name the tickets.
 - A file that another form entry or a ticket reply also uses stays there.
 - Form entries sent with the same email address but not linked to the contact stay.
-- Tasks about the person stay. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
-- Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them. It also deletes the old and new values that the entries kept.
+- Tasks about the person stay, and their history says **a deleted contact** in place of the name. If another contact has the same name, some lines can keep it. A custom table entry that named them as its Owner Contact shows **Deleted contact**.
+- Activity log entries about the person stay, but WebNesting replaces their email address with **[erased]** in them, and the address of each merged duplicate too. If a teammate or another contact uses that address today, entries about them keep it. It also deletes the old and new values that the entries kept.
 - Copies outside WebNesting stay, such as a CSV you exported or data an integration sent to another service.
 
 [If a person asks you to remove them](../account/requesting-your-data.md#if-they-ask-you-to-remove-them) explains each of these and what to do.

@@ -1,6 +1,6 @@
 # Asking for a refund
 
-**Last verified:** 2026-12-22 1:31pm
+**Last verified:** 2026-12-25 12:57pm
 
 This guide shows how to ask Support for a refund of a charge that was billed in error, and what happens next.
 
@@ -29,7 +29,7 @@ You do not need a refund to stop a plan. You can cancel any plan at any time on 
    ![The Settings menu in the left rail with Plans & Billing highlighted](../images/account/usage-and-billing-settings-menu-plans-and-billing.png)
 
 3. Open the **Invoice History** tab.
-4. Select the invoice period. Its title shows the invoice number, for example **Invoice #12**.
+4. Select the invoice period. Its title shows the invoice number, for example **Invoice #1042**. All WebNesting invoices share one count, so your own numbers do not follow each other. A month that is not closed yet has no number. A purchase that is not paid shows as **Payment request, not an invoice**: there is nothing to refund.
 
    ![The Invoice History tab with the invoice period highlighted](../images/account/usage-and-billing-invoice-history.png)
 

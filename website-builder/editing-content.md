@@ -192,7 +192,7 @@ The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert vide
 
 ### Showing a visitor's own name
 
-Type `{{` and a space in a text to pick a value. Type a word, such as "phone", to find one faster. A value from the **Signed-in visitor** group, such as `{{ user.first_name }}`, shows each signed-in visitor their own details. The page fills it in after it loads, so every visitor gets the same fast page.
+Type `{{` in a text to pick a value. Type a word, such as "phone", to find one faster. A value from the **Signed-in visitor** group, such as `{{ user.first_name }}`, shows each signed-in visitor their own details. The page fills it in after it loads, so every visitor gets the same fast page.
 
 To give everyone else a word, add `or`: `Hi {{ user.first_name or "friend" }}` shows "Hi Ada" to Ada and "Hi friend" to a visitor who is not signed in.
 

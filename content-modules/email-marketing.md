@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-25 12:40am
+**Last verified:** 2026-12-25 1:19pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations -- all from your workspace.
 
@@ -276,6 +276,8 @@ The text toolbar in the email builder has no video or embed buttons, because ema
 
 ![The Campaigns list showing Draft, Scheduled and Sent campaigns](../images/content-modules/email-marketing-campaigns-list.png)
 
+The list shows 25 campaigns on a page. Click a column heading to sort, or **Filters** to pick a status, a type or a date. Both work on all your campaigns, not only the page you see.
+
 ### The email page
 
 A draft email is one page, from top to bottom:
@@ -289,7 +291,7 @@ A draft email is one page, from top to bottom:
 
 ![A new email: the Looks like choice, Subject, Preview Text and the email in the builder](../images/content-modules/email-marketing-composer.png)
 
-Until you give the email a name, its name follows the subject. Only your team sees the name. Your changes save by themselves, and a **Saved** note tells you when. If a change could not be saved, WebNesting tries again by itself.
+Until you give the email a name, its name follows the subject. If the subject has a detail such as a first name in it, the name shows an example, like "Hi Jane". Only your team sees the name. Your changes save by themselves, and a **Saved** note tells you when. If a change could not be saved, WebNesting tries again by itself.
 
 ### See the email as people get it
 
@@ -340,7 +342,7 @@ You cannot delete a template while an automation uses it, also when the automati
 2. Type a **Template name**.
 3. Click **Save template**.
 
-The template keeps the design and the **Looks like** site of the email. The email itself stays as it is. Find your templates under **Marketing → Templates**. Open one to change its design or its **Looks like** site. Automations that send a template always use its latest design.
+The template keeps the design and the **Looks like** site of the email. The email itself stays as it is. Find your templates under **Marketing → Templates**. The filters there show only your own templates (**Yours**), only the **Ready-made** ones, or the ones that changed in a period (**Last changed**). Open one to change its design or its **Looks like** site. Automations that send a template always use its latest design.
 
 ### Using a person's name and other details
 
@@ -350,9 +352,9 @@ An email can print details of each person, such as their first name.
 2. In the toolbar above the text, click **Insert Field**.
 3. Pick a field.
 
-The **Subject** and **Preview Text** have the same **Insert Field** menu under them. Pick **First name, or "there" when there is none** for a greeting: it prints "Hi Ada" to Ada, and "Hi there" to a person whose name you do not know.
+The **Subject** and **Preview Text** have the same **Insert Field** menu above them. Pick **First name, or "there" when there is none** for a greeting: it prints "Hi Ada" to Ada, and "Hi there" to a person whose name you do not know.
 
-While you type, you see the field's code. Click outside the text, and you see an example instead, such as "Jane". A field without an example shows its name in a small blue label, such as **Shoe size**. This is only how it looks while you edit: each person still gets their own details.
+While you type, you see the field's code. Click outside the text, and you see an example instead, such as "Jane". A field without an example shows its name in a small blue label, such as **Shoe size**. Above the **Subject** and **Preview Text** you can switch to **Without Data**: then you see what a person with no name gets, such as "Hi there". This is only how it looks while you edit: each person still gets their own details.
 
 If the email holds a code that is not a field, the page names it. Such a code prints nothing in the sent email.
 
@@ -364,6 +366,36 @@ Select the **Header** block to see its **Logo** at the top of its settings. Sele
 - To choose another one, click **Choose from My Media** in the empty field, or **Choose image(s)** in the toolbar above the block.
 
 When you remove the logo, the logo for dark mode goes with it. If your site has a logo, the email then shows that one.
+
+### Private files in an email
+
+You can put a private file from your **Files** in an email. When you choose one, WebNesting asks: "This file is private. Share it in this email?" Click **Share It** to use it, or **Cancel** to leave it out. You can only share a file that you may open yourself.
+
+- **Pictures** travel inside the email, so people see them with no link that can end. All private pictures in one email can be 2 MB together. If they are bigger, the page tells you before you send.
+- **Other files**, such as a PDF behind a button or a text link, get a safe link. It works for at least 7 days from the moment the email goes out, until the end of the day it names. People need no account to open it.
+- **The last day** stands at the link by itself, for example "This link expires January 1". You also see it in the builder and in the preview, counted from today.
+
+After that day, the link opens a page that says it has expired. The day follows your workspace's time zone. A link also stops when you delete or replace the file.
+
+To stop sharing a file, take it out of the email, so new emails go without it, or replace the file, which also ends the links you already sent.
+
+Your yes counts for one email only. If you copy the email, save it as a template or add a version, WebNesting asks again. It also asks again when you replace the file with a new one. If a file becomes private after you chose it, the top of the page shows **Share a private file?**, and **Send Now** stays off until you share the file or take it out. A template asks when you open it.
+
+**The language of "This link expires…"** You choose it when you share the file: English, Spanish, German or French. It starts in your own language. One language counts for the whole email. To change it, choose a private file again and pick another language.
+
+**Private files in an automation.** An automation can't turn on while one of its emails has a private file that nobody shared. The message names the step and the file, up to five files at a time. To share them:
+
+1. Open the automation. The box **Share a private file?** shows each file and its step.
+2. Click **Share It** and answer the question.
+3. Click **Activate**.
+
+You can also open the email template of that step and answer there, or choose another file. Your yes counts wherever an automation sends that template.
+
+If a file becomes private while the automation runs, the automation goes on. Its emails leave the file out, and its page shows the same box until you share the file.
+
+> **Note:** If you can't open the file yourself, the box doesn't show its name. Ask someone who can open it to share it.
+
+A private picture can't be the background of a block in an email, because many email apps don't show it there.
 
 ### Emails in dark mode
 
@@ -449,6 +481,8 @@ A rule can read the contact's name, email and phone, their **Tags** and **Lists*
 If your plan does not have conditional content, the **Conditional** block has a lock in the **Add** panel. The rest of your email still saves.
 
 A test email has no real contact behind it. A block that asks for a tag or a list does not show there.
+
+You can send yourself a test before you add your postal address. The window then says **The real email needs a postal address first.**
 
 > **Tip:** Send yourself a test before sending to a real list. It is the fastest way to catch a broken link or an image that did not load.
 
@@ -633,7 +667,7 @@ Anti-spam laws (like CAN-SPAM in the United States) require every marketing emai
 
 The name and address come from your own companies in **Contacts > Companies**:
 
-- **Default company**: its name and address stand at the end of every email that has no other company. Click **Edit Company** to change them, or **New company** to add one. **What people see** shows the end of the email.
+- **Default company**: its name and address stand at the end of every email that has no other company. Click **Edit Company** to change them, or **New company** to add one. **What people see** shows the end of the email, with the name and address on one line, as in the real email.
 - **Other companies**: for when you run more than one business or brand. Click **Add Company**, pick one of your own companies, and choose the websites or lists it is for. Campaigns to those lists, or from those websites, then end with that company's name and address.
 
 Every campaign names one company. A company you pick in the campaign itself comes first. Then comes the company of its list, then the company of its website, and then your default company. Automation emails always name your default company.

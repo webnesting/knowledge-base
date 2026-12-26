@@ -89,7 +89,7 @@ Fields say what each record of your table holds. For example, a "Team Members" t
 - **Required**: a record cannot be saved without this field. On contacts, tickets, tasks, projects and campaigns that are older than the field, the field stays empty until someone fills it in, and it does not stop you from changing other fields.
 - **More than one answer**: a record can hold several values. For example, a **Dropdown** named "Sizes" lets you tick Small and Large. The list shows every answer, and a filter finds each record that has the answer you pick. You can turn it on or off later, and the answers you already have stay. If a record has more than one answer, leave one answer in it before you turn this off.
 - **No two the same**: each record needs its own answer. Use it for things like employee IDs. You can turn it on later too. If two records already share a value, deleted records included, you are asked to change them first. A **Dropdown** or **Radio Buttons** field with **More than one answer** on does not have this setting.
-- **Show in the record list**: adds the field as a column in the list of records.
+- **Show in the record list**: adds the field as a column in the list of records. This switch is there for the fields of a website only.
 - **Show as a filter**: shows for fields with something to pick from, such as a dropdown or a date. Turn it off to leave the field out of the **Filters** panel of the list.
 - **Show as money**: shows for the type **Number**. The list and the form of a record show the value with its currency sign.
 

@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-25 12:40am
+**Last verified:** 2026-12-25 12:22pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines -- all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -16,7 +16,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 > **Free plan:** Tasks starts on a Free plan with 1 project and 20 open tasks at once. It needs no card. When you reach 20 open tasks, finish a task or upgrade to Starter to add more. A second project needs Starter too. See [Usage and billing](../account/usage-and-billing.md).
 
-**Which plan has what.** Every paid plan has the timeline and calendar views, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, and the time report. On Starter you can add each of those for $5 a month. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, and the time report. On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios), which are not sold alone. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
 
 ---
 
@@ -117,7 +117,7 @@ This view is great for:
 
 The Timeline view shows your tasks on a horizontal timeline, similar to a Gantt chart. Each task shows on its due date. A task that also has a start date is a bar from its start date to its due date (see [Dates](#dates)). Point at a bar to read its dates.
 
-Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray when it counts as Closed. The names at the top of the timeline tell you what each color means.
+Bars for open tasks are colored by priority (Urgent, High, Normal, Low). Finished tasks show as green when their status counts as Done, or dark gray with a line through the name when it counts as Closed. The names at the top of the timeline tell you what each color means.
 
 ![The Timeline view with tasks on their due dates, a milestone, the color legend and the unscheduled tasks](../images/dashboard/tasks-and-projects-timeline-view.png)
 
@@ -192,11 +192,15 @@ The steps below work the same in both places. Tickets of the Helpdesk use the **
 
 **To change a status**, open the menu on its row and choose **Edit**. If you move a status into a category that counts differently, every task in that status moves with it -- for example, moving "Waiting for Feedback" into a category that counts as Closed closes those tasks.
 
+**To choose where new tasks start**, open the menu on a status and choose **Start New Tasks Here**. The list marks it with **New tasks start here**. A status that counts as Done or Closed can't be the start, and the start can't move to such a category.
+
 **To delete a status**, open the menu on its row and choose **Delete**. If tasks still have it, pick the status they go to first. Deleted tasks count too. If no other status can take them, the question says what to do first. The status marked **New tasks start here** can't be deleted, and two statuses in one list can't have the same name.
 
 **Categories** are shared across your whole workspace, so they are edited only in **Settings > Statuses**, where each category has its statuses under it. Click **+ Add Category** to create one (for example "Blocked"), give it a color, and choose what it **counts as** -- Open, Done, or Closed. You can rename, recolor, or change what an existing category counts as from the menu on its row. A category that still has statuses in it can't be deleted; move its statuses to another category first. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
 
 If you also use the Helpdesk, one status can serve both: turn on **Helpdesk** and **Tasks** under **Where it can be used**. Turning a product off hides the status from its menus there. What already has the status keeps it.
+
+If the other product already has a status with the same name, choose **Merge the Two** to make them one. The status you're editing stays. A window says what moves to it before you confirm. You can't undo a merge.
 
 ### Priority
 
@@ -263,7 +267,15 @@ To remove a task entirely, open it, open the three-dot menu at the top and click
 
 Subtasks are full tasks nested under a parent task. Each subtask has its own status, priority, assignee, and all the other properties of a regular task. Use subtasks when the individual steps are substantial enough to track independently.
 
-To add a subtask, open the task and click **+ Link Task**. Choose **Subtask**, then either pick **A task that already exists** (search every task in your workspace) or **A new task** (give it a title and a project), and click **Link Task** or **Create and Link**. Linking an existing task moves it under this one; it keeps its own project and status.
+Subtasks are part of every plan. Everyone who may edit a task can add them.
+
+To add a subtask:
+
+1. Open the task and click **+ Add Subtask** under the description. If the task has subtasks already, the button is under their list.
+2. Choose **A new task** and give it a title. The project of the task is filled in, and you can pick another one. Or choose **A task that already exists** and search every task in your workspace.
+3. Click **Add Subtask**.
+
+A task that already exists moves under this one. It keeps its own project and status.
 
 To take a subtask back out, open the **⋮** menu on its row and choose **Remove from Subtasks** -- it becomes a task of its own again (nothing is deleted).
 
@@ -273,7 +285,7 @@ To take a subtask back out, open the **⋮** menu on its row and choose **Remove
 
 ## Dependencies
 
-Sometimes one task cannot start until another task is finished. Dependencies let you define these relationships so your team knows the order of work.
+Sometimes one task cannot start until another task is finished. Dependencies let you define these relationships so your team knows the order of work. The **+ Link Task** button shows when your plan includes linked tasks.
 
 When you set a dependency, you are saying that one task **blocks** another. The blocked task cannot move forward until the blocking task is complete.
 
@@ -287,7 +299,7 @@ Linked tasks appear just like subtasks, under **Blocked by** and **Blocks** head
 
 A link shows on both tasks. If you set that one task **blocks** another, the other task shows it under **Blocked by**.
 
-If you move to a plan without linked tasks, the links you already have stay on the task, only to read.
+If you move to a plan without linked tasks, the links you already have stay on the task, and everyone can still read them. You can remove a link, but not add a new one.
 
 You can also block a task on a **whole project**. In step 2, choose **Waits on a whole project** and pick one — the task stays blocked until every task in that project is done. It appears under **Blocked by** with a running "N of M done" count that turns green once the project is finished.
 
@@ -341,55 +353,81 @@ Time tracking lets your team log the hours they spend on tasks -- and on Helpdes
 To log time on a task:
 
 1. Open the task you worked on.
-2. Find **Time Tracked** in the task's sidebar and click **Log Time**.
-3. Enter the **Hours** (quarter hours work, like 1.25) and the **Day** you did the work. The day starts as today.
-4. Optionally say **What was it for?**
+2. Find **Time Tracked** in the task's sidebar and click **+ Log Time**. A small window opens.
+3. Enter the **Hours** (parts of an hour work, like 1.25 or 1,25) and the **Day** you did the work. The day starts as today.
+4. Optionally say **What Was It For?**
 5. Tick **Billable** if the time should be billed to a client. The next time you log on the same task, this starts the way you left it.
 6. Click **Log Time**.
 
-You can log several entries on the same task, one for each work session. Each entry shows who logged it and whether it's billable. To fix a mistake, open the **⋮** menu on the entry and choose **Edit** or **Delete**.
+You can log several entries on the same task, one for each work session. Each entry shows its note, who logged it, the day, the hours and whether it's billable. The last three show; **Show All** opens the rest. To fix a mistake, open the **⋮** menu on the entry and choose **Edit** or **Delete**.
 
-You can change or delete only the time **you** logged. Workspace admins can change anyone's -- useful for fixing a timesheet before invoicing.
+The total stands at the right of **Time Tracked**. With an **Estimate**, you see both, such as "4.5h of 6h", with a bar that fills up.
+
+**Whose time you see:** the total counts the time of everybody. The entries below it follow the same rule as the [Time Report](#time-report): you see your own, a team head also sees those of their teams, and the workspace owner and [executives](team-and-permissions.md#executives) see all of them. When the total holds time you can't see, a short line under it says so.
+
+You can change or delete the time **you** logged. Workspace admins can also change the time of other people whose hours they see -- useful for fixing a timesheet before invoicing. An admin who doesn't head a team and isn't an executive sees and changes only their own time, unless their team lets its members see each other's hours.
 
 ### Using the timer
 
 Rather than working out the hours afterwards, let the timer count them:
 
-1. Open the task and click **Start Timer** under Time Tracked. The sidebar shows **Timer running** with the time so far.
-2. When you finish, click **Stop**. The Log Time form opens with the time filled in, rounded to the minute.
-3. Add a note or tick **Billable** if you like, then click **Log Time**. Nothing is logged until you do -- click **Cancel** to throw the time away.
+1. Open the task and click **Start Timer** under Time Tracked. The button then shows a stop sign and the running clock.
+2. When you finish, click the same button. The Log Time window opens with the time filled in, rounded to the minute.
+3. Add a note or tick **Billable** if you like, then click **Log Time**. This logs the time and ends the timer.
+
+The timer runs on until you log its time, so you can't lose it: if you leave the page or close the tab with the window open, the clock is still there when you come back. If you close the window without logging, it asks first. **Discard** ends the timer and throws its time away; **Keep Editing** takes you back to the window.
 
 You can run timers on several tasks and tickets at once; each one stops on its own. A timer keeps running if you close the page or sign out, so you can pick it up later.
 
 ### Estimates
 
-Enter an **Estimate (hours)** under Time Tracked to say how long a task should take. The sidebar then shows the time logged against it (for example, "3.5h of 8h estimated") with a bar that turns amber and then red as you approach and pass the estimate. Estimates also appear in the **Est. Hours** column of the task list.
+Enter an **Estimate (hours)** under Time Tracked to say how long a task should take. The sidebar then shows the time logged against it (for example, "3.5h of 8h") with a bar that turns amber and then red as you approach and pass the estimate. Estimates also appear in the **Est. Hours** column of the task list.
 
 ### Time report
 
-Open **Time Report** under **Reports** in the Tasks sidebar to see the hours your team logged.
+Open **Home** in the sidebar and click **Time Report** under **Reports** to see the hours logged on tasks and Helpdesk tickets. The link shows when Tasks or Helpdesk is turned on and your role can see tasks or tickets. With only one of them on, the report shows the hours of that one. An old bookmark of the report still works.
+
+**Which plan has it:** the plan decides which hours the report shows.
+
+- **Tasks Growth or Pro** (or the time report added alone): the hours on tasks and on tickets.
+- **Helpdesk Growth or Pro** (or time tracking added alone): the hours on tickets. If you also use Tasks on a smaller plan, a line in the report says that the hours on tasks are not in it, and how to get them.
+- **On other plans** the page shows an example, or a short message that says what your plan does not include.
+
+**Whose hours you see:** the workspace owner and [executives](team-and-permissions.md#executives) see everyone. A team head sees the teams they head and the teams below those. Everybody else sees only their own hours, unless their team [lets its members see each other](team-and-permissions.md#who-sees-each-others-capacity). The totals, the lists, the dashboard widget and the CSV file all show the same people. The [activity log](activity-logs.md) follows the same rule: everybody can read that a person logged time on a task, but only those who see that person’s hours read how many.
 
 - **Totals** at the top: total, billable, and non-billable hours, and the number of entries.
-- **By Project** and **By Person** break the hours down. Time on tasks that aren't in a project shows as **No project**, and time on Helpdesk tickets as its own **Helpdesk tickets** row.
+- **By Project** and **By Person** break the hours down. Time on tasks that aren't in a project shows as **No project**, and time on Helpdesk tickets as its own **Helpdesk tickets** row. Without Tasks there is no **By Project** list.
+- **Also in the totals** -- hours on tickets and work you cannot open. You see how many hours and whose they are, but not what the work is. The line shows only when there are such hours.
 - **Time Entries** lists every entry, newest first. Click a task or ticket name to open it, or use the **⋮** menu to edit or delete an entry you're allowed to change.
 
-The report opens on **This month**. Click **Filters** to change the **Period** (this week, last week, this month, last month, the last 30 days, this year, all time, or your own dates), or to narrow it to one **Project**, one **Person**, only billable or non-billable time, or -- if you use the Helpdesk -- **Logged on** tasks only or Helpdesk tickets only. Filters apply as you pick them, and they're kept in the page address, so you can bookmark a report or send the link to a teammate.
+The report opens on **This month**. Click **Filters** to change the **Period** (this week, last week, this month, last month, the last 30 days, this year, all time, or your own dates), or to narrow it to one **Project**, one **Person** (when you see more than your own hours), only billable or non-billable time, or -- if you use the Helpdesk -- **Logged on** tasks only or Helpdesk tickets only. Filters apply as you pick them, and they're kept in the page address, so you can bookmark a report or send the link to a teammate.
 
-Click **Export CSV** to download every entry the report is showing as a spreadsheet (date, person, project, task or ticket, hours, billable, and notes), for invoicing or payroll. The download always includes every matching entry, not just the page on screen.
+Click **Export CSV** to download every entry the report is showing as a spreadsheet (date, person, project, task or ticket, hours, billable, and notes), for invoicing or payroll. The download always includes every matching entry, not just the page on screen. Hours on work you cannot open stand at the end of the file, added up for each person, so the file has the same total as the page.
+
+**If your plan no longer has the Time Report:** the hours you logged while it did stay in the report. That includes the days after a payment that didn't go through, while your plan still worked. You can still filter and download them. Hours you log after the change are not in it. If only your Tasks plan or only your Helpdesk plan changed, this holds for the hours of that one, and a line in the report says from which day.
 
 #### The Time Report on your dashboard
 
-Add the **Time Report** widget from **+ Add Widget** to see the same hours without opening the report. It shows the total, billable hours and entries for a period, then the hours **By person** and **By project**. Click the calendar icon at its top to pick the period (this week, last week, this month, last month, the last 30 days or this year). Open its settings to show people only or projects only, and to choose how many rows each list shows. **Open the full report** takes you to the report with the same period already chosen, and **Download CSV** gives you the same file as **Export CSV**.
+Add the **Time Report** widget from **+ Add Widget** to see the same hours without opening the report. It shows the total, billable hours and entries for a period, then the hours **By person** and **By project** (projects only when you use Tasks). Click the calendar icon at its top to pick the period (this week, last week, this month, last month, the last 30 days or this year). Open its settings to choose how many rows each list shows and, when you use Tasks, to show people only or projects only. **Open the full report** takes you to the report with the same period already chosen, and **Download CSV** gives you the same file as **Export CSV**. If your plan no longer has the Time Report, the widget still shows the hours you logged while it did.
 
 ### Capacity
 
 Open **Capacity** under **Reports** in the Tasks sidebar to see how many hours each person has free, for six weeks at a time. The arrows go to earlier and later weeks, and **This Week** brings you back.
 
-- **Weekly hours** is what a person can take on in a week, from 1 to 168. Type a number next to the name. Empty the field to remove the limit; the page then shows the booked hours only.
+- **Weekly hours** is what a person can take on in a week, from 1 to 168. Type a number next to the name. Empty the field to remove the limit; the page then shows the booked hours only. The workspace owner and executives can change these hours for everyone, and a team head for the people in their teams. For everybody else the field is off, and the **i** beside it says why.
 - **Free, Full or over** -- each week says how many hours are left, or how many are too many. An overfull week is red.
 - **No estimate or due date** -- a task without one of them has no place in a week. The list says how many such tasks each person has.
 
-A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates. Only tasks you may open are counted.
+A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates.
+
+A Helpdesk ticket that the person logged time on has its own row in that week. Click its name to open it.
+
+Two gray lines at the end of a week show the hours of work you cannot open. You see how many hours, but not what the work is:
+
+- **Tickets you cannot open** -- the time the person logged on Helpdesk tickets that you do not have access to.
+- **Work you cannot open** -- the hours of tasks that are not shared with you.
+
+Both count as booked, so nobody looks more free than they are.
 
 **Move work to another week or person**
 
@@ -399,9 +437,9 @@ A week adds the hours the person logged to the hours still planned. Planned hour
 
 The hours change right away. Click **Undo** in the notice to take the last change back. A move changes the due date of the task and keeps its day of the week, but never picks a day that is over. If the task has a start date, that moves too. Milestones and linked tasks keep their dates.
 
-**Who sees what:** the workspace owner sees everyone. A team head sees the teams they head and the teams below those. Everybody else sees only their own hours, unless their team [lets its members see each other](team-and-permissions.md#who-sees-each-others-capacity).
+**Who sees what:** the workspace owner and [executives](team-and-permissions.md#executives) see everyone. A team head sees the teams they head and the teams below those. Everybody else sees only their own hours, unless their team [lets its members see each other](team-and-permissions.md#who-sees-each-others-capacity).
 
-Capacity is part of the plans that have the Timeline and Calendar views.
+Every paid Tasks plan has Capacity, together with Timeline and Calendar.
 
 ---
 
@@ -450,7 +488,7 @@ To clone a project:
 
 ## Portfolios
 
-A portfolio groups projects and adds up their tasks, so you can see a whole program of work on one page.
+A portfolio groups projects and adds up their tasks, so you can see a whole program of work on one page. Portfolios come with Tasks Pro.
 
 1. Click **Tasks** in your workspace sidebar, then **All Projects**, then **Portfolios**.
 2. Click **+ New Portfolio**, enter a name, and click **Create**.
@@ -461,6 +499,8 @@ You can also pick a **Portfolio** on the General tab of a project's settings.
 Each portfolio card and page shows the **Open**, **Overdue** and **Done** task counts for all its projects. A task is overdue when it is open and its due date has passed. Archived projects are left out. The counts include only tasks you may open.
 
 Deleting a portfolio does not delete its projects. They stay in **All Projects**.
+
+**If you move to a smaller plan,** your portfolios stay. You can still open them, take a project out and delete them. To make or change a portfolio, or to put a project in one, you need Pro again.
 
 ---
 

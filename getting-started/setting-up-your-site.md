@@ -207,7 +207,8 @@ You are not locked into your initial theme choice. To change your theme or color
 
 1. In the site menu, open **Site Settings** and click **Site Settings**.
 2. Under **Appearance**, click **Theme**.
-3. Find the theme you want and click **Use This Theme**.
+3. Click the theme you want. It opens on your own home page.
+4. Click **Use This Theme** at the top, then confirm.
 
 Your site shows the new look right away. To change colors and fonts, see [Themes and customization](../dashboard/themes-and-customization.md).
 

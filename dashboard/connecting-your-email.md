@@ -56,7 +56,7 @@ We recommend this one, and it is picked for you. Your workspace has a WebNesting
 
 **Already have a support address?** Keep it, and forward its mail:
 
-1. Fill in **Email address** first. Then copy the address under **Forward your mail to** with **Copy Address**. After you save, **Edit Inbox** shows it again.
+1. Fill in **Email address** first. Then copy the address under **Forward your mail to** with **Copy**. After you save, **Edit Inbox** shows it again.
 2. In the settings of your mail provider, forward the mail of `support@example.com` to that address.
 3. Some providers, Gmail included, first send a code to the new address. That mail arrives in the Helpdesk as a ticket. Open the ticket to read the code.
 
@@ -175,7 +175,7 @@ Your emails then carry your own address, and mail providers can check that they 
 
 1. For replies, pick **Your Own Domain** under **What replies go out from**. For campaigns, [add a sender](#add-a-sender-for-campaigns).
 2. Tick **I can add DNS records for this domain**, then save.
-3. The page shows your **DNS Records**. Add each one at your domain provider. Use **Copy Name** and **Copy Value**, and never type them from memory:
+3. The page shows your **DNS Records**. Add each one at your domain provider. Use the **Copy** button in each box, and never type them from memory:
    - **Proof the domain is yours**: 1 TXT record. It shows us that you control the domain, also when it already sends mail from somewhere else.
    - **Email signature** (DKIM): 3 CNAME records.
    - **Address for undelivered mail** (MAIL FROM): 1 MX and 1 TXT record on `bounces.example.com`.
@@ -284,6 +284,8 @@ Customers answer to this address. Before you change it, make sure that mail to t
 ### More than one inbox
 
 Add an inbox for each address, such as `support@`, `billing@` and `careers@`. Each one has its own name, team, signature and automatic reply, and its own way that mail arrives.
+
+Your plan sets how many inboxes you can add: 1 on Helpdesk Starter, 5 on Growth and no limit on Pro. The main inbox, which you get ready-made with a WebNesting address, is extra and does not count. If you have more inboxes than your plan holds, for example after a move to a smaller plan, they all stay. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes).
 
 A ticket is always answered from the inbox it arrived in. A customer who wrote to `billing@` gets the automatic reply and the signature of that inbox, and the ticket goes to its team. Inboxes on the same domain share its DNS records, so you add those once.
 

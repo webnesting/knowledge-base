@@ -16,7 +16,7 @@ Beyond ticket management, the Helpdesk includes a knowledge base where you can p
 
 > **Tip:** The Helpdesk is a workspace-level product. To enable it, see the [Workspace products](workspace-products.md) guide.
 
-**Which plan has what.** Starter has 1 email inbox. Growth has 5 inboxes, teams, SLA policies and time tracking. Pro has unlimited inboxes and satisfaction surveys too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
+**Which plan has what.** Every plan has a ready-made inbox with a WebNesting address. It is always included and does not count. Starter adds 1 inbox of your own. Growth has 5 inboxes of your own, teams, SLA policies and time tracking. Pro has no limit on inboxes and satisfaction surveys too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
 
 ---
 
@@ -42,11 +42,11 @@ The columns are:
 
 Under each ticket title, small gray text shows the first lines of the customer's email. A ticket that did not come from email has no text there.
 
-The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Due**, **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back. The menu stays open until you click outside it or press Esc.
+The gear at the right end of the header row opens **Customize columns**. There you can remove a column, add others such as **Due** (on a plan with SLA policies), **Tags**, **Teams**, **Updated** or **Channel**, and use **Reset to Default** to go back. The menu stays open until you click outside it or press Esc.
 
 You can sort and filter the list to find specific tickets. Use filters to show only tickets with a certain status, priority, channel, assignee, team or date. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area, pressing Esc, or clicking the X.
 
-The **Channel** filter shows the tickets that came by email, from any form on your website, or from one form. Type a form's name to find it. A form you deleted stays in the list as long as it has tickets.
+The **Channel** filter shows the tickets that came by email, from any form on your website, or from one form. Type a form's name to find it. A form you deleted stays in the list as long as it has tickets. Under **Other** you find the tickets from the web, the emails your team started (**Outbound**), the tickets your team wrote by hand (**Manual**) and the ones an AI app made.
 
 Above the list, quick tabs let you switch what you're looking at with one click:
 
@@ -123,6 +123,8 @@ Tickets and tasks share one page for this: open **Settings > Statuses** in the m
 - **Add a status** -- click **+ Add Status** at the top, or **Add Status** beside a category. Name it (for example "Waiting on Customer"), pick its **Category**, and choose a color: one of the six dots, or the **+** for any other color.
 - **Where it can be used** -- turn on **Helpdesk**, **Tasks** or both. Turning a product off hides the status from its menus. Tickets and tasks that already have it keep it.
 - **Reorder statuses** -- drag a status up or down inside its category by the handle at the start of its row, or choose **Move Up** or **Move Down** in its menu. Statuses show in this order everywhere: the status menu on a ticket, the ticket list, and the **Tickets by Status** dashboard widget.
+- **Choose where new tickets start** -- open the menu on a status and choose **Start New Tickets Here**. The list marks it with **New tickets start here**. A status that counts as Done or Closed can't be the start, and the start can't move to such a category.
+- **Merge two statuses with the same name** -- for example an **In Progress** for tickets and another one for tasks. Edit the one you want to keep and turn on the other product. If its name is taken there, choose **Merge the Two**. A window says what moves to the status you keep. Automations, forms and SLA rules keep working. You can't undo a merge.
 - **Edit a status** -- open the menu on its row and choose **Edit**. Moving a status into a category that counts differently moves every ticket in it too. Two statuses can't have the same name.
 - **Delete a status** -- open the menu on its row and choose **Delete**. If tickets or tasks still have it, pick the status they go to first. Deleted tickets and tickets in **Filtered** count too. If no other status is used in the same products, the question says what to do first. The status marked **New tickets start here** can't be deleted.
 - **Categories** -- click **+ Add Category** to create one, give it a color, and choose what it **counts as**. Rename, recolor, or change an existing one from the menu on its row. A category that still has statuses can't be deleted. Drag categories by their handle to reorder them: their statuses move with them, in every menu.
@@ -148,6 +150,8 @@ You can assign a ticket to a specific team member or to a team:
 - **Team assignment** -- Assign the ticket to a team (like "Billing Support" or "Technical Support") so anyone on that team can pick it up
 
 To assign a ticket, open it and use the **Assigned To** and **Teams** fields in the sidebar.
+
+If you move to a plan without teams, the teams already on your tickets stay there. You can take a team off a ticket, or off many ticked tickets at once, but not add a new one.
 
 A teammate who is away has a yellow dot on their picture, in tickets, in tasks and in their lists. When you open a ticket of theirs, a yellow bar at the top says until which day they are away and who covers for them. Under **Assigned To** you can assign the ticket to that person with one click. Tasks have the same link there, but no bar. You set your own time away in your account menu, under **Set Out of Office**.
 
@@ -332,14 +336,16 @@ If your workspace also has **Tasks**, you can turn a ticket into work for your t
 
 If the task is there already, click **Link**, choose **Existing Task**, and find it by name. A task belongs to one ticket: the list says when another ticket has it. To undo a link, open the menu on the task's row and choose **Remove Link**. The task itself stays.
 
+Linked tickets show first, and linked tasks under them. The **Link** button works for both, and stands at the top right.
+
 ### Time on tickets
 
-The ticket sidebar has a **Time Tracked** section, so you can record how long a ticket took -- handy for billing support hours or seeing where your team's time goes.
+The ticket sidebar has a **Time Tracked** section with the total at the right, so you can record how long a ticket took -- handy for billing support hours or seeing where your team's time goes.
 
-- Click **Log Time**, enter the hours and the day, optionally a note, tick **Billable** if it should be billed, and click **Log Time**.
-- Or click **Start Timer**, work the ticket, then click **Stop** -- the Log Time form opens with the time filled in for you to save.
+- Click **+ Log Time**. In the window, enter the hours and the day, optionally a note, tick **Billable** if it should be billed, and click **Log Time**.
+- Or click **Start Timer** and work the ticket. The button shows the running clock. Click it again to stop -- the Log Time window opens with the time filled in for you to save. The timer ends when you log its time or choose **Discard**.
 
-You can change or delete only your own time; workspace admins can change anyone's. If your workspace also has **Tasks**, ticket time appears in its **Time Report** as its own **Helpdesk tickets** group, and you can filter the report to tickets only. See [Tasks and projects](tasks-and-projects.md) for more on the timer and the report.
+The total counts everybody's time. Under it you see your own entries, and those of the people whose hours you may see, as in the [Time Report](tasks-and-projects.md#time-report). The last three show; **Show All** opens the rest. You can change or delete your own time; workspace admins can also change the entries of others that they see. Ticket time also appears in the [Time Report](tasks-and-projects.md#time-report), under **Reports** in the **Home** menu. The report of your ticket time comes with time tracking, on Helpdesk Growth and Pro: see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). With **Tasks** on, ticket time is its own **Helpdesk tickets** group there, and you can filter the report to tickets only. See [Tasks and projects](tasks-and-projects.md) for more on the timer and the report.
 
 ---
 
@@ -404,6 +410,8 @@ The list shows every time of each policy. A time in gray comes from the "Every t
 
 New tickets use the policy marked **Default**. To change which one that is, open the **⋮** menu of another policy and choose **Make Default**. Tickets that are open already keep the times they have.
 
+**When your plan has no SLA policies.** Tickets then have no due time, and nothing is marked late or at risk. Starter has no SLA policies; Growth and Pro do, or you can add the feature alone. If you move to a smaller plan, we delete nothing. If your plan gets SLA policies again, every open ticket gets a due time that is still ahead, so no open ticket is late right after the change. The time without SLA policies never counts against you: a ticket that you closed in that time, or that you open again later, gets that time added to its due time. A closed ticket that was already late before the change still counts as late in your reports.
+
 ### Business hours
 
 SLA targets can be counted in business hours rather than around the clock. This means if a ticket comes in at 5:00 PM on Friday and your office opens at 9:00 AM on Monday, the SLA clock does not count the weekend.
@@ -443,11 +451,20 @@ Canned responses are pre-written replies you can save and reuse when responding 
 1. Go to the **Canned Responses** tab in the Helpdesk settings.
 2. Click **+ Add Response**.
 3. Under **The reply**, give it a **Name**. Only your team sees it.
-4. Write the response text in **Message**. To add a placeholder, click **Insert a Detail** and pick one, or type `{{` in the text. A placeholder fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." When you click outside the box, a placeholder shows its name in a small blue label, such as "First name". Click in the box to see the code again. If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language. A placeholder that doesn't exist, such as a misspelled one, is named when you save, so a customer never sees it.
+4. Write the response text in **Message**. To add a placeholder, click **Insert a Detail** and pick one, or type `{{` in the text. A placeholder fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." When you click outside the box, a placeholder shows an example, such as "Jane". Click **Without Data** to see its name in a small blue label instead, such as "First name". Click in the box to see the code again. The list of canned responses shows the same labels. If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language. A placeholder that doesn't exist, such as a misspelled one, is named when you save, so a customer never sees it.
 5. Under **Finding it**, you can add a **Shortcut**, a short keyword such as /thanks that helps you find the response in the Canned Responses menu. Each shortcut belongs to one response. You can also set a **Category**. Both are optional.
 6. Click **Save Response**.
 
 The list shows each response with the start of its text, its category, its shortcut and how many times it was used.
+
+### Changing or sharing a canned response
+
+Click the name of a response. It opens beside the list, where you can change it and click **Save Changes**.
+
+- The arrows at the top go to the response before or after it.
+- The link icon copies the address of the response, so you can send it to a teammate. A teammate who may change the Helpdesk settings can open it.
+- The **⋮** menu has **Delete**.
+- To go back to the list, click the **X**, press Escape or use the Back button of your browser. If you have changes that are not saved, we ask first.
 
 ### Using a canned response
 
@@ -545,7 +562,7 @@ Some email never needs a reply: newsletters, notices from a service you use, tes
 7. Under **Then**, choose what happens to a matching email.
 8. Click **Save Filter**.
 
-To change, turn off or delete a filter, open its **⋮** menu. A filter that is off stays in the list with the word **Off** beside its name.
+To change a filter, click its name. It opens beside the list, with how many emails it matched at the top. The link icon copies its address for a teammate. To turn a filter off or delete it, open its **⋮** menu. A filter that is off stays in the list with the word **Off** beside its name.
 
 You can check these parts of an email:
 
@@ -692,7 +709,7 @@ With no ratings in the period, the widget says so instead of showing a score.
 Three Helpdesk widgets give you reports. Add any of them from **+ Add Widget** on your workspace dashboard or your Helpdesk Overview, and use the calendar icon at the top of the widget to choose the period.
 
 - **Ticket Volume** -- tickets opened and resolved each day, with the totals next to the period before. Choose **Split tickets by** to see the same tickets by channel, priority or team.
-- **Response & Resolution Times** -- the average time to a first reply, the average time to close a ticket, and the share of tickets that met their SLA. Tick only the figures you want.
+- **Response & Resolution Times** -- the average time to a first reply, the average time to close a ticket, and, when your plan has SLA policies, the share of tickets that met their SLA. Tick only the figures you want.
 - **Customer Satisfaction (CSAT)** -- described above.
 
 A figure shows a dash when no ticket in the period has the data yet, for example no reply sent. These widgets only appear if your workspace has the Helpdesk and you can view tickets.

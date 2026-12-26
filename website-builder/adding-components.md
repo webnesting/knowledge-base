@@ -116,7 +116,7 @@ Each section takes its colors, fonts and corners from your theme, so it looks ri
 
 The words, prices, names and photos in a section are examples. After you add one, make it yours:
 
-- **Words**: change them on the page.
+- **Words**: change them on the page. A section names no real person, price or number. Where you see "Customer name", "$0" or "0", put your own. A sample review has no stars until you choose them.
 - **Photos**: select a photo and choose your own. The example photos go into **Files**, so you can use them again.
 - **Contact details**: enter your own phone number and email. They are links.
 - **Forms**: a section with a form uses the form you made from the **Contact Form** template, or makes that form for you. To change the questions, open the form under **Forms**.
@@ -237,7 +237,7 @@ Written content.
   - Under **Settings**, **Button width** **Auto** keeps every button as wide as its words, on a phone too: two buttons stay side by side while they fit and drop to a second line only when they do not. **Full** fills the column.
   - A button is always as tall as its own label, also in a column that is taller than its content. The weight of the label comes from your theme.
 - **Pricing table**: A row of plan cards. It starts with three plans.
-  - For each one, type the **Plan name**, the **Price** (shown just as you type it, such as "$29" or "Free"; it can also hold a variable, as text can: type `{{` and a space, then pick one from the list; when the variable has no value, you see its name in a small blue label, and visitors see nothing there), what it is **Per** (such as "per month"), and the features under **What is included** (use **Add feature** for more).
+  - For each one, type the **Plan name**, the **Price** (shown just as you type it, such as "$29" or "Free"; it can also hold a variable, as text can: type `{{`, then pick one from the list; when the variable has no value, you see its name in a small blue label, and visitors see nothing there), what it is **Per** (such as "per month"), and the features under **What is included** (use **Add feature** for more).
   - Change the button under **Buttons**. The button fills the width of the plan.
   - To make it only as wide as its label, set **Button width** to **Auto** under **Buttons**, then pick where it sits with **Alignment**.
   - Turn on **Highlight this plan** to raise one plan above the others with a colored edge.
@@ -245,9 +245,9 @@ Written content.
   - To change how every plan looks, select the whole Pricing table and open **Pricing plans** in **Settings**.
   - Under **Style**, **Box with top line** keeps each plan's box and adds a thick line in your accent color along its top.
   - **Top line** removes each plan's box and draws a thin line above it, and **Strong top line** draws a thick line in your accent color. **Box** is the usual look.
-  - To show a WebNesting plan's price in a text on the page or in a plan's **Price**, type `{{` and a space, then pick it from the **WebNesting plan prices and allowances** group. It shows as "$6", with cents only when the price has them.
+  - To show a WebNesting plan's price in a text on the page or in a plan's **Price**, type `{{`, then pick it from the **WebNesting plan prices and allowances** group. It shows as "$6", with cents only when the price has them.
   - The same group holds what each plan includes, such as storage, emails or tasks.
-  - A line under **What is included** can hold one of these too: type `{{` and a space, then pick it.
+  - A line under **What is included** can hold one of these too: type `{{`, then pick it.
   - If a plan does not hold that figure, the line is left off your page, and it shows dimmed with a note in the builder.
   - To put a small picture before a plan name, select the plan and open **Icon** in **Settings**, then pick **Icon list** or **My SVG file**. The default is no icon.
   - Under **Label position**, **Right corner** moves the label to a small flag at the top right of the highlighted plan.

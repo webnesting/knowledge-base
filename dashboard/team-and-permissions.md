@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-25 1:05am
+**Last verified:** 2026-12-25 12:22pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -29,7 +29,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
 
-The person receives an email with an invite link that is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Invitation Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
+The person receives an email that names your workspace and you. If your account has no name yet, it names only the workspace and does not show your email address. The invite link in it is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Invitation Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
 
 > **Tip:** The person you invite will need a WebNesting account. If they do not have one yet, they can create one when they accept your invitation.
 
@@ -83,6 +83,18 @@ Every workspace starts with three built-in roles. They are in the **Built-in rol
 - **Admin** -- Full access to the workspace and every site within it.
 - **Member** -- Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
 - **Viewer** -- Can look at all content, but change nothing.
+
+### Executives
+
+An executive is an admin who sees every team and the hours of everyone, and chooses the heads of every team, like the workspace owner. An executive does not have to head a team or be in one. An admin who is not an executive sees only their own hours, and those of the teams they lead.
+
+To make somebody an executive:
+
+1. Give the person the **Admin** role.
+2. Go to **Settings → Members & Permissions**, open the **Members** tab and click their name.
+3. Turn on **This person is an executive**.
+
+Only the workspace owner or another executive can turn this on or off. If the switch is off and cannot be used, the line under it says what is missing. When the person loses the Admin role, they are no longer an executive. If you give the role back later, turn the switch on again.
 
 ### Custom roles
 
@@ -345,13 +357,51 @@ Teams group teammates so work can be routed to the right people — a ticket or 
 
 Every change saves right away. A team can't be placed inside itself or one of its own sub-teams.
 
+### Heads of a team
+
+The head of a team sees the hours of its members, and of the teams inside it. Open a team, then use **Make Head** or **Remove Head** in the **⋮** menu of a member.
+
+**Who can choose the heads:**
+- The workspace owner and [executives](#executives), for every team.
+- A head, for the teams inside theirs. A head cannot change the heads of their own team.
+
+For everybody else **Make Head** is off and says whom to ask. This is also so in a new team: create it without a head, then ask one of these people. A new team inside a team that you lead is one of your teams, so you can choose its heads.
+
+When you move a team, the heads above it can change. Only a person who leads both places, the owner or an executive can make such a move. In **Parent team**, the places you cannot choose are off, and a line under the field says why.
+
+### Who can add people to a team
+
+Some teams show the hours of their people to somebody. A team is one of these when one of these is true:
+- It has a head, or a team above it has one.
+- It lets its members [see each other’s capacity or hours](#who-sees-each-others-capacity).
+
+Only these people can add somebody to such a team, themselves included:
+- The workspace owner and [executives](#executives), who can add anybody.
+- A head of the team or of a team above it. A head can add only people whose hours they already see. For anybody else, they ask the owner or an executive.
+
+For everybody else **Add member** is off and says whom to ask. They can still change the name and the other details, and take out a member who is not a head.
+
+To any other team, everyone whose role allows them to edit teams can add people.
+
+### Who can delete a team
+
+A team can be deleted only by its head, a head of a team above it, an executive or the workspace owner when one of these is true for it, or for a team inside it:
+- It has a head.
+- It lets its members [see each other’s capacity or hours](#who-sees-each-others-capacity).
+
+For everybody else **Delete** is off and says whom to ask. Any other team can be deleted by everyone whose role allows them to delete teams.
+
 ### Who sees each other's capacity
 
-In [Capacity](tasks-and-projects.md#capacity), a member sees only their own hours. To let a whole team see each other's hours, open the team, tick **Everyone in this team can see each other’s capacity** and click **Save Changes**. It is off for every team until somebody turns it on. The workspace owner and the heads of a team see its members either way.
+In [Capacity](tasks-and-projects.md#capacity) and in the [Time Report](tasks-and-projects.md#time-report), a member sees only their own hours. A team can let its members see each other. Open the team, tick one or both boxes and click **Save Changes**:
+- **Everyone in this team can see each other’s capacity**
+- **Everyone in this team can see each other’s hours in the Time Report**
 
-**Who can change this.** Only a head of the team, a head of a team above it, or a workspace owner can change this setting and choose the heads. For everybody else these controls are off and say whom to ask. In a new team you can make yourself the head, but nobody else. If the new team stands under a team that you lead, you can also choose other heads.
+Both are off for every team until somebody turns them on. The workspace owner, executives and the heads of a team see its members either way.
 
-A change to a team can never show you the capacity of more people. If you see "This change would show you the capacity of more people", ask a workspace owner to make it. For example, a head asks an owner to add a new person to the team.
+**Who can change this.** Only a head of the team, a head of a team above it, an executive or the workspace owner. For everybody else the boxes are off and say whom to ask.
+
+A change to a team can never show you the hours of more people. If you see "This change would show you the capacity or the hours of more people", ask a workspace owner or an executive to make it.
 
 ---
 
@@ -367,7 +417,7 @@ Here are some best practices for keeping your site safe when working with a team
 
 - **Be careful with Delete permissions.** Deleting content is permanent. Only give Delete permissions to team members you trust to make those decisions.
 
-- **Remove access promptly.** When someone leaves your team, revoke their access right away. Do not wait until later. This also covers any AI assistant they had connected -- removing the person is what revokes it.
+- **Remove access promptly.** When someone leaves your team, revoke their access right away. Do not wait until later. This also covers any AI assistant they had connected -- removing the person is what revokes it. They also leave all their teams. If you invite them again later, add them to their teams again, and choose them as head again if they should be one.
 
 - **Use workspace-level roles for multi-site teams.** If your team works across multiple sites, set permissions at the workspace level so you only need to manage access in one place.
 

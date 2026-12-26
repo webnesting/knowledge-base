@@ -78,7 +78,7 @@ Fields say what each entry in your table holds. Think of fields as the headers i
    - **Starts with**: A value that is filled in already on a new entry. Entries you already have stay as they are. Leave it empty if you do not need one. The value must fit the field, so a **Number** field takes no words here.
 4. Under **How it works**, turn on what you need:
    - **Required**: An entry cannot be saved without this field.
-   - **More than one answer**: One entry can hold several values in this field. In a **Dropdown** or **Radio Buttons** field you then pick several choices. You can turn it on or off later, and the answers you already have stay. If an entry has more than one answer, leave one answer in it before you turn this off.
+   - **More than one answer**: One entry can hold several values in this field. In a **Dropdown** or **Radio Buttons** field you then pick several choices, and your website shows them with commas between, such as "Small, Large". You can turn it on or off later, and the answers you already have stay. If an entry has more than one answer, leave one answer in it before you turn this off.
    - **No two the same**: Each entry needs its own answer (for example, an email address). WebNesting blocks an entry that repeats a value. A **Dropdown** or **Radio Buttons** field with **More than one answer** on does not have this setting.
    - **Show in the record list**: This field is a column in the list of your entries from the start. You can add any other column with the gear of the list.
    - **Show as a filter**: Shows for fields with something to pick from, such as a dropdown, a date or a yes or no. It is on for a new field. Turn it off to leave the field out of the **Filters** panel of the list.

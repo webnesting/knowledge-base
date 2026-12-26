@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-25 3:57pm
 
 Every website owner runs into the occasional hiccup. The good news is that most issues have simple fixes. This guide walks you through the most common problems you might encounter and how to solve them quickly.
 
@@ -35,7 +35,7 @@ Sign-up refuses throwaway addresses, such as those from Mailinator or Guerrilla 
 If you have two-factor authentication enabled and your authentication app is not working:
 
 1. Try using one of the **recovery codes** you were given when you first set up two-factor authentication.
-2. If you have lost your recovery codes too, Support can give your account back after you prove that it is yours. See [If You Are Locked Out, or Somebody Took Your Account](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
+2. If you have lost your recovery codes too, Support can give your account back after you prove that it is yours. This takes at least two days. See [If You Are Locked Out, or Somebody Took Your Account](../dashboard/account-security.md#if-you-are-locked-out-or-somebody-took-your-account).
 
 ### Browser cache problems
 
@@ -216,6 +216,20 @@ After your DNS connects successfully, WebNesting automatically sets up an SSL ce
 3. If you see a security warning, wait a bit longer and try again.
 
 > **Tip:** If your SSL certificate has not appeared after an hour, contact our support team. There may be a DNS configuration that needs adjusting.
+
+---
+
+## Something cannot be deleted
+
+When a delete does not work, the question stays open and says why. If the connection was lost, the item may be deleted already. It is safe to press **Delete** again.
+
+1. Read the reason in the question.
+2. Fix what it names, or wait a moment if the connection was lost.
+3. Press **Delete** again, or choose **Cancel** to keep the item.
+
+When you delete several items at once and some cannot be deleted, the question names them. The others are deleted.
+
+If the question says that we could not find an item, somebody else may have deleted it, or you no longer have access to it. Reload the page to see if it is still in your list.
 
 ---
 

@@ -224,7 +224,7 @@ A form that still gets junk can ask for a bot check. Open the form, go to Settin
 
 The form tells the visitor before it sends when something is too long or too large. If you set a lower limit on a field, yours applies.
 
-**Copy a form.** In **Forms**, open the menu at the end of the form's row and click **Duplicate**. The copy has the same fields, settings and notifications. It is a draft, and the submissions stay with the first form.
+**Copy a form.** In **Forms**, open the menu at the end of the form's row and click **Duplicate**. The copy has the same fields, settings and notifications. It is a draft, and the submissions stay with the first form. If your plan has no Helpdesk teams, the copy leaves out the team of the first form and tells you.
 
 **Use a form as a template.** Open the form, open the **More actions** menu and click **Save as Template**. To rename or delete the template, point at the **Sites** icon on the left (on a phone, tap it), then open **Forms > Templates** in the site's menu.
 

@@ -144,7 +144,7 @@ The card fee is part of the price, so new invoices have no separate processing f
 
 ### Late payments
 
-If your card does not pay on the 1st, everything keeps working for 7 days. We try the card again on days 1, 3, 5 and 7 and email you each time. You can pay the invoice yourself at any time. After day 7, your paid plans go on hold, your site shows a "not available" page and nothing is deleted. Paying the invoice brings everything back at once. An unpaid renewal invoice is cancelled on the next 1st, and picking a plan again on the site's plan card brings the site back. The details, and what a lapsed site shows, are in [Usage and billing](../account/usage-and-billing.md#if-a-renewal-payment-fails).
+If your card does not pay on the 1st, everything keeps working for 7 days. We try the card again on days 1, 3, 5 and 7 and email you each time. You can pay the invoice yourself at any time. After day 7, your paid plans go on hold and your site shows a "not available" page. Your sites and Tasks keep everything. Marketing and Helpdesk turn off, and we delete their data 30 days later. We email the workspace owner 7 days before that. Paying the invoice brings everything back at once. An unpaid renewal invoice is cancelled on the next 1st. After that, picking a plan again on the site's plan card brings the site back. To save your Marketing or Helpdesk data, pick a plan for that product again before the 30 days end. The details, and what a lapsed site shows, are in [Usage and billing](../account/usage-and-billing.md#if-a-renewal-payment-fails).
 
 ### When something is off because of a payment or a limit
 

@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-25 3:57pm
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -24,7 +24,7 @@ Each page in the list shows:
 - **Layout**: the layout the page uses.
 - **Status**: **Draft**, **Published** or **Unpublished Changes**.
 - **Updated**: the date and time of the last change.
-- **Published**: the date and time the page last went live. **Never** means that visitors cannot see it. **Not recorded** means that the page is live and the moment is not known: it came with your site, or it went live more than a year ago.
+- **Published**: the date and time the page last went live. **Never** means that visitors cannot see it. **Not recorded** means that the page is live and the moment is not known: it came with your site, or it went live before we stored this moment with each page. Publish the page again, and the list shows the new moment.
 
 Point at a row to see two small buttons beside the name. On a phone or tablet they always show.
 
@@ -89,32 +89,26 @@ A page cannot take an address that one of your redirects uses to send visitors s
 
 ### Custom code for one page
 
-A page can hold code that should run on that page only, such as a booking widget on your Contact page. Most pages need none. The page's settings show a **Custom Code** group, after **SEO**, when you have the **Custom Code** permission. It has one line for **Top of this page** and one for **Bottom of this page**: what the code there does, or **None**. An article, or another item that has its own page such as a Knowledge Base article, has the same group on its **Page** tab. The code runs on that item's own page. Save a new item first, because its page does not exist before that.
+A page can hold scripts that should run on that page only, such as a booking widget on your Contact page. Most pages need none. The page's settings show a **Custom Code** group, after **SEO**, when you have the **Custom Code** permission. It holds the same list of scripts as [Code from Other Services](site-settings.md#code-from-other-services), for this page only. An article, or another item that has its own page such as a Knowledge Base article, has the same group on its **Page** tab. The scripts run on that item's own page. Save a new item first, because its page does not exist before that.
 
 1. In the site menu, open **Pages**, then select **Pages**.
 2. Click the page name to open it.
 3. Scroll to the **Custom Code** group, after **SEO**.
-4. Click **Edit Custom Code**. The code opens in a window.
+4. Click **+ New Script**. A side panel opens.
 
-![The Custom Code group with Edit Custom Code ringed](../images/dashboard/managing-pages-custom-code-group.png)
+![The Custom Code group of a page, with its list of scripts](../images/dashboard/managing-pages-custom-code-group.png)
 
-5. Paste the code into **Top of this page** or **Bottom of this page**. Verification tags and analytics go at the top. Chat and booking widgets go at the bottom.
-6. Optional: click **Preview with Code** to see the page run the code in a safe preview.
-7. Click **Publish**.
+5. Fill in the name, choose where the script runs, and paste the code. [Where a script runs](site-settings.md#where-a-script-runs) and [Cookie types](site-settings.md#cookie-types) explain the choices.
+6. Optional: click **Preview** to see the page run the script in a [safe preview](site-settings.md#preview-your-scripts).
+7. Click **Save Changes**, then turn on the script's switch in the list.
 
-![The Custom Code window with a Top of this page and a Bottom of this page editor, History links, Preview with Code and Publish](../images/dashboard/managing-pages-custom-code-window.png)
+A script has no draft. The switch and **Save Changes** change your live site at once. The page's own **Save** and **Publish** don't change its scripts, and a script doesn't publish the page.
 
-The code has no draft: **Publish** puts it on your live site at once. The window stays open and each place shows when it was published. The group's lines change to the new code. Publishing the code doesn't publish the page, and the page's **Publish** doesn't publish the code.
+The scripts for every page run first, then the page's own. Verification tags prove the whole site is yours, so they belong in Code from Other Services, not on one page.
 
-If you close the window before you publish, it asks first. **Discard** puts the code back to what is live; **Keep Editing** goes back to the window.
+Each script has a **History** with its earlier versions. See [Version history](site-settings.md#version-history). Without permission to change the code, you can see the scripts and preview them, but not change them.
 
-Under each place, a line says in plain words what the code does, such as which outside sites it loads from. Each place also shows its size and when it was last published.
-
-Without permission to change the code, the button reads **View Custom Code**: you can see the code and preview it, but not change it.
-
-Your site's code runs first, then the page's own code. To change your site's code, use the link at the top of the window. Verification tags prove the whole site is yours, so they belong in your site's code, not on one page. See [Code from Other Services](site-settings.md#code-from-other-services).
-
-Each place has a **History** link. It shows the place's earlier versions in the window, with **Back to the Code** to return. **Load into Editor** puts a version's code back in the editor without publishing it, so you can preview it first. Click **Publish** to put it live.
+When you duplicate a page, the copy gets its scripts too if you have the **Custom Code** permission.
 
 ---
 
@@ -202,7 +196,7 @@ You can control the order in which your pages appear in navigation menus and the
 
 1. In the site menu, open **Pages**, then select **Pages**.
 2. Drag the grip (the dotted handle at the start of a row) to move a page to a new place in the list.
-3. Your new order is saved automatically.
+3. Your new order is saved automatically. The **Updated** date of the page stays the same.
 
 > **Tip:** The order you set here is often used in your site's navigation menu. Check your live site after reordering to make sure everything looks right.
 
@@ -224,9 +218,9 @@ Type a word from the page title into the **Search** bar at the very top of the d
 
 ![The Filters panel with the Status choices Any status, Published, Draft and Trash](../images/dashboard/managing-pages-filters.png)
 
-The **View** choice under **Status** narrows the list to the pages in one menu, such as **Header menu** or **Footer menu**.
+To see only the pages in one menu, pick that menu under **Menu Visibility**, such as **Header** or **Footer**.
 
-You can also filter by the settings of a page, such as **Layout**, **Menu Visibility** or **Lock Page**, and by the date it was updated or published. Pick more than one choice in a filter to see the pages that have at least one of them.
+You can also filter by the settings of a page, such as **Layout** or **Lock Page**, and by the date it was updated or published. Pick more than one choice in a filter to see the pages that have at least one of them.
 
 ---
 
@@ -319,7 +313,9 @@ If you no longer need a page, you can delete it.
 1. In the site menu, open **Pages**, then select **Pages**.
 2. Find the page you want to delete.
 3. Open the ⋮ menu on its row and choose **Delete**. You can also choose **Delete** from the ⋮ menu at the top right of the page settings.
-4. Confirm that you want to delete the page.
+4. Confirm that you want to delete the page. The question also says that you can restore it from the Trash for 30 days.
+
+If the page cannot be deleted, the question stays open and says why. Try again, or choose **Cancel**.
 
 The page will be removed from your page list and will no longer be visible on your site.
 

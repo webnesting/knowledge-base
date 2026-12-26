@@ -165,7 +165,9 @@ A synced section can show entries from a data module such as Articles, Events or
 
 Type `{{` in a text box inside the section to pick a value of each item, such as `{{ item.title }}`. A value of a linked item works too. A product's page title is `{{ item.page.title }}`, and you can follow up to two links. To show one entry of a list, add its place in the list, counting from 0. The time of an event's first showing is `{{ item.showing.0.date_time }}`, and its first category is `{{ item.event_category.0.name }}`.
 
-A whole linked item or a whole list shows nothing, so pick one of its values. Passwords and other private details never show.
+A field with **More than one answer** shows all its answers with commas between: `{{ item.sizes }}` shows "Small, Large". With no answer it shows nothing.
+
+A whole linked item or a list of linked items shows nothing, so pick one of its values. Passwords and other private details never show.
 
 To show a date, a price or a yes/no value the way a reader expects, put the format in front of the value:
 

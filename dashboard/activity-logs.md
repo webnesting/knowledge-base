@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-24 2:07pm
+**Last verified:** 2026-12-25 12:25pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change -- whether it is editing a page, updating settings, or managing team members -- it is recorded in the activity log.
 
@@ -23,6 +23,8 @@ Your activity log captures actions taken by you and your team members in the das
 - Enabling or disabling modules
 
 Each log entry includes what happened, who did it, and when it occurred. A change to content names the item by its own title, for example: Updated the "Summer Sale" Product. When you edit an item, the entry also lists the fields you changed, for example "Changed Price and Status".
+
+When someone leaves your workspace, their entries keep their name. If they never saved a name, members see **Unknown**. The workspace owner and admins see that person's email address. The notification bell works the same way, and so do @-mentions in contact notes, tasks and tickets.
 
 ---
 
@@ -91,6 +93,7 @@ The workspace activity log captures everything that happens at the workspace lev
 
 - **Workspace settings**: each change to the workspace name, description, picture or time zone has its own entry with the old and the new value, for example: Changed the workspace name from "Harbor Studio" to "Harbor Studio Ltd". The log never shows a password or other secret
 - **Connected AI apps**: when someone allows an AI app to act in the workspace, and when that connection ends. Anyone who can see **API Access** sees these entries
+- **Logged time**: when someone logs, changes or deletes time on a task or a ticket. You see these entries only for people whose hours you can see in the [Time Report](tasks-and-projects.md#time-report)
 - **Site management** — Creating new sites
 - **Team changes** — Inviting members, removing members, updating member details
 - **Invitation activity** — Revoking pending invitations

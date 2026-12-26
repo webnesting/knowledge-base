@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-25 1:19pm
 
 **Files** is where every file in your workspace lives — images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -40,7 +40,7 @@ Everything starts at **All files** — the top of your workspace's file tree. In
 - **A folder for each of your sites**, with the site's name — files that belong to a specific website.
 - **Your own folders** — create as many as you like, nested however you like.
 - **Managed folders** (marked with a small lock) — folders WebNesting creates and manages for you:
-  - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. If your workspace has team visibility on, you see only the attachments of tickets you can open. The totals in **Files** count only those, and a site's logo or image setting can't use an attachment you can't see.
+  - **Helpdesk**: attachments from emails your customers send to your support inbox land here automatically. You see an attachment only if you can open its ticket. That means your role needs access to both **Helpdesk** and **Helpdesk Tickets**, unless someone shared the ticket with you. If your workspace has team visibility on, you also see only the tickets your teams allow. An attachment that someone moves to another folder no longer needs access to Helpdesk. The totals in **Files** count only those, and a site's logo or image setting can't use an attachment you can't see.
   - **Form Uploads**: files visitors upload through your forms, organized by form.
 
 Managed folders can't be renamed or deleted (files land in them automatically), but you can open them, download from them, and even store your own files in them.
@@ -88,7 +88,7 @@ When you open **Files** from the top bar, you can choose more than one file:
 - Or hold Cmd (Mac) or Ctrl (Windows) and click each file.
 - Or click the first file, hold Shift and click the last one. Every file between them is chosen too.
 
-When you choose two or more files, a bar appears below them with **Move to Folder** and **Delete** for all of them, and **Clear Selection** at its end. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
+When you choose two or more files, a bar appears below them with **Move to Folder** and **Delete** for all of them. The **X** beside the number of files clears your selection. Another search or file type clears it too. The panel on the right says how many files you chose and how big they are together, with small pictures of them. The file's own buttons in the details panel come back when you choose one file.
 
 ---
 
@@ -155,9 +155,11 @@ The point saves when you let go of the dot. An **Image**, **Slideshow** or **Gal
 Every file is either **public** or **private**:
 
 - **Public** files can appear on your published websites — page images, backgrounds, downloads.
-- **Private** files (marked with a lock) are never publicly reachable. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
+- **Private** files (marked with a lock) are never publicly reachable, and your website shows nothing in their place. Helpdesk attachments and form uploads are always private; you can also make your own uploads private from the detail panel.
 
-When you're picking a file for a public page (for example in the website builder), private files are gray and have a warning sign — they can't be placed on a public site. Point at a gray file, or tap it, to read why you can't pick it. If a file you chose before became private, it stays chosen and shows gray with a check mark, until you choose another file, or remove it where it is used. Visitors cannot see it. A setting that needs a picture, such as a logo, lets you choose only pictures.
+When you're picking a file for a public page (for example in the website builder), private files are gray and have a warning sign — they can't be placed on a public site. Point at a gray file, or tap it, to read why you can't pick it. If a file you chose before became private, it stays chosen and shows gray with a check mark, until you choose another file, or remove it where it is used. Visitors see nothing in its place: no picture, no file name and no description. A link or button to it goes away too, and the words of a text link stay. A setting that needs a picture, such as a logo, lets you choose only pictures.
+
+In a marketing email you can share a private file. WebNesting asks first, and a link to the file works for 7 days. See [Private files in an email](../content-modules/email-marketing.md#private-files-in-an-email).
 
 A private file that arrived by email or a form can be of a type that Files does not accept, such as a web page or a program. You can download it, but you can't make it public. WebNesting says "That file type cannot be made public."
 

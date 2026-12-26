@@ -217,7 +217,7 @@ You can turn on one or both methods. With both on, you choose which one sign-in 
 7. Your app will begin displaying a 6-digit code that changes every 30 seconds.
 8. Type that code into the **6-digit code** field on the WebNesting page.
 9. Select **Turn On Authenticator App** within 15 minutes. After that, start again from step 3. To stop, select **Cancel**.
-10. Save the 8 codes shown under **Recovery Codes** before you leave the page. Select **Download Codes** for a text file, or **Copy Codes** to paste them into a password manager. WebNesting shows them only once.
+10. Save the 8 codes shown under **Recovery Codes** before you leave the page. Select **Download Codes** for a text file, or **Copy** to paste them into a password manager. WebNesting shows them only once.
 
 You will see a confirmation message once the authenticator app is connected.
 
@@ -293,7 +293,7 @@ Each recovery code can only be used once. After using one, it is removed from yo
 2. Open the **Security** page.
 3. Under **Authenticator App**, select **Make New Recovery Codes**.
 4. Enter your password, then select **Make New Codes**.
-5. Save the new codes shown under **Recovery Codes** with **Copy Codes** or **Download Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
+5. Save the new codes shown under **Recovery Codes** with **Copy** or **Download Codes** before you leave the page. WebNesting shows them only once. Your old codes will no longer work.
 
 > **Tip:** Did you leave the page before you saved your codes? Select **Make New Recovery Codes** to make new ones. Did you lose both your authenticator and your recovery codes? See [getting your account back](#if-you-are-locked-out-or-somebody-took-your-account).
 
@@ -346,6 +346,7 @@ WebNesting emails you when:
 - somebody enters your right password and then too many wrong sign-in codes
 - an API token is made for your account. If you did not make it, revoke it on the workspace's **API Access** page.
 - a Google or Microsoft account is linked to your account, or unlinked. If you did not link it, unlink it on your **Profile** page.
+- somebody asks Support for access to your account. The email has a button that stops the request. See [the next section](#if-you-are-locked-out-or-somebody-took-your-account).
 
 If it was not you, [reset your password](#what-to-do-if-you-forget-your-password) right away. A reset signs you out on every device and disconnects every AI tool. It also cancels a new address that is still waiting, and a sign-in that is waiting for a code.
 
@@ -365,16 +366,45 @@ Support can give your account back when you cannot get in by yourself. This is f
 
 1. Email Support at support@webnesting.com. Write from the address you used to sign in, if you can still read it.
 2. Say when the trouble began and what you saw.
-3. Answer the email with a code that Support sends to the address you used before.
+3. Do you pay for WebNesting? Send the date and the total of your last invoice, and the last four digits of the card you pay with.
+4. Answer the email with a code that Support sends to the address you used before.
+5. Wait two days after Support has checked everything. Then you get a link to choose a new password.
 
-**What Support asks for.** Support has to be sure that the account is yours, so you need two of these:
+**What Support asks for.** Support has to be sure that the account is yours, so you need two proofs.
 
-- your answer to that email with the code
-- a record that you add to the DNS of your own domain. Support gives you the text.
-- the last four digits of the card you pay with, and the date of one charge
-- the number of one of your invoices
+If your account has an invoice and a card:
 
-If only an authenticator app protects your account, one of the two must be the DNS record. An email alone never turns your app off. If you have no domain, a second team looks at your request, and that takes longer.
+- the date and the total of your last invoice, and the last four digits of the card you pay with. All three have to be right.
+- and one of these two: your answer to the email with the code, or a record that you add to the DNS of your own domain. Support gives you the text.
+
+If your account has no invoice or no card, for example on the Free plan, you need both the answer with the code and the DNS record.
+
+An invoice number is not a proof. An invoice or a card from after the trouble began does not count either.
+
+If only an authenticator app protects your account, the answer to the email is not enough and you need the DNS record. An email alone never turns your app off.
+
+Is one of the proofs missing, or do you have no domain? Then a second team looks at your request, and that takes longer.
+
+The second team also looks at it when your account has used another email address for some time, or when we have no record of the address you used before. The proofs alone are not enough then. This protects the person who uses the account now.
+
+**Why it takes two days.** Before anything changes, WebNesting sends a notice to an address the account used before the trouble. It says that somebody asked for access, and when Support can give it. Then Support waits two days. This protects you when somebody else asks for your account.
+
+- **Was it you?** You do not need to do anything.
+- **Was it not you?** Press **That Wasn't Me** in the email, then **Stop the Request**. The request ends at once and your account does not change. You can also answer the email. Did the second team decide on the request? Then the email says so, and the button tells Support that it was not you. Support looks at your answer before anything changes.
+
+**Did the email address of the account change a short time ago?** Then two people may each say that the account is theirs. Once the proofs are right, WebNesting suspends the account and writes to both addresses, the old one and the present one:
+
+- Nobody can sign in while the request is open. Every device is signed out, and every AI tool and API token stops.
+- The suspension does not stop your websites, your customer emails or your plan.
+- A press on the button from the **old address** ends the request, and the account works again. Sign in as before.
+- A press on the button from the **present address** does not end it. Support then checks the request once more, and somebody with more rights has to agree before anything else changes.
+- The suspension ends with the request. That takes nine days at most.
+
+Is somebody inside your account right now, and the address did not change? Tell Support. They can block every sign-in to your account during the two days, and yours too. Your websites stay online.
+
+**Did somebody ask to delete the account?** While the request is open, WebNesting does not delete the account, or a workspace or website that you own. When you get the account back, we stop a deletion that somebody asked for since the trouble began. Did you ask for one yourself before that? Support asks you what you want. Does the request end without a change? Then the deletion goes on at a later date, and you get an email with that date.
+
+**Did somebody stop the request, and you still need the account?** Write to Support again. A second request within 14 days takes one more check by somebody with more rights.
 
 **What Support never asks for:** your password, a sign-in code, a recovery code, your full card number or a picture of your ID. If somebody asks you for one of these, it is not us.
 
@@ -390,7 +420,7 @@ Your websites, your workspaces and your plans stay as they are.
 
 **After you sign in:** turn two-factor authentication on again and save the new recovery codes. Add your passkeys and link Google or Microsoft again, if you use them. Then look at the members, the pending invitations and the domains of each workspace, and remove what you do not know.
 
-> **Tip:** Keep your recovery codes in a password manager or on paper. With one of them you get in without waiting for Support.
+> **Tip:** Keep your recovery codes in a password manager or on paper. With one of them you get in at once, without the proofs and the two days.
 
 ---
 

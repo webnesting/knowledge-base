@@ -65,13 +65,23 @@ A feature that your plan does not include has its own monthly add-on price. Open
 
 ### Examples of features outside your plan
 
-In some places, a feature that your plan does not include shows as an **Example**. The content in it is pale and not real. Only people who can change the plan see examples. Everyone else sees nothing there.
+A feature that your plan does not include can show as an **Example**, on a part of a page or on a whole page such as **Timeline** or **Time Report**. The example is pale, and nothing in it is real. Only people who can change the plan see examples. Everyone else sees nothing there, or a short message when it is a whole page.
 
-An example never replaces your own data. If you move to a smaller plan, the linked tasks you already have stay on the page for everyone to read. You cannot add, change or remove them there until your plan includes Linked Tasks again.
+An example never replaces your own data. If you move to a smaller plan, the linked tasks and the logged time you already have stay on the page, and everyone who could see them still can. You can remove a linked task, and correct or delete your own time. You cannot link a new task or log new time until your plan includes the feature again. An info icon next to the title says this.
 
-- **To see what the feature does and costs,** click the example. A small window opens with the price and the ways to get the feature.
+Your milestones, task templates, custom fields, SLA policies and business hours stay too. You can read them, and a short message above them says that your plan does not include the feature. You can still change, sort and delete your custom fields. You cannot add new ones. If you clone a project, the copy gets no milestones or custom fields until your plan includes them.
+
+- **To see what the feature does and costs,** click anywhere in the example. A small window opens with the price and the ways to get the feature.
 - **To hide an example,** select **Hide** next to **Example**. It is then hidden for you everywhere, and other people still see theirs. A note appears with **Undo** and **Hide All Examples**.
 - **To bring the examples back,** open **Profile** in your account and turn on **Show examples of features outside my plan**. Then select **Save Changes**.
+
+### When your plan has no room for one more
+
+Some buttons add one more of something your plan counts, or use one small feature. Examples are **+ Add Inbox**, **+ New Language**, **+ New Project**, a new task on the Free plan, and **Watch** on a task. If your plan has no room or does not include it, a small window opens at the button, before you fill in a form.
+
+- **The window says why,** for example "Your plan has 1 inbox of your own, and you already use it." It shows the price and the ways to go on: a bigger plan, one more of the same thing, or both. You see the exact amount before you pay.
+- **If you may not change the plan,** you see the reason and whom to ask: an owner or admin of your workspace.
+- **If somebody else takes the last place while you fill in the form,** the same window opens when you save. What you filled in stays, and the buttons open in a new tab.
 
 ### What each plan includes
 
@@ -85,18 +95,21 @@ A plan can include features that a smaller plan does not. A feature you add alon
 | Marketing A/B testing | $21 | Pro |
 | Marketing automation webhooks | $21 | Pro |
 | Marketing best send time | Not on sale now | Pro |
-| Helpdesk email inboxes | $9 for each extra inbox | 5 on Growth, no limit on Pro (Starter has 1) |
+| Helpdesk email inboxes of your own | $9 for each extra inbox | 5 on Growth, no limit on Pro (Starter has 1) |
 | Helpdesk teams | $18 | Growth |
 | Helpdesk SLA targets and business hours | $18 | Growth |
-| Helpdesk time tracking and linked tasks | $18 | Growth |
+| Helpdesk time tracking, time report and linked tasks | $18 | Growth |
 | Helpdesk satisfaction surveys | $26 | Pro |
 | Tasks dependencies and milestones | $5 | Growth |
 | Tasks custom fields and templates | $5 | Growth |
 | Tasks time report | $5 | Growth |
+| Tasks portfolios | Not sold alone | Pro |
 | API 365-day log history | $22 | Growth |
 | API high speed limit | $69 | Pro |
 
-Marketing automation webhooks need Marketing automations to be on. Tasks timeline and calendar views, time tracking, watchers and the activity log come with every paid Tasks plan. The Tasks Free plan has none of them.
+A ready-made inbox is always included with your Helpdesk and does not count. Marketing automation webhooks need Marketing automations to be on. Timeline, Calendar and Capacity, time tracking, watchers and the activity log come with every paid Tasks plan. The Tasks Free plan has none of them.
+
+The [Time Report](../dashboard/tasks-and-projects.md#time-report) comes with Helpdesk Growth and Pro too, and with Helpdesk time tracking added alone. It then shows the hours on tickets. The Tasks time report shows the hours on tasks and on tickets.
 
 ### Choosing plans, modules and add-ons in the calculator
 
@@ -197,7 +210,7 @@ You can cancel a paid Marketing, Helpdesk, Tasks or API plan on the **Billing** 
 - **Until the end of the month:** The product and its add-ons keep working as before.
 - **On the 1st:** The plan and its add-ons end. Your renewal has no charge for them. The product turns off, and its data stays saved for 30 days, then we delete it. Tasks moves to its Free plan and stays on.
 - **Cancel on the 1st:** If you cancel on the 1st before that day's renewal, the plan ends that day and we do not charge a new month. If the renewal already charged that month, the plan runs through it and ends on the next 1st. The window names the right day.
-- **Tasks on the Free plan:** We delete nothing. Free has 1 project and 20 active tasks. Over those limits, you keep everything but cannot add more. The paid features turn off, and some saved items are hidden, such as the activity log and milestones. Linked tasks stay visible, but only to read.
+- **Tasks on the Free plan:** We delete nothing. Free has 1 project and 20 active tasks. Over those limits, you keep everything but cannot add more. The paid features turn off, and some saved items are hidden, such as the activity log and milestones. Linked tasks and logged time stay. You can remove a linked task and correct your own time, but not add new ones.
 - **Use past the allowance:** For a product that charges for use past its allowance, use before the end day can still be on a later bill. The window and the email say so.
 - **A yearly plan:** You can cancel it at any time. It ends at the end of the year you paid for, and **Cancel Plan** refunds nothing for the rest of that year. The one exception is a cancel after a price rise, below. About 3 weeks before the next year starts, we email everyone with billing rights. The email names the plan, the amount, the renewal day and how to cancel.
 - **A plan with a failed payment:** If the renewal payment failed, the plan ends at once and the product turns off then. You owe nothing for that unpaid month, and we do not try the card again for it. It works the same when you end the plan or an add-on in **Settings** > **Products**, or with **Take Offline**. If the unpaid bill also has other plans, you still owe those.
@@ -382,15 +395,17 @@ If your card does not pay on the 1st, **everything keeps working for 7 days.** W
 
 **Pay that invoice before you add to the plan.** Until it is paid, you cannot move that plan up or buy add-ons or extra module slots for it. The Cost Calculator tells you the plan has a payment due and shows **Pay Now**. Your picks stay while you pay, and the price then appears. You can still move to a smaller plan or cancel.
 
-If the invoice is still unpaid after that day, your paid plans go on hold. **Nothing is deleted.**
+If the invoice is still unpaid after that day, your paid plans go on hold. **Your sites and Tasks keep everything.** Marketing and Helpdesk turn off, and we delete their data 30 days later. We email the workspace owner 7 days before that.
 
 - Your site shows a "not available" page to visitors until the plan is paid. This holds for its `webnesting.site` address and for a custom domain. You can still open and edit the site in your dashboard.
-- Marketing, Helpdesk and API turn off, as when you turn a product off yourself. Their data stays saved. Tasks moves to its Free plan and stays on.
-- **Paying the invoice brings everything back at once,** and turns those products back on.
+- Marketing, Helpdesk and API turn off, as when you turn a product off yourself. We keep the Marketing and Helpdesk data for 30 days, then we delete it for good. Tasks moves to its Free plan and stays on.
+- **Paying the invoice brings everything back at once,** and turns those products back on. You can pay it until the next 1st.
 
-When you cancel a product's plan, or it is fully refunded, the product stays on through the month you paid for. It turns off on the 1st, and its data stays saved. A cancel soon after a price rise turns it off at once. API Access is different: while the workspace has another paid plan, it stays on with 5,000 free requests a month. See [Cancel a plan](#cancel-a-plan).
+When you cancel a product's plan, or it is fully refunded, the product stays on through the month you paid for. It turns off on the 1st. We keep its data for 30 days, then we delete it. A cancel soon after a price rise turns it off at once. Tasks moves to its Free plan and keeps its data. API Access is different: while the workspace has another paid plan, it stays on with 5,000 free requests a month. See [Cancel a plan](#cancel-a-plan).
 
 An unpaid renewal invoice is cancelled on the next 1st. After that, open **Settings** > **Products**, pick a plan for the site and select **Review Changes**. The site comes back at once.
+
+**To save your Marketing or Helpdesk data after the next 1st, pick a plan for that product again.** Do this before the 30 days end. The product comes back with its data. After we delete the data, the product starts empty.
 
 ---
 
@@ -473,7 +488,7 @@ To change your plans, use **Settings** > **Products**. It shows the same plans, 
 
 ![The Cost Calculator tab with a row for each website and product on the left and Your Monthly Total on the right](../images/account/usage-and-billing-cost-calculator.png)
 
-**Invoice History** lists your invoices with their **Status**, **Total** and **Due Date**. There is one invoice for each plan purchase or renewal, and one for each credit purchase. Select an invoice to open it, and select **Download PDF** for a PDF copy. It takes a few seconds: the button says that the PDF is being made. You can pay an unpaid invoice there too, with **Pay**.
+**Invoice History** lists your invoices with their number, **Status**, **Total** and **Due Date**. The month that is still running has no number yet. A purchase that is not paid yet shows as **Payment request, not an invoice**. It becomes an invoice, with a number, when it is paid. All WebNesting invoices share one count, so your own numbers do not follow each other. There is one invoice for each plan purchase or renewal, and one for each credit purchase. Select an invoice to open it, and select **Download PDF** for a PDF copy. It takes a few seconds: the button says that the PDF is being made. You can pay an unpaid invoice there too, with **Pay**.
 
 ![The Invoice History tab with an invoice period highlighted](../images/account/usage-and-billing-invoice-history.png)
 
@@ -502,7 +517,13 @@ When an invoice is outstanding, a banner at the top of the **Billing** page name
 
 Sometimes your bank asks you to confirm a payment from your saved card. Then the window says so and does not ask for your card again. Select **Pay**, and confirm the payment in your bank's window. If your bank does not confirm it, or declines the card, the window names that card. Choose another one to pay the same invoice.
 
-**If you change your mind.** Suppose you start to buy a plan or credits and leave before you pay. A window named **Purchase Not Paid** then shows what you were buying, the amount, and the card that pays. Select **Pay** to finish, or **Cancel This Purchase** to drop it. After a cancel you owe nothing, and nothing turns on. If you close the window, the invoice stays open. For a plan, the **Billing** page then shows the same two buttons at the top. If your bank is still working on the payment, wait for its answer first. An invoice for plans that you already use cannot be cancelled this way.
+**If you change your mind.** Suppose you start to buy a plan or credits and leave before you pay. A window named **Purchase Not Paid** then shows what you were buying, the amount, and the card that pays. Select **Pay** to finish. One press charges the card and the amount that the window names. Or select **Cancel This Purchase** to drop it. After a cancel you owe nothing, and nothing turns on. If you close the window, the invoice stays open. For a plan, the **Billing** page then shows the same two buttons at the top. If your bank is still working on the payment, wait for its answer first. An invoice for plans that you already use cannot be cancelled this way.
+
+After you select **Pay** in that window:
+
+- If your bank asks you to approve the payment, a payment window opens for that. Approve it there, and the payment is done.
+- If your card is declined, the window says why. Select **Change Card**, choose another one, then select **Pay** again.
+- If your card or the amount changed in the meantime, we charge nothing. The window shows the new card and amount. Check them, then select **Pay** again.
 
 If you have more than one unpaid invoice, the banner shows the total and the button says **Pay All Now**. One payment then pays them all.
 

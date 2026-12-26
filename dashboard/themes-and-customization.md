@@ -79,7 +79,7 @@ Cards and link rows have large rounded corners, and labels are apricot. In dark 
 
 It suits cooks, makers, coaches and freelancers who want one page about themselves. It comes with four ready-made sections: a cover with your name, one line about you and a portrait, a list of link rows, three cards for your latest work, and a band for your next date with a button to book.
 
-> **Tip:** Each theme card shows your own home page, and you can open any theme full screen before you switch. Take your time and try them all to see which one fits your brand best.
+> **Tip:** You can open any theme full screen on your own pages before you switch. Take your time and try them all to see which one fits your brand best.
 
 Every theme has a light mode and a dark mode. Midnight Slate and Bold Deco are made dark; the others, Marginalia included, are made light. Your site shows the mode its theme was made in until you pick one (see [Light and Dark Mode](#light-and-dark-mode)).
 
@@ -107,9 +107,13 @@ The Theme page shows two groups:
 
 When WebNesting makes a theme for your site alone, a group called **Made for this site** appears between the two. Only your site sees those themes. The Site design panel in the builder has the same groups.
 
-Each card shows a small picture of your site in that theme, with your site's name and menus. The theme your site uses now is first, marked **In use**.
+Each card shows a large picture of the theme, its name and the kind of site it was made for. Point at a picture to scroll through it. The cards under **Your themes** show your own home page. The theme your site uses now is first, with a blue border and the words **In use**.
 
-![The Theme page with the built-in theme cards, the one in use marked and a Customize or Use This Theme button on each](../images/dashboard/themes-theme-page.png)
+- **Find a theme:** search by name, kind of site or topic. **Style** shows only the themes in that style. **Site type** puts the themes made for that kind of site first, and leaves none out.
+- **Like a theme:** click the heart beside its name. Themes you like come right after the one in use, and first when you create a site. The hearts are yours alone: other people in your workspace have their own.
+- **More choices:** open the **⋮** menu on a card.
+
+![The Theme page with the search, the Site type and Style lists and the built-in theme cards, the one in use marked](../images/dashboard/themes-theme-page.png)
 
 ---
 
@@ -120,7 +124,7 @@ You pick your first look when you create a site, so your site opens already look
 1. Go to **Sites** and click **Create Site**. You can also click **Create a website** on the page that lists your workspaces.
 2. Type your site's name and click **Next**.
 3. Under **How do you want to start?**, keep **Start from a theme**.
-4. Under **Pick a theme**, click a theme to open it as a live site. You can search, or filter by **Site type** and **Style**.
+4. Under **Pick a theme**, click a theme to open it as a live site. You can search, or show one **Style** only. Pick your **Site type** and the themes made for it come first.
 5. Click **Use This Theme** in the window that opens.
 6. Under **What your site starts with**, choose one:
    - **Starter pages** -- your site gets pages with sample text, ready for you to change.
@@ -137,14 +141,15 @@ While your site is set up, the last step reads **Applying your look**. If a look
 
 ## Switching to another theme
 
-1. Find the theme you want and click **Use This Theme**.
-2. Read the confirmation and click **Use This Theme** again.
+1. Click the theme you want. It opens over the whole screen, on your own home page.
+2. Click **Use This Theme** at the top.
+3. Read the confirmation and click **Use This Theme** again.
 
 Your site shows the new look right away. Your pages, text and images stay as they are.
 
-Every card shows your own home page in that theme. To see a theme before you switch, click its picture. The theme opens almost full screen. Use **See it on** to look at any other page of your site. Use **Light** and **Dark** to see both modes, and **Computer** and **Phone** to see both screen sizes. If you like it, click **Use This Theme**. Click **Close** to go back.
+While a theme is open, your site does not change. Use **Theme** to look at another theme, and **See it on** to look at any other page of your site. Use **Computer** and **Phone** to see both screen sizes, and **Light** and **Dark** to see both modes. **Light** and **Dark** show only when your site can be both. Click the **X** to go back.
 
-![The full-screen theme preview with the See it on list, Light and Dark, Computer and Phone, Close and Use This Theme](../images/dashboard/themes-preview.png)
+![The full-screen theme preview with the Theme and See it on lists, Computer and Phone, and Use This Theme](../images/dashboard/themes-preview.png)
 
 ---
 
@@ -152,7 +157,7 @@ Every card shows your own home page in that theme. To see a theme before you swi
 
 You can change a theme's colors and shapes. Your changes go into your own version of the theme, so the built-in theme stays as it is.
 
-1. On a built-in theme's card, open the **⋮** menu and choose **Customize**. (On the card of the theme your site uses, **Customize** is also the card's own button.)
+1. On a built-in theme's card, open the **⋮** menu and choose **Customize**. (For the theme your site uses, you can also click its card, then **Customize** at the top.)
 2. WebNesting makes your own theme, named "My" and the theme's name (for example, "My Bold Deco"), and opens it. It then shows under **Your themes**.
 3. Make your changes. The preview beside the controls shows your home page with every change as you make it.
 4. Save your changes (see [Saving Your Changes](#saving-your-changes) below).

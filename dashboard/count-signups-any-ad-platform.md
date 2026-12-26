@@ -33,13 +33,13 @@ Use this way when the platform gives you a piece of code and you do not use Tag 
 
 Follow two rules:
 
-1. Write each script as `<script type="text/plain" data-consent-category="marketing">`. The words `text/plain` stop the script from running at once. The words `data-consent-category="marketing"` make it run only after the visitor allows marketing cookies.
+1. Choose **Marketing** under **Cookies** for the script. It then runs only after the visitor allows marketing cookies.
 2. Listen for the event `wn:form-submit`. Your site sends it on the page each time a form is sent.
 
 The pattern looks like this. Replace the comment with your platform's own signup call:
 
 ```html
-<script type="text/plain" data-consent-category="marketing">
+<script>
   document.addEventListener("wn:form-submit", function () {
     // your platform's signup call goes here
   });
@@ -50,9 +50,9 @@ Put the platform's base code and your listener in one script, as the example bel
 
 ### What happens with the cookie banner
 
-Pasted code written this way waits for the visitor's marketing choice once your cookie banner is on. A visitor who says no never loads the code, so that visitor is not counted.
+A script of the type **Marketing** waits for the visitor's marketing choice while your cookie banner is on. A visitor who says no never loads the code, so that visitor is not counted.
 
-Code pasted without `type="text/plain" data-consent-category="marketing"` runs for every visitor. The banner cannot hold it back.
+While your cookie banner is off, a script has no cookie type and runs for every visitor.
 
 ## Worked example: X (Twitter) Ads
 
@@ -64,13 +64,16 @@ You need two values from X. Both come from **Events Manager** in your X Ads acco
 Copy the values from X, because X can change its code. X's help page is [Conversion Tracking for Websites](https://business.x.com/help/conversion-tracking-for-websites).
 
 1. Open **Site Settings → Code from Other Services**.
-2. In **Top of every page**, paste the code below.
-3. Replace `YOUR_PIXEL_ID` with your pixel ID.
-4. Replace `YOUR_SIGNUP_EVENT_CODE` with your event code.
-5. Click **Preview with Code** to check the page, then click **Publish**.
+2. Click **+ New Script** and name it **X Ads**.
+3. Under **Cookies**, choose **Marketing**. Under **Where**, choose **Bottom of Head**.
+4. Paste the code below under **Code**.
+5. Replace `YOUR_PIXEL_ID` with your pixel ID.
+6. Replace `YOUR_SIGNUP_EVENT_CODE` with your event code.
+7. Click **Preview** to check the page, then click **Save Changes**.
+8. Turn on the script's switch in the list.
 
 ```html
-<script type="text/plain" data-consent-category="marketing">
+<script>
   !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
   },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
   a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');

@@ -15,7 +15,7 @@ Fill in your business details first.
 ## Show a detail in a text
 
 1. Open a page in the builder and select a text.
-2. Type `{{` and a space. A list of values opens.
+2. Type `{{`. A list of values opens.
 3. Pick a value from the **Business info** group.
 
 The text shows your detail. A value you left blank shows nothing.
@@ -37,7 +37,7 @@ The text shows your detail. A value you left blank shows nothing.
 A count updates itself. When you add a page, an event or a testimonial, every text that shows the count changes.
 
 1. Open a page in the builder and select a text.
-2. Type `{{` and a space.
+2. Type `{{`.
 3. Pick a value from the **Counts** group, such as **Pages count** or **Upcoming events count**.
 
 A text that says `We hold {{ count.event_upcoming }} events` shows `We hold 4 events`. An event leaves **Upcoming events count** when its start time passes. A part of your site that is switched off has no count.
@@ -70,4 +70,4 @@ The number counts every record the list matches, including those past its limit.
 
 - **A value shows nothing.** The field is blank in **SEO Defaults**. Fill it in and save.
 - **Opening hours show nothing.** Switch on at least one day under **Opening hours** and save.
-- **The list has no Business info group.** Check that you typed `{{` and a space inside a text. Fields that hold a link or a number do not open the list.
+- **The list has no Business info group.** Check that you typed `{{` inside a text. Fields that hold a link or a number do not open the list.

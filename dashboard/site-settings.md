@@ -131,7 +131,7 @@ This is the name that appears in browser tabs and in search engine results for p
 2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting -- Tax Services in Portland."
 3. Save your changes.
 
-You can insert your site's name or the current page's title automatically by typing `{{ site.name }}` or `{{ page.title }}`. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one.
+You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. **Without Data** shows the name of each field instead. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one.
 
 A title or description shows the same words to every visitor. `{{ user.first_name or "friend" }}` shows "friend" here, in search results too.
 
@@ -315,14 +315,33 @@ Only people with the **Custom Code** permission can change this field, because i
 
 The **Cookie Banner** page tells visitors about your site's cookies and lets them choose which ones they allow. In the EU, EEA and UK, tracking stays off until a visitor chooses. The same goes for Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everywhere else it is on until the visitor says no, unless you pick **Every visitor**. Open it from the **Your site** card on the Site Settings page. On a free site that is not live yet, the page says "Works once your site is live." Set it up and save it now, and it starts working when you go live.
 
-1. Turn on **Show a cookie banner on this site**. It is off until you turn it on.
+1. Turn on **Show a cookie banner on this site**. It is off until you turn it on. If your site has scripts, a window asks what each one is for (see [Choose a type for each script](#choose-a-type-for-each-script)).
 2. Under **Who do you ask before using cookies?**, pick one:
    - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
    - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post or Disqus comments. If you pasted your own tracking code, keep the first choice.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
-The defaults work as they are, so for most sites the switch is the only step.
+The defaults work as they are, so for most sites the switch is the only step. The banner goes on as soon as you turn it on. To turn it off, turn the switch off and click **Save Changes**.
+
+While the banner is off, a yellow warning under the switch says what that means for your visitors.
+
+### Choose a type for each script
+
+Your site may have scripts from other services, on every page or on a single page. Each one needs a cookie type before the banner can go on, so the banner knows which ones must wait. The window **Turn On Cookie Banner** shows them one by one.
+
+1. Read the name and the code of the script.
+2. Under **What is it for?**, choose **Necessary**, **Analytics** or **Marketing** ([what they mean](#cookie-types)). WebNesting suggests a type when it knows the service. Check it, and change it if it is wrong.
+3. Under **Where**, check the place. A script that waits can't use **Top of Head**, so WebNesting moves it to **Bottom of Head**.
+4. Click **Next**. Your choice is saved.
+5. The last step lists every script. Click a name to change it.
+6. Click **Turn On Banner**. The banner goes on now, not before.
+
+You can stop at any time. The banner then stays off, your choices are kept, and the page says how many scripts are done. Click **Continue Setup** to go on.
+
+If you change a script's code while the banner is off, its type is cleared, because you chose it for the old code. The window asks for it again.
+
+If you can't change a script, the window says so. Ask somebody with the **Custom Code** permission to choose its type.
 
 ### See the banner before you publish
 
@@ -345,24 +364,24 @@ A visitor who has not chosen yet sees the banner at the bottom of the page. It s
 
 ### Your privacy choices
 
-California law asks a site that shares visits with ad platforms for a **Your privacy choices** link. Once you add an ad tag on the **Ad Tracking** page, your footer shows this link next to **Cookie settings**. It opens the choices with the keyboard focus on the **Marketing** switch.
+California law asks a site that shares visits with ad platforms for a **Your privacy choices** link. Your footer shows this link next to **Cookie settings** once you add an ad tag on the **Ad Tracking** page, or turn on a script of the type **Marketing** in [Code from Other Services](#code-from-other-services). A Marketing script of a single page brings the link to that page only. It opens the choices with the keyboard focus on the **Marketing** switch.
 
-- A visitor who turns Marketing off sees "Your opt-out is on." If your ad tags already started, the page reloads once to stop them. They stay off on later visits.
+- A visitor who turns Marketing off sees "Your opt-out is on." If your ads already started, the page reloads once to stop them. They stay off on later visits.
 - Some browsers send a Global Privacy Control signal. For those visitors, Marketing stays off with no click, even after **Accept all**, and the banner says why.
 
-A site with no ad tag shows only the **Cookie settings** link.
+A site with no ad tag and no Marketing script shows only the **Cookie settings** link.
 
 ### Ask everyone again
 
 After you change what your site does with cookies, click **Ask everyone again** and confirm. Everyone who already chose sees the banner on their next visit.
 
-If you use Google Analytics or Tag Manager, your cookie banner decides when that tracking starts. [Google Settings](#google-settings) links to this page. The first time you save a Google Analytics ID or a Tag Manager container, WebNesting turns the banner on and tells you. Adding your first ad tag does the same. If you turn the banner off later, it stays off. A site that had a Google Analytics ID or a Tag Manager container before you ever set up the banner also has the banner on, for visitors in the EU and UK.
+If you use Google Analytics or Tag Manager, your cookie banner decides when that tracking starts. [Google Settings](#google-settings) links to this page. The first time you save a Google Analytics ID or a Tag Manager container, WebNesting turns the banner on and tells you. Adding your first ad tag does the same. If one of your scripts has no cookie type yet, the banner stays off and the page says so. Click **Open Cookie Banner** there to choose the types. If you turn the banner off later, it stays off. A site that had a Google Analytics ID or a Tag Manager container before you ever set up the banner also has the banner on, for visitors in the EU and UK.
 
 ### What waits for the visitor's choice
 
 With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
-Your own pasted code can wait too. Change its opening tag to `<script type="text/plain" data-consent-category="marketing">`. Use `analytics` for visitor counting. The code starts after the visitor agrees. With the banner off, everything loads at once.
+The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once.
 
 ---
 
@@ -414,59 +433,144 @@ WebNesting also has its own privacy-friendly visitor stats -- no Google account 
 
 The code never runs while you edit your site. It runs on your published pages only. To see it run before it goes live, use **Preview with Code**.
 
-### Adding code from a service
+### The list of scripts
 
-![The Code from Other Services page with the Top of every page and Bottom of every page boxes, Preview with Code and Publish](../images/dashboard/site-settings-code-from-other-services.png)
+![The Code from Other Services page with a list of scripts, each with its place, its cookie type and a switch](../images/dashboard/site-settings-code-from-other-services.png)
 
-The page has two places:
+Each script has a name, a place on the page and a switch. While your [cookie banner](#cookie-banner) is on, each script has a cookie type too.
 
-- **Top of every page** -- code that runs before the page shows. Verification tags, analytics and ad pixels go here. A service may call this "the `<head>`".
-- **Bottom of every page** -- code that runs after the page's content. Chat and booking widgets go here. A service may call this "before `</body>`".
+To add a script:
 
 1. Open **Site Settings → Code from Other Services**.
-2. Paste the code the service gave you into **Top of every page** or **Bottom of every page**.
-3. Read the lines under the code. They say in plain words what the code loads and sends. Nothing runs while you paste.
-4. Optional: click **Preview with Code** to see your Homepage run the code in a safe preview. Click **Close preview** to go back.
-5. Click **Publish**.
+2. Click **+ New Script**.
+3. Type a **Name**. Only your team sees it.
+4. While your cookie banner is on, choose the **Cookies** type (see below).
+5. Choose **Where** the script runs (see below).
+6. Paste the code the service gave you under **Code**. Lines under it say in plain words what the code loads and sends. Nothing runs while you paste.
+7. Optional: click **Preview** to see your Homepage run the script in a safe preview.
+8. Click **Save Changes**. A new script starts switched off.
+9. Turn on the script's switch in the list. It now runs on your live site.
 
-The code has no draft: **Publish** puts it on your live site at once. Each place then shows when, and by whom, it was published. A place that you changed and did not publish yet says **Not published yet**. Each place can hold up to 256 KB of code.
+A script has no draft. When it is on, **Save Changes** puts your change on your live site at once. Each script can hold up to 256 KB of code, and a list can hold 50 scripts.
 
-To remove code, delete it from the box, then click **Publish**.
+To see all your scripts together, click **Preview with Code** (see [below](#preview-your-scripts)). It runs every script that is on.
 
-When your site has more than one language, pick a language in the **Language** switch. Each place then says, for example on a German site with French open, **Runs the German code. Type here to use other code in French.** Type code to use other code in that language. Click **Use the German code** to go back. The style code and the security setting are the same in every language.
+The three dots of a script hold **Edit**, **Preview**, **Duplicate**, **Move Up**, **Move Down** and **Delete**. A copy starts switched off. To stop a script for a while, turn off its switch. **Delete** removes its code and its history for good.
 
-A verification tag at the bottom is refused when you publish, because services look for it at the top. Put it in **Top of every page**.
+### Preview your scripts
 
-Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#extra-code-for-every-pages-head)) runs first, before the code at the top of every page.
+A preview shows your Homepage, or the page the script belongs to, with your scripts running. It changes nothing on your site.
 
-> **Tip:** Showing a form? Use the **Form** block in the **Site modules** group of the builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** block in the builder.
+- **Preview with Code** runs every script that is on.
+- **Preview** in the three dots of a script runs that script only, on or off.
+- **Preview** in the side panel runs the script as it stands there, with changes you did not save.
 
-Using the keyboard? After **Publish**, focus moves to the line that says what is live. While **Publish** works, focus stays on it.
+A list beside the page says what each script did:
 
-If you leave the page with code you did not publish, it asks first.
+| Status | Meaning |
+|---|---|
+| **Loading** | The script has started, or its turn comes next |
+| **Waiting** | It waits for a yes in the cookie banner |
+| **Loaded** | All of its code has run |
+| **Not Allowed** | You answered no in the banner, so it does not run |
+| **Error** | Something in it did not work |
+
+Click a script to see when it started, the cookies it sets, the files it loads and its messages. **Log** shows everything in order. **Reload** starts over, and **Scripts** at the top hides or shows the list.
+
+While your cookie banner is on, it always shows in the preview. Click **Accept all** to see your waiting scripts start. While it is off, no banner shows and every script runs at once.
+
+Good to know:
+
+- Your forms, your visitor statistics and your cookie records get nothing from a preview.
+- A script of another service really runs, so that service may count a visit.
+- Some services refuse to run outside your own address. They can show **Error** here and still work on your live site.
+- A script that never ends can freeze the tab. Save your changes before you preview new code.
+- If the page says **The page does not answer**, a script may be running without an end. Close the preview and check its code. In Firefox and Safari the whole tab can stop. Close that tab, and open the page again.
+
+### Where a script runs
+
+| Where | Use it for |
+|---|---|
+| **Top of Head** | Verification tags, and code that must run before everything else |
+| **Bottom of Head** | Analytics and ad pixels. A service may call this "before `</head>`" |
+| **Top of Body** | Code that a service wants "right after `<body>`" |
+| **Bottom of Body** | Chat and booking widgets. A service may call this "before `</body>`" |
+
+Scripts in the same place run from top to bottom, as the list shows them. **Move Up** and **Move Down** change that order.
+
+A verification tag works in the head only, because services look for it there. In a place in the body, WebNesting refuses it when you save.
+
+Code in **SEO Defaults → Code for every page's `<head>`** (see [above](#extra-code-for-every-pages-head)) runs before the scripts in Top of Head.
+
+### Cookie types
+
+While your cookie banner is on, each script needs a type:
+
+- **Necessary** runs for everyone, always. Choose it only for a script your site can't work without.
+- **Analytics** waits for a yes where the banner asks first. Scripts that count visits belong here.
+- **Marketing** waits for a yes where the banner asks first. Ads, and anything that follows visitors to other sites, belong here.
+
+A script that waits can't use **Top of Head**. WebNesting moves it to **Bottom of Head** for you.
+
+If you change a script's code, choose its type again. You chose the old type for the old code.
+
+Code that holds only data, such as search data (JSON-LD), never runs. It needs no type, and the list says **Only data, needs no type**.
+
+Before the list, this page had one box for the top and one for the bottom of every page. Your code from those boxes is in the list as a script, and it runs as before. **Not chosen** in the Cookies column means that nobody has chosen a type for it yet. Until you choose one, the script runs for every visitor.
+
+While your cookie banner is on, a warning above the list counts these scripts: **3 scripts run before visitors say yes.** Click **Choose Cookie Types** to choose a type for each one. Each choice changes your live site at once.
+
+An AI assistant can change a script's code too. If it sends no type with the new code, the old type is cleared. The script then waits for a yes, as a Marketing script does, until you choose a type.
+
+Some of that code may have a tag that its author made wait for a cookie banner. While your banner is off, such a script does not run, as before. Its row says **This script does not run until you save it once.** To run it, open the script and click **Save Changes**.
+
+**While your cookie banner is off**, every script runs as soon as a page opens, and the list shows a warning. The banner can't be turned on while a script has no type. The [Cookie Banner](#choose-a-type-for-each-script) page takes you through them.
+
+### Scripts in more than one language
+
+When your site has more than one language, pick a language in the **Language** switch, then open a script. On a German site with French open, it says **Runs the German code. Type here to use other code in French.** Type code to use other code in that language. Click **Use the German code** to go back. The name, the place, the type and the switch are the same in every language. A script that you make while another language is open runs in that language only.
+
+> **Tip:** Showing a form? Use the **Form** component in the **Site modules** group of the builder instead. It needs no code. For a map, paste your map service's embed code into an **HTML** component in the builder.
+
+If you leave a script with changes you did not save, it asks first.
+
+A page may be shared with some people only. Then nobody else sees or changes the scripts of that page, also with the **Custom Code** permission.
+
+### For developers: open a modal from your code
+
+A published page loads a Sandframe component only when the page uses that component. When your script needs one, ask for it first. This example loads the modal:
+
+```js
+window.sandframe.use('modal').then(() => {
+    // window.sandframeModals is ready here
+});
+```
+
+You can call `window.sandframe.use()` before the page has finished loading. The call waits until Sandframe is ready.
 
 ### Version history
 
-Each place keeps its last 50 versions. Click **History** beside a place to see them in a side panel, newest first.
+Each script keeps the last 50 versions of its code. Open the script, then click **History** at the top of its side panel to see them, newest first.
 
 - A **Live** tag marks the version your live site runs.
 - Click a version to see what it did, who did it and when, the lines it changed, and its code.
-- **The code before history started** is the code a place held before its first recorded change. It has no author.
+- **The code before history started** is the code a script held before its first recorded change. It has no author.
 - After 50 versions, each new change deletes the oldest one kept.
+- Code from the two old boxes brought its history along.
 
 To bring an earlier version back:
 
-1. Click **History** beside the place.
+1. Open the script, then click **History**.
 2. Click the version.
 3. Click **Load into Editor**, read the review, then click **Load into Editor** again.
-4. The panel closes, and the code is in the editor. Nothing is saved yet.
-5. Click **Preview with Code** to check it, then click **Publish**.
+4. The code is in the editor. Nothing is saved yet.
+5. Click **Preview** to check it, then click **Save Changes**.
 
-If you have typed changes in a place that you did not publish, publish them or undo them first. **Load into Editor** stays off until you do.
+If you have typed changes that you did not save, save them or undo them first. **Load into Editor** stays off until you do.
 
 ### Code for one page only
 
-A page can have its own code too. Open the page in **Pages**, scroll to its **Custom Code** group after **SEO**, then click **Edit Custom Code**. Your site's code runs first, then the page's own code. See [Managing pages](managing-pages.md#custom-code-for-one-page).
+A page can have its own scripts too. Open the page in **Pages**, then scroll to its **Custom Code** group after **SEO**. The scripts for every page run first, then the page's own. See [Managing pages](managing-pages.md#custom-code-for-one-page).
 
 ### Who can change this code
 

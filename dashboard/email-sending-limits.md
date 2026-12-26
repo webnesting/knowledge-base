@@ -1,6 +1,6 @@
 # Email sending limits on the shared address
 
-**Last verified:** 2026-12-24 11:33pm
+**Last verified:** 2026-12-25 2:39pm
 
 If your Helpdesk sends email from the WebNesting shared address (`@webnesting.email`), the address has a sending limit. This guide shows where to read your use and how to remove the limit.
 
@@ -10,6 +10,8 @@ If your Helpdesk sends email from the WebNesting shared address (`@webnesting.em
 2. Find **Sending limits** under the list of your addresses.
 
 The page shows two bars. **Replies this month** counts the replies you sent this month, against a limit of 1,000. **All emails today** counts the replies and marketing emails you sent today, against a limit of 200. With Marketing on, a third bar, **Marketing emails today**, counts only your marketing emails. Every person on an email counts as one, so a reply with two people in CC counts as three.
+
+The limits are one total for your whole workspace, not one for each inbox. Two inboxes on the shared address share the same 1,000 and 200.
 
 You see the bars while any of your email uses the shared address. This includes email from your site when your main inbox is Gmail or Outlook. The first two bars go away when you verify your own domain for each product that sends email.
 

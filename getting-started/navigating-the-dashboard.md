@@ -96,7 +96,7 @@ On phones and tablets, tap a rail icon to open its panel, then tap a link or tap
 
 ### What is on the rail
 
-- **Home** -- Your dashboards: **Personal**, one group per team, then **Workspace**, and **All dashboards** for the **Reports** page. See [Dashboards and Reports](../dashboard/dashboards-and-reports.md). Recent activity is in **Settings** > **Activity Log**; your other workspaces open from the **WebNesting logo**.
+- **Home** -- Your dashboards: **Personal**, one group per team, then **Workspace**, and **All dashboards** for the **Reports** page. See [Dashboards and Reports](../dashboard/dashboards-and-reports.md). Under **Reports**, the [Time Report](../dashboard/tasks-and-projects.md#time-report) shows the hours logged, when Tasks or Helpdesk is turned on. Recent activity is in **Settings** > **Activity Log**; your other workspaces open from the **WebNesting logo**.
 - **Sites** -- Every site in the workspace; expand one to reach that site's own menu
 - **Contacts** -- Your workspace contact database
 - **Marketing**, **Helpdesk**, **Tasks**, **Internal Docs**: these appear only if the matching workspace product is enabled
@@ -278,8 +278,8 @@ Pages, contacts, tickets, teams and most other things show in the same kind of l
 - **See all columns.** A list with many columns scrolls sideways in its own box. On a phone, swipe the list. The column names stay at the top while you scroll down.
 - **Choose the columns.** Where a list has a **gear** at the end of its header row, use it to pick and reorder the columns.
 - **Act on one row.** Open the **⋮** menu at the end of the row.
-- **Act on several rows.** Point at a row and tick the checkbox that shows at its start. On a phone or tablet the checkboxes always show. Not every list has them, and you only see them if your role can change something in the list. A bar opens at the bottom of the page with what you can do. **Clear Selection** at its end closes it.
-- **Edit several rows at once.** Tick them and click **Edit All Fields**. A panel opens with the fields they share. **Mixed** means that they differ. Only the fields you change are saved. Empty a field that said **Mixed** and it stays as it is on each row. If something can't be saved, a message says how many did not change, and those rows stay ticked. Tasks, tickets, contacts and most content lists have this.
+- **Act on several rows.** Point at a row and tick the checkbox that shows at its start. On a phone or tablet the checkboxes always show. Not every list has them, and you only see them if your role can change something in the list. A bar opens at the bottom of the page with what you can do. It starts with the number you ticked. The **X** beside that number clears your selection and closes the bar. When you add, change or remove a filter, or search, the list changes and all ticks are cleared.
+- **Edit several rows at once.** Tick them and click **Edit All Fields**. A panel opens with the fields they share. **Mixed** means that they differ. Only the fields you change are saved. Empty a field that said **Mixed** and it stays as it is on each row. If something can't be saved, a message says how many did not change, and the panel stays open so you can try again. **Remove Teams** and **Remove Tags** show only when a ticked row has a team or a tag. On your website, a live page keeps its old version until you publish: after you save, the same rows stay ticked, so you can click **Publish** right away. Tasks, tickets, contacts and most content lists have this.
 - **Open the items under a row.** A page with sub-pages, or a team with sub-teams, has a small button with the number of them after its name. Click it to open or close them.
 
 You can also navigate using any links within the page content. For example, clicking a page name in the Pages section will open that page's settings.
