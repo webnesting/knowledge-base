@@ -321,6 +321,8 @@ To change a site's colors and fonts, see [Themes and customization](../dashboard
 
 ### Starting from a template
 
+To find a template on the **Templates** page, type a part of its name, description or category in the search box.
+
 A template is a design you saved to use again. A new email starts blank, with the starter layout. You choose a template only when you want one.
 
 1. In the email, click **Start from a Template**.
@@ -424,7 +426,7 @@ In **Sending details**, the **To** row says who gets the email and how many peop
 
 If you type the name of a new list or tag and close the options without clicking **Add List** or **Add Tag**, WebNesting still adds it and picks it for this email. To drop the name, press **Esc** while you are in the box.
 
-Only people who agreed to marketing email get it, whichever audience you pick. The **To** row shows a live count. If no one can get the email yet, the row says so, and **Send Now** stays off. Each choice saves as soon as you make it.
+Only people who agreed to marketing email get it, whichever audience you pick. The **To** row shows a live count. If no one can get the email yet, the row says so, and **Send Now** stays off. If the list you picked has no people on it, it says that the list is empty. Each choice saves as soon as you make it.
 
 Under **Which people count**, you can limit the audience to one site: the people who opted in to email **on that site** (for example, by ticking the email opt-in box when they signed up there). The email then sends from that site's own domain, so it looks like it comes from the brand they know. The other choice, **Whole workspace**, reaches subscribed contacts of the whole workspace.
 
@@ -495,7 +497,7 @@ You can send 20 test emails an hour. This counts every **Send Test** you click, 
 
 You can also send a draft from the **Campaigns** page: open its menu and click **Send Now**. The window says how many people get it, who it is from and its subject. If something is missing, the window says what, and **Open Email** takes you there.
 
-The **Campaigns** page shows each campaign's open and click rates. Under each rate you see how many of the delivered emails that is, such as "1 of 3". 0% means that emails arrived and nobody opened or clicked yet. A dash means there is nothing to count yet.
+The **Campaigns** page shows each campaign's open and click rates. Under each rate you see how many of the delivered emails that is, such as "1 of 3". 0% means that emails arrived and nobody opened or clicked yet. A dash means there is nothing to count yet. **Recipients** shows a dash until the campaign starts to go out.
 
 Open a campaign that has gone out. It opens on its results, with the email and its details below them. While the campaign is still sending, the results update by themselves as the emails go out:
 
@@ -647,6 +649,7 @@ The unsubscribe page shows:
 - Part of their email address.
 - Each of the mailing lists they are on, with a checkbox, so they can stay on some lists and leave others (or re-join one they left), and a **Save Preferences** button. Your other lists are never shown, and nobody can add themselves to a list from this page.
   A person who leaves a list here gets no more of a campaign to that list that is still sending, unless they are still on another list the campaign goes to.
+  A person who turns off every list gets no more marketing email from you at all, the same as with **Unsubscribe from Everything**. The page says so before and after they save.
 - An **Unsubscribe from all communications** link, which opens an optional "Why are you unsubscribing?" box and an **Unsubscribe from Everything** button.
 - A confirmation message once they're done.
 

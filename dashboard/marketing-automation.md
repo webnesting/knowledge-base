@@ -1,6 +1,6 @@
 # Automations for contacts
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-26 4:40pm
 
 Automations for contacts let you create set-it-and-forget-it workflows that send emails, update contacts, and perform actions automatically when something happens. Instead of manually sending a welcome email every time someone signs up, or remembering to tag contacts after an event, you build the workflow once and let it run on its own.
 
@@ -54,7 +54,7 @@ Your automation starts as a **Draft**. It does not run until you click **Activat
 
 ## Choosing a trigger
 
-The trigger is what kicks off the automation. When the trigger event happens, the associated contact enters the workflow. You choose one trigger per automation.
+The trigger is what kicks off the automation. When the trigger event happens, the associated contact enters the workflow. You choose one trigger per automation. When you choose one, a sentence at **Trigger Type** says when it starts the automation.
 
 ### Available triggers
 
@@ -62,11 +62,11 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Contact Created**: Runs when a new contact is added to your marketing database, regardless of how they were added (form signup, import, manual entry). Use this for universal welcome messages.
 
-- **Added to List**: Runs when a contact is added to a specific mailing list. Ideal for list-specific welcome sequences, for example, a different welcome series for your "Newsletter" list versus your "VIP Customers" list.
+- **Added to List**: Runs when a contact is added to a specific mailing list. Ideal for list-specific welcome sequences, for example, a different welcome series for your "Newsletter" list versus your "VIP Customers" list. It does not start when another automation adds the contact to the list.
 
-- **Tagged**: Runs when a specific tag is applied to a contact. Useful for actions that should happen whenever a contact reaches a certain status, like getting tagged as "VIP" or "Interested in Product X."
+- **Tagged**: Runs when a specific tag is applied to a contact. Useful for actions that should happen whenever a contact reaches a certain status, like getting tagged as "VIP" or "Interested in Product X." A tag that another automation adds does not start it.
 
-- **Date Field**: Runs based on a date stored in a contact's profile, like a birthday or anniversary. Use this for automated birthday wishes, renewal reminders, or anniversary discounts. Pick the date, and set "Offset days" to start the automation some days after it (a positive number) or before it (a negative number).
+- **Date Field**: Runs on a date stored in a contact's profile, like a renewal date or the end of a trial. Pick the date field. Under **Start**, choose **On the date**, **Before the date** or **After the date**. For the last two, type how many **Days**. The year counts: the automation starts once for each date and does not repeat every year. So a date of birth does not start it on each birthday.
 
 - **Manual Enrollment**: no automatic trigger. You choose who enters, whenever you like. Useful for one-off workflows or situations where you want full control over who enters. See [Starting an automation by hand](#starting-an-automation-by-hand).
 
@@ -264,7 +264,12 @@ If you need to stop an automation temporarily:
 2. Click **Pause**.
 3. New trigger events will no longer enroll contacts.
 
-Contacts who are already in the automation will remain where they are. They will not continue to the next step until you reactivate the automation.
+Contacts who are already in the automation will remain where they are. They will not continue to the next step until you reactivate the automation. In the list under **People**, their state says **Waits: automation is paused**.
+
+What happens when you activate it again depends on the time of a person's next step:
+
+- **The time is still to come**: the person goes on at that time, by themselves.
+- **The time passed during the pause**: the person is stopped at that step, and you choose what happens to them. See [People who stopped part way](#people-who-stopped-part-way).
 
 ### People who stopped part way
 
@@ -306,7 +311,7 @@ You can see how many contacts are in an automation and how many have finished.
    - **Completed**: people who have finished all the steps.
    - **Left Early**: people who left before the last step.
 
-Below the numbers, a list shows each person in progress: their **Step**, their **State** and their **Next Step**, the time it runs. **State** says **Goes on**, **Waits for email allowance**, **Waits for consent** or **Stopped**.
+Below the numbers, a list shows each person in progress: their **Step**, their **State** and their **Next Step**, the time it runs. **State** says **Goes on**, **Waits for email allowance**, **Waits for consent** or **Stopped**. While the automation is paused, **Goes on** becomes **Waits: automation is paused**, and no time shows.
 
 ![The People section with In Progress, Completed and Left Early, and the list of people in progress](../images/dashboard/marketing-automation-enrollment-summary.png)
 

@@ -26,16 +26,16 @@ You can create contacts one at a time directly from your workspace dashboard.
    - **Email** (required): The contact's email address. This is the primary identifier for every contact, so each email address can only appear once.
    - **First Name**: The contact's first name.
    - **Last Name**: The contact's last name.
-   - **Phone**: A phone number.
+   - **Phone**: A phone number, as you would write it. An extension or a country code is fine. It needs at least three digits.
    - **Company**: The company this contact is associated with (if any).
 4. If you use Marketing, answer **Can this person get marketing email?** This answer is required:
    - **Yes, they agreed**: the contact is **Subscribed** and can get your workspace-wide campaigns.
    - **Not yet**: the contact is **Pending** and gets no marketing email until they agree to it.
-5. If you use Marketing and have lists, pick one in **Add to List** to put the contact on it right away. This is optional.
+5. If you use Marketing and have lists, pick one in **Add to List** to put the contact on it right away. This is optional. When you came from a list, that list is already picked.
 6. Set the contact's status:
    - **Active**: The contact is current and engaged.
    - **Inactive**: The contact is no longer active but you want to keep their record.
-7. Save the contact.
+7. Save the contact, or press Enter in one of the text fields.
 
 > **Warning:** Choose **Yes, they agreed** only when the person asked to hear from you. Adding someone's address is not the same as them agreeing.
 
@@ -115,7 +115,7 @@ Below that, small boxes show the numbers that matter for this person, such as **
 
 ### Changing their details
 
-The right side shows when the contact was added, how (form submission, CSV import, site signup, and so on) and their last activity. Under that are their details:
+The right side shows when the contact was added, how (added by hand, form submission, CSV import, site signup, and so on) and their last activity. Under that are their details:
 
 - **Email**, **First Name**, **Last Name** and **Phone**: click the field, type, then press Enter or click outside it to save. Press Esc to undo what you typed.
 - **Company**: pick a company, or **No company** to unlink it.
@@ -362,6 +362,10 @@ Each company record can store:
 4. Click **Save Company**.
 
 To change a company later, open it and click **Edit**. To delete it, use the **⋮** menu at the top of its page, or its row in the list.
+
+### Finding a company
+
+Type in **Search companies** above the list. It looks at the name, domain, industry, phone number, mailing address, websites, lists and tags.
 
 ### Your own companies
 

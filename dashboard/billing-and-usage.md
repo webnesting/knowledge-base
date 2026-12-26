@@ -210,7 +210,7 @@ WebNesting can also set your own price for one plan, such as Marketing Growth, o
 
 WebNesting can make your whole account complimentary for a period. During a complimentary month, your limits are not applied and nothing is drawn from your credits. Your plans still renew on the 1st: the invoice lists each plan and a **Complimentary account** line that takes it to $0, and nothing is charged to your card. While your account is also complimentary next month, **Settings** > **Products** shows $0.00 for your plans, whatever you pick. The **Cost Calculator** shows the list prices, with a line that says nothing is charged for these plans.
 
-WebNesting can also make one product complimentary, such as Marketing, from a date. Your plan invoice then shows a **Complimentary Marketing** line for the days it covers, and you pay only for the rest.
+WebNesting can also make one product complimentary, such as Marketing, from a date. Your plan invoice then shows a **Complimentary Marketing** line for the days it covers, and you pay only for the rest. While the product is also complimentary next month, **Settings** > **Products** says **Complimentary** beside its plan, and the monthly total does not count it. You need no card when the complimentary period has no end date and covers every paid plan and add-on you have after the order. If it has an end date, or if you also have a paid plan or add-on that it does not cover, we ask for a card, also when $0.00 is due today. In a month when your whole account is complimentary from the 1st to the last day, you need no card.
 
 ### Discounts
 
