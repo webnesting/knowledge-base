@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-26 2:36pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -38,12 +38,12 @@ When you click into a text area, a **formatting toolbar** will appear near the t
 
 #### Bold, italic, underline, and strikethrough
 
-- **Bold** -- Makes selected text thicker and heavier. Use it to emphasize important words.
-- **Italic** -- Slants selected text. Use it for emphasis or for titles of books and articles.
-- **Underline** -- Adds a line under selected text.
-- **Strikethrough** -- Adds a line through the middle of selected text. Useful for showing corrections or removed items.
-- **Inline code** -- Shows selected text in a code style, for a command or a file name.
-- **Highlight** -- Marks selected text with a highlight color.
+- **Bold**: Makes selected text thicker and heavier. Use it to emphasize important words.
+- **Italic**: Slants selected text. Use it for emphasis or for titles of books and articles.
+- **Underline**: Adds a line under selected text.
+- **Strikethrough**: Adds a line through the middle of selected text. Useful for showing corrections or removed items.
+- **Inline code**: Shows selected text in a code style, for a command or a file name.
+- **Highlight**: Marks selected text with a highlight color.
 
 To use any of these:
 
@@ -55,17 +55,17 @@ To use any of these:
 
 The **Block** dropdown lets you change the type of text block. Options include:
 
-- **Paragraph** -- Normal body text. This is the default.
-- **Paragraph (lead)** -- A larger opening paragraph.
-- **Eyebrow** -- A small, spaced-out label that sits above a heading, such as "OUR STORY".
-- **Label (no dot)** -- The same small, spaced-out label as Eyebrow, but never with a dot or line before it. Use it for tags, such as "Brand · Website".
-- **Paragraph (muted)** -- A paragraph in a softer color. Use it for the line under a number or a title. In a Primary or Secondary section it uses the section's text color, and in a Dark section it uses a softer light color, so it stays easy to read. The larger opening paragraph also stays easy to read in those sections.
-- **Display heading** -- The one big title at the top of a page, larger than Heading 1. In a narrow column it gets smaller by itself, so a word stays whole.
+- **Paragraph**: Normal body text. This is the default.
+- **Paragraph (lead)**: A larger opening paragraph.
+- **Eyebrow**: A small, spaced-out label that sits above a heading, such as "OUR STORY".
+- **Label (no dot)**: The same small, spaced-out label as Eyebrow, but never with a dot or line before it. Use it for tags, such as "Brand · Website".
+- **Paragraph (muted)**: A paragraph in a softer color. Use it for the line under a number or a title. In a Primary or Secondary section it uses the section's text color, and in a Dark section it uses a softer light color, so it stays easy to read. The larger opening paragraph also stays easy to read in those sections.
+- **Display heading**: The one big title at the top of a page, larger than Heading 1. In a narrow column it gets smaller by itself, so a word stays whole.
 - **Poster heading**: A name or one short word set as large as your theme's text scale goes, for the top of a portfolio or studio page. In a narrow column it gets smaller by itself, so a short word stays whole. Use a short name: a long word breaks over two lines on a phone.
 - **Small heading**: A heading or paragraph that is a little larger and bolder than body text. Use it for the title of a card or a list item. It keeps its own level, so a Heading 2 stays a Heading 2 and your page's heading order does not change. Pick another option in the menu to remove it.
-- **Fit to width** -- Text on one line that fills the width of its column, on a phone and on a wide screen. Use it for an email address or a name that must never wrap. The text size follows the words you type and the width of the column. A very short word, such as "Hi", becomes very large, so your theme may set a limit. A link inside the text still works.
-- **Heading 1** through **Heading 4** -- Different heading levels, from the largest (Heading 1) to the smallest (Heading 4). Use headings to create titles and section headers on your page.
-- **Stat number** -- A big figure in a row of facts, such as "9 people" or "Since 2016". It sits between Heading 2 and Heading 3 in the menu, and its size sits between them too, in every theme. It is not a heading, so it does not change your page's heading order. Put a **Paragraph (muted)** line under it for the words that explain the number.
+- **Fit to width**: Text on one line that fills the width of its column, on a phone and on a wide screen. Use it for an email address or a name that must never wrap. The text size follows the words you type and the width of the column. A very short word, such as "Hi", becomes very large, so your theme may set a limit. A link inside the text still works.
+- **Heading 1** through **Heading 4**: Different heading levels, from the largest (Heading 1) to the smallest (Heading 4). Use headings to create titles and section headers on your page.
+- **Stat number**: A big figure in a row of facts, such as "9 people" or "Since 2016". It sits between Heading 2 and Heading 3 in the menu, and its size sits between them too, in every theme. It is not a heading, so it does not change your page's heading order. Put a **Paragraph (muted)** line under it for the words that explain the number.
 
 #### Looks like (Heading size)
 
@@ -99,11 +99,11 @@ An email has no **Text style** dropdown, because email apps do not load your the
 
 The **Size** dropdown lets you adjust how large or small your text appears:
 
-- **XS** -- Extra small
-- **Small** -- Smaller than normal
-- **Normal** -- The default size
-- **Large** -- Larger than normal
-- **XL** -- Extra large
+- **XS**: Extra small
+- **Small**: Smaller than normal
+- **Normal**: The default size
+- **Large**: Larger than normal
+- **XL**: Extra large
 
 To change the size:
 
@@ -115,10 +115,10 @@ To change the size:
 
 These buttons control how your text lines up on the page:
 
-- **Align left** -- Text lines up along the left edge (this is the default and most common choice).
-- **Align center** -- Text is centered in the middle of the container.
-- **Align right** -- Text lines up along the right edge.
-- **Justify** -- Text stretches to fill the full width, with even spacing between words.
+- **Align left**: Text lines up along the left edge (this is the default and most common choice).
+- **Align center**: Text is centered in the middle of the container.
+- **Align right**: Text lines up along the right edge.
+- **Justify**: Text stretches to fill the full width, with even spacing between words.
 
 To change alignment:
 
@@ -129,8 +129,8 @@ To change alignment:
 
 You can turn text into a bulleted or numbered list:
 
-- **Bulleted list** -- Creates a list with dots (bullets) next to each item. Good for unordered items.
-- **Numbered list** -- Creates a list with numbers next to each item. Good for steps or ranked items.
+- **Bulleted list**: Creates a list with dots (bullets) next to each item. Good for unordered items.
+- **Numbered list**: Creates a list with numbers next to each item. Good for steps or ranked items.
 
 To create a list:
 
@@ -173,8 +173,8 @@ A blockquote is a styled block of text that stands out from the rest of the cont
 
 You can increase or decrease the indentation of text:
 
-- **Increase indent** -- Moves the text further to the right.
-- **Decrease indent** -- Moves the text back to the left.
+- **Increase indent**: Moves the text further to the right.
+- **Decrease indent**: Moves the text back to the left.
 
 These are useful for creating visual hierarchy or nesting content within lists.
 
@@ -188,7 +188,7 @@ If your text has gotten messy with too many styles applied, you can start fresh:
 
 #### More tools
 
-The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
+The toolbar also has **Insert horizontal rule**, **Insert image**, **Insert video**, **Insert iframe embed**, **Insert code block**, and **HTML view**, which switches the block between the formatted text and its HTML. For a picture or a video, choose a file from your media or type a web address. A video can also be the address of a page on YouTube or Vimeo. For a picture, also type a **Description** for people who cannot see it. Emails leave out **Insert video** and **Insert iframe embed**, because email apps remove them.
 
 ### Showing a visitor's own name
 
@@ -256,8 +256,8 @@ If your site has more than one language, switch to a language to give the pictur
 
 Why alt text matters:
 
-- **Accessibility** -- Screen readers read alt text aloud to visitors who cannot see the image. This makes your site usable for everyone.
-- **Search engines** -- Search engines use alt text to understand what your image shows, which can help your site appear in image search results.
+- **Accessibility**: Screen readers read alt text aloud to visitors who cannot see the image. This makes your site usable for everyone.
+- **Search engines**: Search engines use alt text to understand what your image shows, which can help your site appear in image search results.
 
 To add alt text:
 
@@ -273,10 +273,10 @@ If the picture only decorates the page, switch on **This picture is decorative**
 
 When you select an image, you may see display options that control how the image fills its container:
 
-- **Cover** -- The image fills the entire space, cropping if needed to maintain proportions. Best for background-style images where full coverage matters more than seeing every edge.
-- **Contain** -- The entire image is visible within the space, with empty areas on the sides if the proportions do not match. Best when you need to show the complete image.
-- **Fill** -- The image stretches to fill the entire space, which may distort it. Use this sparingly.
-- **None** and **Scale Down** -- Keep the image at its own size, or shrink it only when it is too big for the space.
+- **Cover**: The image fills the entire space, cropping if needed to maintain proportions. Best for background-style images where full coverage matters more than seeing every edge.
+- **Contain**: The entire image is visible within the space, with empty areas on the sides if the proportions do not match. Best when you need to show the complete image.
+- **Fill**: The image stretches to fill the entire space, which may distort it. Use this sparingly.
+- **None** and **Scale Down**: Keep the image at its own size, or shrink it only when it is too big for the space.
 
 You can also control the **Object position** of the image within its container (Top Left, Top, Top Right, Left, Center, Right, Bottom Left, Bottom, Bottom Right) to focus on the most important part of the picture. These options sit under **Media Object** in **Settings**.
 
@@ -284,7 +284,7 @@ You can also control the **Object position** of the image within its container (
 
 ## Working with buttons
 
-Buttons are one of the most important elements on your page. They guide visitors toward taking action -- like contacting you, buying a product, or learning more.
+Buttons are one of the most important elements on your page. They guide visitors toward taking action, like contacting you, buying a product, or learning more.
 
 ![The Settings panel for a group of two buttons, with the Label of the first button ringed](../images/website-builder/editing-content-button-settings.png)
 
@@ -296,7 +296,7 @@ Buttons are one of the most important elements on your page. They guide visitors
 
 ### Setting the link destination
 
-Every button needs a destination -- the page or website visitors go to when they click it.
+Every button needs a destination: the page or website visitors go to when they click it.
 
 1. Click on the button to select it.
 2. Open **Settings** in the panel rail on the right.
@@ -321,9 +321,9 @@ When you select a button and open **Settings**, you will see several styling opt
 
 **Button style:**
 
-- **Filled** -- A solid-colored button (the default look)
-- **Outline** -- A button with just a border and no fill
-- **Link** -- A button that looks like a text link
+- **Filled**: A solid-colored button (the default look)
+- **Outline**: A button with just a border and no fill
+- **Link**: A button that looks like a text link
 
 **Alignment:**
 
@@ -341,14 +341,14 @@ Accordions are expandable sections that visitors can open and close by clicking.
 
 When you add an accordion component, it starts with one item. To add more:
 
-1. Select the accordion on the Canvas.
-2. Look for the **add** or **duplicate** option near the component.
-3. Click it to add a new accordion item.
+1. Select an accordion item on the Canvas.
+2. In its small toolbar, click the **+** button (**Add item to group**).
+3. A new accordion item appears.
 4. Repeat to add as many items as you need.
 
 ### Setting titles and content
 
-Each accordion item has two parts -- a **title** (the part visitors see and click) and the **body** (the content that appears when the item is opened).
+Each accordion item has two parts: a **title** (the part visitors see and click) and the **body** (the content that appears when the item is opened).
 
 1. Click on the accordion item title to edit it. Type your question or section heading.
 2. Click on the body area below the title to edit the content that appears when the item expands.
@@ -357,10 +357,10 @@ Each accordion item has two parts -- a **title** (the part visitors see and clic
 
 When you select an accordion group, you can adjust these options in the settings panel:
 
-- **Collapse others** -- When turned on, opening one section automatically closes the others. When turned off, visitors can have multiple sections open at the same time.
-- **Open on load** -- When turned on, accordion sections start in the open position when the page loads.
-- **Header heading level** -- Makes each title a heading, so screen readers and search engines can find it. **Automatic** is one level under the heading before the accordion, and it suits most pages. You can also pick a level, or **Not a heading**. The look of the title does not change.
-- **Mark as FAQ for search engines** -- When turned on, each title is shared with search engines as a question and each body as its answer. Google can then show your questions on its results page. Turn it on only when the items really are questions and answers. Search engines read plain text, so bold, links and lists in an answer are not passed on. An item with an empty title or an empty body is left out. If a page has two accordions with this turned on, they are shared together. You can see it work after you publish: paste your page address into Google's Rich Results Test.
+- **Collapse others**: When turned on, opening one section automatically closes the others. When turned off, visitors can have multiple sections open at the same time.
+- **Open on load**: When turned on, accordion sections start in the open position when the page loads.
+- **Header heading level**: Makes each title a heading, so screen readers and search engines can find it. **Automatic** is one level under the heading before the accordion, and it suits most pages. You can also pick a level, or **Not a heading**. The look of the title does not change.
+- **Mark as FAQ for search engines**: When turned on, each title is shared with search engines as a question and each body as its answer. Google can then show your questions on its results page. Turn it on only when the items really are questions and answers. Search engines read plain text, so bold, links and lists in an answer are not passed on. An item with an empty title or an empty body is left out. If a page has two accordions with this turned on, they are shared together. You can see it work after you publish: paste your page address into Google's Rich Results Test.
 
 ---
 
@@ -381,13 +381,13 @@ To change the pictures later, open **Settings** and look under **Pictures**. The
 
 When you select a slideshow, you will find these options in the settings panel:
 
-- **Bullets** -- Show small dots below the slideshow that let visitors jump to a specific slide.
-- **Arrows** -- Show left and right arrows for manual navigation between slides.
-- **Show thumbnails** -- Display small preview images below the slideshow.
+- **Bullets**: Show small dots below the slideshow that let visitors jump to a specific slide.
+- **Arrows**: Show left and right arrows for manual navigation between slides.
+- **Show thumbnails**: Display small preview images below the slideshow.
 - **Pause on mouse over**: The slideshow pauses when a visitor hovers their mouse over it. A new slideshow has this on.
-- **Transition speed** -- How fast the slides change, from 100 to 10,000 ms (a lower number means faster transitions). 1,000 ms is one second.
-- **Transition delay** -- How long each slide stays visible before moving to the next one.
-- **Slide transition** -- The animation style used when changing slides. Options include Fade, Slide, Slide Reverse, Slide Vertical, Flip, and more.
+- **Transition speed**: How fast the slides change, from 100 to 10,000 ms (a lower number means faster transitions). 1,000 ms is one second.
+- **Transition delay**: How long each slide stays visible before moving to the next one.
+- **Slide transition**: The animation style used when changing slides. Options include Fade, Slide, Slide Reverse, Slide Vertical, Flip, and more.
 - **Aspect preset**: Controls the height of the slideshow. You can choose tallest image, shortest image, or 25%, 50%, 75% or 100% of the screen height. A new slideshow uses the shortest image. Or choose Manual to set a custom **Aspect width** and **Aspect height**, which start at 30 and 10.
 
 > **Tip:** For a smooth, professional look, the "Fade" transition with a 5-second delay works well for most slideshows.
@@ -402,10 +402,10 @@ Cards are versatile components that combine an image, heading, description, and 
 
 Each card has several parts you can edit:
 
-1. **Image** -- Click on the image area of the card to open the media picker and choose a picture.
-2. **Title** -- Click on the title text in the card and type your heading.
-3. **Description** -- Click on the description text to write your content.
-4. **Button** -- Click on the button to edit its text and link (see the Working with Buttons section above).
+1. **Image**: Click on the image area of the card to open the media picker and choose a picture.
+2. **Title**: Click on the title text in the card and type your heading.
+3. **Description**: Click on the description text to write your content.
+4. **Button**: Click on the button to edit its text and link (see the Working with Buttons section above).
 
 ### Card layout options
 
@@ -420,22 +420,22 @@ When you select a card, the settings panel gives you layout choices:
 You can also control:
 
 - **Style**: **Box** (the default) draws a thin line around the card in your theme's border color. **Top line** and **Strong top line** drop the box and draw a line along the top. **Box with top bar** keeps the box and adds a thicker bar along the top, in your theme's main color.
-- **Text alignment** -- Left, center, or right
-- **Content position** -- Where the text content sits within the card (top-left, center, bottom-right, and so on)
+- **Text alignment**: Left, center, or right
+- **Content position**: Where the text content sits within the card (top-left, center, bottom-right, and so on)
 - **Text box width**: How much of the room beside the picture the text uses, from Full to Quarter. With a narrower box, **Content position** moves the text to a side. With the picture above the text or the text over the picture, the width is a share of the card.
 - **Vertical size**: Makes the card at least 20%, 40%, 60%, 80% or all of the screen tall. The picture fills the extra height.
 - **Accent**: Sets the color of the card's small details, such as the top bar.
 - **Click anywhere opens the first link**: A switch. When it is on, a click anywhere on the card opens the first link in it. Other links and buttons in the card still work on their own. A visitor who uses the keyboard sees a ring around the whole card.
 - **Picture on the other side**: **Picture on the right** puts the picture on the other side of the text. With the picture above the text, it goes below. Set it on a **Cards** group to move every picture.
-- **Object fit** and **Object position** (under **Media Object**) -- How the picture fills its space. **Cover** fills the space and trims the edges. **Contain** shows the whole picture and leaves space around it. **Object position** picks which part shows, or where the picture sits in its space.
+- **Object fit** and **Object position** (under **Media Object**): How the picture fills its space. **Cover** fills the space and trims the edges. **Contain** shows the whole picture and leaves space around it. **Object position** picks which part shows, or where the picture sits in its space.
 
 ### Picture captions
 
 A picture's caption is its **Description** in **Files**, or the **Caption** you type under [**Picture details**](#picture-details) for one place. When a card's or an Image block's picture has one, open **Settings** and find **Caption** to choose where it goes:
 
-- **Over the picture: top**, **middle** or **bottom** -- On the picture, up to two lines. If the picture is too small for one line, the caption does not show.
-- **Below the picture** -- Under the picture, inside the card.
-- **Hidden** -- No caption. **No caption here** under **Picture details** does the same for one picture.
+- **Over the picture: top**, **middle** or **bottom**: On the picture, up to two lines. If the picture is too small for one line, the caption does not show.
+- **Below the picture**: Under the picture, inside the card.
+- **Hidden**: No caption. **No caption here** under **Picture details** does the same for one picture.
 
 The caption follows the picture itself, so it stays on the picture when **Object fit** leaves space around it. A new card or Image block starts with **Over the picture: bottom**.
 
@@ -457,7 +457,9 @@ Use the **Video** component:
 2. In its settings, under **Video file**, pick a video from **My Media**, or upload one there. A video can be up to 100 MB.
 3. Under **Video file**, add a **Cover image** if you want one. Then pick a **Shape**.
 
-To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image**. The address of a YouTube or Vimeo page does not work there.
+To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image** to a video file.
+
+For a video on YouTube or Vimeo, type the address of its page in the same window and give it a **Title**. Your text then shows the player of YouTube or Vimeo. That service can set its own cookies on your visitors, and your cookie banner does not hold back a player in a text. To ask your visitors first, use the **Social post** component instead.
 
 If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. That service can then set its own cookies on your visitors, and your cookie banner does not hold it back.
 
@@ -482,11 +484,11 @@ When your site has more than one language, pick a language in the language menu 
 
 Common uses for the HTML component include:
 
-- **Social media feeds** -- Embed your Instagram feed, X (Twitter) timeline, or Facebook page feed.
-- **Booking and scheduling widgets** -- Add appointment booking tools like Calendly or Acuity.
-- **Third-party forms** -- Embed contact forms, surveys, or signup forms from services like Google Forms, Typeform, or Mailchimp.
-- **Payment buttons** -- Add PayPal buttons or other payment widgets.
-- **Chat widgets** -- Embed live chat tools for customer support.
+- **Social media feeds**: Embed your Instagram feed, X (Twitter) timeline, or Facebook page feed.
+- **Booking and scheduling widgets**: Add appointment booking tools like Calendly or Acuity.
+- **Third-party forms**: Embed contact forms, surveys, or signup forms from services like Google Forms, Typeform, or Mailchimp.
+- **Payment buttons**: Add PayPal buttons or other payment widgets.
+- **Chat widgets**: Embed live chat tools for customer support.
 
 To get an embed code, visit the third-party service and look for a "Share" or "Embed" option. Copy the code they provide and paste it directly into the HTML component.
 
@@ -516,11 +518,11 @@ Code in an HTML component runs for every visitor to your site, so only team memb
 
 In the code editor, **History** keeps the last 50 versions of the component's code, newest first. **Live** marks the version your visitors see, and **Live · your draft** says that your draft is the same version. Click a version to see who changed it, when, and its code. To put an earlier version back, click **Restore**, read the review, then click **Restore to Draft**. The component gets the code from that version. It goes live the next time you publish the page. Only people with the Custom Code permission can restore a version.
 
-> **Tip:** If an embedded element does not look right, check that you copied the complete embed code. Most embed codes start with `<iframe` or `<script` -- make sure you have the entire snippet.
+> **Tip:** If an embedded element does not look right, check that you copied the complete embed code. Most embed codes start with `<iframe` or `<script`: make sure you have the entire snippet.
 
 ### Using the Markdown block
 
-The Markdown Block lets you write content using Markdown syntax -- a simple way to format text using plain characters.
+The Markdown Block lets you write content using Markdown syntax: a simple way to format text using plain characters.
 
 1. Add a **Markdown Block** from the **Text** group in the **Add** panel.
 2. Type or paste your Markdown-formatted content. When you select the block again, you see the Markdown you wrote.
@@ -637,7 +639,7 @@ When Categories or Tags is on for your site, each category and each tag has its 
 To make a post list show only the posts of the category or tag whose page it sits on:
 
 1. Select the post list and open its **Data source**.
-2. Turn on **Advanced filters** and open **Related info & filters**.
+2. Turn on **Advanced filters** and open **Filters and linked items**.
 3. Under **Only items linked to this page's category/tag**, choose **Categories** or **Tags**.
 4. Save the page.
 

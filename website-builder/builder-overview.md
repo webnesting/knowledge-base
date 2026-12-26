@@ -1,8 +1,8 @@
 # Builder overview
 
-**Last verified:** 2026-12-24 10:10am
+**Last verified:** 2026-12-26 2:36pm
 
-The Website Builder is where you design and create your web pages. It is a visual editor -- meaning you can see exactly how your page will look as you build it. No coding required.
+The Website Builder is where you design and create your web pages. It is a visual editor, meaning you can see exactly how your page will look as you build it. No coding required.
 
 ---
 
@@ -29,7 +29,7 @@ When the builder opens, you will see three main areas. Here is what each one doe
 
 ### The canvas (center)
 
-The large area in the center of the screen is the **Canvas**. This is a live preview of your page, rendered with your real theme -- your fonts, your colors, dark mode and all -- so what you see is what your visitors get.
+The large area in the center of the screen is the **Canvas**. This is a live preview of your page, rendered with your real theme: your fonts, your colors, dark mode and all, so what you see is what your visitors get.
 
 You can:
 
@@ -54,24 +54,24 @@ The toolbar along the top of the screen holds your main controls:
 ![The top of the builder: edit mode, undo and redo, device buttons, save status, Preview, Save draft and Publish](../images/website-builder/builder-overview-toolbar.png)
 
 **On the left:**
-- **Edit mode** -- Choose whether you are editing the **Page**, its **Layout** (the shared header/footer), or **Unlocked** (everything at once). In Page and Layout mode the other part is dimmed and locked. Click it to see which mode opens it
+- **Edit mode**: Choose whether you are editing the **Page**, its **Layout** (the shared header/footer), or **Unlocked** (everything at once). In Page and Layout mode the other part is dimmed and locked. Click it to see which mode opens it
 - **Undo and Redo**
 - **Add section**: The button with the plus sign. It opens the **Add section** window, where you pick a designed section for your page (see [Add a Section](adding-components.md#add-a-section)). On a phone, it is in the **More** menu.
 - **Language menu**: Shows on a site with more than one language. Pick the language of the page you want to edit.
-- **Canvas View** -- Toggle the multi-page pan-and-zoom canvas
+- **Canvas View**: Toggle the multi-page pan-and-zoom canvas
 
 **In the middle:**
 - **View in Dark Mode** and **View in Light Mode** (a moon or a sun): shows the page you build in the other mode. This changes only your own view. Your visitors see no difference, and nothing is saved. You see this button when your site can be both light and dark. If your site always uses one mode, the button is not there
 - **Preview motion**: Plays the animations that repeat, which the builder holds still while you edit (see [See it in the builder](animations-and-interactions.md#see-it-in-the-builder))
-- **Device buttons** -- Mobile, Tablet, Laptop, Desktop, and Auto, for previewing your page at different widths
+- **Device buttons**: Mobile, Tablet, Laptop, Desktop, and Auto, for previewing your page at different widths
 - **Breakpoint picker** and a custom width box, for finer control
 
 **On the right:**
 - **Save status**: a small pill that reads Saved, Unsaved, Saving… or Save failed, so you always know where your work stands
-- **Who else is here** -- Avatars of any teammates editing the same page with you
+- **Who else is here**: Avatars of any teammates editing the same page with you
 - **Preview**: hides all the editing chrome so you can see the page as a visitor would. Click a link in the preview to open that page of your site in the preview too. Press **Escape** to close it
 - **Save draft**: the disk icon. It saves your work as a draft
-- **Publish** -- Makes your changes live
+- **Publish**: Makes your changes live
 
 The toolbar always stays on one line. When the builder has less room, some tools move into the **More** button (three dots), just left of **Publish**:
 
@@ -93,17 +93,17 @@ Everything else lives in a single column of icon buttons down the **right** side
 | Panel | What it is for |
 |-------|---------------|
 | **Pages** | Switch between pages, create new ones, and open a page's settings |
-| **Add** | The component palette -- search for a block or open a group, then drag it onto your page |
+| **Add** | The component palette: search for a block or open a group, then drag it onto your page |
 | **Settings** | Options for whatever you currently have selected |
 | **Styles** | Colors, spacing, size, fonts, borders, shadows, and layout for the selected element |
 | **Site design** | Change your whole site's look while you build. The panel opens on your theme, shown in its own fonts and colors. Click it to try another theme. Below it, change the colors, fonts, sizes and shapes, header and footer, and light or dark mode. Every change shows on the page at once. **Save Changes** and **Cancel** appear once you change something. Click **Save Changes** (**Use This Theme** after you pick a theme) to keep it, or **Cancel** to put the page back. Site design changes go live as soon as you save them, without **Publish** |
 | **Layers** | A tree view of everything on the page, useful for selecting things buried inside other things. Drag a row to move that component. A group is named by what it holds, such as "2 buttons" or "Text and image" |
 | **Site Audit** | Scores your page on performance, accessibility, best practices, and SEO before you publish |
-| **Builder settings** | Your own preferences -- canvas overlays, guide colors, default measurement unit |
+| **Builder settings** | Your own preferences: canvas overlays, guide colors, default measurement unit |
 
 ![The panel rail on the right side of the builder, ringed](../images/website-builder/builder-overview-panel-rail.png)
 
-Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a screen narrower than 1024 pixels, a panel opens over the page with its name and a **×** at the top. Select **×** or press **Esc** to close it. The panel ends above the bar under the page.
+Hover a rail button to peek at its panel; click it to pin the panel open so the canvas makes room for it. Click the pinned button again to go back to peeking. On a tablet, a panel you click opens beside the page. The page shrinks to fit, and grows back when you close the panel. You can click other elements on the page while the panel stays open. To close it, select the **×** at the top or click its button again. On a phone, the panel opens over the page. Select **×** or touch the page to close it.
 
 On a window narrower than 1200px, such as a tablet, the workspace menu on the far left opens over the builder instead of pushing it aside. The page you build keeps its room. The menu is pinned again when you leave the builder or widen the window.
 
@@ -137,7 +137,7 @@ The builder will load that page so you can start editing it right away.
 
 You can also create a page without leaving the builder: use the **New page** button at the top of the Pages panel, or the shortcuts on each page row to add a sub-page under it or open its settings (rename, layout, menus, SEO). Any unsaved canvas work is saved first, and after creating you land straight on the new page.
 
-> **Tip:** In Canvas View you can skip switching altogether -- add several pages as frames and edit them side by side.
+> **Tip:** In Canvas View you can skip switching altogether: add several pages as frames and edit them side by side.
 
 ---
 
@@ -150,7 +150,7 @@ There is an important difference between saving and publishing:
 - When you click **Save draft**, your changes are stored safely but are **not visible to your website visitors**.
 - Think of it as saving a draft. You can come back later, make more changes, and save again as many times as you like.
 - The builder also saves for you: a couple of seconds after you stop editing, your work is saved automatically in the background. The save pill in the toolbar tells you where things stand. If you go to another page before that save, the builder saves first.
-- Drafts belong to the site, not to you personally -- teammates with builder access see the same draft, and can edit the same page alongside you.
+- Drafts belong to the site, not to you personally; teammates with builder access see the same draft, and can edit the same page alongside you.
 
 ### Publishing (live)
 
@@ -166,9 +166,23 @@ There is an important difference between saving and publishing:
 
 You and your teammates can edit the same page at the same time. You see each other's typing and changes live, and everyone's changes merge without anyone overwriting anyone else. The element a teammate has selected gets a colored outline with their name on it. In Canvas View you also see each other's mouse pointers. Avatars in the top toolbar show who else is currently on the page.
 
-Undo works in every language of your page. It only ever undoes **your own** changes -- pressing Cmd+Z will never roll back a teammate's work.
+Undo works in every language of your page. It only ever undoes **your own** changes; pressing Cmd+Z will never roll back a teammate's work.
 
 Undo brings back a component you deleted until you publish. After you publish, the component is gone for good. If you press Undo then, the builder tells you which component it can't bring back. Press Undo again to take back the change before it.
+
+### When the page was changed somewhere else
+
+You can have the same page open in two browser tabs, or on two devices. Or you were offline while a teammate saved. The builder then never saves over the newer work.
+
+It loads the newest version and puts your unsaved changes on it. If both of you changed the same component, you see a message with **Choose Version**. Nothing is saved until you choose.
+
+1. Click **Choose Version**. The window shows both versions of each component.
+2. For each component, pick the version that stays.
+3. Click **Keep Chosen Versions**. The builder saves the page.
+
+You can copy the text of the version you did not keep from the message that follows. If you click **Decide Later**, your changes stay in the open tab, and they are not saved yet. Keep the tab open until you choose.
+
+If someone deleted a component that you were changing, it stays deleted. The builder shows you the text you typed, so you can copy it.
 
 ### When an AI tool edits the page
 
@@ -177,7 +191,7 @@ If you or a teammate [connected an AI tool](../dashboard/connecting-ai-tools.md)
 - **A chip in the top toolbar shows the AI.** It appears next to the teammate avatars and carries a magic-wand badge. Its name says whose AI it is and which model it uses, for example "Alex Rivera via Claude Opus 4". When the app does not say which model, the chip shows the app's name instead. A small "reported by the app" note marks a model name that came from the app, not from WebNesting.
 - **The elements it is changing get an outline** while it works, so you can see where it is.
 - **Click the chip to see what it did.** The panel shows which page it is working on, how many elements it changed, and when.
-- **Revert its last change.** Click **Revert last change** in the panel. Everything that one change did goes back -- text, settings, styles, added and removed elements. Edits that you and your teammates made to other elements stay as they are. Changed your mind? Press Cmd+Z (Ctrl+Z on Windows) to bring the change back.
+- **Revert its last change.** Click **Revert last change** in the panel. Everything that one change did goes back: text, settings, styles, added and removed elements. Edits that you and your teammates made to other elements stay as they are. Changed your mind? Press Cmd+Z (Ctrl+Z on Windows) to bring the change back.
 - **Pause AI edits on a page.** Click **Pause AI on this page**.
   - Every AI tool then stops changing that page: its elements and their own styles, its text in every language, its settings (such as the title, address and search text), its custom code and the synced sections on it.
   - An AI tool also can't publish, delete or restore the page.
