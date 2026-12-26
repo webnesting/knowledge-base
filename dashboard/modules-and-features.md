@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-26 5:15am
+**Last verified:** 2026-12-26 8:15am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone -- each one adds new abilities to your site.
 
@@ -101,7 +101,7 @@ Here is how it works:
 - **Add a slot partway through the month** and you pay only for the days left. After that it renews on the 1st with your other plans.
 - **Move a site to a lower plan that needs extra slots** and you pay nothing now. Your current plan's slots stay until the time you already paid for ends, normally on the next 1st. Then the lower plan and its extra slots start.
 - **Extra slot prices appear on your plan invoice.**
-- **Coming soon modules take no slots.** Payments, Memberships, Restaurant ordering and Online courses are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
+- **Coming soon modules take no slots.** Payments, Memberships and Restaurant ordering are planned. At the end of the Modules list, each shows a gray **Coming soon** label and a grayed slot count, with no switch. The count is the number of slots the module takes once it launches. You cannot turn them on yet, and they never change your slot count or your price.
 
 > **Tip:** Visit the **Billing** section of your account to see exactly what you are being charged for each month.
 
@@ -133,8 +133,9 @@ The E-Commerce module turns your website into an online store. Sell physical or 
 What you get when you enable it:
 - A **Store** section in your site menu, with **Products** and **Orders**
 - **Product List** and **Product Detail** blocks in the website builder
-- Product details like price, description, SKU, inventory and images
-- A place to record orders yourself. Online checkout is not available yet.
+- Product details like price, description, SKU, inventory and images, and options such as size and color
+- Later, a cart and a checkout for your shoppers. They are not open yet. They open when you can connect a payment provider to your website.
+- A place to record orders yourself
 
 ### Events
 
@@ -180,6 +181,32 @@ What you get when you enable it:
 - Bookings that arrive in your workspace, where you move or cancel them
 
 Your services, staff and hours are in the **Bookings** product of your workspace, which is free. Turn that on first. Bookings opens step by step, so you see it only once it is open for your workspace. See [Bookings & Appointments](bookings-and-appointments.md).
+
+### Courses
+
+**Cost:** 4 module slots. No price per student
+
+The Courses module lets you sell an online course on your site or give it away. You can also include one in a membership once Memberships opens.
+
+What you get when you enable it:
+- **Courses** in your site menu, with sections, lessons, quizzes and your students
+- A page for each course and each lesson, with videos and files that only students can open
+- A **My Courses** block, where students see their progress and certificates
+
+Turn on **Accounts** too, because students sign in. Courses opens step by step, so you see it only once it is open for your workspace. See [Sell an online course](../content-modules/sell-an-online-course.md).
+
+### Memberships (coming soon)
+
+**Cost:** 2 module slots. No price per member
+
+The Memberships module lets people join your site, for free or for money, and keeps some pages for members only. You cannot turn it on yet.
+
+What you will get when you enable it:
+- **Memberships** in your site menu, with your tiers and your members
+- A box for each tier in **Lock Page**, to choose who can open a page
+- **Membership Tiers and Prices** and **My Membership** blocks in the website builder
+
+See [Memberships](memberships.md).
 
 ### Email Marketing (workspace product)
 

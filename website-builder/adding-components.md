@@ -1,6 +1,6 @@
 # Adding components
 
-**Last verified:** 2026-12-24 3:34pm
+**Last verified:** 2026-12-26 8:15am
 
 Components are the building blocks of your website. Every piece of content on your page -- text, images, buttons, sections, and more -- is a component. This guide shows you how to find, add, arrange, and manage components in the builder.
 
@@ -533,7 +533,8 @@ The parts that frame every page, and blocks that show content from your site's m
 - **Site Map** -- An automatically generated list of all the pages on your site.
 - **Article List / Article Detail** -- Articles from your Articles module. In the Article Detail settings, turn on **Show publish date** or **Show writer** to print the date or the article's Author under the title. Both start off.
 - **Event List / Event Detail** -- Events from your Events module. The Event Detail shows a **Dates and tickets** list when the event has more than one date or a ticket to buy.
-- **Product List / Product Detail**: Products from your Store module. The Product List shows your products as cards in a grid, three across on a wide screen. Each card has the product's photo, name, price and a **More info** button that opens the product's page. Prices show in US dollars, the currency your store charges.
+- **Product List / Product Detail**: Products from your Store module. The Product List shows your products as cards in a grid, three across on a wide screen. Each card has the product's photo, name, price and a **More info** button that opens the product's page. Prices show in the currency of your store.
+- **Cart Icon**, **Checkout Button** and **My Orders**: these blocks are not in the **Add** panel yet. They come when the store's cart and checkout open, which is when you can connect a payment provider to your website. See [How shoppers buy](../content-modules/products-and-ecommerce.md#how-shoppers-buy).
 - **Form**: Embeds a form from your Forms module. Requires the Forms module.
   - To ask one more question after a visitor sends the form, pick a second form under **After sending: ask one more question**.
   - When the visitor sends the first form, the second takes its place, with shared answers such as the email already filled in. Each form keeps its own answers and its own thank-you message.

@@ -1,6 +1,6 @@
 # Events
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-26 7:30am
 
 The Events module lets you create and manage event listings on your website. Whether you host workshops, classes, concerts, conferences, or community meetups, this module gives you the tools to promote your events and share all the important details with your visitors.
 
@@ -38,7 +38,7 @@ Here is how to create an event listing for your website.
 
 1. In the site menu, select **Events**.
 2. Select **+ New Event** at the top of the page.
-3. The event editor opens with four tabs: **Event**, **Primary Ticket**, **Page** and **Content**. Most of what you fill in is on the **Event** tab.
+3. The event editor opens with four tabs: **Event**, **Primary Ticket**, **Page** and **Content**. Most of what you fill in is on the **Event** tab. A saved event also has **Orders**, **Attendees** and **Check in** tabs, for the [tickets you sell](sell-tickets.md).
 4. To give the event its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in **Title**, **Page URI** and **Layout** (choose **Event**).
 5. Select **Create & Publish** to show the event on your site, or **Create Draft** to keep it private for now.
 
@@ -115,7 +115,10 @@ A showing is a specific date and time when your event takes place. Many events h
 3. Select **+ Add Showing**.
 4. Fill in the details:
    - **Date & Time** -- Choose the date and time the event takes place.
+   - **End Date & Time** -- Choose when it ends.
    - **All Day** -- Select **Yes** if the event runs all day and does not have a specific start time. Select **No** if there is a set start time.
+   - **Venue Name** and **Venue Address** -- Say where it is. For an event on the internet, set **Online Event** to **Yes**.
+   - **Capacity** -- The most people for this showing, if you sell tickets on your site.
 5. Save your event.
 
 ### Adding multiple showings
@@ -138,6 +141,8 @@ For example, if your "Holiday Craft Fair" runs on December 10, 11, and 12, you w
 3. Click the trash icon on its card and confirm.
 4. Save your event.
 
+If people have tickets for the showing, cancel it instead. They then get an email and their money back. See [Cancel or move a showing](sell-tickets.md#cancel-or-move-a-showing).
+
 > **Tip:** Showings are what help your visitors see when your event is happening at a glance. Even if your event only happens once, add a showing so the date and time appear on your event page.
 
 ---
@@ -145,6 +150,8 @@ For example, if your "Holiday Craft Fair" runs on December 10, 11, and 12, you w
 ## Managing tickets
 
 If your event requires tickets or registration, you can set up ticket information directly within your event. Tickets can be attached to the event as a whole or to individual showings.
+
+You can sell tickets on your own website, for money or for free, or link to another seller. For prices, refunds and the check-in at the door, see [Sell tickets](sell-tickets.md).
 
 ### Adding a ticket
 
@@ -156,7 +163,9 @@ If your event requires tickets or registration, you can set up ticket informatio
    - **Description** -- A short explanation of what the ticket includes.
    - **On Sale Start** -- The date and time when tickets become available for purchase.
    - **On Sale End** -- The date and time when ticket sales close.
-   - **Link** -- A web address where visitors can buy the ticket (such as a link to an external ticketing service).
+   - **Where people get it** -- **Sell on my site**, or **Link to another seller**.
+   - **Link** -- The web address where visitors buy the ticket, when another seller sells it.
+   - **Price** -- What one ticket costs on your site. Enter 0 for a free ticket.
    - **Image** -- An optional image for the ticket.
 5. Save your event.
 
@@ -177,7 +186,7 @@ You can create more than one ticket type for an event. This is useful when you o
 3. Edit the details, or click **Remove** and confirm.
 4. Save your event.
 
-> **Tip:** Even if your event is free, you can still add a ticket with a title like "Free Registration" and include a link to an RSVP page. This makes it easy for visitors to sign up.
+> **Tip:** Even if your event is free, you can still add a ticket with a title like "Free Registration" and a price of 0. Visitors then register on your event's page.
 
 ---
 

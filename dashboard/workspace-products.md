@@ -129,7 +129,7 @@ Each product is a plan with a flat monthly price and an included amount that sta
 
 With two or more paid plans, your highest-priced plan is full price and every other plan is 5% off with two plans and 10% off with three or more. The details, what happens at a limit, and how credits work: [Usage and billing](../account/usage-and-billing.md).
 
-Plans also list items we plan to launch, marked **Coming soon**. These are AI search optimization on every Websites plan, the Payments, Memberships, Restaurant ordering and Online courses modules, and 21 add-ons for Helpdesk, Tasks, Marketing and API plans. An add-on shows its name and the **Coming soon** label. A module shows the label and a grayed slot count. Neither shows a price or a switch. You cannot buy or turn any of them on yet, and none changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
+Plans also list items we plan to launch, marked **Coming soon**. These are AI search optimization on every Websites plan, the Payments, [Memberships](memberships.md) (2 module slots, no price per member), and Restaurant ordering modules, and 21 add-ons for Helpdesk, Tasks, Marketing and API plans. An add-on shows its name and the **Coming soon** label. A module shows the label and a grayed slot count. Neither shows a price or a switch. You cannot buy or turn any of them on yet, and none changes your monthly total. You see these items in the **Cost Calculator** on the **Billing** page and in **Settings**, **Products**.
 
 The **Cost Calculator** on the **Billing** page only works out a price. Nothing you pick there changes your plans or charges you. Select **Change your plans in Products** to go to **Settings** > **Products**.
 

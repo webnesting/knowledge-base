@@ -107,6 +107,7 @@ Each paid Websites plan includes module slots: 2 on Starter, 5 on Growth, 10 on 
 | Events | 1 | Adds event listings with dates and details |
 | Forms | 1 | Build custom forms for contact, surveys, and registrations |
 | Store | 4 | Adds an online store with products and orders |
+| Memberships (coming soon) | 2 | Lets people join your site and opens pages for members only. No price per member |
 
 Marketing, Helpdesk, Tasks and API are workspace plans, not site modules. See [Workspace products](workspace-products.md) and the [plan table](../account/usage-and-billing.md#plans).
 

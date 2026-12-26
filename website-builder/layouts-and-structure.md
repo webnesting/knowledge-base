@@ -1,6 +1,6 @@
 # Layouts and structure
 
-**Last verified:** 2026-12-24 1:59pm
+**Last verified:** 2026-12-26 8:15am
 
 A great website is built on a solid structure. Before you add text, images, and buttons, you need to set up the framework that holds everything in place. This guide explains how pages are organized in WebNesting and how to build clean, well-structured layouts.
 
@@ -43,6 +43,7 @@ The header's parts:
   - **Pinned at the menu's foot** keeps it at the bottom of the phone menu, where it stays in view while visitors scroll a long menu. Only standard layouts have this choice.
   - **In the phone bar** keeps it in view, small, next to the menu button, so keep its words short.
   - On a narrow phone it gets narrower, and your logo keeps its room.
+- **Cart icon**: this switch is not in the header's **Settings** yet. It comes when the store's cart opens, which is when you can connect a payment provider to your website. The icon then opens the shopper's cart and shows how many items are in it. It needs the **Store** module, and it is off to start with.
 - **Category row**: a row of links across the foot of the header, such as your shop's categories. **Three rows** shows it to start with. For any other layout, turn on **Show the category row**. It shows the top pages of your **Header category menu**; pick another menu under **Which menu**. On phones, its links move into the menu, under your main menu.
 - **Top bar** -- a thin bar above the header with a short message, a phone number, an email address and your social links. Your whole message always shows: when it does not fit on one line, it wraps and the bar gets taller. On tablets and phones, a bar with a message leaves out the social links, which are still in your footer. On phones, the phone number and email address show as icons.
 - **Announcement bar**: a short message in your theme's primary color, above everything else. See [Announcement bar](#announcement-bar).

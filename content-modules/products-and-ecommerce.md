@@ -1,8 +1,8 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-26 4:57am
+**Last verified:** 2026-12-26 8:15am
 
-The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse and buy -- all from the same dashboard you use to manage the rest of your site.
+The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them -- all from the same dashboard you use to manage the rest of your site.
 
 ---
 
@@ -14,7 +14,9 @@ When you enable E-Commerce, you get three connected tools:
 - **Orders** -- Record and manage your orders.
 - **Store Settings** -- Set your store's name, currency, tax and order numbers in one place.
 
-The **Add** panel in the builder also gets **Product List** and **Product Detail** blocks, so you can show your products on your site.
+The **Add** panel in the builder also gets two blocks: **Product List** and **Product Detail**.
+
+The cart and the checkout are not open yet. They open when you can connect a payment provider to your website. See [Taking payments](#taking-payments).
 
 ---
 
@@ -30,7 +32,7 @@ Before you can start selling, you need to turn on the E-Commerce module.
 
 Once enabled, **Store** appears in your site menu, below **Pages**, with links to **Products**, **Orders** and **Store Settings**.
 
-> **Tip:** Online checkout on product pages is not available yet, so visitors cannot pay through your site today. See "Taking Payments" below for what you can do now.
+> **Good to know:** Visitors can see your products, but they cannot order or pay on your site yet. To take payments, your website needs a connected payment provider, and you cannot connect one yet. See [Taking payments](#taking-payments) for what you can do now.
 
 The Store module takes **4 module slots** in the site's plan. Each paid Websites plan includes slots: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. An extra slot costs $8 a month. Every site has unlimited pages, so product pages never cost extra. See [Module slots and feature add-ons](../account/usage-and-billing.md#module-slots-and-feature-add-ons).
 
@@ -45,14 +47,14 @@ Your store has one page of settings. It is there as soon as the module is on.
 3. Select **Publish Changes** to use the new settings.
 
 - **Store Name**: the name on order emails and receipts. Leave it empty to use the name of your site.
-- **Store Status**: **Open** or **Closed**. Visitors can see your products in both states, but they can order only while the store is open.
-- **Currency**: the currency of your prices. Your prices keep their numbers when you change it. They are not converted.
+- **Store Status**: **Open** or **Closed**. Visitors can see your products in both states, but they can order only while the store is open. This starts to matter when the checkout opens.
+- **Currency**: the currency of your prices, on every page of your store. Your prices keep their numbers when you change it. They are not converted.
 - **Prices Include Tax**: pick **Yes** when the prices you type already include tax.
 - **Order Number Prefix**: what stands before each order number. With `#`, your first order is #1001.
-- **Checkout Without an Account**: pick **No** when shoppers must sign in before they can order.
+- **Checkout Without an Account**: pick **No** when shoppers must sign in before they can order. It is used when the checkout opens.
 - **Weight Unit**: the unit for a product that names no unit of its own.
 
-> **Tip:** These settings get your store ready for online checkout, which is not available yet. Until then, product pages show prices in US dollars.
+> **Warning:** Some currencies have no cents, such as the Japanese yen. In such a currency, use whole prices. Nobody can buy a product with a price such as 10.50 yen.
 
 ---
 
@@ -85,7 +87,7 @@ The selling price of the product. Enter the amount in your currency. For example
 A unique product code for your own reference. SKU stands for "Stock Keeping Unit." This is optional but helpful if you have many products or need to track inventory in another system. For example, "MUG-BLUE-001."
 
 **Inventory**
-The number of items you have in stock. This is optional but useful for tracking how many units are available.
+The number of items you have in stock. Leave it empty to not count the stock: the product then never runs out. A product with variants counts the stock of each variant instead. See [Stock](#stock).
 
 **Stripe Product ID** and **Stripe Price ID**
 Optional text fields for the matching IDs from your Stripe account. Leave them empty unless you already use Stripe.
@@ -100,10 +102,10 @@ A photo of your product. This is what customers see when browsing your store.
 > **Tip:** Use clear, well-lit product photos. Show the product from its best angle. If possible, include multiple photos showing different views or the product in use.
 
 **Compare-at Price**
-The price before a sale. Leave it empty when there is no sale.
+The price before a sale. Your pages show it crossed out beside the price. Leave it empty when there is no sale.
 
 **Details**
-**Product Type**, **Vendor** and **Tags** help you sort your products. Separate tags with a comma. **Weight** is what a parcel with the product weighs. **Status** says whether the product is **For sale**, **Not ready** or **No longer sold**. It is a note for you and your team for now. To take a product off your site, use **Unpublish**.
+**Product Type**, **Vendor** and **Tags** help you sort your products. Separate tags with a comma. **Weight** is what a parcel with the product weighs. **Status** says whether the product is **For sale**, **Not ready** or **No longer sold**. Only a product that is **For sale** can be bought and shows in your product lists. The page of any other product says that it is not for sale. To take that page off your site too, use **Unpublish**.
 
 ### Options and variants
 
@@ -125,7 +127,22 @@ Saving makes one variant for each combination. Two sizes and two colors make fou
 
 A product can have up to 100 variants.
 
-> **Tip:** Your product pages do not show the choices to shoppers yet. Set up your variants now, and list the choices in the description until then.
+On the product's page, shoppers pick from your options. The price, the stock and the picture change with the choice. A list shows the lowest price, such as "From $20.00".
+
+### Stock
+
+Your store counts the stock of a product when you fill in **Inventory**, or of a variant when **Count the Stock** is on.
+
+Shoppers see one of these on the product's page:
+
+- **In stock** -- 10 or more are left.
+- **Only 3 left** -- fewer than 10 are left.
+- **Out of stock** -- nothing is left.
+- **Backorder** -- nothing is left, but **Sell When Out of Stock** is on.
+
+The **Products** list has a **Stock** column with how many are left. For a product with variants, it counts all of them together. **Some sold out** means that only variants without a counted stock are left.
+
+An order you add yourself does not lower the stock, so change the stock of the product then. When shoppers can pay on your site, a paid order lowers it by itself.
 
 ### Editing a product
 
@@ -237,15 +254,18 @@ Only your team sees it.
 
 ### Refunding an order
 
-You can refund an order that a customer paid through the payment provider connected to your site. This starts to work when online checkout is available (see "Taking payments" below).
+You can refund an order that a customer paid through the payment provider connected to your site. You need this once your website can take payments. See [Taking payments](#taking-payments).
 
 1. Open the order and find **Items**.
 2. Select **Refund**.
 3. Enter the amount. You can refund all that is left, or a part of it.
 4. Add a reason if you like. Your team sees it on the timeline.
-5. Select **Refund** to confirm.
+5. Did the items come back to you? Turn on **Put the items back in stock** and enter how many of each.
+6. Select **Refund** to confirm.
 
-The money goes back the way the customer paid. You cannot undo a refund.
+The money goes back the way the customer paid. You cannot undo a refund. The stock goes up when your payment provider confirms the refund.
+
+The timeline says it when a refund does not go through. No money went back then, and you can try again.
 
 An order that was paid in another way cannot be refunded here. Give the money back the way you received it. Then set **Payment** to match.
 
@@ -253,7 +273,7 @@ An order that was paid in another way cannot be refunded here. Give the money ba
 
 Good communication keeps customers happy and reduces support requests:
 
-- **Confirm receipt** -- When you record a new order, consider sending the customer an acknowledgment.
+- **Confirm receipt** -- Your store sends no email about an order by itself. Send the customer a message that you have it.
 - **Provide updates** -- Let customers know when their order goes out, including any tracking information.
 - **Handle issues promptly** -- If there is a problem with an order (out of stock, shipping delay), reach out to the customer right away rather than waiting.
 
@@ -263,9 +283,58 @@ Good communication keeps customers happy and reduces support requests:
 
 ## Taking payments
 
-Product pages do not show a purchase button yet, and the dashboard has no place to enter payment keys. Visitors cannot pay through your site today.
+Your website needs a connected payment provider before shoppers can pay. **You cannot connect one yet.** Until you can, the cart and the checkout are not open:
 
-Until online checkout is available, record each sale yourself as an order in **Orders**, and collect payment the way you do now, for example by invoice or in person.
+- Your product pages and product lists have no **Add to Cart** and no **Buy Now** button.
+- The header's **Settings** have no **Cart icon** switch.
+- The **Add** panel does not have the **Cart Icon**, **Checkout Button** and **My Orders** blocks.
+
+All of these come when you can connect a payment provider.
+
+Do you want no orders then? Set **Store Status** to **Closed** in **Store Settings**. Your products still show, and a shopper who tries to buy one reads that the store is closed.
+
+When a shopper pays, the money will go to your own account with the provider. WebNesting takes 1% of the payment, and your provider takes its own fee too.
+
+Until your website can take payments, record each sale yourself as an order in **Orders**, and collect payment the way you do now, for example by invoice or in person.
+
+---
+
+## How shoppers buy
+
+> **Good to know:** This part is not open yet. It opens when you can connect a payment provider to your website. See [Taking payments](#taking-payments).
+
+This is what a shopper will see from the product to the order.
+
+1. On a product's page, they pick their options and the quantity.
+2. **Add to Cart** puts it in their cart. **Buy Now** goes straight to the checkout with only that product.
+3. The cart icon opens the cart from the side. There they change how many, remove a product, or select **View Cart** or **Checkout**.
+4. At the checkout, they fill in their details, and their address when something is sent to them.
+5. They pay on the page of your payment provider.
+6. They come back to a page that thanks them and shows the order number. The order is in **Orders**.
+
+Good to know:
+
+- A guest's cart stays for 30 days after the last change. The cart of a signed-in shopper stays longer.
+- While a shopper pays, the items are held for them for up to 40 minutes.
+- The checkout reads your prices and stock again. When something changed, the shopper sees it before they pay.
+- The checkout adds no shipping cost and no tax yet. The shopper pays the prices of the products.
+- A shopper can pay for the same cart two times, for example in two browser tabs. You then get two orders. The timeline of the second one says so, so you can refund it.
+
+### Add a cart icon
+
+**In a standard header:** open the header's **Settings** in the builder and turn on **Cart icon**.
+
+**In a header you made yourself, or on a page:** drag in the **Cart Icon** block from the **Site modules** group of the **Add** panel.
+
+The icon shows how many items are in the cart.
+
+### Add a checkout button
+
+Drag in the **Checkout Button** block where you want it. It opens the checkout with what is in the shopper's cart.
+
+### Show shoppers their orders
+
+The **My Orders** block shows signed-in shoppers their own orders, with the items, the total and the status. Turn on **Accounts** for your site first, because shoppers must sign in to see it. The block fits well on the page with your account blocks.
 
 ---
 
@@ -304,9 +373,11 @@ A Product Detail component shows all the information for a single product. This 
 
 ### How Google sees a product page
 
-Each product's own page tells Google the product's name, description, photos, SKU and price in US dollars. It also says whether the product is in stock. Google may then show the price and stock under your page in search results. Google decides whether and when to show them.
+Each product's own page tells Google the product's name, description, photos, SKU and price in your store's currency. It also says whether the product is in stock. A product with variants tells the price and the stock of each one. Google may then show the price and stock under your page in search results. Google decides whether and when to show them.
 
 - **Inventory** left empty counts as in stock.
+- A variant that you sell when it is out of stock shows as a backorder.
+- A product that is not **For sale** shows as out of stock.
 - **Inventory** at 0 shows as out of stock. When a sale takes the last one, the page says so on its next load.
 
 ---

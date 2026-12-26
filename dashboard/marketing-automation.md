@@ -78,7 +78,7 @@ The trigger is what kicks off the automation. When the trigger event happens, th
 
 - **Order Paid**: runs when a customer pays for a store order. Use it for a thank-you email, then a review request a week later. It starts only for people who are already contacts, and the email still waits for their consent.
 
-- **Cart Abandoned**: runs when a customer starts a store checkout and leaves without paying. Use it to send a reminder with a link back to your store. If the person pays later, the reminder stops. Your Stripe webhook must send the `checkout.session.expired` event for this trigger to work. Add the event in your Stripe dashboard, on the webhook for your site.
+- **Cart Abandoned**: runs when a customer starts a store checkout and leaves without paying. Use it to send a reminder with a link back to your store. If the person pays later, the reminder stops. This trigger does not run yet. It starts to work with the store's new checkout.
 
 - **Task Completed** -- Runs when a linked task is completed. Available when the Tasks product is enabled in your workspace. Use it to notify stakeholders or trigger next steps when a piece of work is finished.
 
@@ -189,6 +189,10 @@ All webhook steps in your workspace use the same key. To make a new one, click *
 #### When the address does not answer
 
 If the address is busy or gives no answer within 10 seconds, WebNesting tries again after 1, 2, 5 and 10 minutes. After 5 failed tries, the automation stops for that contact. It stops at once when the address answers with an error that another try cannot fix, such as "not found".
+
+#### When your plan has no webhook steps
+
+If you move to a plan without webhook steps, an automation that has one takes no new contacts. The contacts already in it finish every step, the webhook included. The automation's page tells you so. New contacts come in again when you upgrade or add webhook steps to your plan, or when you delete the **Webhook** step from the automation.
 
 #### See what was sent
 

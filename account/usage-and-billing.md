@@ -55,7 +55,7 @@ Any workspace with a paid plan can make 5,000 API requests a month at no charge,
 
 ### Module slots and feature add-ons
 
-Each paid Websites plan includes module slots for the Blog, Events, Forms and Store modules: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. Blog, Events and Forms take 1 slot each. A Store takes 4. An extra slot costs $8 a month.
+Each paid Websites plan includes module slots for the Blog, Events, Forms and Store modules: 2 on Starter, 5 on Growth, 10 on Pro and 15 on Business. Blog, Events and Forms take 1 slot each. A Store takes 4. An extra slot costs $8 a month. Memberships is coming soon. It will take 2 slots, with no price per member.
 
 A module turned on inside your free slots adds nothing to your bill. A module past your free slots adds the extra slots it needs, at $8 each a month. For example, a Store on Starter (2 slots) needs 4, so it adds 2 extra slots, $16 a month.
 

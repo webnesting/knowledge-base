@@ -66,6 +66,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
 | [Automations](dashboard/automations.md) | Make rules that assign, answer, tag or close tickets and tasks for you, or make a task again each week |
 | [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, calendars and reminder emails |
+| [Memberships](dashboard/memberships.md) | Coming soon: sell or give away member tiers, lock pages to them, and manage your members |
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
 | [Marketing automations](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
 | [Custom fields of a website](dashboard/database-management.md) | Add your own fields to a website, make your own tables, and link them |
@@ -103,6 +104,8 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Articles and blog posts](content-modules/articles.md) | Create and manage blog posts and news articles |
 | [Blog comments](content-modules/blog-comments.md) | Let visitors comment on your articles, approve and answer comments, and stop spam |
 | [Events](content-modules/events.md) | Create events with dates, showings, and tickets |
+| [Sell tickets](content-modules/sell-tickets.md) | Sell tickets or take free registrations, give refunds, and check people in at the door |
+| [Sell an online course](content-modules/sell-an-online-course.md) | Put lessons in order, sell the course or give it away, and follow your students |
 | [FAQs](content-modules/faqs.md) | Write the questions visitors ask, group them and put them in order |
 | [Products and e-commerce](content-modules/products-and-ecommerce.md) | Manage products and record orders |
 | [Email marketing](content-modules/email-marketing.md) | Collect signups, manage contacts, mailing lists, tags, and email campaigns |
