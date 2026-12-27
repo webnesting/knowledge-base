@@ -149,7 +149,7 @@ Lists help you organize your contacts into groups so you can target the right pe
 
 ![The Lists page with a Manual type and a contact count for each list](../images/content-modules/email-marketing-lists.png)
 
-New lists are manual lists: you choose who is on them. A segment fills itself from its rules, and new segments can't be created from the Lists page yet.
+You choose who is on a list. To write to people by what they have in common, such as "VIP" or "Attended Workshop", use tags: see [Choosing who gets the email](#choosing-who-gets-the-email).
 
 ### How contacts get added to lists
 
@@ -174,7 +174,7 @@ To write to a whole list, open the menu on its row and click **Email This List**
 
 ## Tags
 
-Tags are labels you can attach to contacts to categorize them in flexible ways. Unlike lists (which are for sending emails to groups), tags are for organizing and filtering. A contact can have as many tags as you want.
+Tags are labels that say something about a contact. Use them to organize and filter your contacts, and to send a campaign to the people who have them: see [Choosing who gets the email](#choosing-who-gets-the-email). A contact can have as many tags as you want.
 
 ![The Tags page with where each tag can be used and what has it](../images/content-modules/email-marketing-tags.png)
 
@@ -194,7 +194,7 @@ Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follo
 
 Tags are applied to contacts from the contact's page: pick a tag in **Add tag...** in the **Tags** section on the right. If your workspace has no tags yet, the section says so and links to the **Tags** page. Click the **×** on a tag to take it off the contact. The **Tags** page shows how many contacts, companies, tickets and tasks have each tag.
 
-> **Tip:** Tags and lists serve different purposes. Use **lists** to group contacts for email sends (like "Newsletter Subscribers"). Use **tags** for organizational labels (like "VIP" or "Attended Event"). A contact can be on multiple lists and have multiple tags at the same time.
+> **Tip:** A campaign can go to lists or to tags. Use a **list** for people who sign up for something, like "Newsletter Subscribers". Use **tags** for what people have in common, like "VIP" or "Attended Event". A contact can be on multiple lists and have multiple tags at the same time.
 
 ---
 
@@ -241,13 +241,15 @@ The signup form includes an email field and a subscribe button. Visitors enter t
 
 A signup joins only the list your component shows, and it starts that list's automations. A person you deleted from Contacts can sign up again. With confirm by email on, they get the link, and their click brings the contact back. With it off, the contact comes back at once and keeps its opt-outs.
 
+Someone who unsubscribed can sign up again too, but the form alone does not bring them back. See [When someone who unsubscribed signs up again](#when-someone-who-unsubscribed-signs-up-again).
+
 A spam check runs in the visitor's browser with each signup. If it fails, for example on a page that was open for more than 30 days, the form asks the visitor to reload the page and send again. With JavaScript turned off, a line on the form says it needs JavaScript.
 
 ### Customizing the signup form
 
 You can customize the signup form through the component settings in the builder:
 
-- **Add subscribers to which list?**: Choose which mailing list new subscribers are added to. Only regular lists appear here; a segment fills itself from its conditions, so people can't be added to one directly. If no list is selected, contacts are still created but will not be on any specific list.
+- **Add subscribers to which list?**: Choose which mailing list new subscribers are added to. If no list is selected, contacts are still created but will not be on any specific list.
 - **Button text**: Change the button label from the default "Subscribe" to something else, like "Join Our Newsletter" or "Sign Me Up."
 - **Email field hint**: The placeholder text shown inside the email box before a visitor types. The default is "Enter your email."
 - **Success message**: Customize the message visitors see after subscribing. The default is "Thank you for subscribing!" You can change this to anything you like.
@@ -422,7 +424,14 @@ In **Sending details**, the **To** row says who gets the email and how many peop
 
 - **Everyone subscribed**: every contact whose **Email Marketing** setting is **Subscribed** (you can set that on each contact's page, under **Email Marketing**).
 - **A list**: the subscribed contacts on the lists you tick. You can make a new list in the same place, with **Add List**.
-- **People with a tag**: the subscribed contacts who have any of the tags you tick. You can make a new tag in the same place, with **Add Tag**.
+- **People with a tag**: the subscribed contacts who have the tag you tick. You can make a new tag in the same place, with **Add Tag**.
+
+When you tick more than one tag, choose under **People who have** who gets the email:
+
+- **Any of these tags**: one of the tags is enough. "VIP" and "Workshop" reach everyone who has at least one of the two.
+- **All of these tags**: only people who have every tag. "VIP" and "Workshop" reach only the VIPs who also came to the workshop.
+
+Tags can fill themselves. A form can tag everyone who sends it, an import can tag everyone in the file, and an automation can add or remove a tag, for example after an order.
 
 If you type the name of a new list or tag and close the options without clicking **Add List** or **Add Tag**, WebNesting still adds it and picks it for this email. To drop the name, press **Esc** while you are in the box.
 
@@ -659,6 +668,25 @@ A person who stopped all email sees that on this page, with the advice to contac
 
 Every campaign, A/B test and automation email also tells the reader's email app how to unsubscribe. Gmail and Yahoo show an **Unsubscribe** link beside your name at the top of the email. One click there unsubscribes that person from all your marketing email, with no page to open and no sign-in. It does the same as the link at the bottom of the email. Receipts, password resets, Helpdesk replies and your own test emails do not carry it.
 
+### When someone who unsubscribed signs up again
+
+A person who unsubscribed can come back through a signup form on your site. Anyone can type any address into a form, so we ask the person first:
+
+1. They fill in the form.
+2. They get one email. It says that they unsubscribed before, and asks if they want your emails again.
+3. They open the page from that email. It names your site and the lists they join again.
+4. They click **Yes, Email Me Again** on the page. Now they get your emails again.
+
+Opening the page alone changes nothing. If they don't click the button, they stay unsubscribed. The link works once, for 48 hours. If they unsubscribe again before they click, the link no longer works.
+
+This email goes out even when **Ask them to confirm by email** is off. One address gets at most one of these emails an hour and three a day for each site.
+
+The click puts them back only on the lists of that form. Other lists they left stay off, and so do your other sites. We keep the date, the form and the words they agreed to, as your proof.
+
+The form shows everyone the same message, so nobody can use it to find out who unsubscribed.
+
+Some people never get this email: anyone who marked one of your emails as spam, anyone whose address bounced, and contacts who aren't active. You can only change those by hand, on the contact's page.
+
 > **Tip:** Set someone who unsubscribed back to **Subscribed** only when they asked to join again. The law in most countries requires this.
 
 ---
@@ -682,7 +710,7 @@ Until the company has a mailing address, a campaign can't be sent or scheduled, 
 
 ### Sign-Ups
 
-Turn on **Ask them to confirm by email** for "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first. They receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed from all your emails earlier stays unsubscribed after the click, and the page they see tells them so.
+Turn on **Ask them to confirm by email** for "double opt-in." When a form or an **Email Signup** component on one of your sites adds someone to Marketing, they get a "Confirm your subscription" email first. They receive your marketing emails only after clicking **Yes, Subscribe Me** in it. Then nobody can sign up someone else, and your list stays clean. The tab shows the exact email they'll get. People who already confirmed, or who created an account on your site, aren't asked again. A person who unsubscribed earlier gets a different email that asks if they want to come back, with this setting on or off. See [When someone who unsubscribed signs up again](#when-someone-who-unsubscribed-signs-up-again).
 
 ### Campaign Notices
 

@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-26 8:47pm
+**Last verified:** 2026-12-27 10:34am
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -29,7 +29,7 @@ To get there: open your workspace, point at **Settings** at the bottom of the ic
 
 ![The Invite Member window with an example email address and the Viewer role ticked](../images/dashboard/team-and-permissions-invite.png)
 
-The person receives an email that names your workspace and you. If your account has no name yet, it names only the workspace and does not show your email address. The invite link in it is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Invitation Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour.
+The person receives an email that names your workspace and you. If your account has no name yet, it names only the workspace and does not show your email address. The invite link in it is valid for 7 days. After that the person can no longer join with it. To send the email again, open the ⋮ menu of the invitation and choose **Send Invitation Again**. The same link then works for 7 more days. You can send one invitation 3 times an hour. In one day you can send 25 invitations, from all your workspaces together. From a workspace with a saved payment method, a contract or a complimentary plan, you can send up to 250.
 
 > **Tip:** The person you invite will need a WebNesting account. If they do not have one yet, they can create one when they accept your invitation.
 

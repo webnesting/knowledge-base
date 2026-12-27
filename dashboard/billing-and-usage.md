@@ -216,6 +216,8 @@ WebNesting can also make one product complimentary, such as Marketing, from a da
 
 WebNesting can give your workspace a discount, as a percent or a fixed amount, for a set time. It can be for one product, for one product's monthly plan price only, for one site, or for the whole bill. On a plan invoice, the discount is its own line under the plans it is for. A discount comes off before a promotion and before product credit.
 
+**The founding discount.** Every workspace you make before our alpha ends gets 30% off its whole WebNesting bill, from the day you make it until one year after the alpha ends. A workspace you make after the alpha ends does not get it, even if you signed up earlier. It is on your plans, site plans, add-ons and extra usage. It is not on credits you buy, and not on a contract plan (Enterprise): a contract names its own final price. Extra usage counts by the month you used it: if any day of that month is in the discount time, the whole month's extra usage is 30% off, even when we bill it later. You need no code. Invoices and the **Cost Calculator** show it as its own line. A yearly renewal in that time gets it too. We email you the date when the alpha ends, and from then on the **Billing** page shows your last day. If you close your workspace, its discount ends. For example, a $59.00 monthly plan costs $41.30 before tax.
+
 With two or more paid plans, you also get the multi-product discount: your highest-priced plan is full price, and every other plan is 5% off with two plans and 10% off with three or more. It comes off after your price and before any other discount. See [The multi-product discount](../account/usage-and-billing.md#the-multi-product-discount).
 
 ### Credits from WebNesting

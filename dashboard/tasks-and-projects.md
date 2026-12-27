@@ -16,7 +16,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 > **Free plan:** Tasks starts on a Free plan with 1 project and 20 open tasks at once. It needs no card. When you reach 20 open tasks, finish a task or upgrade to Starter to add more. A second project needs Starter too. See [Usage and billing](../account/usage-and-billing.md).
 
-**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios), which are not sold alone. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios). On Starter and Growth you can add them for $16 a month. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
 
 ---
 
@@ -494,7 +494,7 @@ To clone a project:
 
 ## Portfolios
 
-A portfolio groups projects and adds up their tasks, so you can see a whole program of work on one page. Portfolios come with Tasks Pro.
+A portfolio groups projects and adds up their tasks, so you can see a whole program of work on one page. Portfolios come with Tasks Pro. On Starter and Growth you can add them alone.
 
 1. Click **Tasks** in your workspace sidebar, then **All Projects**, then **Portfolios**.
 2. Click **+ New Portfolio**, enter a name, and click **Create**.
@@ -506,7 +506,7 @@ Each portfolio card and page shows the **Open**, **Overdue** and **Done** task c
 
 Deleting a portfolio does not delete its projects. They stay in **All Projects**.
 
-**If you move to a smaller plan,** your portfolios stay. You can still open them, take a project out and delete them. To make or change a portfolio, or to put a project in one, you need Pro again.
+**If you move to a smaller plan,** your portfolios stay. You can still open them, take a project out and delete them. To make or change a portfolio, or to put a project in one, you need Pro or the Portfolios add-on.
 
 ---
 

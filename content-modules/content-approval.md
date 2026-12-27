@@ -1,10 +1,12 @@
 # Approve content before it goes live
 
-**Last verified:** 2026-12-27 1:19am
+**Last verified:** 2026-12-27 11:05am
 
 Turn on content approval when a site admin should read each change before visitors see it. Team members write and save drafts as usual. A site admin then approves the draft or asks for changes, and only an approved draft can be published.
 
 It covers records in your content modules: blog posts, events, products, FAQs, testimonials and your own data tables. The page of a record, such as the page of a blog post, waits for the approval of that record. This is also true when you publish it from the website builder. Other pages are published in the website builder as usual, and this setting does not change them.
+
+It also covers the scripts you add to your site or to a page. See [Scripts wait too](#scripts-wait-too).
 
 ## Who does what
 
@@ -53,9 +55,27 @@ The list shows a status next to each record that is not a plain draft. The edito
 | **Approved** | A site admin approved this exact draft. | Publish it. |
 | **Changes Requested** | A site admin asked for changes. Their note shows in the editor. | Change the draft, then click **Request Review** again. |
 
-An approval covers the draft the admin read. If the author changes the draft while the admin reads it, **Approve** does not approve it. A message asks the admin to reload the page and read the newest draft. If someone changes an approved draft, it needs a new review before it can go live. This includes a change to the fields of a form, the dates and tickets of an event, the options of a product, or the custom CSS of its page. Saving without changes keeps the approval, and so do visits and form submissions. The stock of a product option, such as a size or a color, needs no review either.
+An approval covers the draft the admin read. If the author changes the draft while the admin reads it, **Approve** does not approve it. A message asks the admin to reload the page and read the newest draft. If someone changes an approved draft, it needs a new review before it can go live. This includes a change to the fields of a form, the dates and tickets of an event, the options of a product, or the custom CSS of its page. Saving without changes keeps the approval, and so do visits and form submissions. A sale, a refund and a cancelled order keep the approval too, although they change the stock.
+
+When someone changes the stock of a product by hand, that waits for approval like any other change. The new number counts on what is left. For example, you have 10 mugs and a team member changes the stock to 15. Before you approve it, 3 mugs are sold. After the change is published, your store has 12.
 
 After a record is published, its next change starts again as a draft.
+
+## Scripts wait too
+
+This covers the scripts in **Code from Other Services** and in the **Custom Code** group of any page. When a team member adds, changes, moves, copies or deletes a script, or turns it on or off, the change waits. Your live site keeps the script as it was.
+
+A team member asks for approval by saving the script. There is no **Request Review** button for scripts. Each site admin gets an email and a message in the bell.
+
+To answer as a site admin:
+
+1. Open the link in the email or the bell message. The script opens in a side panel.
+2. Compare **On your site now** with **After a yes**. You see the settings and the code, old and new.
+3. Click **Approve**, or click **Reject** and write an optional note.
+
+An approved change goes live at once. A rejected change leaves your site as it is. The team member can change the script and save it again. To take back a change that waits, click **Withdraw Change** in the same panel.
+
+A site admin needs the **Custom Code** permission to see and approve scripts. See [Team and permissions](../dashboard/team-and-permissions.md#builder-access).
 
 ## Common questions
 

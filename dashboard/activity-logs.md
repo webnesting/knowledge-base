@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 11:05am
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change, whether it is editing a page, updating settings, or managing team members, it is recorded in the activity log.
 
@@ -22,7 +22,7 @@ Your activity log captures actions taken by you and your team members in the das
 - Changing roles and permissions
 - Enabling or disabling modules
 
-Each log entry includes what happened, who did it, and when it occurred. A change to content names the item by its own title, for example: Updated the "Summer Sale" Product. When you edit an item, the entry also lists the fields you changed, for example "Changed Price and Status".
+Each log entry includes what happened, who did it, and when it occurred. A change to content names the item by its own title, for example: Updated the "Summer Sale" Product. When you edit an item, the entry also lists the fields you changed, for example "Changed Price and Status". A change of a product's stock by hand has its own entry with the old and the new number, for example: Changed the stock of "Blue Mug" from 10 to 15.
 
 When someone leaves your workspace, their entries keep their name. If they never saved a name, members see **Unknown**. The workspace owner and admins see that person's email address. The notification bell works the same way, and so do @-mentions in contact notes, tasks and tickets.
 

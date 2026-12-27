@@ -1,6 +1,6 @@
 # Managing pages
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 11:05am
 
 Pages are the foundation of your website. Each page on your site has its own web address (URL) and contains the content your visitors see. This guide walks you through everything you need to know about creating, organizing, and managing your pages in WebNesting.
 
@@ -102,7 +102,7 @@ A page can hold scripts that should run on that page only, such as a booking wid
 6. Optional: click **Preview** to see the page run the script in a [safe preview](site-settings.md#preview-your-scripts).
 7. Click **Save Changes**, then turn on the script's switch in the list.
 
-A script has no draft. The switch and **Save Changes** change your live site at once. The page's own **Save** and **Publish** don't change its scripts, and a script doesn't publish the page.
+A script has no draft. The switch and **Save Changes** change your live site at once. If [content approval](../content-modules/content-approval.md#scripts-wait-too) is on and you are not a site admin, your change waits for approval first. The page's own **Save** and **Publish** don't change its scripts, and a script doesn't publish the page.
 
 The scripts for every page run first, then the page's own. Verification tags prove the whole site is yours, so they belong in Code from Other Services, not on one page.
 

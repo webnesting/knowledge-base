@@ -319,7 +319,7 @@ The **Cookie Banner** page tells visitors about your site's cookies and lets the
 1. Turn on **Show a cookie banner on this site**. It is off until you turn it on. If your site has scripts, a window asks what each one is for (see [Choose a type for each script](#choose-a-type-for-each-script)).
 2. Under **Who do you ask before using cookies?**, pick one:
    - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
-   - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post or Disqus comments. If you pasted your own tracking code, keep the first choice.
+   - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post, a video from another website or Disqus comments. If you pasted your own tracking code, keep the first choice.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
@@ -380,9 +380,24 @@ If you use Google Analytics or Tag Manager, your cookie banner decides when that
 
 ### What waits for the visitor's choice
 
-With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
+With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
 The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once.
+
+### Videos from other websites
+
+A video from YouTube, Vimeo or another website can set cookies on your visitors. This applies to a video in a text, in an HTML component and in a social post.
+
+- **Banner on, and the visitor is asked first.** A box stands in the place of the video until the visitor says yes to Marketing. It has a button, **Allow marketing cookies and play**, and a link to the video on its own website. After a yes, all these videos on the page are ready, with no reload.
+- **Banner on, and the visitor is only told about cookies.** The videos show at once, and wait again after the visitor says no. To ask everyone first, pick **Every visitor** under **Who do you ask before using cookies?**
+- **Banner off.** The videos show and play at once.
+- **Your own videos.** A video you uploaded to **My Media** sets no cookies, so it never waits.
+
+In **Manage preferences**, the Marketing switch names the video websites your site uses, such as YouTube and Vimeo. A new one is in the list after about 15 minutes.
+
+A visitor whose browser sends Global Privacy Control sees **Play this video only**. It plays that one video, and Marketing stays off.
+
+Pages you published before follow the banner too. You don't need to publish them again.
 
 ---
 
@@ -452,7 +467,7 @@ To add a script:
 8. Click **Save Changes**. A new script starts switched off.
 9. Turn on the script's switch in the list. It now runs on your live site.
 
-A script has no draft. When it is on, **Save Changes** puts your change on your live site at once. Each script can hold up to 256 KB of code, and a list can hold 50 scripts.
+A script has no draft. When it is on, **Save Changes** puts your change on your live site at once. If [content approval](../content-modules/content-approval.md#scripts-wait-too) is on and you are not a site admin, your change waits for approval first. Each script can hold up to 256 KB of code, and a list can hold 50 scripts.
 
 To see all your scripts together, click **Preview with Code** (see [below](#preview-your-scripts)). It runs every script that is on.
 

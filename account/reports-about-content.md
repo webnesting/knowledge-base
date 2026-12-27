@@ -33,6 +33,7 @@ Does a site we host show an intimate image of you that you did not agree to shar
 The email tells you:
 
 - what the report was about
+- the workspace and the site it is in, or "not known" when we could not tell
 - what we decided, what it covers and for how long
 - the facts we relied on
 - the law or the Acceptable Use Policy rule we applied

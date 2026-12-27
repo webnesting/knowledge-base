@@ -94,7 +94,7 @@ A plan can include features that a smaller plan does not. A feature you add alon
 | Marketing conditional content | $21 | Growth |
 | Marketing A/B testing | $21 | Pro |
 | Marketing automation webhooks | $21 | Pro |
-| Marketing best send time | Not on sale now | Pro |
+| Marketing best send time | $21 | Pro |
 | Helpdesk email inboxes of your own | $9 for each extra inbox | 5 on Growth, no limit on Pro (Starter has 1) |
 | Helpdesk teams | $18 | Growth |
 | Helpdesk SLA targets and business hours | $18 | Growth |
@@ -106,9 +106,10 @@ A plan can include features that a smaller plan does not. A feature you add alon
 | Tasks time report | $5 | Growth |
 | Tasks that repeat | $5 | Growth |
 | Tasks [rules](../dashboard/automations.md) | $5 | Growth |
-| Tasks portfolios | Not sold alone | Pro |
+| Tasks portfolios | $16 | Pro |
 | API 365-day log history | $22 | Growth |
 | API high speed limit | $69 | Pro |
+| API [webhooks for workspace events](../dashboard/send-events-to-your-own-address-with-webhooks.md) | $22 | Growth |
 
 A ready-made inbox is always included with your Helpdesk and does not count. Marketing automation webhooks need Marketing automations to be on. Timeline, Calendar and Capacity, time tracking, watchers and the activity log come with every paid Tasks plan. The Tasks Free plan has none of them.
 

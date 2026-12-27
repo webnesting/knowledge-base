@@ -1,11 +1,12 @@
 # Send events to your own address with webhooks
 
-**Last verified:** 2026-12-20 4:27am
+**Last verified:** 2026-12-27 11:45am
 
 A webhook sends a message to a web address you own each time something happens in your workspace. Use it to tell your own system about a new contact, a paid invoice or a published page. The message is signed, so your system can check that it came from WebNesting.
 
 ## Before you start
 
+- You need API Growth or Pro. On API Starter you can add webhooks alone: see [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes).
 - You need the **API Access** permission. The same permission opens **Settings**, **API Access**.
 - You need an address that starts with `https://` or `http://` and that the internet can reach. Use `https://` when you can: `http://` sends the data unprotected. Your developer or your tool's help page can give you one.
 - You can have up to 25 webhooks in one workspace.
@@ -75,6 +76,10 @@ We keep deliveries for 30 days.
 2. Select **Resend**.
 
 We send the same message to the webhook's current address. This works even when the webhook is off. Your system receives the same delivery ID, so it can ignore a repeat.
+
+## When your plan no longer has webhooks
+
+We delete nothing. You can still see your webhooks and what was sent, turn a webhook off, and delete it. New events are not sent. When your plan has webhooks again, the ones that are on start to work again. Events from the time between are not sent later.
 
 ## If something goes wrong
 

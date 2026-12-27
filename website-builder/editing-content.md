@@ -459,9 +459,9 @@ Use the **Video** component:
 
 To put a video between two paragraphs of a text block, select **Insert video** in the text toolbar. Choose a video from your media, or type the address of a video file, such as one that ends in `.mp4`. You can add a **Cover image** to a video file.
 
-For a video on YouTube or Vimeo, type the address of its page in the same window and give it a **Title**. Your text then shows the player of YouTube or Vimeo. That service can set its own cookies on your visitors, and your cookie banner does not hold back a player in a text. To ask your visitors first, use the **Social post** component instead.
+For a video on YouTube or Vimeo, type the address of its page in the same window and give it a **Title**. Your text then shows the player of YouTube or Vimeo. That service can set its own cookies on your visitors, so the video follows your [cookie banner](../dashboard/site-settings.md#videos-from-other-websites). Where the banner asks first, the video waits for the visitor's yes. While the banner is off, the video plays at once.
 
-If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. That service can then set its own cookies on your visitors, and your cookie banner does not hold it back.
+If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. A video in that code follows your cookie banner in the same way. In the editor, videos always show, so you can see your page as it is after a yes.
 
 ### Adding maps
 

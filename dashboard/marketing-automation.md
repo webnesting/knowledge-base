@@ -362,7 +362,7 @@ Your contacts, lists, tags, and templates are all kept, see [Workspace products]
 - **Review enrollments regularly.** Check how contacts are moving through your automations, especially in the first few days after activation.
 - **One automation per purpose.** It is better to have several focused automations than one giant automation trying to do everything. Keep each workflow focused on a single goal.
 - **Pause before editing.** If you need to make significant changes to an active automation, pause it first to avoid unexpected behavior.
-- **Combine with tags and lists.** Use tag and list steps within automations to organize contacts as they progress. This makes it easier to segment your audience later.
+- **Combine with tags and lists.** Use tag and list steps within automations to organize contacts as they progress. You can then send a campaign to the people with those tags.
 
 ---
 

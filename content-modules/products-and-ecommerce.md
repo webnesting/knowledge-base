@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 11:05am
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them, all from the same dashboard you use to manage the rest of your site.
 
@@ -144,6 +144,12 @@ Shoppers see one of these on the product's page:
 The **Products** list has a **Stock** column with how many are left. For a product with variants, it counts all of them together. **Some sold out** means that only variants without a counted stock are left.
 
 An order you add yourself does not lower the stock, so change the stock of the product then. When shoppers can pay on your site, a paid order lowers it by itself.
+
+You can change the stock while your store sells. If something is sold while you have the product open, your change counts on what is left. For example, you open a product with 10 in stock and change it to 15. Before you save, 3 are sold. After you save, the stock is 12.
+
+The [activity log](../dashboard/activity-logs.md) shows who changed the stock by hand, with the old and the new number.
+
+While [content approval](content-approval.md) is on, a change of the stock by a team member waits for a site admin. Sales go on as usual.
 
 ### Editing a product
 

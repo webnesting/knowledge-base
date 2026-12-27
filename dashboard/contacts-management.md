@@ -141,6 +141,8 @@ Setting someone to **Subscribed** is what makes them reachable by workspace-wide
 
 Setting someone to **Subscribed** does not put them back on a list they left. The **Lists** section shows such a list as **Left on** with the date, and campaigns to that list skip them. When they ask to join again, choose **Add Back** next to the list and confirm. Adding them from the picker or importing their address in a CSV keeps them off the list too, and tells you so. After you set a contact to **Subscribed**, the page says how many lists they stay off.
 
+A person who unsubscribed can also come back without you. They fill in a signup form on your site, open the page from the email they get, and click **Yes, Email Me Again**. See [When someone who unsubscribed signs up again](../content-modules/email-marketing.md#when-someone-who-unsubscribed-signs-up-again).
+
 You can't pick **Bounced** yourself. WebNesting sets it when an email to the contact fails for good (the address does not exist), and campaigns then skip the contact. If the address was wrong and you have fixed it, you can set the status back to **Subscribed**. An email that fails only for now, for example because the mailbox is full, does not change the status.
 
 When a contact marks one of your emails as spam, WebNesting sets them to **Unsubscribed** and unsubscribes them from your lists, the same as if they had used the unsubscribe link. Campaigns skip them. The **Lists** section on their page still names each list, marked **Unsubscribed**. Point at it to see when they unsubscribed. The campaign's **Marked as spam** count on its **Performance** tab goes up by one.
@@ -250,22 +252,20 @@ Lists help you organize your contacts into groups. You can use lists to keep tra
 
 ![The Lists page showing each list with its type and contact count, and the Add List button ringed in orange](../images/dashboard/contacts-management-lists.png)
 
-There are two types of lists:
-
 ### Manual lists
 
-A manual list is a straightforward group of contacts. You explicitly add and remove contacts from the list. A contact stays on a manual list until you remove them or they unsubscribe. A contact who unsubscribes (with the unsubscribe link, or by marking one of your emails as spam) still shows the list on their page, marked **Unsubscribed**, and campaigns to that list skip them.
+Every list you make is a manual list: you add contacts to it and remove them. A contact stays on it until you remove them or they unsubscribe. A contact who unsubscribes (with the unsubscribe link, or by marking one of your emails as spam) still shows the list on their page, marked **Unsubscribed**, and campaigns to that list skip them.
 
 Use manual lists when you want full control over who is in the group. For example:
 - "VIP Customers"
 - "Event Attendees 2026"
 - "Newsletter Subscribers"
 
-### Segments
+### Older lists that fill themselves
 
-A segment is a smart list that includes every contact who matches its rules. Nobody adds contacts to it by hand. Each segment on the Lists page shows its rules in words under its name, such as "Everyone with the tag VIP" or "Everyone who matches all of these: status is active; has the tag VIP". If a list has a description, it shows there too.
+You may have an older list with the type **Segment**. It is a list that includes every contact who matches its rules. Nobody adds contacts to it by hand. Each segment on the Lists page shows its rules in words under its name, such as "Everyone with the tag VIP" or "Everyone who matches all of these: status is active; has the tag VIP". If a list has a description, it shows there too.
 
-New segments can't be created from the Lists page yet, so new lists are always manual. A segment with no rules shows "No conditions yet, so this segment has no contacts."
+A segment you have still works, and you can still send a campaign to it. There is no page to make a new one. To write to people by what they have in common, give them a tag and send the campaign to that tag: see [Choosing who gets the email](../content-modules/email-marketing.md#choosing-who-gets-the-email). A segment with no rules shows "No conditions yet, so this segment has no contacts."
 
 ### Creating a list
 
@@ -284,13 +284,13 @@ Each list has its own name: WebNesting does not save a second list with a name y
 
 To copy a list, open the menu on its row and click **Duplicate**. The copy has the same people, or the same rules for a segment. Nobody is emailed, no automation starts, and nobody's email status changes.
 
-> **Tip:** Lists and tags serve different purposes. Use **lists** to group contacts for a specific purpose, like sending an email campaign. Use **tags** for flexible labels that describe a characteristic, like "VIP" or "Attended Workshop." A contact can be on multiple lists and have multiple tags at the same time.
+> **Tip:** A campaign can go to lists or to tags. Use a **list** for people who sign up for something, like "Newsletter Subscribers." Use **tags** for what people have in common, like "VIP" or "Attended Workshop." A contact can be on multiple lists and have multiple tags at the same time.
 
 ---
 
 ## Tags
 
-Tags are color-coded labels you attach to contacts to categorize them in flexible ways. Unlike lists (which group contacts for a purpose), tags describe characteristics or qualities. A contact can have as many tags as you want.
+Tags are color-coded labels you attach to contacts to categorize them in flexible ways. They describe what people have in common, and an email campaign can go to the people who have them. A contact can have as many tags as you want.
 
 Common tag examples: "VIP," "New Lead," "Attended Workshop," "Purchased," "Follow Up Needed."
 
@@ -429,7 +429,7 @@ Form fields can be mapped to contact fields so that names, phone numbers, and cu
 
 If you have the Marketing product enabled, your contacts become the audience for email campaigns. You can:
 
-- Send campaigns to specific lists or segments of contacts.
+- Send campaigns to everyone, to a list, or to people with the tags you pick.
 - Track who opened your emails, clicked links, and engaged with your content.
 - Manage subscription preferences: subscribed, unsubscribed, bounced, and pending statuses.
 - Set up automated emails triggered by contact actions.

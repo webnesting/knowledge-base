@@ -18,7 +18,7 @@ Take payments on your websites with your own account at a payment provider, such
 
 ## What it costs
 
-WebNesting takes a fee of 1% of each payment your customers make through your connected provider, including each subscription renewal. Your provider takes it automatically, on top of its own fees. When you refund a payment, in full or in part, you get our fee back in proportion, whether you refund in WebNesting or in your provider account. A dispute or chargeback does not give the fee back. Test payments carry no fee. We email you at least 30 days before the fee goes up.
+WebNesting takes a fee of 1% of each payment your customers make through your connected provider, including each subscription renewal. Your provider takes it automatically, on top of its own fees. When you refund a payment, in full or in part, you get our fee back in proportion, whether you refund in WebNesting or in your provider account, while that account is connected to WebNesting. A dispute or chargeback does not give the fee back. Test payments carry no fee. We email you at least 30 days before the fee goes up.
 
 ## Connect your account
 
