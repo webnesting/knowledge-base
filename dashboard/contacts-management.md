@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-26 8:47pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -214,7 +214,7 @@ WebNesting deletes the person's contact record, website login, lists, tags, mark
 
 Some data stays after the erase:
 
-- Helpdesk tickets no longer link to the contact, but their messages still show the person's name, email address and words. To delete them for good, email Support and name the tickets.
+- Helpdesk tickets no longer link to the contact, but their messages still show the person's name, email address and words. To remove them, delete them in the Helpdesk. WebNesting deletes a deleted ticket for good after 30 days. If they must go sooner, email Support and name the tickets.
 - A file that another form entry or a ticket reply also uses stays there.
 - Form entries sent with the same email address but not linked to the contact stay.
 - Blog comments you keep as anonymous stay, without the name and the email address. Comments of other people stay too, and can say the person's name.

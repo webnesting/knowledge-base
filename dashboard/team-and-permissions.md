@@ -1,6 +1,6 @@
 # Team and permissions
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-26 8:47pm
 
 WebNesting lets you invite other people to help manage your website. You control exactly what each person can see and do by assigning them roles with specific permissions.
 
@@ -415,7 +415,7 @@ Here are some best practices for keeping your site safe when working with a team
 
 - **Review your team regularly.** Check your team member list from time to time. Remove access for anyone who no longer needs it, such as former employees or contractors whose projects are complete.
 
-- **Be careful with Delete permissions.** Deleted content goes to the trash for 30 days, and some things cannot be brought back. Only give Delete permissions to team members you trust to make those decisions.
+- **Be careful with Delete permissions.** Most deleted content goes to the trash for 30 days, contacts for 90 days, and some things cannot be brought back. Only give Delete permissions to team members you trust to make those decisions.
 
 - **Remove access promptly.** When someone leaves your team, revoke their access right away. Do not wait until later. This also covers any AI assistant they had connected; removing the person is what revokes it. They also leave all their teams. If you invite them again later, add them to their teams again, and choose them as head again if they should be one.
 
