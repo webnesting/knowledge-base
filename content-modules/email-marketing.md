@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-26 10:33pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations, all from your workspace.
 
@@ -553,7 +553,7 @@ If you have the **Forms** module enabled, a form on your site can add everyone w
 
 Two things must be set on the form. If either is missing, submissions are still saved under the form's **Submissions** tab, but no contact is created and no warning appears.
 
-1. **Tell the form which field is the email address.** Open the form, open its email field, and set **Marketing Field** to **Email**.
+1. **Tell the form which field is the email address.** Open the form, click its email field, open **Settings**, and set **Marketing Field** to **Email** (in the group **Contacts**).
 2. **Turn on Create a Contact.** Open the form's **Routing** tab and tick **Create a Contact**. The Routing tab only appears once the form has been created, so click **Create Draft** first on a new form.
 
 Then click **Publish Changes** (**Publish** on a form that is not live yet).

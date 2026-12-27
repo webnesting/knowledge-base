@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-26 10:33pm
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone: each one adds new abilities to your site.
 
@@ -228,11 +228,11 @@ What you get when you enable it:
 
 **Cost:** 1 module slot
 
-The Forms module lets you build custom forms for your website, such as contact forms, surveys, registration forms and feedback forms. It includes conditional logic, multi-page forms, file uploads, built-in spam protection, webhooks, and submission management.
+The Forms module lets you build custom forms for your website, such as contact forms, surveys, registration forms and feedback forms. It includes conditional logic, multi-page forms, file uploads, built-in spam protection, webhooks, and submission management. To learn how to build one, see [Build a form](../content-modules/forms.md).
 
 What you get when you enable it:
 - A **Forms** section in your site menu for building and managing forms
-- A **Form** block in the **Site modules** group of the website builder for adding forms to any page
+- A **Form** component in the **Site modules** group of the website builder for adding forms to any page
 - Submission tracking with filtering and status management. On a form's **Submissions** tab, click **Export CSV** to download the answers (newest first, with the labels your visitors saw) for Excel or Google Sheets. The file also shows where each visitor came from, the names of the files they sent, and a link to each submission
 - Email notifications when forms are submitted, and an automatic reply to the person who filled in the form (up to 100 automatic replies a day per site; over that, the submission is still saved and you still get your own email)
 - Built-in form templates to get started quickly. In **Forms**, click **Start From a Template** and pick one. Your own templates come first. Click the eye beside a template to see the form before you use it. The new form opens as a draft, so nobody sees it until you publish it
@@ -269,7 +269,7 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **See the submissions of all your forms.** Add the **Forms** widget to your dashboard and pick the view **Submissions**. Each row shows who wrote, the first answers, the form and the time. Pick one form to see only its submissions, or a status to see only new ones. See [Read and sort your submissions on the dashboard](analytics.md#read-and-sort-your-submissions-on-the-dashboard).
 
-**Copy a field.** Open the menu (three dots) on the field's row and click **Duplicate**. The copy appears right below with the same settings. Change its label, then save the form.
+**Copy a field.** Click the field on the form, then click **Duplicate** in the toolbar above it. The copy appears right below with the same settings. Change its label, then save the form.
 
 **Preview a form.** Open the form and click **Preview Form**. Choose **Computer** or **Phone**. If your site has a light and a dark look, choose **Light** or **Dark** too. The preview shows the form as you last saved it, so save your changes first. Nothing you send in the preview is saved or emailed.
 
@@ -293,17 +293,17 @@ The form tells the visitor before it sends when something is too long or too lar
 2. Read the message that says the automatic reply is paused, and look at your latest submissions for made-up addresses.
 3. Click **Turn Back On**.
 
-**Settings of a field.** A field shows only the settings that fit its **Field Type**. A list of choices has **Options**, a divider has almost nothing. Three groups are folded until you need them:
+**Settings of a field.** Click the field on the form and open **Settings**. A field shows only the settings that fit its **Field Type**. A list of choices has **Options**, a divider has almost nothing. Three groups are folded until you need them:
 
 - **Default and Rules** holds the value a field starts with and the rules for an answer.
 - **When It Shows** holds conditions. With no conditions, the field always shows. For a question with choices, you pick the answer from a list.
 - **Contacts** says which contact detail the answer fills.
 
-**Page Number** shows when the **Form Type** is **Multi-Page**.
+**Page Number** shows when the **Form Type** is **Multi-Page**, or when a field already stands on a later page.
 
 **Order your choices.** Under **Options**, open the menu (three dots) of a choice and click **Move Up** or **Move Down**. Visitors see the choices in that order. **What people see** is the text on the form. **Stored answer** is what exports and webhooks hold. Leave it empty to store the words.
 
-**The button of a popup form.** When the **Form Type** is **Popup** or **Slide-In**, type the words for the button in **Opening Button Text**, in **Settings**. With no words, the button uses the text of the send button.
+**The button of a popup form.** When the **Form Type** is **Popup** or **Slide-In**, type the words for the button in **Opening Button Text**, in **Settings**, or click the button on the form and type them there. With no words, the button uses the text of the send button.
 
 **Email yourself and reply to visitors.** On the **Notifications** tab, click **+ Add Notification** and choose the **Type**:
 
@@ -318,7 +318,7 @@ To send your submissions to another system, use the **Webhook URL** under **Inte
 
 **Rules you set on a field.** Every rule you set on a field, such as the choices, a minimum or maximum, a pattern or a time, is checked when the visitor sends the form. A visitor who sends a wrong answer sees the problem next to that field, in the language of the form. A rule that cannot be read is skipped, so it never breaks the form. When you save a field with a rule that cannot be read, the editor tells you why.
 
-**Ask for dates, ratings in a grid, or a phone number with its country.** Open the form, click **+ New** in its **Fields** section, and pick one of these in **Field Type**:
+**Ask for dates, ratings in a grid, or a phone number with its country.** Open the form, open **Add** beside it, and drag one of these onto the form:
 
 | Field Type | What the visitor sees | What you get in the submission |
 |---|---|---|
@@ -330,7 +330,7 @@ For a **Matrix Grid**, type each question under **Rows** and each answer under *
 
 For a **Phone with Country** field, type a two-letter country code in **Default Value** (in **Default and Rules**), such as `GB` or `US`, to choose the country the list starts on. Visitors type the number the way they dial it at home, and we add the country code. A number we cannot dial is refused, and the visitor sees why next to the field.
 
-**Versions of a form (A/B test).** The form's page shows the views, the submissions and the rate of each version, and names the best one. When you know enough, click **End Test**: every visitor then gets the best version. **Test Again** starts over. The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
+**Versions of a form (A/B test).** The form's page shows the views, the submissions and the rate of each version, and names the best one. When you know enough, click **End Test** and publish the form: every visitor then gets the best version. The versions stand as tabs above the form ([Test two versions of a form](../content-modules/forms.md#test-two-versions-of-a-form)). **Test Again** starts over. The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
 
 **Messages kept as spam.** A message that fails the spam check is kept under **Spam** on the **Submissions** tab. A real message can land there too, for example when the visitor has JavaScript turned off or sends a page that was open for more than 30 days. If it is real, select it and click **Not Spam**. You can do this for one message or for many. The message then counts as a normal one: it makes the contact and the ticket, and you get your email. The line after your click says how many contacts and tickets it makes. The visitor gets no automatic reply.
 

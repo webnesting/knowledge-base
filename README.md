@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-26 2:58pm
+**Last verified:** 2026-12-26 10:34pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -111,4 +111,5 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [FAQs](content-modules/faqs.md) | Write the questions visitors ask, group them and put them in order |
 | [Products and e-commerce](content-modules/products-and-ecommerce.md) | Manage products and record orders |
 | [Email marketing](content-modules/email-marketing.md) | Collect signups, manage contacts, mailing lists, tags, and email campaigns |
+| [Forms](content-modules/forms.md) | Build a form on the form itself, give it its own look, and test two versions |
 | [Custom data tables](content-modules/custom-data-tables.md) | Create custom content types like team members, FAQs, and portfolios |
