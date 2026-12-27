@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-27 3:44pm
+**Last verified:** 2026-12-27 6:41pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
@@ -16,7 +16,7 @@ Beyond ticket management, the Helpdesk includes a knowledge base where you can p
 
 > **Tip:** The Helpdesk is a workspace-level product. To enable it, see the [Workspace products](workspace-products.md) guide.
 
-**Which plan has what.** Every plan has a ready-made inbox with a WebNesting address. It is always included and does not count. Starter adds 1 inbox of your own. Growth has 5 inboxes of your own, teams, SLA policies, time tracking and [rules](automations.md). Pro has no limit on inboxes and satisfaction surveys too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
+**Which plan has what.** Every plan has a ready-made inbox with a WebNesting address. It is always included and does not count. Starter adds 1 inbox of your own. Growth has 5 inboxes of your own, teams, SLA policies, time tracking and [rules](automations.md). Pro has no limit on inboxes, and it has satisfaction surveys and [your customers' tickets on your website](#your-customers-tickets-on-your-website) too. On a smaller plan you can add an extra inbox for $9 a month, or a feature alone for $18 a month ($26 for satisfaction surveys). An add-on adds no tickets: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). You can try Helpdesk free for 14 days, and cancel a plan any time: see [Usage and billing](../account/usage-and-billing.md#free-trial-of-helpdesk-and-marketing).
 
 ---
 
@@ -643,6 +643,39 @@ When a ticket does not belong in your list, open it and click **Filter Sender**.
 If the sender has other open tickets, a checkbox offers to move those too, and says how many it moves. It stays off until you tick it.
 
 > **Tip:** A ticket counts on your plan once a reply goes out for it. An email that a filter moves to Filtered, and that nobody answers, does not count. A ticket you delete stops counting. If the customer replies to it later, the reply opens a new ticket.
+
+---
+
+## Your customers' tickets on your website
+
+Customers with an account on your website can see their own tickets there, answer you and write a new one. This comes with the Pro plan of Helpdesk.
+
+### Turn it on
+
+1. Click the **⋮** menu in the top bar and select **Workspace Settings**.
+2. Find the **Client Portal** card and choose the **Website**. It is the same website where [clients follow your projects](client-portal.md).
+3. Turn on **Clients can see their tickets**.
+4. Click **Save Client Portal**.
+
+Your website gets a page **My Tickets**, and you can change it in the builder. To show the tickets on another page, add the component **My Tickets** to it. The emails about a ticket get the link **See your tickets** for customers who have an account on that website.
+
+### What a customer sees
+
+| Customers see | Customers never see |
+|---|---|
+| The subject | Internal notes and drafts |
+| If the ticket is open or closed | The name of its status, its priority and tags |
+| Their own messages and your public replies | Who works on it: your team has the name of your website |
+| The files of those messages | Tickets of other people |
+
+If your team starts a ticket, the customer sees it once it has a message for them. If you give a ticket to another customer, that customer sees only the replies you send from then on.
+
+### When a customer writes
+
+- **A reply** works like a reply by email. It tells your team, and it opens a closed ticket again.
+- **A new ticket** (**+ New Ticket**) comes into your Helpdesk like any other. Your [email filters](#filtering-email) count for it too.
+
+On a plan without this, customers can't open the list any more. Their tickets stay in your Helpdesk.
 
 ---
 

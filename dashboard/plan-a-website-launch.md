@@ -1,6 +1,6 @@
 # Plan a website's launch
 
-**Last verified:** 2026-12-27 4:23pm
+**Last verified:** 2026-12-27 6:41pm
 
 WebNesting can make a project in Tasks with the things to do before and after your website goes live. Each task says what to do and why, and most have a button that opens the right place. You can plan the launch alone, or share the work with your team.
 
@@ -43,7 +43,7 @@ These are regular tasks. Give them to people, set dates, add comments and files,
 Open a task and look for **On Your Website**. Its button takes you to the work:
 
 - **Many tasks open a window right there.** You can write the titles and descriptions of your pages, describe your pictures, add your contact details, or write your policies without leaving the project.
-- **Other tasks open a page of your website or the Website Builder.** A link at the top of that page brings you back to the project.
+- **Other tasks open a page of your website or the Website Builder.** If the task is about one component, the builder opens with that component selected. A link at the top of the page brings you back to the project.
 - **Some tasks have no button.** An example is turning on auto-renew where you bought your domain.
 
 If your role can't do a task, you see who can help in place of the button.
@@ -86,6 +86,24 @@ Your note becomes a comment on the task, so your team can read it. If you open t
 
 ---
 
+## Keep your old addresses working
+
+If your website replaces an old one, people and Google still have links to the old pages. This task sends those links to your new pages.
+
+1. Open the task **Keep Your Old Addresses Working** and select **Paste Addresses**.
+2. Paste the page addresses of your old website, one on each line. You can paste up to 500 at a time.
+3. Select **Check Addresses**. The window lists the addresses that lead nowhere on your new website. Your old website is not visited.
+4. Choose the new page for each address. WebNesting fills in a page when its address ends the same way.
+5. Select **Make Redirects**.
+
+With a long list, you see 100 addresses at a time. Make those redirects to see the next ones. To add or remove addresses later, select **Change the List**.
+
+Some old addresses name their page only after a question mark, such as `/?p=123`. A redirect can't help with those, so take them out of your list.
+
+You need to publish your new pages first. You also need to be allowed to add redirects.
+
+---
+
 ## Look at it on your phone
 
 1. Open the task **Look at It on Your Phone** and select **Show the Code**.
@@ -120,6 +138,43 @@ After you go live, do the tasks under **After Launch**. For example, place one r
 
 ---
 
+## Look at your website each month
+
+After your website is live, the project gets one new task a month, such as **March Check-Up**. The first one comes after your website's first full month live. It is due on the 10th.
+
+Select **Open the Check-Up** in the task. It shows what WebNesting could measure in the month, next to the month before:
+
+- **What your visitors did:** orders and sales, bookings, messages or sign-ups. It depends on what you chose for your website.
+- **Visits,** where visitors came from, and your most visited pages.
+- **Google:** how often your website was shown and clicked, and the search words. For this, connect Google Search Console.
+- **Home Page Speed:** the last measured score.
+- **Needs Work:** the tasks that need another look, each with its button.
+- **People with Access:** who can work on your website.
+
+A number that was not measured is left out. You see only the numbers that your role lets you see.
+
+Select **Got It** when you are done. If something still needs work, WebNesting asks you why first, as with any task.
+
+You never have two open check-ups. If you don't finish one, it moves on to the next month and names the months nobody looked at.
+
+You get no check-up while your website is offline, while the project is archived, or on the Free plan of Tasks. A check-up needs room for one task in your plan. Without room, WebNesting tries again each night.
+
+---
+
+## Notices about the project
+
+The notices go to the people on the task. If nobody is on it, they go to the project's admins.
+
+| Notice | When | How often |
+|---|---|---|
+| Someone replied to your preview | A person comments on your preview | Once an hour at most |
+| A launch task opened again | Something on your website needs work again | Once a day at most |
+| Your monthly check-up is here | A new check-up is ready | Once a month |
+
+They come in your bell. Email is off until you turn it on in your [notification settings](../account/notification-settings.md).
+
+---
+
 ## Change your answers
 
 1. Open the project and select **Change Answers** in its menu.
@@ -134,6 +189,11 @@ A new answer adds its tasks. If you take an answer back, its open tasks close as
 **Launch Project** stands first in your website's menu until the website has been live for 30 days. After that, it is the last entry of **Site Settings**. You also find the project in **Tasks**, with your other projects.
 
 You can archive or delete the project like any other. Your website stays as it is.
+
+- **You rename the website:** the project gets the new name too, unless you gave the project a name of your own.
+- **You delete the website:** the project stays, but its tasks lose their buttons and the comments on your preview are deleted.
+- **You delete the project:** you can plan the launch again with a new one. If you bring the old project back after that, it is a regular project, and WebNesting does not check its tasks.
+- **You clone the project:** the copy is a regular project without tasks.
 
 ---
 

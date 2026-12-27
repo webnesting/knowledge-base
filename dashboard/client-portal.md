@@ -1,6 +1,6 @@
 # Share a project with clients
 
-**Last verified:** 2026-12-27 4:23pm
+**Last verified:** 2026-12-27 6:40pm
 
 Let people outside your team follow a project. A client signs in on your website, not in your workspace. They see only what you choose to show, and nothing is shown until you turn it on.
 
@@ -80,6 +80,49 @@ In the **Clients** tab, turn on **Show new items to clients**. New tasks, update
 
 ---
 
+## What the portal looks like for a client
+
+After the sign-in, a client sees a card for each project you invited them to. The card shows how many of the tasks you show are done. A click opens the project:
+
+- **Updates** that you show, the newest first.
+- **Tasks** that you show, the open ones first.
+- **Milestones** that you show. If the project uses the **Hill Chart**, the client sees the hill too.
+- **Files** that you show.
+
+A visitor who is not signed in sees a **Login** button and nothing about your projects.
+
+### Put the projects on another page
+
+The **Client Portal** page already has the component **Client Projects**. To show the projects on another page of the same website, open that page in the builder and add **Client Projects** from the component menu. Only the website you chose for your clients has this component.
+
+---
+
+## When a client writes to you
+
+Under a task or an update, a client selects **Write a Comment** to answer you. A client can write text there, but can't add files.
+
+- **You see it** in the comments of the task or update, with the mark **Client** beside the name.
+- **You hear about it** in your bell, if you follow the task or update or the task is assigned to you.
+- **Other clients of the project** see the comment too, because it stands under an item they can see. They don't see who wrote it: it says **Another client**. They get no email about it.
+
+### When you answer
+
+Turn on **Client can see this** before you send your comment. Each client who can see it then gets one email. The email names your website, the task or update, and the project. It doesn't repeat your text and doesn't name you. The button **Read the Comment** opens the project after the sign-in.
+
+A comment that you show later sends the same email. If you hide a comment and show it again within a week, no second email goes out.
+
+### Email from a client
+
+If the project [takes email](tasks-and-projects.md#send-an-email-into-a-project), a client can send one to its address too. It always becomes a task. Clients don't see that task until you show it to them.
+
+---
+
+## Show clients their tickets
+
+If you use the Helpdesk, your clients can follow their tickets on the same website, and write new ones. Turn on **Clients can see their tickets** in the **Client Portal** card. See [Your customers' tickets on your website](helpdesk.md#your-customers-tickets-on-your-website).
+
+---
+
 ## Remove a client
 
 1. Open the **Clients** tab in the project's settings.
@@ -94,5 +137,6 @@ The client loses access to this project right away. The person stays in your con
 ## Where to go next
 
 - **[Tasks and projects](tasks-and-projects.md)**: Learn how projects, tasks and updates work.
+- **[Helpdesk](helpdesk.md)**: Answer questions from your customers.
 - **[Contacts management](contacts-management.md)**: Keep the details of your clients in one place.
 - **[Team and permissions](team-and-permissions.md)**: Choose what each person on your team can do.

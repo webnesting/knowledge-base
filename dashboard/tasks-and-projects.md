@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-27 4:23pm
+**Last verified:** 2026-12-27 6:40pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines, all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -16,7 +16,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 > **Free plan:** Tasks starts on a Free plan with 1 project and 20 open tasks at once. It needs no card. When you reach 20 open tasks, finish a task or upgrade to Starter to add more. A second project needs Starter too. See [Usage and billing](../account/usage-and-billing.md).
 
-**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, files on tasks, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios). On Starter and Growth you can add them for $16 a month. Growth and Pro also let you put [more than one person on a task](#assigning-tasks), and they have [updates](#updates), [check-ins](#check-ins), the [hill chart](#hill-chart), the [timeline of all projects](#see-all-projects-on-one-timeline) and [clients](client-portal.md). An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, files on tasks, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios). On Starter and Growth you can add them for $16 a month. Growth and Pro also let you put [more than one person on a task](#assigning-tasks), and they have [updates](#updates), [check-ins](#check-ins), the [hill chart](#hill-chart), the [timeline of all projects](#see-all-projects-on-one-timeline) and [clients](client-portal.md). Pro also has [email into a project](#send-an-email-into-a-project). An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
 
 ---
 
@@ -61,6 +61,7 @@ Each project has its own settings page. Open the project and click the **gear ic
 - **Custom Fields**: Extra fields that appear only on this project's tasks. See [Custom Fields](#custom-fields).
 - **Tools**: What the project has besides tasks. See [Project Home and tools](#project-home-and-tools).
 - **Clients**: The people outside your team who follow this project on your website. See [Share a project with clients](client-portal.md).
+- **Email**: The project's own address, for emails that become tasks or updates. See [Send an email into a project](#send-an-email-into-a-project).
 
 ---
 
@@ -73,8 +74,9 @@ Every plan has Home, the Free plan too. A project starts with Tasks only. Add th
 - **Updates**: News, ideas, questions and decisions for everyone in the project.
 - **Check-ins**: A question that WebNesting asks your team on the days you choose.
 - **Hill Chart**: A picture of how far each milestone is.
+- **Files**: Every file of the project in one place.
 
-These three tools come with the Growth and Pro plans of Tasks.
+Updates, Check-ins and the Hill Chart come with the Growth and Pro plans of Tasks. Files comes with every paid plan.
 
 ### Choose the tools of a project
 
@@ -133,6 +135,40 @@ The hill chart shows how far each milestone is, in a way that a number of finish
 Each save is kept. To see an earlier state, move **Look back** under **History**. **Back to Now** shows today's chart again.
 
 > **If you move to a smaller plan,** the updates, answers and hill charts you have stay, and you can still read them. You cannot add new ones until your plan includes the tool again.
+
+### See all files of a project
+
+The **Files** tool lists every file of the project that you can see: the files on its tasks, updates and check-ins, and on their comments. The newest file comes first. It lists only files from tools that are on.
+
+1. Open the project and choose **Files**. If you don't see it, [turn the tool on](#choose-the-tools-of-a-project) first.
+2. To see one kind only, choose **Pictures**, **Documents**, **Video and Audio** or **Other Files** in place of **All Files**.
+3. Click the place under **Posted In** to go to the task, update or check-in the file belongs to.
+
+To add a file to the project itself, click **+ Add Files** or drag the file onto the page. You can remove such a file here too. A file from a task, an update or a check-in is removed in the place it belongs to.
+
+If you move to the Free plan, you can still see and open the files, but not add new ones.
+
+### Send an email into a project
+
+A project can have its own email address. Send or forward an email to it, and it becomes a task or an update. This comes with the Pro plan of Tasks.
+
+1. Open the project and click the **gear icon** (**Project Settings**).
+2. Choose the **Email** tab and turn on **Take email for this project**.
+3. Under **An Email Becomes**, choose **A task** or **An update**. For updates, the **Updates** tool must be on.
+4. Copy the **Address** and send an email to it.
+
+The subject becomes the title, and the files of the email come along. Only the plain text of the email is kept, without its pictures and layout. You can send one email to more than one project: put the address of each project in it.
+
+The project takes email from two groups:
+
+- **Your team:** people who may add tasks or updates to the project.
+- **The project's [clients](client-portal.md):** their email always becomes a task. Your clients see it only when you show it to them.
+
+**Held Emails.** All other email waits in a list under the address, and **Why It Waits** says the reason. Select **Make a Task** to keep one, or **Delete** to remove it. We delete each held email after 30 days. Nobody gets a notice about a held email, so look at the list when you expect one.
+
+We never send an answer to the sender.
+
+**To stop email to an address,** click **New Address**. The old address stops at once, and everyone who uses it needs the new one. You can also turn off **Take email for this project**. Email that comes while it is off is not kept.
 
 ---
 
@@ -568,6 +604,8 @@ To add a comment, open a task and scroll to the comments section. Type your mess
 
 To change or remove a comment you wrote, click the **⋮** menu on it and choose **Edit** or **Delete**. Editing opens the comment in place; make your change and click **Save**, and the comment is marked **edited** so everyone knows it changed. Deleting asks you to confirm first and can't be undone. You can only edit or delete your own comments; if you @-mention someone new while editing, they're notified.
 
+A comment with the mark **Client** was written by a [client](client-portal.md#when-a-client-writes-to-you) on your website. Only the client can change it.
+
 ### Activity log
 
 Each task also has an activity log that automatically records every change made to the task: who changed the status, when the priority was updated, when a subtask was added, and so on. The activity log gives you a complete history of the task without anyone needing to write it down.
@@ -580,7 +618,7 @@ Each task also has an activity log that automatically records every change made 
 
 If you have a project structure you want to reuse (for example, a recurring client onboarding process or a monthly reporting workflow) you can clone an existing project.
 
-When you clone a project, a new project is created with the same setup: its description, color, and default view, its statuses, its milestones, its own custom fields, and its tools in the same order. Tasks, updates, check-ins and files are not copied, so the new project starts empty and ready for the new round of work.
+When you clone a project, a new project is created with the same setup: its description, color, and default view, its statuses, its milestones, its own custom fields, and its tools in the same order. Tasks, updates, check-ins and files are not copied, so the new project starts empty and ready for the new round of work. Its clients and its email address are not copied either.
 
 To clone a project:
 
