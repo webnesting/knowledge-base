@@ -1,6 +1,6 @@
 # Your account portal
 
-**Last verified:** 2026-12-24 10:10am
+**Last verified:** 2026-12-27 3:44pm
 
 Your account portal is where you manage personal account details and jump into your workspaces. Workspaces are where your websites, billing, usage, team members, and workspace-level features live.
 
@@ -51,7 +51,7 @@ Download a copy of the data WebNesting holds about you: your profile, your sign-
 
 ### Notifications
 
-Choose what comes up under **For You** in the bell. Each kind of notice has its own switch, such as a ticket assigned to you, a form a visitor sends or a payment that fails. A line under a switch says when it also sends an alert to your phone or computer. The choices are only yours, count in every workspace and are saved at once. They do not change your emails. See [Notification bell](../dashboard/activity-logs.md#notification-bell).
+Choose what comes up under **For You** in the bell, and which emails you get. Each kind of notice has its own switch for the bell and its own choice for the email, such as a ticket assigned to you, a form a visitor sends or a payment that fails. A line under a switch says when it also sends an alert to your phone or computer. The choices are only yours, count in every workspace and are saved at once. You set your **Quiet Hours** here too. See [Notification settings](notification-settings.md).
 
 ### Accessibility
 

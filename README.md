@@ -1,6 +1,6 @@
 # WebNesting user documentation
 
-**Last verified:** 2026-12-26 10:34pm
+**Last verified:** 2026-12-27 3:44pm
 
 Welcome to the WebNesting help center. These guides will help you build and manage your website.
 
@@ -10,6 +10,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 |-------|-------------|
 | [Creating your account](account/creating-your-account.md) | Sign up, verify your email, and get started |
 | [Your account portal](account/your-account-portal.md) | Tour of your account portal: profile, security, notifications, your data and your workspaces |
+| [Notification settings](account/notification-settings.md) | Choose what the bell and your emails tell you, set quiet hours, and say when you are away |
 | [Creating a website](account/creating-a-website.md) | Create a new website and launch its admin dashboard |
 | [Managing your websites](account/managing-your-websites.md) | View, access, edit, and delete your websites |
 | [Usage and billing](account/usage-and-billing.md) | Understand pricing, view usage, pay bills, and manage costs |
@@ -28,7 +29,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Quick start guide](getting-started/quick-start-guide.md) | Get up and running in 10 minutes: setup, first edits, and publishing |
 | [Your first 30 minutes](getting-started/alpha-first-30-minutes.md) | Six things to try in your first 30 minutes, and how to tell us what went wrong |
 | [Setting up your site](getting-started/setting-up-your-site.md) | Choose a theme, pick colors, apply a template, and configure your site |
-| [How to use the Launch Checklist](getting-started/website-launch-checklist.md) | See what is left to do before and after your site goes live, and share the work with your team |
+| [How to launch a website](getting-started/website-launch-guide.md) | What to do before, on and after launch day, from the first idea to the first month |
 | [Navigating the dashboard](getting-started/navigating-the-dashboard.md) | Tour of the dashboard, sidebar navigation, and where to find everything |
 | [Your workspace home](getting-started/your-workspace-home.md) | The workspace home cards and a five-minute daily check of tickets, tasks, email results and your site |
 | [Troubleshooting](getting-started/troubleshooting.md) | Solutions for common issues like login problems, missing changes, and slow loading |
@@ -65,6 +66,8 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Connecting your email](dashboard/connecting-your-email.md) | Bring customer email into the Helpdesk, and send replies and campaigns from your own address |
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
+| [Plan a website's launch](dashboard/plan-a-website-launch.md) | Get a project with the things to do before and after your website goes live |
+| [Share a project with clients](dashboard/client-portal.md) | Invite clients to a project, and choose what they see on your website |
 | [Automations](dashboard/automations.md) | Make rules that assign, answer, tag or close tickets and tasks for you, or make a task again each week |
 | [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, a calendar of appointments and reminder emails |
 | [Memberships](dashboard/memberships.md) | Coming soon: sell or give away member tiers, lock pages to them, and manage your members |

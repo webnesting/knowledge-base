@@ -1,6 +1,6 @@
 # Saving and publishing
 
-**Last verified:** 2026-12-26 2:58pm
+**Last verified:** 2026-12-27 4:10pm
 
 All your hard work designing and building your site leads to this: getting it live for the world to see. This guide explains the difference between saving and publishing, how to use undo and redo, and all the keyboard shortcuts that make your workflow faster.
 
@@ -219,7 +219,7 @@ Before each publish, run through a quick mental checklist:
 - Are images loading properly?
 - Is the page title and URL correct?
 
-Before the whole site goes live for the first time, use the **Launch Checklist** in your site menu. See [How to use the Launch Checklist](../getting-started/website-launch-checklist.md).
+Before the whole site goes live for the first time, read [How to launch a website](../getting-started/website-launch-guide.md). WebNesting can also make a project with these things as tasks. When you select **Go Live**, you then see which of them are still open. See [Plan a website's launch](../dashboard/plan-a-website-launch.md).
 
 ---
 

@@ -1,12 +1,16 @@
 # Approve content before it goes live
 
-**Last verified:** 2026-12-27 11:05am
+**Last verified:** 2026-12-27 1:55pm
 
 Turn on content approval when a site admin should read each change before visitors see it. Team members write and save drafts as usual. A site admin then approves the draft or asks for changes, and only an approved draft can be published.
 
-It covers records in your content modules: blog posts, events, products, FAQs, testimonials and your own data tables. The page of a record, such as the page of a blog post, waits for the approval of that record. This is also true when you publish it from the website builder. Other pages are published in the website builder as usual, and this setting does not change them.
+It covers records in your content modules: blog posts, events, products, FAQs, testimonials and your own data tables. The page of a record, such as the page of a blog post, waits for the approval of that record. This is also true when you publish it from the website builder. Other pages are published in the website builder as usual. Only the code in their HTML components waits.
 
-It also covers the scripts you add to your site or to a page. See [Scripts wait too](#scripts-wait-too).
+It also covers the code and the tracking on your site:
+
+- the scripts you add to your site or to a page. See [Scripts wait too](#scripts-wait-too).
+- the code in an HTML component. See [Code in HTML components waits too](#code-in-html-components-waits-too).
+- Google Tag Manager, Google Analytics and your ad tracking. See [Tracking settings wait too](#tracking-settings-wait-too).
 
 ## Who does what
 
@@ -76,6 +80,40 @@ To answer as a site admin:
 An approved change goes live at once. A rejected change leaves your site as it is. The team member can change the script and save it again. To take back a change that waits, click **Withdraw Change** in the same panel.
 
 A site admin needs the **Custom Code** permission to see and approve scripts. See [Team and permissions](../dashboard/team-and-permissions.md#builder-access).
+
+## Code in HTML components waits too
+
+A team member can publish a page that has an HTML component. The page goes live at once, but new or changed code in the component waits for a site admin.
+
+- **Code that changed:** your live page keeps the old code until a site admin approves the new code.
+- **A new HTML component:** it shows nothing on your live page until a site admin approves its code. A component that is copied, or moved to another page, counts as new.
+- **All languages:** the whole code waits, in each language that changed.
+
+After the publish, a message says how many components wait. The page keeps the status **Unpublished Changes** until the code is approved. Text, images and all other components go live as usual.
+
+When a site admin publishes the page, the code goes live at once.
+
+## Tracking settings wait too
+
+When a team member changes one of these settings, the change waits:
+
+- your Google Analytics ID, your Google Tag Manager container, and when Google's tracking starts
+- everything on the **Ad Tracking** page
+- **Code for every page's `<head>`** on the **SEO Defaults** page
+
+Turning one of them off waits too. Your live site keeps the old setting, and the settings page shows **Waits for approval** under the field. Your cookie banner settings never wait, because a visitor's privacy choice counts at once.
+
+## Approve code or a tracking setting
+
+1. Open the link in the email or the bell message. You can also open **Site Settings** and click **Code from Other Services**. The list **Waiting for Approval** stands at the top.
+2. Click the change. Compare what is on your site now with what a yes changes.
+3. Click **Approve**, or click **Reject** and write an optional note.
+
+An approved change goes live at once. A rejected change leaves your site as it is. For a secret, such as an access token, you see that it changes but never the secret itself.
+
+To take back a change that waits, click **Withdraw Change** in the same panel.
+
+To answer for code, a site admin needs the **Custom Code** permission. To answer for a tracking setting, they need permission to edit Site Settings.
 
 ## Common questions
 

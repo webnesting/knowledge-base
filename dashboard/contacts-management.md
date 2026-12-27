@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-26 8:47pm
+**Last verified:** 2026-12-27 2:47pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -141,7 +141,7 @@ Setting someone to **Subscribed** is what makes them reachable by workspace-wide
 
 Setting someone to **Subscribed** does not put them back on a list they left. The **Lists** section shows such a list as **Left on** with the date, and campaigns to that list skip them. When they ask to join again, choose **Add Back** next to the list and confirm. Adding them from the picker or importing their address in a CSV keeps them off the list too, and tells you so. After you set a contact to **Subscribed**, the page says how many lists they stay off.
 
-A person who unsubscribed can also come back without you. They fill in a signup form on your site, open the page from the email they get, and click **Yes, Email Me Again**. See [When someone who unsubscribed signs up again](../content-modules/email-marketing.md#when-someone-who-unsubscribed-signs-up-again).
+A person who unsubscribed can also come back without you. They fill in a signup form on your site, open the page from the email they get, and click **Yes, Email Me Again**. That is a yes for that one site only, so their status becomes **Pending** and not **Subscribed**. See [When someone who unsubscribed signs up again](../content-modules/email-marketing.md#when-someone-who-unsubscribed-signs-up-again).
 
 You can't pick **Bounced** yourself. WebNesting sets it when an email to the contact fails for good (the address does not exist), and campaigns then skip the contact. If the address was wrong and you have fixed it, you can set the status back to **Subscribed**. An email that fails only for now, for example because the mailbox is full, does not change the status.
 
@@ -178,11 +178,15 @@ When a person can sign in to your website and the merge drops the address they u
 
 ### Downloading a person's data
 
-Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks, Helpdesk tickets, course records, store orders and event tickets, for when they ask for a copy of it.
+Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks, Helpdesk tickets, course records, store orders, event tickets, form entries and blog comments, for when they ask for a copy of it.
 
-The file holds only the tasks, Helpdesk tickets, course records and orders you can open. Your role decides if you can open them at all, and team visibility can hide some tasks and tickets. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+The file holds only the tasks, Helpdesk tickets, course records, orders, form entries and blog comments you can open. Your role decides if you can open them at all, and team visibility can hide some tasks and tickets. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
 
-Read the file before you send it. It has your team's notes on their orders. An order that is not linked to the contact is in the file when it has the same email address, and it says `found_by_email_only`. Two people can share an address, so take the order out if it is not theirs.
+Read the file before you send it. It has your team's notes on their orders. An order or a blog comment that is not linked to the contact is in the file when it has the same email address, and it says `found_by_email_only`. Every form entry says it too, because a form does not check who typed the email address. Two people can share an address, so take out what is not theirs.
+
+The file does not show the IP address, browser, page or visit source of a form entry, because they may belong to another person. You see the IP address, the page and the source when you open the entry in the form's **Submissions** tab.
+
+A file sent with a form is listed by its name only. To send them the file itself, open the entry in the form's **Submissions** tab and download it. The file holds the form entries that are linked to the contact. If the person may have used a form that does not save contacts, look in that form's **Submissions** tab too.
 
 ### Changing several contacts at once
 

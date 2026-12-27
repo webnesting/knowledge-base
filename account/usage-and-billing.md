@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-26 4:55am
+**Last verified:** 2026-12-27 4:23pm
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -61,7 +61,7 @@ A module turned on inside your free slots adds nothing to your bill. A module pa
 
 A module that is turned off is **read-only**. It frees its slots at once. Your records stay, and nothing deletes them on a timer. You can read them in your dashboard and on your published site, but you cannot add, edit or delete them. A form on your site stops taking new entries. To work in the module again, select **Turn back on**. It needs free slots, as it did the first time. **Download a copy** emails you a copy of its content. **Delete records** deletes the content for good, after you type the site's name.
 
-A feature that your plan does not include has its own monthly add-on price. Open the **Cost Calculator** on the **Billing** page to see the price of each. A feature add-on is only a price. It adds no tickets, emails, tasks or requests. The plan sets those amounts.
+Most features that your plan does not include have their own monthly add-on price. Open the **Cost Calculator** on the **Billing** page to see the price of each. A few features come only with a plan. A feature add-on is only a price. It adds no tickets, emails, tasks or requests. The plan sets those amounts.
 
 ### Examples of features outside your plan
 
@@ -85,7 +85,7 @@ Some buttons add one more of something your plan counts, or use one small featur
 
 ### What each plan includes
 
-A plan can include features that a smaller plan does not. A feature you add alone costs the add-on price. It stops costing anything once your plan includes it.
+A plan can include features that a smaller plan does not. A feature you add alone costs the add-on price. It stops costing anything once your plan includes it. A feature marked "Not sold alone" comes only with the plans named in the last column.
 
 | Feature | Add-on price a month | Included from |
 |---|---|---|
@@ -101,17 +101,25 @@ A plan can include features that a smaller plan does not. A feature you add alon
 | Helpdesk time tracking, time report and linked tasks | $18 | Growth |
 | Helpdesk [rules](../dashboard/automations.md) | $18 | Growth |
 | Helpdesk satisfaction surveys | $26 | Pro |
+| Helpdesk customer portal | Not sold alone | Pro |
 | Tasks dependencies and milestones | $5 | Growth |
 | Tasks custom fields and templates | $5 | Growth |
 | Tasks time report | $5 | Growth |
 | Tasks that repeat | $5 | Growth |
 | Tasks [rules](../dashboard/automations.md) | $5 | Growth |
 | Tasks portfolios | $16 | Pro |
+| Tasks for more than one person | Not sold alone | Growth |
+| Tasks project updates | Not sold alone | Growth |
+| Tasks check-ins | Not sold alone | Growth |
+| Tasks hill charts | Not sold alone | Growth |
+| Tasks timeline across projects | Not sold alone | Growth |
+| Tasks client access | Not sold alone | Growth |
+| Tasks by email into a project | Not sold alone | Pro |
 | API 365-day log history | $22 | Growth |
 | API high speed limit | $69 | Pro |
 | API [webhooks for workspace events](../dashboard/send-events-to-your-own-address-with-webhooks.md) | $22 | Growth |
 
-A ready-made inbox is always included with your Helpdesk and does not count. Marketing automation webhooks need Marketing automations to be on. Timeline, Calendar and Capacity, time tracking, watchers and the activity log come with every paid Tasks plan. The Tasks Free plan has none of them.
+A ready-made inbox is always included with your Helpdesk and does not count. Marketing automation webhooks need Marketing automations to be on. Timeline, Calendar and Capacity, time tracking, watchers, the activity log, and files and attachments come with every paid Tasks plan. The Tasks Free plan has none of them.
 
 The [Time Report](../dashboard/tasks-and-projects.md#time-report) comes with Helpdesk Growth and Pro too, and with Helpdesk time tracking added alone. It then shows the hours on tickets. The Tasks time report shows the hours on tasks and on tickets.
 

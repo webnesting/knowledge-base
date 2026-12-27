@@ -114,8 +114,8 @@ The **Payments** page then says that the test payment worked. We refund it at on
 
 The company's page shows the payments of all its websites. The **Payments** page of a website shows only its own.
 
-- **Transactions** lists each payment and each refund.
-- **Subscriptions** lists the people who pay each month or year. To end one, select **Stop Monthly Payment** or **Stop Yearly Payment**. You cannot start it again: the person has to sign up again.
+- **Transactions** lists each payment and each refund. A payment that a customer disputed at their bank says so, and later how the dispute ended.
+- **Monthly payments** lists the people who pay each month or year. To end one, select **Stop Monthly Payment** or **Stop Yearly Payment**. You cannot start it again: the person has to sign up again.
 
 You cannot delete a website while people still pay it every month or year. Stop those payments first. See [Deleting a website](../account/managing-your-websites.md#deleting-a-website).
 

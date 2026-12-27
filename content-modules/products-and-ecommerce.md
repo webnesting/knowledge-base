@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-27 11:05am
+**Last verified:** 2026-12-27 1:55pm
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them, all from the same dashboard you use to manage the rest of your site.
 
@@ -88,9 +88,6 @@ A unique product code for your own reference. SKU stands for "Stock Keeping Unit
 
 **Inventory**
 The number of items you have in stock. Leave it empty to not count the stock: the product then never runs out. A product with variants counts the stock of each variant instead. See [Stock](#stock).
-
-**Stripe Product ID** and **Stripe Price ID**
-Optional text fields for the matching IDs from your Stripe account. Leave them empty unless you already use Stripe.
 
 **Image**
 A photo of your product. This is what customers see when browsing your store.

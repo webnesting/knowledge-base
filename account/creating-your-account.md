@@ -1,6 +1,6 @@
 # Creating your account
 
-**Last verified:** 2026-12-27 10:21am
+**Last verified:** 2026-12-27 3:44pm
 
 Welcome to WebNesting! Getting started takes just a few minutes. This guide walks you through creating your account and getting ready to build your first website.
 
@@ -96,7 +96,7 @@ Once your email is verified, you'll land on your **account portal**. This is you
 - **Security**: Your password, two-factor authentication, and where you're signed in.
 - **Connected Apps**: The AI tools you connected to WebNesting.
 - **Your Data**: Ask for a copy of your data, or delete your account.
-- **Notifications**: Choose what the bell tells you.
+- **Notifications**: Choose what the bell and your emails tell you, and set quiet hours.
 - **Accessibility**: Text size, motion and contrast for your own screen.
 - **Workspaces**: Open one of your workspaces. Workspaces are where your websites, billing, usage, and team members live.
 

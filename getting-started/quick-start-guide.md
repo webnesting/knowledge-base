@@ -1,6 +1,6 @@
 # Quick start guide
 
-**Last verified:** 2026-12-26 2:58pm
+**Last verified:** 2026-12-27 4:10pm
 
 Welcome to WebNesting! This guide will get you up and running in about 10 minutes. Follow these steps to set up your site, make your first edits, and publish your changes.
 
@@ -122,7 +122,7 @@ Until you publish, your changes are saved as drafts that only you and your team 
 
 You have set up your site, made your first edits, and published your changes. Here are some things to explore next:
 
-- **See what is left**: Select **Launch Checklist** in your site menu. It lists the jobs before and after your site goes live. See [How to use the Launch Checklist](website-launch-checklist.md).
+- **Get ready to go live**: Read what to do before, on and after launch day in [How to launch a website](website-launch-guide.md). To get those things as a list of tasks, see [Plan a website's launch](../dashboard/plan-a-website-launch.md).
 - **Explore modules**: Turn on content modules like Articles, Events, or a Store under **Site Settings** > **Modules** in your site menu. These give your site powerful built-in features.
 - **Check your analytics**: Once your site has some visitors, open the **Analytics** widget on your site's dashboard to see how your site is performing.
 - **Invite your team**: Select **Settings** at the bottom of the left icon rail, then **Members & Permissions**, to add team members and control what they can access.

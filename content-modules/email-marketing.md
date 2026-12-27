@@ -466,6 +466,8 @@ A new email starts with sample text. **Send Now** and **Schedule Email** stay of
 
 Check each row of **Sending details**, then click **Send Now**. WebNesting asks you to confirm: "Send this email to 120 people?" Under the question you see the subject and who the email is from. You can only confirm when at least one person can get it. A sent email cannot be undone.
 
+WebNesting saves everything on the page before it asks. If something did not save, the page tells you what to do and nothing is sent. If a teammate changed the email while you had it open, reload the page, check the email and try again.
+
 To send it later, open **When**, pick **At a set time**, pick the date and the time, and click **Schedule Email**. The confirm names the time. You can cancel the schedule until the email goes out. WebNesting checks the email again at that time. If it is no longer ready (for example, its subject was cleared) or no one in its audience can get it, it does not go out. It goes back to a draft, and you get a notification that says why. Fix the problem, then send or schedule it again.
 
 To reach each person at the hour they usually open your emails, open **When** and turn on **Send at each person's best time**. People who have not opened an email from you yet get it at 10 AM in your workspace timezone. Sending can take a day or more, and the page shows how many emails go out on which day. If your plan does not include it, the switch is off and the page names the plan that does.
@@ -679,13 +681,15 @@ A person who unsubscribed can come back through a signup form on your site. Anyo
 
 Opening the page alone changes nothing. If they don't click the button, they stay unsubscribed. The link works once, for 48 hours. If they unsubscribe again before they click, the link no longer works.
 
-This email goes out even when **Ask them to confirm by email** is off. One address gets at most one of these emails an hour and three a day for each site.
+This email goes out even when **Ask them to confirm by email** is off. One person gets at most two of these emails in 30 days, for all your sites together. After that, the form still shows its usual message, but no email goes out.
 
-The click puts them back only on the lists of that form. Other lists they left stay off, and so do your other sites. We keep the date, the form and the words they agreed to, as your proof.
+If your site has visitor accounts, the same rule holds for the box **Email me news and offers from this site** on the register form. The person gets their account as normal. A second email asks them if they want your emails again.
+
+The click counts for that one site, and puts them back only on the lists of that form. Other lists they left stay off. Your other sites stay off too, also a site you make later, until the person says yes there. If they had unsubscribed from all your emails, their **Email Marketing** status becomes **Pending**. So they don't get workspace-wide campaigns until you mark them **Subscribed**. We keep the date, the form and the words they agreed to, as your proof.
 
 The form shows everyone the same message, so nobody can use it to find out who unsubscribed.
 
-Some people never get this email: anyone who marked one of your emails as spam, anyone whose address bounced, and contacts who aren't active. You can only change those by hand, on the contact's page.
+Some people never get this email: anyone who marked one of your emails as spam (this one included), anyone whose address bounced, and contacts who aren't active. You can only change those by hand, on the contact's page.
 
 > **Tip:** Set someone who unsubscribed back to **Subscribed** only when they asked to join again. The law in most countries requires this.
 

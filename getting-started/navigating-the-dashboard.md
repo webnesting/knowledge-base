@@ -1,6 +1,6 @@
 # Navigating the dashboard
 
-**Last verified:** 2026-12-26 2:58pm
+**Last verified:** 2026-12-27 4:23pm
 
 The Dashboard is your home base for managing one site in WebNesting. It is where you handle that site's pages, settings, content, and analytics. (Workspace-level features like billing, team members, Helpdesk, marketing, and tasks live in your workspace: see the **Workspaces** card in your account portal.)
 
@@ -18,7 +18,7 @@ When you open a site, the first thing you see is its Dashboard home screen. It s
 
 Here are the types of widgets you may see on your home screen:
 
-- **First Steps**: The three steps to get a new site ready, and a button to the [Launch Checklist](website-launch-checklist.md). It shows only until the site goes live, and only if your role may add pages and change settings
+- **First Steps**: The three steps to get a new site ready, and how much of its [launch project](../dashboard/plan-a-website-launch.md) is done. It shows only until the site goes live, and only if your role may add pages and change settings
 - **Site Stats**: Your number of pages, files and users, and how many modules are on
 - **Quick Actions**: Shortcuts such as **New Page**, **Upload Files**, **View Site** (**Preview** while the site is not live), **Modules** and **Site Settings**. You see only what your role may use
 - **Site Health**: A checkup on your site's status (domain, homepage, published content, site title, meta description, favicon, SSL certificate and analytics), with a link to fix each thing that needs attention. Those things stand at the top of the list
@@ -63,12 +63,13 @@ The toolbar runs across the top of every page. It holds the controls you reach f
   - Press Cmd+K (Ctrl+K on Windows) to jump to the box from anywhere.
   - Type the name of a page, such as "tickets", to go there.
   - Pick **Switch to dark mode** to change the look, or **Show keyboard shortcuts** to see the list. It also finds your custom domains, redirects, every page of Site Settings, workspace settings, members, teams, plan and invoices, themes, the component library, connected apps and analytics reports.
+  - It also finds updates, check-in answers and files in your projects. Type a word from an update or an answer, or part of a file name. You see only the items that you can open.
   - It shows only the places your role can open, and connected apps shows only the ones you connected.
 
 ### On the right
 
 - **Files**: Opens **Files**, where you can browse everything your workspace stores.
-- **Notification bell**: Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number. You choose what comes up under **For You** in your account, under [Notifications](../account/your-account-portal.md#notifications).
+- **Notification bell**: Opens on **For You**, the list of what is meant for you. The red number counts only the new ones there. **All** also shows what your team did, with its own number. You choose what comes up under **For You**, and which emails you get, in your [notification settings](../account/notification-settings.md).
 - **⋮ menu**: quick links to **Billing**, **Usage** and **Workspace Settings**, plus **Send Feedback**, **Documentation** and **Talk to a Person**. **Talk to a Person** opens a message box that goes to our Support team. A person answers within one business day.
 
 ![The top bar ⋮ menu with Billing, Usage, Workspace Settings, Send Feedback, Documentation and Talk to a Person](../images/getting-started/navigating-toolbar-menu.png)
@@ -104,7 +105,7 @@ On phones and tablets, tap a rail icon to open its panel, then tap a link or tap
 
 ![The Settings panel open beside the icon rail, with the Settings button ringed](../images/getting-started/navigating-settings-panel.png)
 
-When you open a site from **Sites**, the panel changes to that site's own menu. It holds **Pages** and **Site Settings**, with **Website Builder** at the bottom. Until your site has been live for 30 days, **Launch Checklist** is at the top. After that it is under **Site Settings**.
+When you open a site from **Sites**, the panel changes to that site's own menu. It holds **Pages** and **Site Settings**, with **Website Builder** at the bottom. **Launch Project** stands first until the site has been live for 30 days, then last under **Site Settings**. It opens the [project for your site's launch](../dashboard/plan-a-website-launch.md), or offers to make one.
 
 ![A site's menu with Pages and Site Settings, and Website Builder ringed at the bottom](../images/getting-started/navigating-site-menu.png)
 

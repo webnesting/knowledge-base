@@ -45,7 +45,9 @@ Content approval covers your articles, events and other records, not your pages.
 
 - A team member can set a time once a site admin has approved the draft.
 - A site admin can set a time without a separate approval. If the draft changes after that, a site admin must save the time again or approve the draft.
+- If a site admin sends the draft back after the time was set, it stays a draft. The same goes for code in an HTML component that is sent back. A later approval lets it go live, and so does a new time set by a site admin.
 - A draft that is not approved at its time stays a draft, and a message in the bell says so.
+- New or changed code in an HTML component waits, on your pages too. When a site admin sets the time, the code that is there then goes live. If the code changes after that, the page still goes live and the new code waits for a site admin. To include it, set the time again.
 
 See [Approve content before it goes live](content-approval.md).
 

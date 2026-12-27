@@ -1,6 +1,6 @@
 # Create your site in a few minutes
 
-**Last verified:** 2026-12-26 2:58pm
+**Last verified:** 2026-12-27 4:10pm
 
 WebNesting builds your site from a few choices: its name, your logo, your kind of business and a theme. The site gets a look, your logo and its colors, a menu and the pages that fit your kind of business. The steps below take a few minutes.
 
@@ -49,6 +49,8 @@ Select **Create Site**. A progress list shows each step, ending with **Applying 
 
 When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**, **Fonts**, **Header** and **Color mode**, and a preview you can view as a computer or a phone. Change what you like, then select **Done**. Select **Skip for Now** to leave it as it is.
 
+WebNesting also asks one time whether you want to plan the launch. It can make a project in Tasks with the things to do before and after your site goes live. Select **Continue Without a Project** if you don't want it. See [Plan a website's launch](../dashboard/plan-a-website-launch.md).
+
 ---
 
 ## What you get
@@ -58,9 +60,9 @@ When it finishes, the **Make it yours** screen opens. It has tabs for **Colors**
 - The pages for your kind of business are ready to edit.
 - Products you did not turn on stay off.
 
-Until you publish, your site's **Dashboard** starts with the **First Steps** widget. It has three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. You can move, resize or remove it like any other widget. To get it back, select **+ Add Widget**. It leaves by itself when the site goes live.
+Until you publish, your site's **Dashboard** starts with the **First Steps** widget. It has three steps: **Edit Your Home Page**, **Preview Your Site** and **Choose Colors and Fonts**. Under the steps you see how much of your launch project is done, or the button **Plan the Launch** if you have none. You can move, resize or remove it like any other widget. To get it back, select **+ Add Widget**. It leaves by itself when the site goes live.
 
-Under the three steps, the widget says how much of your site's checklist is done. Select **Open Launch Checklist** to see the whole list. See [How to use the Launch Checklist](website-launch-checklist.md).
+To see what else to do before and after your site goes live, read [How to launch a website](website-launch-guide.md).
 
 After the site goes live, the **Site Health** widget lists what your site still needs. Its first line is **Domain**: select **Connect your domain** to give the site its own web address.
 

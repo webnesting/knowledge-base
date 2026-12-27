@@ -1,6 +1,6 @@
 # Automations: rules for tickets and tasks
 
-**Last verified:** 2026-12-26 11:00am
+**Last verified:** 2026-12-27 4:01pm
 
 A rule does the same small job for you each time something happens. For example, it gives every urgent ticket to the right person, or makes the same task each Monday.
 
@@ -75,6 +75,8 @@ Check **Advanced: Wait for a Time or Repeat** to see more choices under **When**
 **When you turn on a rule that waits,** it leaves alone the tickets whose time was already up. So a new rule never closes or answers all your old tickets at once.
 
 **A rule on a schedule** runs early in the day, in your workspace's time zone. If you choose day 31, a shorter month runs on its last day. If the rule could not run for some days, you get only the task of the latest day, not one for each day.
+
+**To repeat one task that you already have,** use **Repeat** on the task. It does not show in this list. See [Tasks that repeat](tasks-and-projects.md#tasks-that-repeat-and-rules).
 
 ---
 

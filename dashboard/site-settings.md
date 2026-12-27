@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 4:04pm
 
 Site Settings is where you control the behind-the-scenes details of your website: things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -310,6 +310,8 @@ WebNesting adds this code to every page exactly as typed. It runs on your publis
 
 Only people with the **Custom Code** permission can change this field, because its code runs for every visitor. Site owners and Admins have it. Other people see the field read-only, with the line "Only people with the Custom Code permission can change this code. Ask your site owner." They can still change and save the other SEO settings. To give the permission, see [Team and permissions](team-and-permissions.md#builder-access).
 
+With [content approval](../content-modules/content-approval.md#tracking-settings-wait-too) on, a change to this code by a team member waits until a site admin approves it.
+
 ---
 
 ## Cookie banner
@@ -380,7 +382,7 @@ If you use Google Analytics or Tag Manager, your cookie banner decides when that
 
 ### What waits for the visitor's choice
 
-With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
+With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos, music players and calendars from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
 The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once.
 
@@ -398,6 +400,28 @@ In **Manage preferences**, the Marketing switch names the video websites your si
 A visitor whose browser sends Global Privacy Control sees **Play this video only**. It plays that one video, and Marketing stays off.
 
 Pages you published before follow the banner too. You don't need to publish them again.
+
+### Maps, music players and calendars from other websites
+
+These follow the banner in the same way as videos, when you paste their code into an HTML component:
+
+- **Maps**, such as Google Maps, OpenStreetMap, Apple Maps and Bing Maps.
+- **Music players and podcasts**, such as Spotify, SoundCloud and Apple Music.
+- **Calendars and booking pages**, such as Google Calendar and Calendly.
+- **Files from Google Drive.**
+
+The box says what will load, for example **Allow marketing cookies and show the map**. In **Manage preferences**, the Marketing switch names these websites too. A visitor whose browser sends Global Privacy Control sees **Show this map only**.
+
+A picture of a map is only a picture, so it shows at once. This is a map image that you add by its web address, one that visitors can't move or zoom.
+
+A form that only suggests addresses from Google while a visitor types also works at once, with no box. Its code must stand in the HTML component itself, not in a file.
+
+If your code uses scripts of your own beside a map or a player:
+
+- A script that draws the map and also does something else, such as opening your menu, waits as a whole. Put the other part in a script of its own.
+- When your map code is in a file, the scripts after the map company's script can wait too, such as the script of a menu. Put those scripts before the map, or in another HTML component.
+
+WebNesting's own bookings and forms never wait. Code from a website that WebNesting does not know shows at once. If that website sets cookies, add its code in [Code from Other Services](#code-from-other-services) and give it a type.
 
 ---
 
@@ -429,6 +453,8 @@ On a free site that is not live yet, this section says "Works once your site is 
 
 If you set a Tag Manager container, the Google Analytics ID is not used: add Google Analytics inside Tag Manager instead, so your visitors aren't counted twice.
 
+With [content approval](../content-modules/content-approval.md#tracking-settings-wait-too) on, a change to these settings by a team member waits until a site admin approves it. The page then shows **Waits for approval** under the setting, and your site keeps the old one.
+
 To see Google Analytics numbers inside WebNesting, connect Google Analytics under **Workspace Settings → Integrations** (see [Integrations](integrations.md)). That is separate from the tracking code on this page.
 
 > **Tip:** It can take 24 to 48 hours for data to start appearing in Google Analytics after you first add your ID.
@@ -439,7 +465,7 @@ Forms need no Google keys. Every form has a hidden trap field and a quick check 
 
 ### WebNesting's built-in analytics
 
-WebNesting also has its own privacy-friendly visitor stats: no Google account needed. Turn on **Enable first-party analytics** in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
+WebNesting also has its own privacy-friendly visitor stats: no Google account needed. They are on from the start. To turn them off or on again, use the **Enable first-party analytics** switch in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
 
 ---
 

@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-26 4:55am
+**Last verified:** 2026-12-27 4:23pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines, all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -16,7 +16,7 @@ You do not need a project for every task. Tasks can also stand on their own as p
 
 > **Free plan:** Tasks starts on a Free plan with 1 project and 20 open tasks at once. It needs no card. When you reach 20 open tasks, finish a task or upgrade to Starter to add more. A second project needs Starter too. See [Usage and billing](../account/usage-and-billing.md).
 
-**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios). On Starter and Growth you can add them for $16 a month. An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
+**Which plan has what.** Every paid plan has Timeline, Calendar and Capacity, files on tasks, time tracking, watchers and the activity log. Growth adds dependencies and milestones, custom fields and templates, the time report, tasks that repeat, and [rules](automations.md). On Starter you can add each of those for $5 a month. Pro adds [portfolios](#portfolios). On Starter and Growth you can add them for $16 a month. Growth and Pro also let you put [more than one person on a task](#assigning-tasks), and they have [updates](#updates), [check-ins](#check-ins), the [hill chart](#hill-chart), the [timeline of all projects](#see-all-projects-on-one-timeline) and [clients](client-portal.md). An add-on adds no tasks: the plan sets those. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes). When you cancel a paid plan, Tasks goes back to Free and stays on: see [Cancel a plan](../account/usage-and-billing.md#cancel-a-plan).
 
 ---
 
@@ -39,6 +39,8 @@ Nothing is saved until you click **Create Project**. The target date cannot be b
 
 Your new project appears in your project list, and you can start adding tasks right away. You can change all of it later in the project's settings (see below).
 
+For a new website, WebNesting can make a project with its tasks for you. See [Plan a website's launch](plan-a-website-launch.md).
+
 To delete a project, open the **⋮** menu in the corner of its card, choose **Delete** and confirm.
 
 ### Project statuses
@@ -51,12 +53,86 @@ Every project has one of three statuses:
 
 ### Project settings
 
-Each project has its own settings page. Open the project and click the **gear icon** (**Project Settings**) at the top right, next to the view switcher. The page has four tabs:
+Each project has its own settings page. Open the project and click the **gear icon** (**Project Settings**) at the top right. The page has these tabs:
 
 - **General**: The project's name, description, color, which view it **Opens in** (Board, List, Timeline, or Calendar), **Start date** and **Target date**, its **Project status** (Active, Completed, or Archived), and the **Teams** it belongs to. Click **Save** when you're done.
 - **Statuses**: The steps tasks in this project move through. See [Customizing Statuses and Categories](#customizing-statuses-and-categories).
 - **Milestones**: The project's key dates. See [Milestones](#milestones).
 - **Custom Fields**: Extra fields that appear only on this project's tasks. See [Custom Fields](#custom-fields).
+- **Tools**: What the project has besides tasks. See [Project Home and tools](#project-home-and-tools).
+- **Clients**: The people outside your team who follow this project on your website. See [Share a project with clients](client-portal.md).
+
+---
+
+## Project Home and tools
+
+At the top of each project you see **Home**, **Tasks** and a tab for each other tool the project uses. **Home** has a card for each tool. The **Tasks** card shows how many tasks are open and how many are late.
+
+Every plan has Home, the Free plan too. A project starts with Tasks only. Add the other tools when you need them:
+
+- **Updates**: News, ideas, questions and decisions for everyone in the project.
+- **Check-ins**: A question that WebNesting asks your team on the days you choose.
+- **Hill Chart**: A picture of how far each milestone is.
+
+These three tools come with the Growth and Pro plans of Tasks.
+
+### Choose the tools of a project
+
+1. Open the project and click the **gear icon** (**Project Settings**).
+2. Choose the **Tools** tab.
+3. Turn a tool on or off. Drag a tool by its handle to change its place on Home.
+4. Click **Save**.
+
+You can also click **+ Add** beside a tool on Home. You need permission to change the project.
+
+Tasks is always on. A tool that you turn off keeps what it holds. Turn it on again and everything is back.
+
+### Updates
+
+An update is a post for the whole project, so news does not get lost in a chat or in a task.
+
+1. Open the project, choose **Updates** and click **+ New Update**.
+2. Write a title and your text. Type @ to mention a teammate.
+3. If you want, choose a category (**Announcement**, **Idea**, **Question** or **Decision**) and attach files.
+4. Click **Post Update**.
+
+Each person on the project gets one notice about it. Those are the project's members and teams, the people it is shared with, and everyone who has a task in it. Your teammates can answer in the comments under the update.
+
+To keep an update at the top of the list, open its **⋮** menu and choose **Pin to Top**. You can edit the updates you wrote. If you delete an update, its comments and files go with it.
+
+### Check-ins
+
+A check-in asks your team the same question on the days you choose, such as "What did you work on today?". The answers stand together by day.
+
+**To make a check-in:**
+
+1. Open the project, choose **Check-ins** and click **+ New Check-in**.
+2. Write the question, and choose who to ask.
+3. Choose the days and the time. The time counts on the clock of each person, so 9:00 is 9:00 for everyone.
+4. Click **Send Test to Me** if you want to see the question in your own bell first.
+5. Click **Create Check-in**.
+
+People get the question in the bell and by email. Each person can change that in their [notification settings](../account/notification-settings.md). A person who is [away](../account/notification-settings.md#when-you-are-away) is not asked.
+
+**To answer:** open the notice, or open **Check-ins** and look for **Your turn**. Write your answer and click **Send Answer**. You can answer before you are asked, too: click **+ Answer for Today**. Everyone who can open the project can read the answers. You can edit your own answer later.
+
+**To stop for a while:** open the check-in's **⋮** menu and choose **Pause**. Choose **Resume** to start again. WebNesting does not send the questions from the time between.
+
+Nobody is asked while a project is completed, archived or deleted, or while **Check-ins** is turned off in its tools.
+
+### Hill chart
+
+The hill chart shows how far each milestone is, in a way that a number of finished tasks cannot. The left side, **Figuring it out**, is for work that still has open questions. The right side, **Making it happen**, is for work where you know what to do.
+
+1. Add [milestones](#milestones) to the project. Each one is a dot on the hill.
+2. Open the project and choose **Hill Chart**.
+3. Drag a dot to where the work stands. With the keyboard, choose a dot with Tab and move it with the arrow keys.
+4. Add a note if you want, to say what changed and why.
+5. Click **Save**.
+
+Each save is kept. To see an earlier state, move **Look back** under **History**. **Back to Now** shows today's chart again.
+
+> **If you move to a smaller plan,** the updates, answers and hill charts you have stay, and you can still read them. You cannot add new ones until your plan includes the tool again.
 
 ---
 
@@ -69,7 +145,7 @@ To add a task:
 1. Open the project you want to add the task to.
 2. Click **+ Add Task**.
 3. Enter a title for the task.
-4. Optionally set additional details like priority, assignee, due date, and description.
+4. Optionally set additional details like priority, the person it is for, due date, and description.
 5. The task is created and appears in your project.
 
 You can add a task from **All Tasks** too, and pick its project in the **Project** field.
@@ -100,7 +176,7 @@ This view is great for:
 
 ### List view
 
-The List view shows your tasks in a table format with rows and columns. Each row is a task, and the columns show details like status, priority, assignee, and due date.
+The List view shows your tasks in a table format with rows and columns. Each row is a task, and the columns show details like status, priority, the people it is assigned to, and due date.
 
 ![The List view with a table for each status](../images/dashboard/tasks-and-projects-list-view.png)
 
@@ -109,7 +185,7 @@ This view is great for:
 - Scanning through a large number of tasks quickly
 - Sorting and filtering tasks by different fields. Click **Filters** to open the filter panel. On a wide screen it opens beside the list. On a phone it opens over the list, and you close it by tapping the dimmed area or pressing Esc
 - Getting a detailed overview of all task information in one place
-- Changing several tasks at once. Tick them, and a bar at the bottom offers to change their person, status, priority or teams, or to delete them. **Edit All Fields** opens a panel for the other fields too, such as the due date and tags. A status can belong to one project, so pick tasks of one project to change it
+- Changing several tasks at once. Tick them, and a bar at the bottom offers to change their person, status, priority or teams, or to delete them. If your plan lets a task have several people, **Add a Person** adds someone and keeps the people who are there already. **Edit All Fields** opens a panel for the other fields too, such as the due date and tags. A status can belong to one project, so pick tasks of one project to change it
 - Seeing what is late. A red **Late** mark stands before the title of an open task whose due date has passed
 - Looking back. **Recently Completed** in My Work is a full list, so you can sort it, edit it and tick tasks in it
 
@@ -150,6 +226,8 @@ My Work is your personal task hub. Click **My Work** in the Tasks sidebar to ope
 ![My Work in the Tasks sidebar, opening the task list filtered to your tasks](../images/dashboard/tasks-and-projects-my-work.png)
 
 The **Tasks** **Overview** page also has a **My Work** card with your next tasks, plus **Upcoming Deadlines** and **Recent Projects**. It is your **Tasks Overview** dashboard: change its widgets, or use another dashboard instead. See [Dashboards and Reports](dashboards-and-reports.md#choose-the-helpdesk-tasks-and-marketing-overviews).
+
+You can add two widgets for the whole workspace. **Overdue Tasks** lists the open tasks whose due date has passed. **Due This Week** lists the open tasks due from today to Sunday. A task with several people counts once. Both use the workspace's time zone, and leave out projects you may not open.
 
 When a group holds many tasks, the list shows the first ones and says how many there are. Press **Load More** under the group to see the next ones. The number beside a group's name, the filters and the sort order always count every task.
 
@@ -215,11 +293,28 @@ Priority tells your team how urgent a task is. There are four levels:
 
 ### Assigning tasks
 
-You can assign a task to any team member in your workspace. The assignee is the person responsible for completing the task. Assigned tasks appear in that person's My Work view.
+You can assign a task to any member of your workspace. It then appears in that person's My Work view, and they get a notice.
 
-To assign a task, open it and select a team member from the assignee field. You can change the assignee at any time.
+To assign a task, open it and choose a person under **Assigned To**. You can change this at any time.
+
+**Several people on one task.** On the Growth and Pro plans of Tasks, you can choose more than one person. The task appears in the My Work view of each of them. In a list or on the board you see up to three pictures, and a number for the rest. If you move to a smaller plan, the people who are on a task already stay.
 
 ![A task open with the Assigned To field, status, priority and due date in the side panel](../images/dashboard/tasks-and-projects-task-detail.png)
+
+### Add files to a task
+
+Keep the pictures, documents and other files of a job on its task. Every paid plan of Tasks has this.
+
+1. Open the task.
+2. Click **+ Add Files** and choose one or more files. You can also drag them onto the page.
+
+To add files to a comment, click **Attach Files** below the comment box, then post the comment.
+
+A file can be up to 100 MB, and it counts toward your storage. Everyone who can open the task can open its files. WebNesting checks each new file for viruses, and locks a file when it finds one.
+
+To remove a file, click the **×** on it, then **Remove File**. It goes away for everyone. You can remove the files of a comment if you wrote the comment, or if you may delete the task.
+
+If you move to the Free plan, the files you have stay. You can open and remove them, but not add new ones.
 
 ### Linking a task to a contact
 
@@ -243,9 +338,11 @@ Sometimes you can open a task but not the project it is in. The task then shows 
 
 ### Dates
 
-On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished. On the day a task is due, the person it is assigned to gets a line in the bell in the morning. Late tasks share one line each morning, such as "10 tasks are late". Click it to see the list of your late tasks.
+On a task you set one date, its **Due Date**: when the task needs to be finished. It is optional. You can set or change it any time in the task's details sidebar. It shows **Overdue** once it has passed on a task that isn't finished. On the day a task is due, each person it is assigned to gets a line in the bell in the morning. Late tasks share one line each morning, such as "10 tasks are late". Click it to see the list of your late tasks.
 
 A task with a due date shows in the Calendar view and the Timeline view.
+
+To come back to a task later, open it and click **Remind Me Later**. The bell reminds you at the time you pick. See [Get a notice again later](activity-logs.md#get-a-notice-again-later).
 
 The task page has no field for a start date. Only an [AI tool you connect](connecting-ai-tools.md) or a script that uses the API can give a task a start date.
 
@@ -331,7 +428,7 @@ Milestones belong to one project. To add a milestone:
 
 To mark a milestone as reached, click the diamond next to its name; it turns into a check mark and the name is crossed out. Click it again to reopen it. Open the **⋮** menu at the end of a milestone's row and choose **Edit** or **Delete** to change or remove it. While you edit, **Save** keeps the change, and **Cancel** or the Esc key drops it. A milestone whose date has passed while it's still open shows its date in red.
 
-Milestones appear on the Timeline view as markers, making it easy to see how your tasks relate to upcoming deadlines.
+Milestones appear on the Timeline view as markers, making it easy to see how your tasks relate to upcoming deadlines. On Growth and Pro, each milestone is also a dot on the [hill chart](#hill-chart).
 
 > **Tip:** Use milestones to break a long project into phases. They give your team clear targets to work toward and make progress easier to measure.
 
@@ -424,7 +521,7 @@ Open **Capacity** under **Reports** in the Tasks sidebar to see how many hours e
 - **Free, Full or over**: each week says how many hours are left, or how many are too many. An overfull week is red.
 - **No estimate or due date**: a task without one of them has no place in a week. The list says how many such tasks each person has.
 
-A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates.
+A week adds the hours the person logged to the hours still planned. Planned hours come from the estimate of each open task assigned to the person, minus the time already logged on it. If a task has several people, its planned hours are split equally between them. They count in the week of the due date, and overdue work counts in this week. If a task also has a start date, WebNesting spreads its hours over the working days between the two dates.
 
 A Helpdesk ticket that the person logged time on has its own row in that week. Click its name to open it.
 
@@ -439,7 +536,7 @@ Both count as booked, so nobody looks more free than they are.
 
 1. Click a person's name to see their tasks, week by week.
 2. Drag a task by its grip (**⋮⋮**) to another week. Or open its **⋮** menu and pick a week under **Move to**.
-3. To hand a task over, open its **⋮** menu and pick a person under **Give to**. A week or person where the task does not fit is red, but you can still pick it.
+3. To hand a task over, open its **⋮** menu and pick a person under **Give to**. A week or person where the task does not fit is red, but you can still pick it. If the task has more people, they stay on it.
 
 The hours change right away. Click **Undo** in the notice to take the last change back. A move changes the due date of the task and keeps its day of the week, but never picks a day that is over. If the task has a start date, that moves too. Milestones and linked tasks keep their dates.
 
@@ -483,7 +580,7 @@ Each task also has an activity log that automatically records every change made 
 
 If you have a project structure you want to reuse (for example, a recurring client onboarding process or a monthly reporting workflow) you can clone an existing project.
 
-When you clone a project, a new project is created with the same setup: its description, color, and default view, its statuses, its milestones, and its own custom fields. Tasks are not copied, so the new project starts empty and ready for the new round of work.
+When you clone a project, a new project is created with the same setup: its description, color, and default view, its statuses, its milestones, its own custom fields, and its tools in the same order. Tasks, updates, check-ins and files are not copied, so the new project starts empty and ready for the new round of work.
 
 To clone a project:
 
@@ -491,6 +588,19 @@ To clone a project:
 2. Open the **⋮** menu in the corner of the project's card and choose **Clone**.
 3. Give the new project a name.
 4. Click **Clone**.
+
+## See all projects on one timeline
+
+The timeline of all projects shows one bar for each project, from its first to its last dated task. Diamonds are milestones. The projects are grouped by portfolio, and projects in no portfolio come last. It comes with the Growth and Pro plans of Tasks.
+
+1. Click **Tasks** in your workspace sidebar, then **All Projects**.
+2. Click **Timeline**. Click **Cards** to go back.
+
+On a portfolio's page, **Timeline** shows only the projects of that portfolio.
+
+A project whose tasks have no dates says **No dates**. A date many years away does not fit. Its bar stops at the edge with an arrow, and a line above the timeline names it. Archived projects show only when you pick them in the status filter. You see only the projects you may open.
+
+---
 
 ## Portfolios
 
@@ -518,7 +628,15 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 
 ## Tasks that repeat, and rules
 
-A rule can make the same task every day, on the days of the week you choose, or once a month. Other rules assign a new task, change its status or add subtasks for you. You find them in the settings of Tasks under **Automations**, and on the **Automations** page of your workspace. See [Automations](automations.md).
+**Make a task repeat.** Open the task and choose a time under **Repeat**: every day, every week on the days you choose, every month, every year, or some days after it is done. Choose **Never** to stop.
+
+The next copy comes early on that day, in your workspace's time zone. It comes also when the earlier task is still open. If you choose **After It Is Done**, it comes that many days after you finish the task.
+
+The copy keeps the title, description, people, tags, custom fields and subtasks, and its dates move along. A custom field that must be different on each task starts empty. Comments, files and logged time stay on the earlier task. Your clients do not see the copy until you show it to them.
+
+A repeat stops while the task is in the Trash, or while its project is archived or completed. When you delete a task that repeats, the window tells you that it will not repeat any more. Bring the task back from the Trash, and its repeat goes on. The tasks that WebNesting made for a [website launch](plan-a-website-launch.md) can't repeat. A task that repeats has a repeat icon in every view. A subtask repeats together with its main task. You can set this on the Growth and Pro plans of Tasks.
+
+**Make a rule.** A rule can also make a new task every day, on the days of the week you choose, or once a month. Other rules assign a new task, change its status or add subtasks for you. You find them in the settings of Tasks under **Automations**, and on the **Automations** page of your workspace. See [Automations](automations.md).
 
 ---
 
@@ -539,5 +657,7 @@ A rule can make the same task every day, on the days of the week you choose, or 
 
 - **[Workspace products](workspace-products.md)**: Learn how to enable Tasks and other workspace products, and understand pricing.
 - **[Automations](automations.md)**: Make rules for your tasks, and tasks that repeat.
+- **[Share a project with clients](client-portal.md)**: Let people outside your team follow a project on your website.
+- **[Plan a website's launch](plan-a-website-launch.md)**: Get a project with the things to do before and after your website goes live.
 - **[Team and permissions](team-and-permissions.md)**: Set up your team and control who can access and manage tasks.
 - **[Activity logs](activity-logs.md)**: See how task activity appears in your workspace activity log.

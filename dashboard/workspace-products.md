@@ -137,6 +137,8 @@ Helpdesk and Marketing offer a free trial. Open the product's row in **Settings*
 
 If a plan ends or goes unpaid, the product turns off. We keep its data for 30 days, then we delete it. It turns back on when you pay the unpaid invoice, or when you pick a plan again. Tasks moves to its Free plan and keeps its data. See [If a renewal payment fails](../account/usage-and-billing.md#if-a-renewal-payment-fails).
 
+If we can't turn on a product you paid for, we end its plan, give your money back and send you an email. You don't have to do anything.
+
 Your first plan, or a change, is charged for the days left in the month. Every plan renews on the 1st. A bigger plan starts at once. A smaller plan starts when the time you already paid for ends, normally the next 1st.
 
 An open product row shows the day your plan renews. If its price is going up, the row also shows the new price and the date of your first bill at it, at least 30 days after we tell you. See [If a price goes up](../account/usage-and-billing.md#when-you-pay).

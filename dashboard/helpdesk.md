@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 3:44pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
@@ -153,7 +153,7 @@ To assign a ticket, open it and use the **Assigned To** and **Teams** fields in 
 
 If you move to a plan without teams, the teams already on your tickets stay there. You can take a team off a ticket, or off many ticked tickets at once, but not add a new one.
 
-A teammate who is away has a yellow dot on their picture, in tickets, in tasks and in their lists. When you open a ticket of theirs, a yellow bar at the top says until which day they are away and who covers for them. Under **Assigned To** you can assign the ticket to that person with one click. Tasks have the same link there, but no bar. You set your own time away in your account menu, under **Set Out of Office**.
+A teammate who is away has a yellow dot on their picture, in tickets, in tasks and in their lists. When you open a ticket of theirs, a yellow bar at the top says until which day they are away and who covers for them. Under **Assigned To** you can assign the ticket to that person with one click. Tasks have the same link there, but no bar. You set your own time away in your account menu, under **Set Out of Office**. You can also set your first day away and a short note. See [When you are away](../account/notification-settings.md#when-you-are-away).
 
 ### Tags
 
@@ -166,6 +166,8 @@ Tags make it easy to spot patterns. Add the **Tags** column to the ticket list t
 ### Watchers
 
 If you want to follow a ticket without being assigned to it, you can add yourself as a watcher with the **Watch** button on the ticket. It then reads **Watching**, and the ticket is listed under **Watching** in the Helpdesk menu. Watchers receive updates when the ticket changes: new comments, status changes, or reassignments, so they can stay informed without being responsible for resolving the ticket.
+
+To come back to a ticket later, click **Remind Me Later** beside **Watch** and pick a time. The bell then reminds you, and only you. See [Get a notice again later](activity-logs.md#get-a-notice-again-later).
 
 ### Seeing who else has a ticket open
 
@@ -456,6 +458,8 @@ Canned responses are pre-written replies you can save and reuse when responding 
 6. Click **Save Response**.
 
 The list shows each response with the start of its text, its category, its shortcut and how many times it was used.
+
+If your workspace lets members see only their own teams, you see, change and delete only the responses for everyone and for your teams.
 
 ### Changing or sharing a canned response
 

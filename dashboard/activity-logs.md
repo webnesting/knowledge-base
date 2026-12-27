@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-27 11:05am
+**Last verified:** 2026-12-27 3:44pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change, whether it is editing a page, updating settings, or managing team members, it is recorded in the activity log.
 
@@ -166,11 +166,20 @@ While you edit a site in the builder, a pop-up shows only for activity on that s
 2. Click the **Notifications** card.
 3. Turn each kind of notice on or off. Your choice is saved at once.
 
-The choices are only yours and count in every workspace. They do not change your emails. Two kinds are off until you turn them on: **A new ticket has nobody assigned** and **A new task has nobody assigned**.
+The choices are only yours and count in every workspace. You choose the emails there too: see [Notification settings](../account/notification-settings.md). Two kinds are off until you turn them on: **A new ticket has nobody assigned** and **A new task has nobody assigned**.
 
 You only get notices that fit your role. If your role changes, or somebody stops sharing an item with you, the notices about it go away.
 
 A notice opens the page it is about. If your role cannot open that page, the notice opens the closest page that you can open. If there is no such page, the notice is only text, and a click marks it as read. To do something about it, ask your workspace owner.
+
+### Get a notice again later
+
+1. Open the bell and click **Remind Me Later** on a notice.
+2. Choose **Later Today** (in 3 hours), **Tomorrow**, **Next Week** or **Pick a Date**.
+
+The notice leaves the bell and comes back as new at that time. Tomorrow, next week and a date come at 8:00 in the morning, in your time zone. Late in the evening, **Later Today** is not in the list.
+
+A task and a ticket have the same button. If you ask again for the same task or ticket, the new time replaces the old one.
 
 ### Desktop notifications
 

@@ -76,12 +76,12 @@ Open your website in the builder and add two blocks:
 
 ## When a member changes to another tier
 
-- **A tier that costs more than they pay now:** the member pays the difference for the time that is left, right away. If they have a credit, it is used first. WebNesting takes its 1% of that payment too.
+- **A tier that costs more than they pay now:** the member pays the difference for the time that is left, right away. The next payment day stays the same. WebNesting takes its 1% of that payment too.
 - **The payment does not go through:** the member keeps the tier they had and pays nothing.
-- **A tier that costs less than they pay now:** what is left counts toward the next bill.
-- **From monthly to yearly:** the member pays for the new year right away, less the rest of the month.
+- **A tier that costs less than they pay now:** the member keeps their tier until the next payment day. From then on they have the new tier and pay the lower price. No money is paid back.
+- **From monthly to yearly:** a new year starts today. The member pays for it right away, less the rest of the month.
 
-The 1% can be lower from monthly to yearly, and when a member pays by bank debit.
+Before the member says yes, the page names the amount for today and the next payment.
 
 A member can only change to a tier in the same currency that is paid monthly or yearly.
 
@@ -94,7 +94,8 @@ Open **Memberships** > **Members**. Filter the list by contact, tier or status.
 | Status | What it means |
 |---|---|
 | **Active** | The member can open the pages of their tier |
-| **Payment overdue** | The last payment did not go through. The pages stay closed until it does |
+| **Payment overdue** | The last payment did not go through. The pages stay open for 7 days, while we try the card again |
+| **Not paid** | The 7 days are over. The pages are closed until the member pays |
 | **Paused** | The payments are on hold, and the pages are closed |
 | **Canceled** | The membership ended, or it ends on the date under **Paid until** |
 | **Waiting for payment** | They started to pay and did not finish. They have no access |
@@ -115,13 +116,13 @@ You cannot edit a paid membership by hand, because it follows the payment.
 
 The member keeps the tier until the last day they paid for, and pays nothing after that. If their last payment did not go through, access ends right away. A cancel gives no money back.
 
-**The member gets an email** that says you stopped their payment. They get no email when they cancel in **My Membership** themselves.
+**The member gets an email** that says you stopped their payment. When they cancel in **My Membership** themselves, they get an email that says so. Until the last paid day, they can select **Keep my membership** there to take it back, unless you deleted the tier.
 
 **If the payment does not stop,** the window says so and the membership stays as it is. Wait a few minutes and try again. If it says that the payment account is not connected, connect that account again first.
 
 The **Payments** page in your site menu lists these payments too, with the name of the member and the tier. So does the window that opens when you delete a website with running payments.
 
-**Change Tier** in the same notice moves the member to another tier. The member is charged as described above.
+**Change Tier** in the same notice shows what a move to another tier costs. You can move a member to a tier that costs less. When a member would pay something today, or more than their next payment, they must agree to it themselves on **My Membership**. So you cannot undo a cheaper tier that the member chose. You can take back a cheaper change that you made yourself, while it waits and the old tier still has the same price.
 
 **Before you erase a member for good,** cancel their paid membership first. [Erase for Good](contacts-management.md#erasing-a-contact-for-good) does not stop the payment, and the person can no longer sign in to cancel it. The window says how many payments still run.
 

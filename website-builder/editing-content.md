@@ -1,6 +1,6 @@
 # Editing content
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 1:10pm
 
 Once you have added components to your page, the next step is to fill them with your own content. This guide covers how to edit text, images, buttons, and every other type of content in the builder.
 
@@ -461,7 +461,7 @@ To put a video between two paragraphs of a text block, select **Insert video** i
 
 For a video on YouTube or Vimeo, type the address of its page in the same window and give it a **Title**. Your text then shows the player of YouTube or Vimeo. That service can set its own cookies on your visitors, so the video follows your [cookie banner](../dashboard/site-settings.md#videos-from-other-websites). Where the banner asks first, the video waits for the visitor's yes. While the banner is off, the video plays at once.
 
-If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. A video in that code follows your cookie banner in the same way. In the editor, videos always show, so you can see your page as it is after a yes.
+If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. A video in that code follows your cookie banner in the same way. So does a [map, a music player or a calendar](../dashboard/site-settings.md#maps-music-players-and-calendars-from-other-websites). In the editor, they always show, so you can see your page as it is after a yes.
 
 ### Adding maps
 
@@ -513,6 +513,7 @@ Code in an HTML component runs for every visitor to your site, so only team memb
 - If you can change the code, the link "Manage who has it in Permissions" under **?** opens the page where you choose who else has the permission.
 - When you copy and paste an HTML component, or duplicate it, the copy gets the code only if you have the permission. Otherwise the copy is empty, and a message says so.
 - Changing another block into an HTML component starts it empty.
+- With [content approval](../content-modules/content-approval.md#code-in-html-components-waits-too) on, code that a team member adds or changes waits until a site admin approves it. The rest of the page goes live as usual.
 
 #### Earlier versions of the code
 

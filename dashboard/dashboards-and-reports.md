@@ -1,6 +1,6 @@
 # Dashboards
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 4:01pm
 
 A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace.
 
@@ -57,6 +57,8 @@ A template is a dashboard with its widgets already chosen. The templates are **W
 - Your dashboard is a copy. You can change it freely, and a later change to the template never touches it.
 - Your own home dashboard, **Workspace Overview**, starts from the **Workspace overview** template. Once made, a template never changes it.
 - The templates are only in the **+ New Dashboard** window.
+
+**Projects and time** starts with **Tasks Overview**, **Overdue Tasks** and **Due This Week**. To put the last two on a dashboard you already have, click **+ Add Widget** and pick **Tasks**.
 
 ## Share a dashboard
 

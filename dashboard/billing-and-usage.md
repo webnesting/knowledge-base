@@ -1,6 +1,6 @@
 # Billing and usage
 
-**Last verified:** 2026-12-24 9:01am
+**Last verified:** 2026-12-27 3:07pm
 
 WebNesting bills with plans and prepaid credits. You pick a plan for each part of WebNesting you use and pay for it on the 1st of the month. If you use more than a plan includes, prepaid credits pay for the extra. This page explains the details: what is included, what happens at a limit, and how to see and pay your bills. For the plan prices, how credits work and how a failed payment is handled, see [Usage and billing](../account/usage-and-billing.md).
 
@@ -104,6 +104,7 @@ Each paid Websites plan includes module slots: 2 on Starter, 5 on Growth, 10 on 
 | Module | Slots it takes | What it does |
 |--------|----------------|--------------|
 | Blog (the Articles module) | 1 | Adds a blog/news section to your site |
+| Bookings | 2 | Lets visitors book a time on your site |
 | Events | 1 | Adds event listings with dates and details |
 | Forms | 1 | Build custom forms for contact, surveys, and registrations |
 | Store | 4 | Adds an online store with products and orders |
