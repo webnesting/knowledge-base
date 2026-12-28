@@ -1,6 +1,6 @@
 # Build a form
 
-**Last verified:** 2026-12-28 12:35am
+**Last verified:** 2026-12-28 6:20am
 
 You build a form right on the form itself. Click the part you want to change, and type. The form looks as your visitors see it, in your site's own fonts and colors.
 
@@ -142,7 +142,7 @@ Every answer is saved under **Submissions**. The **Automations** tab holds what 
 
 Leave **Subject** empty to use the subject that shows in gray. **Insert Field** puts an answer in it, such as the person's name.
 
-**More than the switches can do.** Your form builds one automation from the switches. Click **Open in Builder** below them to add a step, such as a wait or a second email. After that, the tab shows **You changed this automation in the builder**, and you change it there.
+**More than the switches can do.** Your form builds one automation from the switches. Click **Open in Builder** below them to add a step, such as a wait or a second email. After that, the tab shows **This automation does more than these inputs can show**, and you change it there. An older form can show this too, when it already did more than the switches can show.
 
 **Other automations.** The list at the bottom shows every automation that starts with this form. Click **+ Add Automation** to make another one.
 

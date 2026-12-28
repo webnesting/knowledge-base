@@ -1,6 +1,6 @@
 # Automations
 
-**Last verified:** 2026-12-28 5:32am
+**Last verified:** 2026-12-28 6:20am
 
 An automation does work for you each time something happens. For example, it answers a new form, makes a ticket for your team, waits two days and sends a follow-up email. You build it once from components, and it runs by itself.
 
@@ -99,7 +99,7 @@ The menu at the end of a row has **Edit**, **Turn On** or **Pause**, **Duplicate
 | **Automation Stats** | How many automations are active, and how many runs are in progress, completed and stopped |
 | **Runs** | How many started and completed each day |
 | **How Far People Get** | Each step, with the number of people who reached it |
-| **Needs Attention** | What stopped or waits, at which step, and why |
+| **Needs Attention** | What stopped or waits, and why. It names the step when all of these people stand at the same one |
 | **What They Did** | Emails sent, tickets and tasks made, tags added and more |
 | **Automations** | A short list with the status of each |
 
@@ -116,7 +116,7 @@ Click **Needs Attention** in the menu. Each automation there says what is wrong:
 - **It is paused with people in it.** They wait until you turn it on again.
 - **It would start itself again and again.** The start was stopped, so nothing runs in a circle. Change what starts it, or what it does.
 - **A product that it uses is off.** Turn the product on again, or remove its triggers and steps.
-- **No trigger is on.** Nobody new can start. Open the automation, set a trigger and turn it on. The people who are already in it go on. If a trigger says that it lost its old setting, choose what it needs. If it may start for everyone, clear its name.
+- **No trigger is on.** Nobody new can start. Open the automation, set a trigger and turn it on. The people who are already in it go on. Only an active automation shows this here. For one that is paused or a draft, the builder says it. If a trigger says that it lost its old setting, choose what it needs. If it may start for everyone, clear its name.
 
 ---
 
