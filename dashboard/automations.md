@@ -1,6 +1,6 @@
 # Automations
 
-**Last verified:** 2026-12-28 12:21am
+**Last verified:** 2026-12-28 5:32am
 
 An automation does work for you each time something happens. For example, it answers a new form, makes a ticket for your team, waits two days and sends a follow-up email. You build it once from components, and it runs by itself.
 
@@ -116,6 +116,7 @@ Click **Needs Attention** in the menu. Each automation there says what is wrong:
 - **It is paused with people in it.** They wait until you turn it on again.
 - **It would start itself again and again.** The start was stopped, so nothing runs in a circle. Change what starts it, or what it does.
 - **A product that it uses is off.** Turn the product on again, or remove its triggers and steps.
+- **No trigger is on.** Nobody new can start. Open the automation, set a trigger and turn it on. The people who are already in it go on. If a trigger says that it lost its old setting, choose what it needs. If it may start for everyone, clear its name.
 
 ---
 
