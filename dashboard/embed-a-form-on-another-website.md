@@ -1,6 +1,6 @@
 # Put a form on another website
 
-**Last verified:** 2026-12-22 6:13pm
+**Last verified:** 2026-12-27 11:37pm
 
 You can show a form from your WebNesting site on any other website, such as your blog or a partner's page. The form keeps your site's look. Every answer arrives on the form's **Submissions** tab, the same as an answer sent on your own site.
 
@@ -20,7 +20,7 @@ You can show a form from your WebNesting site on any other website, such as your
    - **Inline** puts the form in the page.
    - **Popup** adds a button that opens the form over the page.
    - **Slide-In** adds a button that opens the form from the side of the page.
-6. For **Popup** or **Slide-In**, check the words for the button in **Button Text**. The box starts with the form's own **Opening Button Text**. You can type other words.
+6. For **Popup** or **Slide-In**, check the words for the button in **Button Text**. The box starts with the words of the form's own opening button. You can type other words. The button on the other website takes only the words, not the look.
 7. If your site has more than one language, choose the language of the form in **Form Language**. The codes and the direct link below then show your translated text.
 8. Choose a code and click its **Copy** button. The code marked **Recommended** suits most websites.
    - For **Inline**, **HTML Embed (iframe)** works on any website. **JavaScript Embed** makes the form grow to fit, so it has no scroll bar of its own. Use it when the other website lets you add a script.

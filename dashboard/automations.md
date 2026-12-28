@@ -1,129 +1,179 @@
-# Automations: rules for tickets and tasks
+# Automations
 
-**Last verified:** 2026-12-27 4:01pm
+**Last verified:** 2026-12-28 12:21am
 
-A rule does the same small job for you each time something happens. For example, it gives every urgent ticket to the right person, or makes the same task each Monday.
-
----
-
-## What a rule is
-
-A rule reads like one sentence with three parts:
-
-1. **When**: what starts the rule, such as "A ticket is created".
-2. **If**: what must be true. This part is optional. With no condition, the rule runs each time.
-3. **Then**: what the rule does, such as "Assign to a person".
-
-A rule works on tickets or on tasks. To send emails to your contacts over days or weeks, use the **Contacts** tab of the same page. See [Automations for contacts](marketing-automation.md).
-
-**Which plan has rules.** Rules for tickets come with Helpdesk Growth and Pro. Rules for tasks and tasks that repeat come with Tasks Growth and Pro. On a smaller plan you can add each one alone. See [What each plan includes](../account/usage-and-billing.md#what-each-plan-includes).
+An automation does work for you each time something happens. For example, it answers a new form, makes a ticket for your team, waits two days and sends a follow-up email. You build it once from components, and it runs by itself.
 
 ---
 
-## Where to find your rules
+## Where to find your automations
 
-- **All rules:** open **Automations** in the **Settings** group of your workspace menu. The page has two tabs: **Tickets and Tasks** and **Contacts**. You see the tabs when you may open both.
-- **Rules for tickets only:** open **Settings** in the Helpdesk menu, then the **Automations** tab.
-- **Rules for tasks only:** open the settings of Tasks and find **Automations**.
+Click **Automations** (the lightning icon) in the left rail. The menu next to it has:
 
-A rule is the same rule in each of these places.
+- **Overview**: a dashboard with the numbers of your automations.
+- **All**, **Active** and **Paused**: the list, all of it or a part.
+- **Needs Attention**: automations with something for you to do. The number next to it says how many.
+- **My Views**: the filters that you saved. This part shows once you save a view.
+
+You see an automation only when you may open each product that it uses. See [Who can see and change automations](#who-can-see-and-change-automations).
 
 ---
 
-## Make your first rule
+## Make an automation
 
-1. Open **Automations**.
-2. Start with a ready-made rule, or click **New Rule** to begin with an empty one.
-3. Choose what the rule is for: tickets or tasks. You cannot change this later.
-4. Give the rule a **Name**.
-5. Under **When**, choose what starts it.
-6. Under **If**, click **+ Add Condition** if the rule must not run each time. All conditions must be true.
-7. Under **Then**, choose an action. You can add up to 10. The rule does them in order.
-8. Click **Save as Draft** to go on later, or **Save and Turn On** to start it now.
+1. Click **+ New Automation**. The builder opens.
+2. Add a **trigger**: what starts it, such as **Form Submitted**. An automation can have more than one trigger. Any one of them starts it.
+3. Add **steps**: what it does, such as **Create Ticket** or **Send Email**.
+4. Join them. Drag from the point at the end of one component to the point at the start of the next.
+5. Click a component to open its settings.
+6. Give the automation a name, and click **Save**. It is a draft and does nothing yet.
+7. Turn it on when it is ready. If something is missing, **Checks** says what and where.
 
-A draft does nothing until you turn it on.
+The panels on the right of the builder are **Automation** (name and rules for the whole automation), **Add**, **Settings**, **People** and **Checks**.
 
-### The ready-made rules
+### What you can add
 
-| Rule | What it does |
+| Kind | What it is |
 |---|---|
-| **Auto-Assign Urgent Tickets** | Gives each new urgent ticket to you. Choose another person if you like. |
-| **Close Resolved Tickets After 3 Days** | Closes a ticket that has been resolved for 3 days. |
-| **Notify Me on VIP Tickets** | Tells you when a ticket gets your "VIP" tag. If you have no such tag, it looks for the word VIP in the title of a new ticket. |
+| **Triggers** | What starts the automation: a form answer, a new contact, a ticket, a finished task, a booking, a paid order and more |
+| **Steps** | What it does: send an email, change a contact, make or update a ticket or a task, wait, tell a team member, send a webhook |
+| **Logic** | How it decides: **If** goes on at **True** or **False**. Small components such as **Get a Field**, **Greater Than** and **Contains** give it the answer |
+
+You see the triggers and steps of the products that are on in your workspace.
+
+### Use what an earlier step made
+
+A step hands on what it made. After **Create Ticket**, a later step can use the number, the subject or the person of that ticket. Click **Insert Field** in a text, and pick the field. The list is grouped by the step that each field comes from.
+
+**Update Ticket** and **Update Task** change only the fields that you set. A field that you leave alone says **No change**.
+
+### Start only when one thing changes
+
+**Ticket Updated** starts at every change of a ticket. To start only at some changes, pick them in **What Changed**, for example **Priority**. To look at one inbox only, put an **If** after the trigger and compare the ticket's **Inbox**.
+
+### Turn off one step
+
+A step has three states:
+
+- **On**: it does its work.
+- **Pass Through**: people go on, and the step does nothing.
+- **Disabled**: the path ends there.
+
+### When a step fails
+
+A step that fails is tried three times. After that, the person goes on at the output **If It Fails**, and only there. If nothing is joined to that output, the person stops at the step. The automation then stands under **Needs Attention**, and you get a message.
 
 ---
 
-## Test a rule before you turn it on
+## Rules for the whole automation
 
-Click **Test Rule** at the bottom of the rule. You see which of your newest records the rule fits, and what it would do with them. Nothing is changed or sent.
+These are in the **Automation** panel of the builder.
 
-A test does not check waiting times. It also acts as if each change you ask for just happened.
+- **Can Start Again**: how often it may start for the same person. **The trigger decides** is the usual choice. A form or an order starts it every time. A new contact starts it one time.
+- **Stop Early When**: what ends it for a person, wherever they are. For example, no more reminders after **Order Paid**.
+- **Send Only at Set Hours**: the days and hours for emails, in the time zone of your workspace. An email outside them waits. All other steps run right away.
+
+A person is never in the same automation two times at once.
 
 ---
 
-## Rules that wait or repeat
+## Find an automation in the list
 
-Check **Advanced: Wait for a Time or Repeat** to see more choices under **When**.
+**All** opens the page **All Automations**. Each row shows what starts it, the products it uses, its status, how many are in it now, how many finished or stopped, and its last run.
 
-| When | What it means |
+- Click **Filters** to search by name, trigger or step, or to filter by **Trigger**, **Step**, **Product**, **Status**, **Created** or **Needs Attention**.
+- **Group by** puts the rows in groups, by the product that starts them or by status.
+- Click the name of a column to sort by it.
+- To keep your filters, save them as a view. The view then stands in the menu under **My Views**.
+
+The menu at the end of a row has **Edit**, **Turn On** or **Pause**, **Duplicate** and **Delete**. When people are partway through or stopped at a step, **Turn On** first says what happens to them, and you choose what to do with those who stopped. A copy is a draft with nobody in it. **Delete** removes the automation and its list of runs. What it already did stays.
+
+---
+
+## See how your automations do
+
+**Overview** is a dashboard. Pick **All Automations** at the top, or one automation. Each widget follows your choice.
+
+| Widget | What it shows |
 |---|---|
-| **An SLA target is about to be missed** | Runs one time for each target, up to 3 days before it is missed. |
-| **Nobody has worked on a ticket for a while** | Counts from the last message, or the last change by a person. |
-| **A ticket has been resolved for a while** | Counts from the moment the ticket was resolved. |
-| **On a schedule** (tasks) | Makes a new task every day, on the days of the week you choose, or once a month. |
+| **Automation Stats** | How many automations are active, and how many runs are in progress, completed and stopped |
+| **Runs** | How many started and completed each day |
+| **How Far People Get** | Each step, with the number of people who reached it |
+| **Needs Attention** | What stopped or waits, at which step, and why |
+| **What They Did** | Emails sent, tickets and tasks made, tags added and more |
+| **Automations** | A short list with the status of each |
 
-**When you turn on a rule that waits,** it leaves alone the tickets whose time was already up. So a new rule never closes or answers all your old tickets at once.
+You can add, move and remove widgets as on any dashboard, and put these widgets on your other dashboards. See [Dashboards](dashboards-and-reports.md).
 
-**A rule on a schedule** runs early in the day, in your workspace's time zone. If you choose day 31, a shorter month runs on its last day. If the rule could not run for some days, you get only the task of the latest day, not one for each day.
+---
 
-**To repeat one task that you already have,** use **Repeat** on the task. It does not show in this list. See [Tasks that repeat](tasks-and-projects.md#tasks-that-repeat-and-rules).
+## When an automation needs you
+
+Click **Needs Attention** in the menu. Each automation there says what is wrong:
+
+- **People stopped at a step.** Open the automation, repair the step, then choose **Try Again** or **Remove** for these people.
+- **People are on hold at a step.** Something is missing before an email can go out, such as your company address. They go on by themselves once it is there.
+- **It is paused with people in it.** They wait until you turn it on again.
+- **It would start itself again and again.** The start was stopped, so nothing runs in a circle. Change what starts it, or what it does.
+- **A product that it uses is off.** Turn the product on again, or remove its triggers and steps.
+
+---
+
+## See who is in an automation
+
+Open the automation, and then the panel **People**. It lists the people in it, with the step where each one is and when they go on.
+
+- Click a person to see the path they took, step by step.
+- **Try Again** runs the step again for a person who stopped there. If you removed that step, the person goes on at the next step, or finishes when there is none.
+- **Remove** takes a person out. What the automation already did for them stays.
+- To let one more person start, use an automation with the trigger **Added by Hand**. See [Start an automation by hand](marketing-automation.md#start-an-automation-by-hand).
+
+---
+
+## Change, pause or test an automation
+
+- **Change it:** open it, change it and click **Save**. The people in it go on with the new version at their next step. If you remove a step where people wait, the builder tells you before it saves. People who wait go on at the next step, or finish when there is none. People who stopped there stay stopped until you choose **Try Again** or **Remove**.
+- **Delete a step:** the steps before and after it are joined for you. A step with several ways in or out leaves a gap, so join the steps yourself. When steps after **If It Fails** lose their way in, the builder asks first. **Undo** brings the step and its lines back.
+- **Pause it:** nobody new comes in, and the people in it wait where they are.
+- **Test it:** open the panel **Checks**, and pick a record under **Test**. You see what the automation would do with it, step by step. Nothing is sent or changed.
+- **Go back to an earlier version:** open the panel **Automation**, click **Versions**, then **Bring Back**. The earlier version opens in the builder. It counts once you click **Save**. You can open an earlier version only when you may see everything that was in it.
+
+---
+
+## Automations for forms
+
+The **Automations** tab of a form has switches for the usual work: email your team, email the person, make a contact, make a ticket. The form builds one automation from its switches when you publish. It stands in your list like any other, and you can open it in the builder. See [What happens when somebody sends the form](../content-modules/forms.md#what-happens-when-somebody-sends-the-form).
 
 ---
 
 ## Emails to your customers
 
-A rule can answer a customer with one of your [canned responses](helpdesk.md#canned-responses). Such an answer is an automatic email, so it is not always sent:
-
-- A message from a machine, such as an out-of-office reply, gets no answer.
-- A customer whose **Helpdesk Automatic Emails** is **Off** gets no answer. See [Turning off automatic emails for one person](helpdesk.md#turning-off-automatic-emails-for-one-person).
-- Your workspace sends up to 100 automatic answers a day.
-
-The same goes for the "resolved" email when a rule closes a ticket. When a person on your team closes a ticket, nothing changes.
-
-An answer from a rule does not count as your first response. Your SLA target waits for a person.
+- **Send Email** is a marketing email. Only people who are subscribed get it. Everyone else goes on to the next step without it. A person who has not confirmed their subscription yet waits at this step for up to 14 days, and gets the email when they confirm. After a date or a left cart, they wait up to 2 days. See [Emails to your contacts](marketing-automation.md).
+- **Send Saved Reply** answers a ticket with one of your [canned responses](helpdesk.md#canned-responses). It is an automatic email, so it is not always sent:
+  - A message from a machine, such as an out-of-office reply, gets no answer.
+  - A customer whose **Helpdesk Automatic Emails** is **Off** gets no answer. See [Turning off automatic emails for one person](helpdesk.md#turning-off-automatic-emails-for-one-person).
+  - Your workspace sends up to 100 automatic answers a day.
+- The "resolved" email follows the same rules when an automation closes the ticket. When a person on your team closes it, nothing changes.
+- An automatic answer does not count as your first response. Your SLA target waits for a person.
 
 ---
 
-## See what a rule did
+## Who can see and change automations
 
-Open the rule and look at **Recent Runs**. Each line names the ticket or the task, and what each action did. If an action was not done, the line says why, for example "this person cannot work here anymore".
+Admins can do everything with automations. Members and Viewers can see them. To let other people change them, give their role more than **View** on the **Automations** row. They also need access to each product that the automation uses. An automation cannot do for a person what their role does not allow by hand:
 
----
+- Who may not write replies and notes in tickets cannot save a step that does.
+- Who can open only some of the tickets or tasks cannot use a ticket or task trigger, **Find Ticket** or **Find Task**. A step on a ticket or task that the same automation made is fine.
+- To add a content entry, a membership or a course place, they need the right to add it on that website.
+- Who may open neither **Contacts** nor **Marketing** cannot use the details of a contact. This holds for a field such as the customer's email address, for **Contact Matches**, and for a **Webhook** step that sends the contact.
 
-## Turn a rule off, or delete it
-
-Open the menu of the rule and click **Turn Off**. The rule stays and you can turn it on again. **Delete** removes the rule and its runs. What it already did stays.
-
-If you move to a plan without rules, your rules stop. You can still open them, turn them off and delete them.
-
----
-
-## Rules never start each other
-
-What a rule changes does not start another rule. This keeps two rules from working against each other without end. It does not start an automation for contacts either.
-
----
-
-## Who can see and change rules
-
-Admins can do everything with rules. Members and Viewers can see them. To let other people make rules, give their role more than **View** on the **Automations** row, and **Edit** on Helpdesk or Tasks. A rule that makes tasks also needs **Add** on Tasks. See [Setting permissions for a role](team-and-permissions.md#setting-permissions-for-a-role).
-
-A person sees only the rules of the products they can open.
+A person who may use only Marketing sees the automations that work with contacts and emails alone. See [Setting permissions for a role](team-and-permissions.md#setting-permissions-for-a-role).
 
 ---
 
 ## Where to go next
 
+- **[Emails to your contacts](marketing-automation.md)**: welcome series, consent and webhooks to other services.
 - **[Helpdesk](helpdesk.md)**: tickets, SLA policies and canned responses.
 - **[Tasks and projects](tasks-and-projects.md)**: projects, tasks and time.
-- **[Automations for contacts](marketing-automation.md)**: emails to your contacts, in steps.
+- **[Dashboards](dashboards-and-reports.md)**: widgets, templates and sharing.

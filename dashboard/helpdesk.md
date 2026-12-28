@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-27 6:41pm
+**Last verified:** 2026-12-28 12:21am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
@@ -453,7 +453,7 @@ Canned responses are pre-written replies you can save and reuse when responding 
 1. Go to the **Canned Responses** tab in the Helpdesk settings.
 2. Click **+ Add Response**.
 3. Under **The reply**, give it a **Name**. Only your team sees it.
-4. Write the response text in **Message**. To add a placeholder, click **Insert a Detail** and pick one, or type `{{` in the text. A placeholder fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." When you click outside the box, a placeholder shows an example, such as "Jane". Click **Without Data** to see its name in a small blue label instead, such as "First name". Click in the box to see the code again. The list of canned responses shows the same labels. If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language. A placeholder that doesn't exist, such as a misspelled one, is named when you save, so a customer never sees it.
+4. Write the response text in **Message**. To add a placeholder, click **Insert Field** and pick one, or type `{{` in the text. A placeholder fills itself in when you use the response: the customer's first name, last name, full name, or email; the ticket number or subject; or your own name. For example, "Hi {{first_name}}, thanks for reaching out about #{{ticket_number}}." When you click outside the box, a placeholder shows its name in a small blue label, such as "First name", and your own name shows as it is. Click in the box to see the code again. The list of canned responses shows the same labels. If we don't know the customer's name, `{{first_name}}` becomes "there" for a customer who reads English. In any other language the name is left out, so "Hallo {{first_name}}," becomes "Hallo,". We use the main language of the website whose form opened the ticket. For any other ticket, we use the workspace owner's language. A placeholder that doesn't exist, such as a misspelled one, is named when you save, so a customer never sees it.
 5. Under **Finding it**, you can add a **Shortcut**, a short keyword such as /thanks that helps you find the response in the Canned Responses menu. Each shortcut belongs to one response. You can also set a **Category**. Both are optional.
 6. Click **Save Response**.
 
@@ -510,20 +510,20 @@ Articles nest under other pages the way pages do. Use a parent page, such as a "
 
 ## Turning a form on your site into a ticket
 
-A form on your website (a contact form, a support request form, a "get a quote" form) can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket is titled after the form, lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
+A form on your website (a contact form, a support request form, a "get a quote" form) can open a Helpdesk ticket every time someone fills it in, instead of just sending you an email. The ticket's title is what the person typed as the subject, else the first line of their message, else their name. The ticket lists every answer the person gave, and follows the same SLA targets and business hours as a ticket that arrived any other way.
 
 This is set per form, and it is off until you switch it on. Turning it on for your contact form does not affect your newsletter signup.
 
-![The Routing tab of a form, with the Create a Helpdesk Ticket option ringed below Create a Contact](../images/dashboard/form-workspace-routing.png)
+![The Automations tab of a form, with the four switches on. Create a Ticket is the last one](../images/dashboard/form-automations-tab.png)
 
 1. In the site menu, open **Forms** and click **Forms**.
-2. Open the form you want (or click **+ New Form** and then **Create Draft**; the Routing tab only appears once a form has been created).
-3. Open the **Routing** tab.
-4. Switch on **Create a Helpdesk Ticket**.
+2. Open the form you want, or click **New Form**.
+3. Open the **Automations** tab.
+4. Switch on **Create a Ticket**. If you cannot, turn on Helpdesk in your workspace settings first.
 5. Two more options appear: **Assign to Team**, so the ticket lands with the right group, and **Priority**, which sets how urgently it starts. Leaving both alone sends it to your default queue at normal priority.
 6. Click **Publish Changes** (**Publish** on a form that is not live yet).
 
-Seeing **Assign to Team** and **Priority** after the save is your confirmation; those two only show while the switch is on.
+The switch counts from the moment you publish. The ticket is made by an automation that your form builds. You can open it in the builder to add more steps. See [What happens when somebody sends the form](../content-modules/forms.md#what-happens-when-somebody-sends-the-form).
 
 **The ticket shows its form.** In the ticket's sidebar, the form's name stands under **Channel**. Click it to open the form. Tickets that came in before December 2026 show the name without a link.
 
@@ -688,9 +688,9 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 | Email | When it's sent | Never sent |
 |---|---|---|
 | **Confirm we got their email** | A customer emails you and a new ticket opens | For tickets your team starts, for form submissions (the form's own confirmation handles those), or to automated senders such as no-reply addresses, bounce messages, and out-of-office replies |
-| **Tell them when their ticket is resolved** | A ticket is marked resolved | For conversations your team started. When a rule closes the ticket, it is also not sent if a machine wrote the last message |
+| **Tell them when their ticket is resolved** | A ticket is marked resolved | For conversations your team started. When an automation closes the ticket, it is also not sent if a machine wrote the last message |
 
-**Answers your rules send.** A rule can answer a customer with a canned response. That is an automatic email too. See [Automations](automations.md#emails-to-your-customers).
+**Answers your automations send.** An automation can answer a customer with a canned response. That is an automatic email too. You find your automations under **Automations** in the left rail. See [Automations](automations.md#emails-to-your-customers).
 
 **To your team:**
 

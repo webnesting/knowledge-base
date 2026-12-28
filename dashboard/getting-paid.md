@@ -1,6 +1,6 @@
 # Getting paid: connecting a payment provider
 
-**Last verified:** 2026-12-26 11:55am
+**Last verified:** 2026-12-27 9:30pm
 
 Take payments on your websites with your own account at a payment provider, such as Stripe or PayPal. The money goes to your account with the provider. WebNesting never holds it.
 
@@ -15,6 +15,7 @@ Take payments on your websites with your own account at a payment provider, such
 - **Pick the right provider.** Stripe takes one-time, monthly and yearly payments. All other providers take one-time payments only. To sell memberships or other monthly services, connect Stripe.
 - **You need permission.** To add or change a payment account, you need **Payment methods**. To see payments, refund them or stop them, you need **Payments**. An admin of your workspace sets both.
 - **You need access to every website of the company.** A change here changes how all of them take payments.
+- **Customers in the EU or the UK.** Buyers there have more rights, such as 14 days to change their mind. WebNesting does not do all of this for you yet. Check the rules before you sell there.
 
 ## What it costs
 

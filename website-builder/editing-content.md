@@ -461,7 +461,7 @@ To put a video between two paragraphs of a text block, select **Insert video** i
 
 For a video on YouTube or Vimeo, type the address of its page in the same window and give it a **Title**. Your text then shows the player of YouTube or Vimeo. That service can set its own cookies on your visitors, so the video follows your [cookie banner](../dashboard/site-settings.md#videos-from-other-websites). Where the banner asks first, the video waits for the visitor's yes. While the banner is off, the video plays at once.
 
-If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. A video in that code follows your cookie banner in the same way. So does a [map, a music player or a calendar](../dashboard/site-settings.md#maps-music-players-and-calendars-from-other-websites). In the editor, they always show, so you can see your page as it is after a yes.
+If a video must come from another service, add an **HTML** component and paste the embed code that service gives you. A video in that code follows your cookie banner in the same way. So does a [map, a music player or a calendar](../dashboard/site-settings.md#maps-music-players-calendars-posts-and-documents-from-other-websites). In the editor, they always show, so you can see your page as it is after a yes.
 
 ### Adding maps
 

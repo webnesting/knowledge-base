@@ -68,12 +68,12 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Tasks and projects](dashboard/tasks-and-projects.md) | Organize work with projects, tasks, views, time tracking, and team collaboration |
 | [Plan a website's launch](dashboard/plan-a-website-launch.md) | Get a project with the things to do before and after your website goes live |
 | [Share a project with clients](dashboard/client-portal.md) | Invite clients to a project, and choose what they see on your website |
-| [Automations](dashboard/automations.md) | Make rules that assign, answer, tag or close tickets and tasks for you, or make a task again each week |
+| [Automations](dashboard/automations.md) | Let WebNesting do work for you each time something happens, across contacts, forms, tickets, tasks and your store |
 | [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, a calendar of appointments and reminder emails |
 | [Memberships](dashboard/memberships.md) | Coming soon: sell or give away member tiers, lock pages to them, and manage your members |
 | [Payment providers](dashboard/getting-paid.md) | Coming soon: connect your Stripe, PayPal or Square account and take payments on your websites |
 | [Contacts management](dashboard/contacts-management.md) | Manage your audience database with lists, tags, companies, and custom fields |
-| [Automations for contacts](dashboard/marketing-automation.md) | Create automated workflows that send emails and update contacts when events happen |
+| [Emails to your contacts with automations](dashboard/marketing-automation.md) | Send a welcome series, follow up by email and keep lists and tags up to date |
 | [Custom fields of a website](dashboard/database-management.md) | Add your own fields to a website, make your own tables, and link them |
 | [Custom fields of your workspace](dashboard/workspace-data-tables.md) | Add your own fields to contacts, companies, tickets, projects and tasks, and make your own tables |
 

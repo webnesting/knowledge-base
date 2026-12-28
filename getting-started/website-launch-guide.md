@@ -1,6 +1,6 @@
 # How to launch a website
 
-**Last verified:** 2026-12-27 4:10pm
+**Last verified:** 2026-12-28 12:21am
 
 This guide takes you from the first idea to a website that has been live for a month. Read it from top to bottom once, then come back to the part you are working on. You don't need to do everything here. A small site for a hobby needs less than a shop.
 
@@ -64,7 +64,7 @@ A form that fails quietly loses people without telling you.
 
 Put your contact details where people look for them: in the footer of every page, and on the Contact page. Include your email address and phone number, and your address and opening hours if people can visit.
 
-Decide who answers each form, and how fast. Name one person for each form, and promise a reply time you can keep. In the form, open the **Notifications** tab to send that person an email for each new message.
+Decide who answers each form, and how fast. Name one person for each form, and promise a reply time you can keep. In the form, open the **Automations** tab and switch on **Email Your Team** to send that person an email for each new message.
 
 Say what happens after someone sends the form. "Thanks! We reply within one working day" is much better than a blank page. To write this message, select **After Sending** above the form. See [Type the button and the messages](../content-modules/forms.md#type-the-button-and-the-messages).
 
@@ -156,7 +156,7 @@ If you sell to people in the EU or the UK, more rules apply:
 - The price you show to a consumer must already include tax.
 - The EU also asks for a button on your site to withdraw from an order. WebNesting's store doesn't add that button, so check what you need before you sell there.
 
-If your site keeps more than the essentials in a visitor's browser, add a cookie policy. Say what you keep there, what each item does and how long it lasts. Name WebNesting's own visit count too. It uses no cookie, but it keeps a small entry in the browser until the visitor closes the tab.
+If your site keeps more than the essentials in a visitor's browser, add a cookie policy. Say what you keep there, what each item does and how long it lasts. Name WebNesting's own visit count too when your cookie banner is on: it uses no cookie, but after the visitor's yes it keeps a small entry in the browser until the visitor closes the tab. With the banner off, the visit count stores nothing in the browser. Say in your privacy policy how it counts either way. See [How visits are counted](../dashboard/analytics.md#how-visits-are-counted).
 
 Show who runs the site. Across the EU and in the UK, a business site must show at least a name, an address and an email address. Many businesses must also show a registration number and a tax number. Germany and Austria call this page an "Impressum", France "mentions légales" and Spain "aviso legal". France also asks you to name the company that hosts your site. A missing page can lead to a fine, so publish it before you go live. Other countries have rules of their own.
 
@@ -168,20 +168,20 @@ Link your policies from the footer of every page, because that's where people ex
 
 Decide what to measure before you launch, so the first week gives you answers.
 
-You don't need Google Analytics to see your visits. WebNesting counts them for you. The count starts at once while your cookie banner is off. If you already use Google Analytics, you can connect it as well. Name it in your privacy policy and your cookie policy when you do. See [Analytics and reports](../dashboard/analytics.md).
+You don't need Google Analytics to see your visits. WebNesting counts them for you. While your cookie banner is off, the count starts at once and stores nothing in your visitors' browsers. If you already use Google Analytics, you can connect it as well. Name it in your privacy policy and your cookie policy when you do. See [Analytics and reports](../dashboard/analytics.md).
 
 Pick the one number that matters to you. It can be form messages, bookings, sales or sign-ups. Look at it every week, and let the other numbers explain it.
 
 Ask before you track people where the law requires it. The rules depend on where your visitors are:
 
-- **The EU and the EEA:** you generally need a visitor's yes before a site keeps anything in their browser that it doesn't strictly need. That covers most analytics and ad cookies. It can cover WebNesting's own visit count too.
+- **The EU and the EEA:** you generally need a visitor's yes before a site keeps anything in their browser that it doesn't strictly need. That covers most analytics and ad cookies. It can cover WebNesting's own visit count too while your cookie banner is on, because the count then keeps a small entry in the browser.
 - **The UK:** the same, with an exception for simple statistics that you use to improve your own site. You must still tell visitors about them and let them say no.
 - **Switzerland:** visitors must always be able to say no. Following people across websites for ads can need a yes first.
 - **The US:** some states, such as California, require many businesses to honor a browser's Global Privacy Control signal.
 
 Other places have rules of their own.
 
-The cookie banner can ask for you. While it's on, WebNesting's visit count, Google Analytics and ad tags wait for a yes from visitors in the EU, the EEA, the UK and Switzerland. It also respects Global Privacy Control. On a new site the banner is off, and then nothing waits. If you expect visitors from these places, turn it on before you go live. See [Cookie banner](../dashboard/site-settings.md#cookie-banner).
+The cookie banner can ask for you. While it's on, WebNesting's visit count, Google Analytics and ad tags wait for a yes from visitors in the EU, the EEA, the UK and Switzerland. It also respects Global Privacy Control. On a new site the banner is off, and then nothing waits: WebNesting counts visits without storing anything in the browser, and all other tools start at once. If you expect visitors from these places, turn it on before you go live. See [Cookie banner](../dashboard/site-settings.md#cookie-banner).
 
 If you run ads, connect conversion tracking. It tells each ad platform which visits became sign-ups or sales. Do it with the visitor's consent where the law asks for it. See [Track signups from your ads](../dashboard/track-signups-from-your-ads.md).
 

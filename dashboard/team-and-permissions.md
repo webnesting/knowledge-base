@@ -84,6 +84,8 @@ Every workspace starts with three built-in roles. They are in the **Built-in rol
 - **Member**: Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
 - **Viewer**: Can look at all content, but change nothing.
 
+People with the **Member** or **Viewer** role see the names and photos of the others in the workspace. They do not see their email addresses. To show the addresses to somebody, give a role with **Browse** on **Members**.
+
 ### Executives
 
 An executive is an admin who sees every team and the hours of everyone, and chooses the heads of every team, like the workspace owner. An executive does not have to head a team or be in one. An admin who is not an executive sees only their own hours, and those of the teams they lead.

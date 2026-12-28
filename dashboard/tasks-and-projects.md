@@ -674,7 +674,7 @@ The copy keeps the title, description, people, tags, custom fields and subtasks,
 
 A repeat stops while the task is in the Trash, or while its project is archived or completed. When you delete a task that repeats, the window tells you that it will not repeat any more. Bring the task back from the Trash, and its repeat goes on. The tasks that WebNesting made for a [website launch](plan-a-website-launch.md) can't repeat. A task that repeats has a repeat icon in every view. A subtask repeats together with its main task. You can set this on the Growth and Pro plans of Tasks.
 
-**Make a rule.** A rule can also make a new task every day, on the days of the week you choose, or once a month. Other rules assign a new task, change its status or add subtasks for you. You find them in the settings of Tasks under **Automations**, and on the **Automations** page of your workspace. See [Automations](automations.md).
+**Make an automation.** An automation can also make a new task every day, on the days of the week you choose, or once a month. Others assign a new task, change its status or add subtasks for you. You find them under **Automations** in the left rail. See [Automations](automations.md).
 
 ---
 
@@ -694,7 +694,7 @@ A repeat stops while the task is in the Trash, or while its project is archived 
 ## Where to go next
 
 - **[Workspace products](workspace-products.md)**: Learn how to enable Tasks and other workspace products, and understand pricing.
-- **[Automations](automations.md)**: Make rules for your tasks, and tasks that repeat.
+- **[Automations](automations.md)**: Let WebNesting make, assign and change tasks for you.
 - **[Share a project with clients](client-portal.md)**: Let people outside your team follow a project on your website.
 - **[Plan a website's launch](plan-a-website-launch.md)**: Get a project with the things to do before and after your website goes live.
 - **[Team and permissions](team-and-permissions.md)**: Set up your team and control who can access and manage tasks.

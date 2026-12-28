@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-26 10:33pm
+**Last verified:** 2026-12-28 12:21am
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations, all from your workspace.
 
@@ -58,7 +58,7 @@ After enabling the product, the envelope icon in your workspace sidebar opens **
 - **Contacts**: Everyone you can email.
 - **Settings**: The company at the end of your emails, sign-ups, and who gets campaign notices.
 
-Emails that go out by themselves, when a contact does something, are on the **Automations** page in the **Settings** group of your workspace menu, in the **Contacts** tab. See [Automations for contacts](../dashboard/marketing-automation.md).
+Emails that go out by themselves, when a contact does something, are under **Automations** (the lightning icon) in the left rail. See [Emails to your contacts with automations](../dashboard/marketing-automation.md).
 
 ![The Marketing Overview dashboard with the Marketing sidebar](../images/content-modules/email-marketing-overview.png)
 
@@ -285,16 +285,17 @@ The list shows 25 campaigns on a page. Click a column heading to sort, or **Filt
 
 A draft email is one page, from top to bottom:
 
-- **Looks like**: the site whose colors, fonts and logo the email uses. See [Emails look like your site](#emails-look-like-your-site).
+- **Name**: what your team sees in the list of campaigns. People who get the email never see it.
 - **Subject**: the line people see in their inbox. Type it and press Enter, or click out of the box, and it saves.
 - **Preview Text**: the short line some email apps show beside the subject, before the email is opened. It is optional.
+- **Looks Like**: the site whose colors, fonts and logo the email uses. See [Emails look like your site](#emails-look-like-your-site).
+- **A/B Testing**: a switch to try more than one version of the email. See [Test two versions of an email](#test-two-versions-of-an-email).
 - **The email itself**: always open in the builder. **Save as Template** and **Start from a Template** are under it.
 - **Sending details**: who gets the email, who it is from and when it goes out, with **Send Now** and **Send Me a Test**.
-- **More options**: the email's name, and the A/B test switch and its settings.
 
-![A new email: the Looks like choice, Subject, Preview Text and the email in the builder](../images/content-modules/email-marketing-composer.png)
+![A draft email: Name, Subject, Preview Text, Looks Like and A/B Testing, with Sending details on the right and the email in the builder below](../images/content-modules/email-marketing-composer.png)
 
-Until you give the email a name, its name follows the subject. If the subject has a detail such as a first name in it, the name shows an example, like "Hi Jane". Only your team sees the name. Your changes save by themselves, and a **Saved** note tells you when. If a change could not be saved, WebNesting tries again by itself.
+Until you give the email a name, its name follows the subject. If the subject has a detail such as a first name in it, the name shows what the detail is, like "Hi First name". Only your team sees the name. Your changes save by themselves, and a **Saved** note tells you when. If a change could not be saved, WebNesting tries again by itself.
 
 ### See the email as people get it
 
@@ -302,16 +303,17 @@ Click **Preview** at the top of the page. A window opens that looks like a mail 
 
 - **Computer** and **Phone** switch the size. **Light** and **Dark** show how the email looks in each mode.
 - The email is filled in for one of the people it goes to, so you see a real first name. If nobody gets it yet, or you may not see contacts, it shows a sample person.
-- In an A/B test, pick the version you want to see at the top of the window.
+- In an A/B test, pick the variant you want to see at the top of the window.
 
 An email that is being sent or was sent can no longer be edited. Its page shows the finished email in place of the builder.
 
 ### Emails look like your site
 
-Every email takes its look from one of your sites. Under **Looks like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
+Every email takes its look from one of your sites. Under **Looks Like**, pick the site. The email then uses that site's colors, fonts, corner style, button style and logo. The email's header shows your site's logo, or the site's name when the site has no logo.
 
 - WebNesting picks the site that sends the email first, then your only site, then the site you used last. Pick another site to change it.
 - Use a PNG or JPEG logo. If the site has no logo, or only an SVG one, the email shows the site name instead, because Gmail and Outlook do not show SVG pictures. For the same reason, SVG files are gray and have a warning sign when you choose a picture for an email. Point at one, or tap it, to read why.
+- A picture is never wider than its place in the email, also in a column. If you gave it a smaller size, it keeps that size.
 - WebNesting stores most pictures as WebP, which some email apps, such as Outlook on Windows, cannot show. So an email uses a JPEG or PNG copy of each picture. A see-through picture stays see-through, and an animated GIF stays animated.
 - While the email is a draft, it follows the site's theme. When you change the theme, the draft changes with it.
 - When you send the email, WebNesting keeps the look it was sent with. A later theme change never changes an email you already sent, or its results.
@@ -321,6 +323,13 @@ Some email apps cannot show custom fonts. Gmail on the web and Outlook on Window
 
 To change a site's colors and fonts, see [Themes and customization](../dashboard/themes-and-customization.md#your-theme-and-your-emails).
 
+### Making a new template
+
+1. Open **Marketing → Templates** and click **+ New Template**.
+2. The editor opens at once. Type a title and build the email.
+
+WebNesting saves the template at your first change. Its name is "Untitled template" until you type one. If you leave before you change anything, no template is made. The category and the description are under **Template details**.
+
 ### Starting from a template
 
 To find a template on the **Templates** page, type a part of its name, description or category in the search box.
@@ -328,7 +337,7 @@ To find a template on the **Templates** page, type a part of its name, descripti
 A template is a design you saved to use again. A new email starts blank, with the starter layout. You choose a template only when you want one.
 
 1. In the email, click **Start from a Template**.
-2. A window shows **Your templates**. Each one is drawn in the look of the site you chose under **Looks like**. The emails that came with the Store automations are not in this window, also not after you change them: only an automation can fill in their order or cart.
+2. A window shows **Your templates**. Each one is drawn in the look of the site you chose under **Looks Like**. The emails that came with the Store automations are not in this window, also not after you change them: only an automation can fill in their order or cart.
 3. Click the template you want.
 
 ![The Start from a Template window with the saved templates drawn in the look of the chosen site](../images/content-modules/email-marketing-template-gallery.png)
@@ -347,7 +356,7 @@ You cannot delete a template while an automation uses it, also when the automati
 2. Type a **Template name**.
 3. Click **Save template**.
 
-The template keeps the design and the **Looks like** site of the email. The email itself stays as it is. Find your templates under **Marketing → Templates**. The filters there show only your own templates (**Yours**), only the **Ready-made** ones, or the ones that changed in a period (**Last changed**). Open one to change its design or its **Looks like** site. Automations that send a template always use its latest design.
+The template keeps the design and the **Looks Like** site of the email. The email itself stays as it is. Find your templates under **Marketing → Templates**. The filters there show only your own templates (**Yours**), only the **Ready-made** ones, or the ones that changed in a period (**Last changed**). Open one to change its design or its **Looks Like** site. Automations that send a template always use its latest design.
 
 ### Using a person's name and other details
 
@@ -359,7 +368,7 @@ An email can print details of each person, such as their first name.
 
 The **Subject** and **Preview Text** have the same **Insert Field** menu above them. Pick **First name, or "there" when there is none** for a greeting: it prints "Hi Ada" to Ada, and "Hi there" to a person whose name you do not know.
 
-While you type, you see the field's code. Click outside the text, and you see an example instead, such as "Jane". A field without an example shows its name in a small blue label, such as **Shoe size**. Above the **Subject** and **Preview Text** you can switch to **Without Data**: then you see what a person with no name gets, such as "Hi there". This is only how it looks while you edit: each person still gets their own details.
+While you type, you see the field's code. Click outside the text, and the code goes. A detail that is the same for everyone, such as your company name, shows as it is. A detail that is different for each person shows its name in a small blue label, such as **First name**, or your spare word when the code has one, such as "there". A condition or a filter that you typed yourself keeps its code when it has nothing to show. This is only how it looks while you edit: each person still gets their own details.
 
 If the email holds a code that is not a field, the page names it. Such a code prints nothing in the sent email.
 
@@ -420,7 +429,7 @@ Readers in dark mode see this logo, and everyone else sees your normal logo. In 
 
 ### Choosing who gets the email
 
-In **Sending details**, the **To** row says who gets the email and how many people that is. Click **Change** to pick one of three audiences:
+In **Sending details**, the **Who gets it** row says who gets the email and how many people that is. Click **Change** to pick one of three audiences:
 
 - **Everyone subscribed**: every contact whose **Email Marketing** setting is **Subscribed** (you can set that on each contact's page, under **Email Marketing**).
 - **A list**: the subscribed contacts on the lists you tick. You can make a new list in the same place, with **Add List**.
@@ -435,7 +444,7 @@ Tags can fill themselves. A form can tag everyone who sends it, an import can ta
 
 If you type the name of a new list or tag and close the options without clicking **Add List** or **Add Tag**, WebNesting still adds it and picks it for this email. To drop the name, press **Esc** while you are in the box.
 
-Only people who agreed to marketing email get it, whichever audience you pick. The **To** row shows a live count. If no one can get the email yet, the row says so, and **Send Now** stays off. If the list you picked has no people on it, it says that the list is empty. Each choice saves as soon as you make it.
+Only people who agreed to marketing email get it, whichever audience you pick. The **Who gets it** row shows a live count. If no one can get the email yet, the row says so, and **Send Now** stays off. If the list you picked has no people on it, it says that the list is empty. Each choice saves as soon as you make it.
 
 Under **Which people count**, you can limit the audience to one site: the people who opted in to email **on that site** (for example, by ticking the email opt-in box when they signed up there). The email then sends from that site's own domain, so it looks like it comes from the brand they know. The other choice, **Whole workspace**, reaches subscribed contacts of the whole workspace.
 
@@ -445,11 +454,11 @@ Someone who unsubscribes stops getting email whichever audience you pick: unsubs
 
 ### The Sending details card
 
-**Sending details** sits beside the email. It has four rows:
+**Sending details** sits beside the email. Click **Change** to open all its settings. It has these rows:
 
-- **To**: who gets the email, with a live count of people. See above.
+- **Who gets it**: who gets the email, with a live count of people. See above.
 - **From**: who the email is from. If you have no sender yet, the row says **No sender yet** and links to **Set Up a Sender**. Open the row to type a **From Name**, a **From Email** and a **Reply-To** address. Leave a field empty to use the default.
-- **Footer details**: your company name and postal address. If they are not set, the row links to **Add Footer Details**. Anti-spam law requires them in every marketing email. If you have more than one company of your own, the row is called **Company** and says which one stands at the end of this email. To pick another one, open the details and use **Company**. If that company has no mailing address, click **Open Company** and add it there.
+- **Footer details**: your company name and postal address. The row shows only when something is missing or when you have more than one company. If they are not set, the row links to **Add Footer Details**. Anti-spam law requires them in every marketing email. If you have more than one company of your own, the row is called **Company** and says which one stands at the end of this email. To pick another one, open the details and use **Company**. If that company has no mailing address, click **Open Company** and add it there.
 - **When**: **Right after you confirm**, or **At a set time**. For a set time, pick the date and the time, in your timezone.
 
 The top of the page says **Not ready to send yet.** while something is missing, and how many things there are to fix. Each one has its own box that says how to fix it, with a button that goes there. For a part of the design, such as a button with no words, **Show Me** picks that part in the builder and opens its settings. A box goes away when its thing is fixed. **Send Now** stays off until no box is left.
@@ -460,7 +469,7 @@ When a campaign goes to more than 200 people who never got a marketing email fro
 
 A new email starts with sample text. **Send Now** and **Schedule Email** stay off until you change the design. A box at the top of the page says so.
 
-![The Sending details card with the To, From, Footer details and When rows](../images/content-modules/email-marketing-ready-to-send.png)
+![The Sending details panel: who gets the email, which people count, when it goes out and who it is from](../images/content-modules/email-marketing-ready-to-send.png)
 
 ### Sending the email
 
@@ -472,21 +481,48 @@ To send it later, open **When**, pick **At a set time**, pick the date and the t
 
 To reach each person at the hour they usually open your emails, open **When** and turn on **Send at each person's best time**. People who have not opened an email from you yet get it at 10 AM in your workspace timezone. Sending can take a day or more, and the page shows how many emails go out on which day. If your plan does not include it, the switch is off and the page names the plan that does.
 
-If no one in the audience can get the email, the **To** row says why: the lists are empty, or no one is **Subscribed** (for a single-site audience, no one opted in on that site). Change a contact's **Email Marketing** setting on their page, then send again.
+If no one in the audience can get the email, the **Who gets it** row says why: the lists are empty, or no one is **Subscribed** (for a single-site audience, no one opted in on that site). Change a contact's **Email Marketing** setting on their page, then send again.
 
 An email with no design cannot be sent or scheduled. If you start from a template that has no design yet, it shows **No design yet**: design it under **Marketing → Templates** first, or pick another. A scheduled email that still has no sender name or address at its time does not go out. Your notification about it links to the page where you fix it: **Marketing > Settings**, or the page of the company that has no mailing address.
 
 In **Sending details**, **Send Me a Test** sends the email to an address you pick. It is filled in with your own address. Use it to see how the email looks in a real inbox before it goes to your people.
 
-In an A/B test campaign, click **+ Add Version** under the email to add another version of the email. You need at least two versions before you can send. Each version needs its own subject and design. The versions share the test send evenly. To remove the version you are looking at, click **Delete Version** and confirm.
+### Test two versions of an email
 
-To make a campaign an A/B test, open **More options** and turn on the A/B test switch. There you also set how the test runs, then click **Save**:
+An A/B test sends two or more versions of an email to a small part of your list. The version that does best then goes to everyone else. Each version is called a variant.
 
-- **Test group (% of the list)**: the share of your list that gets a version first, from 10% to 100%. Each version goes to part of this group. Every version goes to at least one person, even on a small list. At 100%, everyone is in the test and no winner is sent later.
-- **Wait before picking (hours)**: the hours between the test send and the winner going to the people not in the test, from 1 to 168.
-- **Pick the winner by**: **Open rate** or **Click rate**.
+1. Open the email and turn on **A/B Testing**. Your email becomes **Variant 1**, and **Variant 2** starts as a copy of it.
+2. Click the tab **Variant 2** and change what you want to test. Each variant has its own **Subject**, **Preview Text**, **From Name**, **Looks Like** and design.
+3. Under **Pick the Winner By**, choose what decides the winner.
+4. Under **Send the Winner**, choose when the winner goes out.
+5. Set how many people get each variant with the bar **People per Variant**.
+6. Click **Send Now**. WebNesting shows each variant and how many people get it, and asks you to confirm.
 
-> **Note:** The email builder saves by itself. If a change could not be saved and you click another version's tab or **+ Add Version**, WebNesting asks before it drops the change.
+**+ Add Variant** adds another one, up to 8. **Remove Variant 2** removes the one you are looking at. When you changed a setting in a variant, **Use the Original** next to it brings back the one of Variant 1. Who gets the email, when it goes out, the sender's address, the reply address and the footer details are the same in every variant.
+
+**Pick the Winner By** has four choices:
+
+- **Click Rate**: the share of people who clicked a link. This is the safest choice for most emails.
+- **Open Rate**: the share of people who opened the email. Some mail apps, such as Apple Mail, open emails by themselves, so this number can mislead.
+- **Most Orders**: the share of people who ordered in your store after they clicked. You see it when your workspace has a store.
+- **Most Form Submissions**: the share of people who sent a form on your site after they clicked.
+
+An order or a form counts for 30 days after the click, and only when the person uses the address that got the email. Each person counts one time. If variants tie, or nobody responds in time, **Variant 1** wins.
+
+**Send the Winner** has four choices:
+
+- **After a Set Time**: a number of minutes, hours or days after the last test email. It starts at 4 hours.
+- **On a Date**: a day and a time. The page names your time zone.
+- **After Enough Responses**: when enough people clicked, opened, ordered or sent a form. You also set the longest time to wait.
+- **When I Pick It**: nobody else gets the email until you pick a winner on the email's page.
+
+Orders and form submissions often take a day or longer, so give them more time. You can always send a winner sooner yourself.
+
+**People per Variant** is one bar for your whole list. Each variant has a part, and the last part is for the winner. Drag a line between two parts, or type a number. **Split Evenly** gives each variant the same part. The line under the bar says how many people that is. Every variant goes to at least one person. When nobody is left over for a winner, the test is only a comparison.
+
+After the first email went out, you can't add or remove a variant, and the settings of the test stay as they are.
+
+> **Note:** The email builder saves by itself. If a change could not be saved and you click another variant's tab or **+ Add Variant**, WebNesting asks before it drops the change.
 
 ### Conditional blocks
 
@@ -513,7 +549,7 @@ The **Campaigns** page shows each campaign's open and click rates. Under each ra
 Open a campaign that has gone out. It opens on its results, with the email and its details below them. While the campaign is still sending, the results update by themselves as the emails go out:
 
 - **Results**: how many people it went to, and how many received, opened and clicked it. The open and click rates are shares of the emails that were delivered, and the page says so.
-- **A/B test** (A/B test campaigns only): each version with how many people it went to and its open and click rates, as a share of the emails that arrived. While the test is running, a note says how many people got the test and how many are waiting for the winner, and the version currently ahead is marked **Leading**. No version is marked until someone opens (or clicks) one. Once its wait time has passed, the version with the best score (open rate or click rate, whichever you chose) automatically goes to everyone who hasn't received the campaign yet, and is marked **Winner**. Don't want to wait? Click **Send to Everyone Else** on the version you want and confirm; it goes out right away and the test ends.
+- **A/B test** (A/B test campaigns only): each variant with how many people it went to and how many of them responded, as a share of the emails that arrived. While people wait for the winner, a note says how many, and when it goes out by itself. The variant that is ahead is marked **Leading**, as soon as somebody responds. The one that was sent to everyone else is marked **Winner**. Don't want to wait? Click **Send to Everyone Else** on the variant you want and confirm. It goes out right away and the test ends. If some test emails have not gone out yet, they go out with that variant too. An email that is being sent at that moment can't be stopped. When the campaign is paused, send it again first, then pick.
 - **Links people clicked**: every link in the email except the unsubscribe link, how many times it was clicked, how many people clicked it, and its share of all clicks.
 - **Deliverability**: how many emails bounced, how many people unsubscribed, and how many marked the email as spam (**Marked as spam**). A person who marks it as spam is unsubscribed.
 
@@ -565,7 +601,7 @@ If you have the **Forms** module enabled, a form on your site can add everyone w
 Two things must be set on the form. If either is missing, submissions are still saved under the form's **Submissions** tab, but no contact is created and no warning appears.
 
 1. **Tell the form which field is the email address.** Open the form, click its email field, open **Settings**, and set **Marketing Field** to **Email** (in the group **Contacts**).
-2. **Turn on Create a Contact.** Open the form's **Routing** tab and tick **Create a Contact**. The Routing tab only appears once the form has been created, so click **Create Draft** first on a new form.
+2. **Turn on Create a Contact.** Open the form's **Automations** tab and switch on **Create a Contact**.
 
 Then click **Publish Changes** (**Publish** on a form that is not live yet).
 
@@ -576,7 +612,7 @@ When someone submits a form that has both settings:
 1. The email address is read from the field whose **Marketing Field** is **Email**.
 2. If a contact with that email already exists, the form fills in only what their record is missing, such as an empty phone number. Details already saved on the contact are never changed, because anyone can type an email address. Everything the person typed is still saved under the form's **Submissions** tab.
 3. If the contact is new, a new contact record is created, with the form shown as its source.
-4. If you chose lists under **Add to Lists** or tags under **Apply Tags** on the Routing tab, the contact gets them.
+4. If you chose lists under **Add to Lists** or tags under **Apply Tags** on the Automations tab, the contact gets them.
 
 A contact created this way starts with an email status of **Pending**. Filling in a contact form is not the same as agreeing to receive marketing emails.
 

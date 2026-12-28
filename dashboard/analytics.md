@@ -1,6 +1,6 @@
 # Analytics and reports
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-27 10:20pm
 
 Analytics help you understand how people find and use your website. WebNesting includes built-in analytics so you can see how many visitors your site gets, which pages are most popular, and where your traffic comes from, all from your dashboard.
 
@@ -20,7 +20,7 @@ WebNesting gives you two ways to track your website traffic:
 
 ## WebNesting's built-in analytics
 
-WebNesting includes a privacy-friendly analytics system that tracks your visitors without using cookies or collecting personal information. Your visitors are never tracked across other websites.
+WebNesting counts the visits to your website without cookies, and never follows your visitors to other websites. How it knows that two pages belong to one visit depends on your [cookie banner](site-settings.md#cookie-banner): see [How visits are counted](#how-visits-are-counted).
 
 ### How to enable built-in analytics
 
@@ -36,7 +36,22 @@ The **Site time zone** list under **Time Zone**, on the same page, sets the days
 
 That is it. Once enabled, WebNesting automatically starts collecting visitor data. Data typically appears within a few hours of enabling analytics.
 
-> **Tip:** WebNesting analytics respect your visitors' privacy. No cookies are used, no personal information is stored, and the system automatically honors "Do Not Track" browser settings.
+> **Tip:** A visitor whose browser sends "Do Not Track" is not counted.
+
+### How visits are counted
+
+**With the cookie banner off,** our visitor stats store nothing in your visitor's browser. Our server makes a scrambled code from the visitor's IP address, their browser type, your website and a random secret that changes every day. The IP address itself is not kept with your statistics. That has a few effects on your numbers:
+
+- A visitor counts as new again each day. Somebody who comes on Monday and on Tuesday counts as two visitors.
+- Two people behind one internet address with the same browser, such as in one office, count as one visitor.
+- Somebody who comes back later on the same day still counts as the same visit. A day here starts at midnight UTC, so a visit that runs over that moment counts as two.
+- **Devices** goes by the browser type, not by the size of the window. Some tablets, such as newer iPads, name themselves as a computer and count under **Desktop**.
+
+You still see every number and every chart. WebNesting does not read the visitor's screen size or language while the banner is off, and no chart shows those.
+
+**With the cookie banner on,** a visit counts once the visitor allows **Analytics**, or right away where the banner only tells visitors about cookies. The browser then keeps a small entry until the visitor closes the tab, and a visit ends after 30 minutes with no activity. A visitor who says no is not counted, and our visitor stats store nothing in that browser.
+
+Write in your privacy policy how you count visits. Your lawyer can tell you which words you need.
 
 ### Dashboard overview
 
@@ -59,9 +74,9 @@ Here is what each metric means:
 
 **Pageviews**: The total number of pages viewed on your site. If one person visits three pages, that counts as three pageviews.
 
-**Visitors**: The number of unique people who visited your site. If one person visits multiple pages, they are counted as one visitor.
+**Visitors**: The number of people who visited your site, as close as WebNesting can tell. If one person visits multiple pages, they are counted as one visitor. See [How visits are counted](#how-visits-are-counted).
 
-**Sessions**: The number of individual visits to your site. If someone visits your site in the morning and again in the evening, that counts as two sessions.
+**Sessions**: The number of individual visits to your site. If someone visits your site in the morning and again in the evening, that counts as two sessions. With your cookie banner off, it counts as one, because one day is one visit.
 
 **Bounce Rate**: The percentage of visitors who left your site after viewing only one page. A lower bounce rate is generally better (see "Understanding Your Analytics" below).
 
@@ -135,7 +150,9 @@ The finished link looks like this:
 - Use the same names every time. "facebook" and "Facebook" read as the same source, but "fb_page" is a separate one.
 - Give each campaign its own name, so you can compare them.
 
-WebNesting keeps a visitor's tags for the whole visit, without cookies. If someone opens your link, then clicks to your signup page, the signup still counts for that link.
+With your cookie banner on, WebNesting keeps the tags for the whole visit, once the visitor allows **Analytics**. If someone opens your link, then clicks to your signup page, the signup still counts for that link.
+
+With the banner off, WebNesting does not store the tags in the browser, so they count only on the page the link opens. Link straight to the page with your form. Otherwise the signup reads **Direct**.
 
 ### See where your signups come from
 
@@ -155,7 +172,7 @@ A submission marked as spam is not a signup. WebNesting marks a post as spam by 
 What the names mean:
 - A name from your link tag, such as **facebook**, comes first.
 - With no tag, you see the site that sent the visitor, such as **google** or **reddit**.
-- **Direct** means no tag and no sending site.
+- **Direct** means no tag and no sending site. With your cookie banner off, it can also be a visitor who first opened another page of your site.
 - **Unknown** appears only on older signups, sent before WebNesting kept where each visit began, when the visitor first opened another page of your site.
 
 ### See your form results on the dashboard

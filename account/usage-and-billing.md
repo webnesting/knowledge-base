@@ -1,6 +1,6 @@
 # Usage and billing
 
-**Last verified:** 2026-12-27 4:23pm
+**Last verified:** 2026-12-27 9:19pm
 
 WebNesting works with plans. You pick a plan for each part of WebNesting you use, and you pay for it on the 1st of the month. If you use more than a plan includes, you pay for the extra with prepaid credits. This guide explains the plans, the credits, what happens at a limit, and how to see your usage and pay.
 
@@ -134,7 +134,7 @@ The [Time Report](../dashboard/tasks-and-projects.md#time-report) comes with Hel
 5. Read the price lines. Each shows the change from today and the multi-product discount.
 6. Select **Review Changes**. A window shows what you pay now and what you pay each month. If you have no saved card, select **Add Card** in the window first. Then select the **Pay** button, which names the amount, to agree and pay.
 
-When a different plan would cost less for the features you picked, the calculator says so, in a line such as "Move to Growth and save" with the amount. Select the **Move to** button and everything you picked stays.
+When a different plan would cost less for the features you picked, the calculator says so, in a line such as "Move to Website Growth and save" with the amount. Select the button with the plan's name, such as **Get Website Growth**. Everything you picked stays.
 
 The total on the right is the amount your card is charged each month. If your workspace has a special, held or free price, the total shows that price and the change from today, and the rows show no list prices. When we cannot work out your price yet, the total reads **Estimated Monthly Price** (on a phone, the bar at the bottom reads **Estimated per month**) and says your special or held prices apply at checkout, where you see the exact amount before you pay.
 

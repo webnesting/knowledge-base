@@ -42,7 +42,8 @@ Ready to write your first post? Here is how to create a new article.
 2. Select **+ New Article** at the top of the page.
 3. The article editor opens with three tabs: **Article**, **Page** and **Content**.
 4. Open the **Page** tab. Fill in **Title**, **Page URI** and **Layout**. The page needs all three before you can create the article. The **Page URI** fills in from the title, and you can change it. **Layout** starts on the design your articles use (**Article**). You can choose another for this article.
-5. Select **Create Draft**. The editor stays open so you can add the rest.
+5. If you want, write the article now on the **Content** tab. You do not have to save first: what you build is saved with the article.
+6. Select **Create Draft**. The editor stays open so you can add the rest.
 
 ![The New Article editor on its Article tab, with the Media image and the Preview text box](../images/content-modules/article-editor.png)
 
@@ -174,7 +175,7 @@ Need to fix a typo or update your content? Editing is easy.
 4. Make your changes to any field: title, content, image, or type.
 5. Select **Save Changes** to keep your changes as a draft, or **Publish Changes** to put them on your live website.
 
-The article list shows **Draft**, **Published** or **Unpublished Changes** for each article, and the editor shows the same mark. **Unpublished Changes** also means a design you saved in the builder and did not publish. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them.
+The article list shows **Draft**, **Published** or **Unpublished Changes** for each article, and the editor shows the same mark. **Unpublished Changes** also means a design you saved in the builder and did not publish. If a published article has changes you have not published yet, **Preview** at the top of the editor shows them, and **Restore Published Version** in the ⋮ menu drops them. It shows you the published version first. Click **Save Changes** to replace your draft with it, or **Keep My Draft** to go back to your draft. The look of the article's own elements goes back too. Styles that every page can use stay as they are.
 
 To add code from another service to one article, such as a booking widget, click **Edit Custom Code** in the **Custom Code** group on the article's **Page** tab, after **SEO**. It needs the **Custom Code** permission, and the code runs on that article only. See [Custom Code for One Page](../dashboard/managing-pages.md#custom-code-for-one-page).
 

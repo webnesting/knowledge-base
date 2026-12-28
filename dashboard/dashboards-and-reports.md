@@ -1,8 +1,8 @@
 # Dashboards
 
-**Last verified:** 2026-12-27 4:01pm
+**Last verified:** 2026-12-27 9:19pm
 
-A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace.
+A dashboard is a page of widgets: your numbers from Sites, Marketing, Helpdesk, Tasks, billing and more, in one place. You can make as many as you like, keep them to yourself or share them with a team or the whole workspace. Every plan has them, the Free plan too.
 
 ## Before you start
 
@@ -47,7 +47,7 @@ In the **Forms** widget, pick the website first, then the form. If you pick anot
 
 ## Start from a template
 
-A template is a dashboard with its widgets already chosen. The templates are **Website performance**, **Signups and forms**, **Store**, **Support**, **Marketing**, **Projects and time**, **Usage and costs** and **Workspace overview**. Each card lists the widgets it holds.
+A template is a dashboard with its widgets already chosen. The templates are **Website performance**, **Signups and forms**, **Store**, **Support**, **Marketing**, **Projects and time**, **Usage and costs**, **Automations** and **Workspace overview**. Each card lists the widgets it holds.
 
 ![The New Dashboard window with template cards, each listing its widgets](../images/dashboard/dashboards-new-templates.png)
 
@@ -80,7 +80,7 @@ The workspace name at the top of the **Home** menu now opens it, so it leaves th
 
 ## Choose the Helpdesk, Tasks and Marketing overviews
 
-Each product's menu starts with **Overview**: Helpdesk, Tasks, Marketing, Contacts, Sites and Internal Docs. It opens your overview dashboard for that product.
+Each product's menu starts with **Overview**: Helpdesk, Tasks, Marketing, Contacts, Sites, Automations and Internal Docs. It opens your overview dashboard for that product.
 
 - **Your first one:** the first time you open a product's **Overview**, you get your own dashboard named **Helpdesk Overview** (or **Tasks Overview**, **Marketing Overview**, **Contacts Overview**, **Sites Overview**, **Internal Docs Overview**). If you had arranged that product's page before, your widgets are kept. If not, it starts from that product's template.
 - **Use another dashboard:** open any dashboard from the **Home** menu or the **Reports** page. Click the **⋮** menu, then **Use as Helpdesk Overview** (or Tasks, Marketing, Contacts, Sites or Internal Docs).
@@ -91,6 +91,8 @@ The menu offers only the products you can use, and only when that product is on 
 - **Go back:** on your own **Helpdesk Overview**, click **⋮**, then **Use as Helpdesk Overview**. If the dashboard you chose is deleted, unshared or hidden from your menu, your own overview opens again.
 - **Change it:** you change an overview's widgets like any dashboard. If someone else made it, the page says so, and only they can change it.
 - **Who sees them:** a dashboard tagged with a product shows only to people who can use that product. If your role does not include the Helpdesk, you see no Helpdesk dashboards anywhere.
+
+The **Automations Overview** has a list at the top. Pick one automation there, and each widget shows only that one. See [Automations](automations.md#see-how-your-automations-do).
 
 ## Hide a dashboard from your menu
 

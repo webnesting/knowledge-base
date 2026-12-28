@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-27 2:47pm
+**Last verified:** 2026-12-28 12:21am
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -425,7 +425,7 @@ Contacts are not just a standalone address book. They connect to several other f
 
 ### Forms
 
-A form on your website can add everyone who fills it in to your contacts. You turn this on for each form: on the form's **Routing** tab tick **Create a Contact**, and set the email field's **Marketing Field** to **Email**. Both are needed. See [Form Integration](../content-modules/email-marketing.md#form-integration) for the steps.
+A form on your website can add everyone who fills it in to your contacts. You turn this on for each form: on the form's **Automations** tab switch on **Create a Contact**, and set the email field's **Marketing Field** to **Email**. Both are needed. See [Form Integration](../content-modules/email-marketing.md#form-integration) for the steps.
 
 Form fields can be mapped to contact fields so that names, phone numbers, and custom information flow directly into the right places on the contact record. The contact's source shows the form they came from, so you can see exactly how they found you.
 

@@ -1,6 +1,6 @@
 # Memberships
 
-**Last verified:** 2026-12-26 11:19am
+**Last verified:** 2026-12-27 9:30pm
 
 Let people join your website, for free or for money, and keep some pages for members only. You make the tiers, such as Silver and Gold. You choose which tier opens which page.
 
@@ -42,6 +42,8 @@ A tier is one kind of membership.
 A free tier needs nothing more. For a paid tier, your website needs a payment provider. **You cannot connect one yet.** Until you can, use free tiers. The money of a paid tier goes to your own account.
 
 **Only Stripe takes monthly and yearly payments.** With another provider alone, you can sell free and one-time tiers. **Every month** and **Every year** are gray, and nobody can join a tier that has one of them. To sell those, connect Stripe too. Select **Open Payments** under the message to go to the page for it. The link shows only if you may open that page.
+
+**Members in the EU or the UK.** Buyers there have more rights, such as 14 days to change their mind. WebNesting does not do all of this for you yet. Check the rules before you sell there.
 
 ---
 

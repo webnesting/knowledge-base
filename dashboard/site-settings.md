@@ -132,7 +132,7 @@ This is the name that appears in browser tabs and in search engine results for p
 2. Enter a clear, descriptive title for your website. For example: "Smith & Co. Accounting - Tax Services in Portland."
 3. Save your changes.
 
-You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. **Without Data** shows the name of each field instead. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one. To name your service and your place, type `Tax Services, {{ business.place }} | {{ site.name }}`. It shows as "Tax Services, Portland, OR | Smith & Co. Accounting". When a value is blank, the comma, dash or bar beside it goes too, so with no city and no region this one shows as "Tax Services | Smith & Co. Accounting".
+You can insert your site's name, the current page's title or a detail of your business automatically. Click **Insert Field** above the box and pick one, or type its code, such as `{{ site.name }}` or `{{ page.title }}`. When you click outside the box, you see the real words in place of the code. A detail that you have not filled in yet shows its name in a small blue label. For example, `{{ page.title }} | {{ site.name }}` shows as "About Us | Smith & Co. Accounting" on your About Us page. A new site starts with this one. To name your service and your place, type `Tax Services, {{ business.place }} | {{ site.name }}`. It shows as "Tax Services, Portland, OR | Smith & Co. Accounting". When a value is blank, the comma, dash or bar beside it goes too, so with no city and no region this one shows as "Tax Services | Smith & Co. Accounting".
 
 A title or description shows the same words to every visitor. `{{ user.first_name or "friend" }}` shows "friend" here, in search results too.
 
@@ -321,7 +321,7 @@ The **Cookie Banner** page tells visitors about your site's cookies and lets the
 1. Turn on **Show a cookie banner on this site**. It is off until you turn it on. If your site has scripts, a window asks what each one is for (see [Choose a type for each script](#choose-a-type-for-each-script)).
 2. Under **Who do you ask before using cookies?**, pick one:
    - **Visitors in the EU, EEA and UK.** These visitors must say yes first. So must visitors in Switzerland, Gibraltar, the Channel Islands and the Isle of Man. Everyone else is told about cookies and can say no. This is the default.
-   - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post, a video from another website or Disqus comments. If you pasted your own tracking code, keep the first choice.
+   - **Visitors in the EU, EEA and UK, with no banner for anyone else.** The same visitors must say yes first. Everyone else sees no banner, and can say no from the links in your footer. A page that loads an outside service still shows everyone else the notice: Google Analytics, Tag Manager, an ad platform tag, a map, a 3D scene, a booking form, a social post, a video or a document from another website, or Disqus comments. If you pasted your own tracking code, keep the first choice.
    - **Every visitor.** Every visitor must say yes first, wherever they are.
 3. Click **Save Changes**.
 
@@ -382,9 +382,9 @@ If you use Google Analytics or Tag Manager, your cookie banner decides when that
 
 ### What waits for the visitor's choice
 
-With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos, music players and calendars from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
+With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos, music players, calendars and Google documents from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
 
-The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once.
+The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once, and WebNesting's built-in analytics counts visits without storing anything in the visitor's browser ([how it counts](analytics.md#how-visits-are-counted)).
 
 ### Videos from other websites
 
@@ -401,14 +401,15 @@ A visitor whose browser sends Global Privacy Control sees **Play this video only
 
 Pages you published before follow the banner too. You don't need to publish them again.
 
-### Maps, music players and calendars from other websites
+### Maps, music players, calendars, posts and documents from other websites
 
 These follow the banner in the same way as videos, when you paste their code into an HTML component:
 
 - **Maps**, such as Google Maps, OpenStreetMap, Apple Maps and Bing Maps.
 - **Music players and podcasts**, such as Spotify, SoundCloud and Apple Music.
 - **Calendars and booking pages**, such as Google Calendar and Calendly.
-- **Files from Google Drive.**
+- **Files from Google Drive**, and pages from **Google Docs, Sheets and Slides**.
+- **Posts** from Facebook, Instagram, Threads, X, LinkedIn, Pinterest, Reddit, Bluesky, Tumblr and Mastodon. When the code you pasted holds the words of the post, visitors can read them at once. The box stands under them.
 
 The box says what will load, for example **Allow marketing cookies and show the map**. In **Manage preferences**, the Marketing switch names these websites too. A visitor whose browser sends Global Privacy Control sees **Show this map only**.
 
@@ -421,7 +422,7 @@ If your code uses scripts of your own beside a map or a player:
 - A script that draws the map and also does something else, such as opening your menu, waits as a whole. Put the other part in a script of its own.
 - When your map code is in a file, the scripts after the map company's script can wait too, such as the script of a menu. Put those scripts before the map, or in another HTML component.
 
-WebNesting's own bookings and forms never wait. Code from a website that WebNesting does not know shows at once. If that website sets cookies, add its code in [Code from Other Services](#code-from-other-services) and give it a type.
+WebNesting's own bookings and forms never wait. Google Forms and chat widgets that you paste show at once too, because a visitor came to use them. Code from a website that WebNesting does not know shows at once. If that website sets cookies, add its code in [Code from Other Services](#code-from-other-services) and give it a type.
 
 ---
 
@@ -465,7 +466,7 @@ Forms need no Google keys. Every form has a hidden trap field and a quick check 
 
 ### WebNesting's built-in analytics
 
-WebNesting also has its own privacy-friendly visitor stats: no Google account needed. They are on from the start. To turn them off or on again, use the **Enable first-party analytics** switch in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
+WebNesting also has its own visitor stats: no Google account needed. They set no cookie, and with your cookie banner off they store nothing in the visitor's browser. They are on from the start. To turn them off or on again, use the **Enable first-party analytics** switch in **Site Configuration**, under **Analytics**. You can use it alongside Google Analytics; they work independently.
 
 ---
 
@@ -846,6 +847,10 @@ If a visitor who installed your site loses their connection, they see a short pa
 To stop, turn the switch off and save. Your site stops offering the install. The next time a visitor opens it, their browser removes what it kept for the offline page.
 
 The switch covers the whole site. A micro site uses the main site's choice.
+
+### Who can publish
+
+Under **Publishing** you choose whether a site admin approves changes before they go live. A website starts with **Same as the workspace**, which follows the **Reviews** setting of your workspace. See [Approve content before it goes live](../content-modules/content-approval.md#turn-content-approval-on).
 
 ### Paid orders
 

@@ -39,7 +39,7 @@ Here is how to create an event listing for your website.
 1. In the site menu, select **Events**.
 2. Select **+ New Event** at the top of the page.
 3. The event editor opens with four tabs: **Event**, **Primary Ticket**, **Page** and **Content**. Most of what you fill in is on the **Event** tab. A saved event also has **Orders**, **Attendees** and **Check in** tabs, for the [tickets you sell](sell-tickets.md).
-4. To give the event its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in **Title**, **Page URI** and **Layout** (choose **Event**).
+4. To give the event its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in **Title**, **Page URI** and **Layout** (choose **Event**). If you switch the page off later, you can switch it on again: it comes back with its address and design.
 5. Select **Create & Publish** to show the event on your site, or **Create Draft** to keep it private for now.
 
 ![The Page tab with Give this record its own page, Title, Page URI and Layout set to Event](../images/content-modules/events-page-tab.png)

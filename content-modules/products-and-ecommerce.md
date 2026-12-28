@@ -1,6 +1,6 @@
 # Products and e-commerce
 
-**Last verified:** 2026-12-27 1:55pm
+**Last verified:** 2026-12-27 9:30pm
 
 The E-Commerce module turns your WebNesting website into an online store. You can list products, manage orders, and give your customers a place to browse them, all from the same dashboard you use to manage the rest of your site.
 
@@ -67,7 +67,7 @@ Products are the items you are selling. Each product gets its own listing with a
 1. In the site menu, open **Store**, then select **Products**.
 2. Select **+ New Product** at the top of the page.
 3. The editor opens with three tabs: **Product**, **Page** and **Content**. Fill in the product details on the **Product** tab.
-4. To give the product its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in the page fields it shows.
+4. To give the product its own page on your site, open the **Page** tab and turn on **Give this record its own page**. Fill in the page fields it shows. If you switch the page off later, you can switch it on again: it comes back with its address and design.
 5. Select **Create & Publish** to show the product on your site, or **Create Draft** to keep it private for now.
 
 ![The product editor with pricing, stock, and image options](../images/content-modules/product-editor.png)
@@ -331,6 +331,8 @@ All of these come when you can connect a payment provider.
 Do you want no orders then? Set **Store Status** to **Closed** in **Store Settings**. Your products still show, and a shopper who tries to buy one reads that the store is closed.
 
 When a shopper pays, the money will go to your own account with the provider. WebNesting takes 1% of the payment, and your provider takes its own fee too.
+
+**Shoppers in the EU or the UK.** Buyers there have more rights, such as 14 days to change their mind. WebNesting does not do all of this for you yet. Check the rules before you sell there.
 
 Until your website can take payments, record each sale yourself as an order in **Orders**, and collect payment the way you do now, for example by invoice or in person.
 

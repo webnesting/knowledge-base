@@ -1,6 +1,6 @@
 # Send events to your own address with webhooks
 
-**Last verified:** 2026-12-27 11:45am
+**Last verified:** 2026-12-28
 
 A webhook sends a message to a web address you own each time something happens in your workspace. Use it to tell your own system about a new contact, a paid invoice or a published page. The message is signed, so your system can check that it came from WebNesting.
 
@@ -13,14 +13,15 @@ A webhook sends a message to a web address you own each time something happens i
 
 ## Add a webhook
 
-1. Open **Settings** and select **Webhooks**.
-2. Select **Add Webhook**.
-3. Type a **Name**. Everyone in the workspace who can see webhooks sees it.
-4. Paste the **Address**.
-5. Tick each event you want to send. Pick at least one.
-6. Select **Add Webhook**.
-7. Copy the signing secret. Store it in a password manager.
-8. Select **I Have Saved My Secret**.
+1. Open **Settings** and select **API Access**.
+2. Select the **Webhooks** tab.
+3. Select **Add Webhook**.
+4. Type a **Name**. Everyone in the workspace who can see webhooks sees it.
+5. Paste the **Address**.
+6. Tick each event you want to send. Pick at least one.
+7. Select **Add Webhook**.
+8. Copy the signing secret. Store it in a password manager.
+9. Select **I Have Saved My Secret**.
 
 The secret appears once. Your system uses it to check the signature on each message. If you close the window before you copy it, make a new secret.
 
@@ -52,6 +53,16 @@ Open the menu on the webhook's row.
 - **Turn Off** pauses it. Events that happen during the pause are not sent later. **Turn On** starts it again.
 - **Make a New Secret** replaces the secret. The old secret stops working at once, so give the new one to your system straight away.
 - **Delete** removes the webhook and its delivery log.
+
+## Do more with a webhook
+
+Each webhook is also an automation. You find it in **Automations** under the same name.
+
+1. Open the menu on the webhook's row.
+2. Select **Edit Automation**.
+3. Add steps, or choose when an event is sent. For example, send only the tickets of one team.
+
+After that, you change the events in the automation. The name, the address and the secret stay in the **Webhooks** tab. To delete the webhook, delete its automation.
 
 ## See what was sent
 

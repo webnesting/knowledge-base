@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-26 10:33pm
+**Last verified:** 2026-12-28 12:21am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone: each one adds new abilities to your site.
 
@@ -303,18 +303,20 @@ The form tells the visitor before it sends when something is too long or too lar
 
 **Order your choices.** Under **Options**, open the menu (three dots) of a choice and click **Move Up** or **Move Down**. Visitors see the choices in that order. **What people see** is the text on the form. **Stored answer** is what exports and webhooks hold. Leave it empty to store the words.
 
-**The button of a popup form.** When the **Form Type** is **Popup** or **Slide-In**, type the words for the button in **Opening Button Text**, in **Settings**, or click the button on the form and type them there. With no words, the button uses the text of the send button.
+**The button of a popup form.** When the **Form Type** is **Popup** or **Slide-In**, double-click the button on the form and type its words. Until you do, it says "Open Form". Its icon, size and color are in its settings: see [Build a form](../content-modules/forms.md#change-the-look-of-a-button).
 
-**Email yourself and reply to visitors.** On the **Notifications** tab, click **+ Add Notification** and choose the **Type**:
+**Email yourself and reply to visitors.** Open the **Automations** tab and switch on what you need:
 
-- **Admin Email** tells you and your team about each new submission. Type the addresses in **To Addresses**, with commas between them. A team member whose own address is there also gets a line in the bell.
-- **Respondent Email** answers the visitor. **Email Field** is the question that holds their address.
+- **Email Your Team** tells you and your team about each new submission. Type the addresses in **Send To**. A team member whose own address is there also gets a line in the bell.
+- **Email the Person** answers the visitor. **Email** is the question that holds their address.
+
+The same tab can make a contact and a Helpdesk ticket. See [What happens when somebody sends the form](../content-modules/forms.md#what-happens-when-somebody-sends-the-form).
 
 To send your submissions to another system, use the **Webhook URL** under **Integrations**.
 
 **Where a visitor goes after sending.** Type the address of a page in **Success Redirect URL**. On a site with more than one language, type it in your main language, such as `/thank-you`. A visitor who fills in the form in Spanish goes to the Spanish page. If that page has no Spanish version, the visitor goes to the address you typed. An address of another website never changes.
 
-**A value we cannot use.** **Success Redirect URL**, **Webhook URL**, **Max Submissions** and **To Addresses** are checked as you type. A wrong value turns red with the reason, and the form is not saved until you correct it.
+**A value we cannot use.** **Success Redirect URL**, **Webhook URL** and **Max Submissions** are checked as you type. A wrong value turns red with the reason, and the form is not saved until you correct it. A wrong address in **Send To** stops the save too, and the **Automations** tab says which one.
 
 **Rules you set on a field.** Every rule you set on a field, such as the choices, a minimum or maximum, a pattern or a time, is checked when the visitor sends the form. A visitor who sends a wrong answer sees the problem next to that field, in the language of the form. A rule that cannot be read is skipped, so it never breaks the form. When you save a field with a rule that cannot be read, the editor tells you why.
 
@@ -330,7 +332,7 @@ For a **Matrix Grid**, type each question under **Rows** and each answer under *
 
 For a **Phone with Country** field, type a two-letter country code in **Default Value** (in **Default and Rules**), such as `GB` or `US`, to choose the country the list starts on. Visitors type the number the way they dial it at home, and we add the country code. A number we cannot dial is refused, and the visitor sees why next to the field.
 
-**Versions of a form (A/B test).** The form's page shows the views, the submissions and the rate of each version, and names the best one. When you know enough, click **End Test** and publish the form: every visitor then gets the best version. The versions stand as tabs above the form ([Test two versions of a form](../content-modules/forms.md#test-two-versions-of-a-form)). **Test Again** starts over. The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
+**Versions of a form (A/B test).** The form's page shows the views, the submissions and the rate of each version, and names the best one. When you know enough, click **End Test** and publish the form: every visitor then gets the best version. The versions stand as tabs above the form ([Test two versions of a form](../content-modules/forms.md#test-two-versions-of-a-form)). **Test Again** starts a new test: when you publish the form, the numbers start at 0. Your submissions stay. The form checks the version the visitor saw. If you removed a required field from that version, the visitor can send the form without it.
 
 **Messages kept as spam.** A message that fails the spam check is kept under **Spam** on the **Submissions** tab. A real message can land there too, for example when the visitor has JavaScript turned off or sends a page that was open for more than 30 days. If it is real, select it and click **Not Spam**. You can do this for one message or for many. The message then counts as a normal one: it makes the contact and the ticket, and you get your email. The line after your click says how many contacts and tickets it makes. The visitor gets no automatic reply.
 

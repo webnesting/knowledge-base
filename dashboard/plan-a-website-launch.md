@@ -1,6 +1,6 @@
 # Plan a website's launch
 
-**Last verified:** 2026-12-27 6:41pm
+**Last verified:** 2026-12-27 9:54pm
 
 WebNesting can make a project in Tasks with the things to do before and after your website goes live. Each task says what to do and why, and most have a button that opens the right place. You can plan the launch alone, or share the work with your team.
 
@@ -10,14 +10,14 @@ You don't need a project to go live. To read about each step first, see [How to 
 
 ## Create the project
 
-WebNesting asks you one time right after you create a website. You can also start later:
+WebNesting asks you one time right after you create a website. If you leave while the website is still being made, it asks when you open that website. You can also start later:
 
 - Open your website and select **Launch Project** in its menu.
 - Or select **Plan the Launch** in the **First Steps** widget on your website's dashboard.
 
 Then answer four short questions:
 
-1. **What should visitors do there?** Choose one or more: **Buy Something**, **Book a Time**, **Send a Message**, **Call** or **Sign Up for News**. Choose **Just Look Around** if none of them fits.
+1. **What should visitors do there?** Choose one or more: **Buy**, **Book a Time**, **Send a Message**, **Call** or **Sign Up for News**. Choose **Just Look Around** if none of them fits.
 2. **Does it replace an old website?** With **Yes**, you get tasks to keep your old addresses working and to close the old website.
 3. **Does any of this fit?** Tick **I'll run ads** or **People come to my address** to get a task for each.
 4. **When do you want to go live?** Pick a day, or choose **I Don't Know Yet**. The day becomes the project's target date.
@@ -45,6 +45,8 @@ Open a task and look for **On Your Website**. Its button takes you to the work:
 - **Many tasks open a window right there.** You can write the titles and descriptions of your pages, describe your pictures, add your contact details, or write your policies without leaving the project.
 - **Other tasks open a page of your website or the Website Builder.** If the task is about one component, the builder opens with that component selected. A link at the top of the page brings you back to the project.
 - **Some tasks have no button.** An example is turning on auto-renew where you bought your domain.
+
+To change a text later, such as what your website is for, open the finished task. Its button is still there.
 
 If your role can't do a task, you see who can help in place of the button.
 
@@ -179,7 +181,7 @@ They come in your bell. Email is off until you turn it on in your [notification 
 
 ## Change your answers
 
-1. Open the project and select **Change Answers** in its menu.
+1. In **Tasks**, open **All Projects**. Open the **⋮** menu on the project's card and select **Change Answers**.
 2. Change what you need, then select **Save Answers**.
 
 A new answer adds its tasks. If you take an answer back, its open tasks close as Not Needed. Nothing is deleted. A new day moves the project's target date and the due date of **Put Your Site Live**.

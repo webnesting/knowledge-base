@@ -1,10 +1,10 @@
 # Approve content before it goes live
 
-**Last verified:** 2026-12-27 1:55pm
+**Last verified:** 2026-12-27 9:21pm
 
 Turn on content approval when a site admin should read each change before visitors see it. Team members write and save drafts as usual. A site admin then approves the draft or asks for changes, and only an approved draft can be published.
 
-It covers records in your content modules: blog posts, events, products, FAQs, testimonials and your own data tables. The page of a record, such as the page of a blog post, waits for the approval of that record. This is also true when you publish it from the website builder. Other pages are published in the website builder as usual. Only the code in their HTML components waits.
+It covers every record that has a draft: blog posts, events, products, forms, FAQs, testimonials and more. A data table of your own waits only if its records have drafts. The page of a record, such as the page of a blog post, waits for the approval of that record. This is also true when you publish it from the website builder. Other pages are published in the website builder as usual. Only the code in their HTML components waits.
 
 It also covers the code and the tracking on your site:
 
@@ -21,14 +21,33 @@ It also covers the code and the tracking on your site:
 
 ## Turn content approval on
 
+Reviews are off until you turn them on. You can turn them on for all your websites, or for one website.
+
+### For every website in your workspace
+
+1. Open your workspace.
+2. Select **Settings** at the bottom of the left icon rail, then **General**.
+3. Under **Reviews**, pick **Admins approve first**.
+4. Click **Save Reviews**.
+5. Read how many websites change and how many reviews are deleted, with the admin notes in them. Then click **Turn On Reviews**.
+
+This counts for each website that has no choice of its own, and for each website you add later. Only the workspace owner, or a workspace admin who is an admin of every website, can change it.
+
+### For one website
+
 1. In the site menu, open **Site Settings** and click **Site Configuration**.
 2. Scroll to the **Publishing** section.
-3. Pick **Admins approve first**.
+3. Pick one of these:
+   - **Same as the workspace:** the **Reviews** setting of your workspace decides. A website starts with this choice.
+   - **Anyone can publish:** no reviews on this website, also when your workspace has them on.
+   - **Admins approve first:** reviews on this website, also when your workspace has them off.
 4. Click **Save Changes**.
 
-Only a site admin can change this setting. An AI working on your site cannot change it.
+A website keeps its own choice when you change the workspace setting. Only a site admin can change it, so a team member cannot turn reviews off for a website.
 
-Turning approval on or off clears every review that is waiting. Anything in review goes back to a draft, so tell your team before you switch.
+An AI that works for you cannot change either setting.
+
+> **Before you switch:** when reviews go on or off, every review of that website is deleted. This includes each approval that is not published yet, and each **Changes Requested** review with the admin's note. The drafts stay. Tell your team first. Changes to scripts, code and tracking settings that wait keep waiting for an answer.
 
 ## Ask for a review
 
@@ -101,7 +120,7 @@ When a team member changes one of these settings, the change waits:
 - everything on the **Ad Tracking** page
 - **Code for every page's `<head>`** on the **SEO Defaults** page
 
-Turning one of them off waits too. Your live site keeps the old setting, and the settings page shows **Waits for approval** under the field. Your cookie banner settings never wait, because a visitor's privacy choice counts at once.
+Turning one of them off waits too, so nobody can stop your tracking without an admin who knows. Your live site keeps the old setting, and the settings page shows **Waits for approval** under the field. Your cookie banner settings never wait, because a visitor's privacy choice counts at once.
 
 ## Approve code or a tracking setting
 
@@ -120,6 +139,7 @@ To answer for code, a site admin needs the **Custom Code** permission. To answer
 | Question | Answer |
 |---|---|
 | I do not see the approval bar. | Content approval is off for this site, or you are a site admin and the record is a plain draft. A site admin sees the bar once someone requests a review. |
+| Does a new website have reviews? | It follows the **Reviews** setting of your workspace, which is off until you turn it on. |
 | Can a site admin skip the review? | Yes. A site admin can publish any record at any time. |
 | Does it stop unpublishing or deleting? | No. Those never put new content live, so they need no review. |
 | Who gets the review emails? | Every site admin except the person who asked. |

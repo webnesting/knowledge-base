@@ -1,6 +1,6 @@
 # Connecting a custom domain
 
-**Last verified:** 2026-12-24 11:33pm
+**Last verified:** 2026-12-27 9:19pm
 
 A custom domain gives your website its own professional web address, like `www.example.com`, instead of the WebNesting address. This guide explains what you can do today, and where to go for the steps at your domain registrar.
 
@@ -28,7 +28,7 @@ Using your own domain makes your site look more professional, builds trust with 
 
 ![The two web address questions on the Site Configuration page, each with its choices ringed](../images/getting-started/custom-domains-web-address-settings.png)
 
-- **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". Once the site has a live domain, the button reads **Manage Domain**. Members who can only browse the site do not see it. The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Plan** button instead.
+- **Open the Domains screen.** Under **Web address** on the Site Configuration page, select **Connect your own domain**. You can also select **Connect Your Domain** on a live site's card on the **Sites** page, or search for "domain". Once the site has a live domain, the button reads **Manage Domain**. Members who can only browse the site do not see it. The screen lists your site's addresses and lets you choose the main one. A site on the Free plan shows a **Choose a Website Plan** button instead.
 
 ![The Domains screen of a site with no domain yet, with the Add Domain button](../images/getting-started/connect-domain-domains-screen.png)
 
@@ -44,7 +44,7 @@ Using your own domain makes your site look more professional, builds trust with 
 - Try again after a failure. A domain that failed keeps its **Check Now** button. Fix the problem the card names, then select **Check Now** to start the checks again. A site on the Free plan needs a plan first.
 - Remove a domain. Select **Remove Domain** and type the address to confirm. The box names the addresses visitors lose and the address your site stays at. A slow removal shows **Being removed** in your address list and finishes by itself. Its row has no **Remove Domain** while it finishes. Until it is gone, you cannot add the same domain again. Try again afterward.
 - Visitors reach your main address once it is live. Until then, visitors stay on the address they typed, and the list shows no **Main address** badge on the one still being set up.
-- Bring back a paused domain. On a site with a paid plan, select **Bring It Back** on the paused card. A site with no paid plan shows **Choose a Plan** instead.
+- Bring back a paused domain. On a site with a paid plan, select **Bring It Back** on the paused card. A site with no paid plan shows **Choose a Website Plan** instead.
 - Watch for a notice in the bell. The workspace owner gets it by email too. We tell you when we stop checking a domain whose records did not show up in 14 days, and when a live domain did not point at WebNesting for 3 days in a row. The notice names the site and opens its **Domains** page. Fix the records there, then select **Check Now**.
 
 > **Tip:** Add only the records the card shows. A wrong record can take your email or an existing website offline.
@@ -82,7 +82,7 @@ Each address in your list shows a status. The card under it says what to do.
 | Ready, goes live when you publish | Your records are right. | Publish your site. |
 | Live | Visitors reach your site at this address. | Nothing. |
 | Needs your attention | A check failed. The card names the reason. | Fix the record the card names, then select **Check Now**. |
-| Paused, needs a paid plan | The site has no paid plan. | Select **Choose a Plan**. |
+| Paused, needs a paid plan | The site has no paid plan. | Select **Choose a Website Plan**. |
 | Being removed | The address is leaving the list. | Wait a few minutes. |
 
 The reasons under **Needs your attention** are in plain words on the card. These are the common ones:

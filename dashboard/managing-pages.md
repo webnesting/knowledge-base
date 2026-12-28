@@ -55,7 +55,8 @@ Adding a new page to your site takes just a few steps.
 3. Enter a **Title**. This is the name visitors will see at the top of the page and in their browser tab.
 4. Set the **Page URI**. This is the part of the web address that comes after your domain name. For example, if your domain is `example.com` and the **Page URI** is `about`, the page address will be `example.com/about`. It fills in from the title, and you can change it.
 5. Choose a **Layout**. Layouts control the overall structure of your page, such as whether it has a sidebar, a full-width design, or a specific header and footer style.
-6. Select **Create & Publish** to put the page on your site at once. Select **Create Draft** to keep it out of sight until you publish it.
+6. If you want, build the page now on the **Content** tab. You do not have to save it first: what you build is saved with the page.
+7. Select **Create & Publish** to put the page on your site at once. Select **Create Draft** to keep it out of sight until you publish it.
 
 Every page needs its own **Page URI**. If you enter one that another page already uses, you'll see a message under the field and can pick a different one.
 

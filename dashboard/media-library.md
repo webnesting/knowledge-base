@@ -1,6 +1,6 @@
 # Files
 
-**Last verified:** 2026-12-26 1:30pm
+**Last verified:** 2026-12-27 10:00pm
 
 **Files** is where every file in your workspace lives: images, videos, documents, Helpdesk email attachments, and files visitors upload through your forms. Think of it as your workspace's file cabinet: one place, organized in folders, just like the files on your computer.
 
@@ -182,7 +182,7 @@ Click a file to see its scan result in the detail panel:
 | **Locked: the scan did not finish** | A file from outside stays locked while the scan runs again by itself, for up to a week. If it still can't finish, ask support to run it again. |
 | **The scan did not finish** | You can keep using your own file while the scan runs again. |
 
-When the scan finds malware in a public file, the file becomes private and stops showing on your pages. You cannot make it public again.
+When the scan finds malware in a public file, the file becomes private and stops showing on your pages. You cannot make it public again. The same file is also refused when somebody uploads it again. If you think the scan is wrong, contact Support.
 
 ---
 
@@ -271,7 +271,7 @@ The first large picture in the first section of a page loads first. The pictures
 - **PNG**: Best for graphics, logos, and images that need transparent backgrounds.
 - **WebP**: A modern format that offers excellent quality at smaller file sizes. WebNesting converts uploaded images to WebP automatically where possible.
 - **AVIF**: The newest format, smaller again than WebP. You don't need to make AVIF files yourself: the copies WebNesting makes come in AVIF and WebP, and each browser loads the one it supports.
-- **SVG**: Perfect for logos, icons, and simple graphics. For your safety, any scripts hidden inside an SVG are removed when you upload it; the image itself looks the same.
+- **SVG**: Perfect for logos, icons, and simple graphics. For your safety, any scripts hidden inside an SVG are removed when you upload it; the image itself looks the same. An SVG can be up to 5 MB.
 
 ### Compress very large files
 
