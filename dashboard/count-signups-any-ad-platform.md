@@ -1,6 +1,6 @@
 # Count signups from any other ad platform
 
-**Last verified:** 2026-12-16 6:08pm
+**Last verified:** 2026-12-28 8:42am
 
 You run ads on a platform and you want it to count each signup your ads bring in. WebNesting has a built-in setting for seven platforms: Meta, Reddit, Google Ads, TikTok, LinkedIn, Pinterest and Microsoft Ads. If your platform is on that list, use the built-in setting. It needs no code. See [Track signups from your ads](track-signups-from-your-ads.md).
 
@@ -23,7 +23,7 @@ Your site adds an event called `wn_form_submit` to Tag Manager each time a form 
 4. Open the tag's **Advanced Settings**, then **Consent Settings**. Choose **Require additional consent for tag to fire** and add `ad_storage`.
 5. Publish the container.
 
-Do step 4 for every ad tag in the container, the platform's base tag included. With your cookie banner on, the container waits until a visitor allows **Analytics**, and a visitor can allow Analytics while refusing **Marketing**. Your banner turns `ad_storage` on only when the visitor allows Marketing, so step 4 holds the ad tag back for everyone else. Without step 4, the ad platform hears about visitors who refused Marketing.
+Do step 4 for every ad tag in the container, the platform's base tag included. With your cookie banner on, the container waits until a visitor allows **Marketing**. Step 4 is a second check in Tag Manager itself. Your banner turns `ad_storage` on only when the visitor allows Marketing, so the ad tag stays off for everyone else.
 
 The trigger steps, and how to count one form only, are in [Count Signups in Google Analytics or Google Tag Manager](analytics.md#count-signups-in-google-analytics-or-google-tag-manager). That section also says where to enter your Tag Manager ID.
 

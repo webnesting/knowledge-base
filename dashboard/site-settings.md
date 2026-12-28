@@ -1,6 +1,6 @@
 # Site settings
 
-**Last verified:** 2026-12-27 4:04pm
+**Last verified:** 2026-12-28 8:42am
 
 Site Settings is where you control the behind-the-scenes details of your website: things like your logo, search engine preferences, analytics, and social media links. Most of these are "set it and forget it" options that you configure once when you build your site.
 
@@ -382,7 +382,11 @@ If you use Google Analytics or Tag Manager, your cookie banner decides when that
 
 ### What waits for the visitor's choice
 
-With the banner on, WebNesting's built-in analytics, Google Analytics and your Google Tag Manager container start after a visitor accepts **Analytics**. Maps, 3D scenes, booking forms, social posts, videos, music players, calendars and Google documents from other websites, Disqus comments and your ad tags start after a visitor accepts **Marketing**. Until then, a card tells the visitor what will load.
+With the banner on, WebNesting's built-in analytics and Google Analytics start after a visitor accepts **Analytics**. Your Google Tag Manager container and your ad tags start after a visitor accepts **Marketing**. So do maps, 3D scenes, booking forms, social posts, videos, music players, calendars and Google documents from other websites, Facebook's buttons and comments, share buttons from other companies, and Disqus comments. Until then, a card tells the visitor what will load.
+
+Tag Manager waits for **Marketing** because a container can hold ad tags. If you only need Google Analytics, use the **Google Analytics ID** field instead of Tag Manager. It waits for **Analytics**, which more visitors may accept.
+
+A visitor can allow **Marketing** and refuse **Analytics**. Your container then starts. Google's own tags in it keep to the refusal, but other visit trackers in it, such as Hotjar or Matomo, run. To make such a tracker wait for **Analytics**, take it out of the container. Add it in [Code from Other Services](#code-from-other-services) with the type **Analytics**.
 
 The scripts you add in [Code from Other Services](#code-from-other-services), and those of a single page, wait too. Each one has a cookie type: a script of the type Analytics or Marketing waits for a yes where the banner asks first. Everywhere else it runs until the visitor says no. The banner can't be turned on while a script has no type. With the banner off, everything loads at once, and WebNesting's built-in analytics counts visits without storing anything in the visitor's browser ([how it counts](analytics.md#how-visits-are-counted)).
 
@@ -410,6 +414,8 @@ These follow the banner in the same way as videos, when you paste their code int
 - **Calendars and booking pages**, such as Google Calendar and Calendly.
 - **Files from Google Drive**, and pages from **Google Docs, Sheets and Slides**.
 - **Posts** from Facebook, Instagram, Threads, X, LinkedIn, Pinterest, Reddit, Bluesky, Tumblr and Mastodon. When the code you pasted holds the words of the post, visitors can read them at once. The box stands under them.
+- **Facebook's Like and Share buttons and its comments.** Paste Facebook's script in the same HTML component as the button. In another component, no box shows the visitor what waits. This holds for **Facebook's login button** too: beside the script it works at once, but in another component the login waits, and no box says so.
+- **Share buttons** from ShareThis, AddThis and AddToAny. Paste the script in the same HTML component as the buttons, so the box shows there.
 
 The box says what will load, for example **Allow marketing cookies and show the map**. In **Manage preferences**, the Marketing switch names these websites too. A visitor whose browser sends Global Privacy Control sees **Show this map only**.
 
@@ -452,7 +458,7 @@ On a free site that is not live yet, this section says "Works once your site is 
 - **Google Tag Manager container**: your container ID, shown next to the container's name in Tag Manager. Type the part after `GTM-`. Click **Check** to ask Google whether that container exists and is published, and read the answer under the box: an unpublished container does nothing on your site.
 - **Wait for the visitor before starting Google's tracking**: makes your pages load faster. Google's tracking starts when the visitor scrolls, taps or presses a key, or after 10 seconds. Google does not count someone who leaves sooner. WebNesting's own analytics still does, while it is on.
 
-If you set a Tag Manager container, the Google Analytics ID is not used: add Google Analytics inside Tag Manager instead, so your visitors aren't counted twice.
+If you set a Tag Manager container, the Google Analytics ID is not used, so your visitors aren't counted twice. If you need only Google Analytics, use its ID and leave the container empty. With the cookie banner on, a container waits for a yes to **Marketing**, and the ID waits for a yes to **Analytics** ([why](#what-waits-for-the-visitors-choice)).
 
 With [content approval](../content-modules/content-approval.md#tracking-settings-wait-too) on, a change to these settings by a team member waits until a site admin approves it. The page then shows **Waits for approval** under the setting, and your site keeps the old one.
 

@@ -168,7 +168,9 @@ Admins can do everything with automations. Members and Viewers can see them. To 
 - To add a content entry, a membership or a course place, they need the right to add it on that website.
 - Who may open neither **Contacts** nor **Marketing** cannot use the details of a contact. This holds for a field such as the customer's email address, for **Contact Matches**, and for a **Webhook** step that sends the contact.
 
-A person who may use only Marketing sees the automations that work with contacts and emails alone. See [Setting permissions for a role](team-and-permissions.md#setting-permissions-for-a-role).
+A person who may use Marketing but not **Automations** sees no automations, also not the ones that work with contacts and emails.
+
+**Simple automations.** Some products have built-in switches, such as the ones on a form's **Automations** tab. To use them, a person needs to be able to edit there, and **Edit** on the **Simple automations** row. They do not need the **Automations** row for it. See [Simple automations](team-and-permissions.md#simple-automations).
 
 ---
 

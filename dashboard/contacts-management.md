@@ -178,15 +178,17 @@ When a person can sign in to your website and the merge drops the address they u
 
 ### Downloading a person's data
 
-Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks, Helpdesk tickets, course records, store orders, event tickets, form entries and blog comments, for when they ask for a copy of it.
+Open the three-dot menu at the top of the contact and click **Download Their Data**. You get everything the workspace holds about that one person, including their notes, tasks, Helpdesk tickets, course records, store orders, event tickets, form entries, blog comments and the automations they went through, for when they ask for a copy of it.
 
-The file holds only the tasks, Helpdesk tickets, course records, orders, form entries and blog comments you can open. Your role decides if you can open them at all, and team visibility can hide some tasks and tickets. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
+The file holds only the tasks, Helpdesk tickets, course records, orders, form entries, blog comments and automations you can open. Your role decides if you can open them at all, and team visibility can hide some tasks and tickets. When the file leaves some out, the file and the page say that it is not complete and name what it left out. When this person asks for a copy of their data, ask the workspace owner to download the complete file.
 
 Read the file before you send it. It has your team's notes on their orders. An order or a blog comment that is not linked to the contact is in the file when it has the same email address, and it says `found_by_email_only`. Every form entry says it too, because a form does not check who typed the email address. Two people can share an address, so take out what is not theirs.
 
 The file does not show the IP address, browser, page or visit source of a form entry, because they may belong to another person. You see the IP address, the page and the source when you open the entry in the form's **Submissions** tab.
 
 A file sent with a form is listed by its name only. To send them the file itself, open the entry in the form's **Submissions** tab and download it. The file holds the form entries that are linked to the contact. If the person may have used a form that does not save contacts, look in that form's **Submissions** tab too.
+
+For each automation the person went through, the file gives its name, when they were in it and what they got from it, such as each email. It does not show the steps or how the automation is set up. An automation you deleted is still listed by its name. When an automation ended more than 90 days ago, its start and end dates are gone, but the emails it sent stay in the list. Automations that only send data to another service are not listed.
 
 ### Changing several contacts at once
 

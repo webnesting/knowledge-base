@@ -1,6 +1,6 @@
 # Put a form on another website
 
-**Last verified:** 2026-12-27 11:37pm
+**Last verified:** 2026-12-28 10:12am
 
 You can show a form from your WebNesting site on any other website, such as your blog or a partner's page. The form keeps your site's look. Every answer arrives on the form's **Submissions** tab, the same as an answer sent on your own site.
 
@@ -42,6 +42,7 @@ The new answer is at the top. Its page is the address of the other website's pag
 - **The dialog says "This form is not live yet."** Publish the form and set its **Status** to **Active**. The code then shows the form.
 - **The page shows nothing where the form should be.** Check that the form is still published. Then check that you pasted the whole code.
 - **The form has a scroll bar inside it.** The **HTML Embed (iframe)** code has a fixed height. Use the **JavaScript Embed** code, which grows to fit the form.
-- **A visitor who sends the form leaves the other website.** The form has a **Success Redirect URL**, so it sends visitors to that page after they submit. That page opens in the whole browser tab, in place of the other website's page. To keep visitors on the other website, clear **Success Redirect URL**. The form then shows its success message in place.
+- **A visitor who sends the form leaves the other website.** The form's setting **How the Message Shows** is **On Another Page**, so visitors go to that page after they submit. That page opens in the whole browser tab, in place of the other website's page. To keep visitors on the other website, open the form's **Settings**, go to **After Sending** and pick another choice, such as **Under the Form**.
+- **The message does not open in a popup or in the corner.** On another website, the popup and the small note show under the form. The visitor sees the message where the form is. To show only the message, pick **In Place of the Form** in the form's **Settings**, under **After Sending**.
 - **The form shows in the wrong language.** Open **Embed Externally** again, choose the language in **Form Language** and copy the new code. A text that you did not translate shows in your site's main language.
 - **The other website does not accept a script.** Use **HTML Embed (iframe)** for **Inline**, or **Link, Without JavaScript** for **Popup** and **Slide-In**.

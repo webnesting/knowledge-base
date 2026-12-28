@@ -1,6 +1,6 @@
 # Modules and features
 
-**Last verified:** 2026-12-28 12:21am
+**Last verified:** 2026-12-28 10:12am
 
 Modules are add-on features you can turn on for your website. Think of them like apps you install on your phone: each one adds new abilities to your site.
 
@@ -312,9 +312,9 @@ The form tells the visitor before it sends when something is too long or too lar
 
 The same tab can make a contact and a Helpdesk ticket. See [What happens when somebody sends the form](../content-modules/forms.md#what-happens-when-somebody-sends-the-form).
 
-To send your submissions to another system, use the **Webhook URL** under **Integrations**.
+To send your submissions to another system, type its address in **Webhook URL** under **Send a Webhook** on the same tab. The form's own automation sends it. When that automation is paused or its webhook step is off, a line below the address says so. Click **Open Automation** there to turn it on again.
 
-**Where a visitor goes after sending.** Type the address of a page in **Success Redirect URL**. On a site with more than one language, type it in your main language, such as `/thank-you`. A visitor who fills in the form in Spanish goes to the Spanish page. If that page has no Spanish version, the visitor goes to the address you typed. An address of another website never changes.
+**What a visitor sees after sending.** Pick it in **Settings**, under **After Sending**: see [Choose how the message shows](../content-modules/forms.md#choose-how-the-message-shows). To send visitors to a page, pick **On Another Page** and type its address in **Success Redirect URL**. On a site with more than one language, type it in your main language, such as `/thank-you`. A visitor who fills in the form in Spanish goes to the Spanish page. If that page has no Spanish version, the visitor goes to the address you typed. An address of another website never changes.
 
 **A value we cannot use.** **Success Redirect URL**, **Webhook URL** and **Max Submissions** are checked as you type. A wrong value turns red with the reason, and the form is not saved until you correct it. A wrong address in **Send To** stops the save too, and the **Automations** tab says which one.
 
@@ -340,7 +340,7 @@ Spam is deleted 30 days after it arrived or was last changed. To keep a message,
 
 **When your webhook fails.** If a message cannot reach your webhook after every try, we email everyone who manages billing. The form's page shows a notice with the day it failed. The form still works and you still get every message. To clear the notice:
 
-1. Open the form and check the **Webhook URL**.
+1. Open the form's **Automations** tab and check the **Webhook URL**.
 2. Click **Test Webhook** below the address. If you changed the address, save the form first. When the test fails, the message says why, such as "No server has this address."
 
 The notice goes away when a message gets through.

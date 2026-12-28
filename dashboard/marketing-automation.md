@@ -110,7 +110,7 @@ Each request has an `X-WN-Signature` header. Your service can use it to confirm 
 2. Give the key to the person or service that receives the requests.
 3. The receiver makes an HMAC-SHA256 of the raw request body with the key. The header holds `sha256=` followed by that value.
 
-Only people who may edit in Marketing can see and replace the key. All webhook steps in your workspace use the same key. To make a new one, click **New Key**, then **Replace the Key**. The old key stops working at once, so update your receiver right away.
+Only people whose role lets them change automations can see and replace the key. A role that only lets a person look at automations does not show it. All webhook steps in your workspace use the same key. To make a new one, click **New Key**, then **Replace the Key**. The old key stops working at once, so update your receiver right away.
 
 ### When the address does not answer
 

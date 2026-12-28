@@ -84,7 +84,7 @@ Every workspace starts with three built-in roles. They are in the **Built-in rol
 - **Member**: Full access to workspace content, but it cannot manage members, roles, settings, or billing. This is the role a person gets when you invite them without picking one.
 - **Viewer**: Can look at all content, but change nothing.
 
-People with the **Member** or **Viewer** role see the names and photos of the others in the workspace. They do not see their email addresses. To show the addresses to somebody, give a role with **Browse** on **Members**.
+Everyone in the workspace sees the names, photos and email addresses of the others. You can hide the addresses: see [Names and email addresses](#names-and-email-addresses).
 
 ### Executives
 
@@ -153,13 +153,23 @@ A row with another mix than the four choices says **Custom**.
 
 If someone turns off the page of an event or a product, WebNesting deletes that page, so they need Delete permission on Pages. Anyone with Edit permission on Events can remove the dates and tickets inside an event.
 
+### Simple automations
+
+The **Simple automations** row lets people use the built-in switches in any product that has simple automations. An example is **Email Your Team** on a form. The row has two choices, **None** and **Edit**.
+
+- The person also needs to be able to edit in that product. For a form's switches they also need to be able to read its submissions.
+- Building or changing full automations needs the **Automations** row.
+- Without either row, the person sees the switches but cannot use them, and a message says why.
+
+Admins and Members have it, and Viewers do not. Each role of your own that could edit something got it when this row arrived. A role you create starts with it on. It does nothing until the role can also edit in a product. To take it away, pick **None**.
+
 ### How to set permissions
 
 1. Go to **Settings → Members & Permissions**.
 2. Open the **Roles** tab and click the role you want to change. (**Edit Name** in its ⋮ menu changes only its title and description.)
 3. At the top right, pick the whole workspace or one site.
 
-![The permissions grid for the Member role, with Browse, Read, Edit, Add and Delete columns](../images/dashboard/team-and-permissions-edit-permissions.png)
+![The permissions page of the Member role, with None, View, Edit and Full for each row](../images/dashboard/team-and-permissions-edit-permissions.png)
 
 4. Pick **None**, **View**, **Edit** or **Full** for each row. **Set all** at the top of a box sets every row in that box.
 5. Click **Save Permissions** when you are finished.
@@ -404,6 +414,23 @@ Both are off for every team until somebody turns them on. The workspace owner, e
 **Who can change this.** Only a head of the team, a head of a team above it, an executive or the workspace owner. For everybody else the boxes are off and say whom to ask.
 
 A change to a team can never show you the hours of more people. If you see "This change would show you the capacity or the hours of more people", ask a workspace owner or an executive to make it.
+
+---
+
+## Names and email addresses
+
+Everyone in your workspace sees the email addresses of the people they work with. Your customers and website visitors never see them here.
+
+To change how people see each other:
+
+1. Open **Settings → General** and find **Names and Email Addresses**. You need permission to edit the workspace settings.
+2. Choose what you want:
+   - **Hide email addresses**: only people whose role lets them see the member list (**Browse** on **Members**) still see the addresses. If you set up a webhook for the event **A member joined the workspace**, it still sends the address of the new member to the address you gave it.
+   - **Word for a person without a name**: where the address is hidden, a person who saved no name shows as this word with a number, such as **User #12**. It shows in lists, comments, tickets, tasks and the activity log. Leave it empty to use "User".
+   - **Require names**: the next time a person without a name signs in, a window over the pages of your workspace asks for it. Nobody is signed out, and people who are working at that moment are not stopped. The window is only in WebNesting itself: other apps connected to your workspace do not ask, so a person can still show without a name.
+3. Select **Save Names and Emails**.
+
+A first name is enough, and it needs at least one letter. The name belongs to the person's account, so it shows in every workspace they are in.
 
 ---
 

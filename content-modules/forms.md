@@ -1,6 +1,6 @@
 # Build a form
 
-**Last verified:** 2026-12-28 6:20am
+**Last verified:** 2026-12-28 10:12am
 
 You build a form right on the form itself. Click the part you want to change, and type. The form looks as your visitors see it, in your site's own fonts and colors.
 
@@ -19,7 +19,7 @@ Your first field saves the form as a draft. Its name is "Untitled Form" until yo
 The page has four tabs:
 
 - **Form**: the **Title**, the **Form Type** and the **Status**, then **A/B Testing**, then the builder. The builder is your form. On its right side is a column of buttons: **Add**, **Settings**, **Styles** and **Layers**. **A/B Testing** comes after the first save.
-- **Settings**: when the form is open and how many people can send it (**Availability**), the **Details**, what happens **After Sending**, and **Visitors and Spam**. The webhook stands under **Integrations**.
+- **Settings**: when the form is open and how many people can send it (**Availability**), the **Details**, what happens **After Sending**, and **Visitors and Spam**.
 - **Automations**: what happens by itself when somebody sends the form. See [What happens when somebody sends the form](#what-happens-when-somebody-sends-the-form).
 - **Submissions**: what people sent. It comes after the first save.
 
@@ -59,6 +59,24 @@ Click the words on the form and type:
 - **The success message.** Click **After Sending** in the bar above the form. The form scrolls to the message.
 
 You can also type the success message in the page's **Settings** tab. Both places show the same words. The message holds words only: no bold text, pictures or videos.
+
+## Choose how the message shows
+
+1. Open the **Settings** tab and go to **After Sending**.
+2. Pick one under **How the Message Shows**:
+   - **Under the Form**: the form stays, ready for the next message.
+   - **In Place of the Form**: only the message is left.
+   - **In a Popup**: the message opens over the page, and the visitor closes it.
+   - **In a Small Note in the Corner**: it goes away by itself after a few seconds.
+   - **On Another Page**: the visitor goes to a page that you choose. Type its address in **Success Redirect URL**.
+3. Click **After Sending** in the bar above the form to see it.
+4. Click **Publish Changes**.
+
+Pick **In a Small Note in the Corner** only for a short message. For words that a visitor must read, pick another one.
+
+If the form is in a popup already, **In a Popup** shows the message in that same popup.
+
+When the form is on another website, the popup and the small note show under the form. On a slow connection the message can show there too, so a visitor always sees it.
 
 ## Change the look of a button
 
@@ -119,9 +137,24 @@ A Style is a look with a name that you can put on more than one element. Your fo
 2. In the bar at the bottom, click the left arrow of the last name.
 3. Under **Add a Style**, pick a Style. To take one off, click **Remove** beside its name.
 
-To make a new one, click **+ New style**, type a name and click **Create**. Then set its look in **Styles**. When you save or publish the form, the Style joins the Styles of your website.
+To make a new one, click **+ New style**, type a name and click **Create**. Then set its look in **Styles**.
 
-After that, its look belongs to the whole website. The form builder shows it but does not change it. Change it in the website builder: see [Reusable styles](../website-builder/styling-elements.md#reusable-styles). Visitors see that change on your form once you publish it there.
+### Change a Style from your form
+
+You change a Style here the same way as in the website builder.
+
+1. Click the part of the form that has the Style. The bar at the bottom shows the name of the Style.
+2. Open **Styles**. The line at the top says how many elements use the Style, and on how many pages.
+3. Change the look. For the look under the pointer or while typing, pick **Hover** or **Focus** first. For one screen size, pick it above the form. To write the CSS yourself, open the **CSS** tab. **Effects** gives the part a ready-made look. **Motion** makes it move, for example when it scrolls into view.
+4. Click **Save Changes** to keep the change as a draft, or **Publish Changes** to put it live.
+
+A Style belongs to your whole website, so the change shows on every page and form that uses it. Before you publish, WebNesting names the other pages and forms that change too. All saved changes to Styles go live together, also those of other people. Click **Publish** to go on, or **Cancel** to wait.
+
+To rename, delete or restore a Style, click **Styles** at the right end of the bar. See [Reusable styles](../website-builder/styling-elements.md#reusable-styles).
+
+**If somebody else changed the same Style while you worked,** you see both versions when you save, and choose which one stays.
+
+**Who can change a Style.** You need to be able to edit your website in the website builder. If your role lets you edit forms only, you can put a Style on a part of your form, but not change it.
 
 ## What happens when somebody sends the form
 
@@ -146,9 +179,11 @@ Leave **Subject** empty to use the subject that shows in gray. **Insert Field** 
 
 **Other automations.** The list at the bottom shows every automation that starts with this form. Click **+ Add Automation** to make another one.
 
-**When a switch was not changed.** Somebody can change the automation in the builder or in your list while your own change waits for the publish. Then your publish leaves that switch as it is, and tells you so. It also tells you when your role does not allow you to change automations.
+**Who can use the switches.** A person who can edit forms and has **Simple automations** or **Automations** in their role. They also need to be able to read the form's submissions. If you cannot use the switches, a message above them says why. **Open in Builder** needs **Automations**. See [Simple automations](../dashboard/team-and-permissions.md#simple-automations).
 
-**Copies and templates.** A copy of a form has the same switches. When you changed the automation in the builder, the copy gets its own copy of that automation. If that is not possible, for example because your role does not allow you to change automations, the switches of the copy are off, and a message tells you. A template keeps the switches, but not an automation that you changed in the builder. A message tells you that too.
+**When a switch was not changed.** Somebody can change the automation in the builder or in your list while your own change waits for the publish. Then your publish leaves that switch as it is, and tells you so. If your role does not allow you to use the switches, your publish still publishes the rest of the form. A switch that a colleague changed then waits for somebody who can use the switches, and a message says so. Until then the form shows **Unpublished Changes**, and you do not need to publish it again.
+
+**Copies and templates.** A copy of a form has the same switches. If your role does not allow you to use the switches, they are off in a new form or a copy that you make, and a message says so. When you changed the automation in the builder, the copy gets its own copy of that automation. If that is not possible, for example because your role does not allow you to change automations, the switches of the copy are off, and a message tells you. A template keeps the switches, but not an automation that you changed in the builder. A message tells you that too.
 
 **When you delete a form.** A form in the Trash keeps its automation. When you delete the form for good, its automation is paused.
 
@@ -168,7 +203,7 @@ Show visitors two or more versions of a form, and see which one performs best. S
 - its **Form Type**, such as a popup, and the title that visitors see
 - each setting of a field: its type, choices, rules, conditions, calculation and file limits too
 - fields that only this variant shows
-- its buttons, where the Submit Button stands, its success message and the page after sending
+- its buttons, where the Submit Button stands, its success message, how the message shows and the page after sending
 - **Require Login**, **Save & Resume** and **Bot Check**
 
 The last ones are on the **Settings** tab, under the same row of tabs. All that stands above that row is the same in every variant: the status, the dates, the maximum number of submissions, the web address and the description. Your automations run for each variant.

@@ -1,6 +1,6 @@
 # Memberships
 
-**Last verified:** 2026-12-27 9:30pm
+**Last verified:** 2026-12-28 9:49am
 
 Let people join your website, for free or for money, and keep some pages for members only. You make the tiers, such as Silver and Gold. You choose which tier opens which page.
 
@@ -105,6 +105,24 @@ Open **Memberships** > **Members**. Filter the list by contact, tier or status.
 **A member who is on hold.** Your payment provider tells us each time a member pays. Sometimes that message does not come. The member then keeps the pages for 7 days after the time they paid for. After that, the pages close, and **My Membership** says that access is on hold. The next message from the provider opens them again. When you open such a member, a notice at the top says so. Look at the payment in your provider's account first. This is the same for monthly and yearly tiers. A membership that you gave for free does not depend on these messages.
 
 **Give somebody a membership for free.** Start a new one in **Members**, choose the **Contact** and the **Tier**, and save. To end it, set **Status** to **Canceled**. Access ends at once, or on the date in **Paid until** if you enter one.
+
+### Bring a list of members
+
+You can add many members at once from a CSV file. Each person must be in your [contacts](contacts-management.md) first, and each tier must be there already.
+
+1. Make a file with one row for each member. Give it a column with the **email address** of the contact and one with the name of the **tier**.
+2. Open **Memberships** > **Members** and select **Import**.
+3. Choose the file. Check that each column goes to the right field.
+4. Read the message about automations, if there is one.
+5. Select the **Import** button at the bottom.
+
+**Your automations can start for these people.** If an automation starts when a membership starts, it runs for each person in the file. The window says how many automations start and for how many people, before you import. Check **Leave the automations out** if they should not run, for example so that long-time members get no welcome email.
+
+A row with a mistake is not imported. The window says what is wrong, and **Download Failed Rows** gives you those rows. Correct them and import that file. The window keeps your choice about automations. Look at the box before you import the second file.
+
+A person who already has the tier is not added again, so you can import a longer version of the same file later.
+
+An imported membership is one you gave by hand. It takes no payment.
 
 ---
 

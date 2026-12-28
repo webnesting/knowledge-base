@@ -11,7 +11,7 @@ This guide shows how to get a copy of your data. You can download it yourself or
 You can download most of what your workspace holds without asking anyone.
 
 - **Contacts.** Open **Contacts** and select **Export CSV**.
-- **One person's data.** Open the contact and select **Download Their Data**. It gathers most of what your workspace holds about that person, with the forms sent with their email address and their blog comments. A file sent with a form is listed by its name: download it from the form's **Submissions** tab.
+- **One person's data.** Open the contact and select **Download Their Data**. It gathers most of what your workspace holds about that person, with the forms sent with their email address, their blog comments and the automations they went through. A file sent with a form is listed by its name: download it from the form's **Submissions** tab.
 - **Form submissions.** Open the form's **Submissions** tab and export the list.
 - **Files.** Open **Files** in the top bar and download what you need.
 - **A product's data.** Turn the product off, then select **Download a copy** on its card. WebNesting emails the workspace owner a link that works for 7 days. Your contacts are not in it; they stay in **Contacts**. Turning a product off ends it and its data is deleted after 30 days, so read [Workspace products](../dashboard/workspace-products.md#disabling-a-product) first.
@@ -40,7 +40,7 @@ The copy is a zip file with the date in its name, for example `webnesting-data-2
 - Each workspace you own or belong to. For a workspace you own, it also holds the invoices and billing details.
 - The terms you agreed to before a free trial, an early start or a withdrawal.
 - The AI tools and access keys you connected.
-- What our team holds about you as a customer: your contact details, your email choices, the notes our team wrote about you, and your Support tickets with each message.
+- What our team holds about you as a customer: your contact details, your email choices, the notes our team wrote about you, your Support tickets with each message, and the automations you went through, such as a series of emails, with when and what you got.
 - Your settings, your dashboards, the copies of your data you asked for, and any request to delete your account.
 
 Each file in the zip uses JSON, a format that other services and tools can read. The file `README.txt` explains each file, how WebNesting uses your data, how long it keeps it and your rights.
@@ -83,7 +83,7 @@ To send them a copy:
 1. Open **Contacts** and find the person by name or email.
 2. Open the contact.
 3. Open the three-dot menu at the top and select **Download Their Data**.
-4. Read the file. If it says that it is not complete, ask the workspace owner to download it. It has your team's notes on their orders. An order, a form entry or a comment marked `found_by_email_only` was found by the email address alone, and nobody checked who typed it. Take it out if it is not theirs. It has the form entries that are linked to the contact. Look for others in each form's **Submissions** tab.
+4. Read the file. If it says that it is not complete, ask the workspace owner to download it. It has your team's notes on their orders. An order, a form entry or a comment marked `found_by_email_only` was found by the email address alone, and nobody checked who typed it. Take it out if it is not theirs. It has the form entries that are linked to the contact. Look for others in each form's **Submissions** tab. It also lists the automations the person went through, when, and what they got, such as each email. It does not show how your automations are set up.
 5. Send them the file.
 
 ![A contact's page with Merge with Another Contact, Download Their Data and Delete Contact](../images/account/requesting-your-data-download-their-data.png)
