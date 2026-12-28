@@ -159,6 +159,8 @@ You never have two open check-ups. If you don't finish one, it moves on to the n
 
 You get no check-up while your website is offline, while the project is archived, or on the Free plan of Tasks. A check-up needs room for one task in your plan. Without room, WebNesting tries again each night.
 
+If you want no check-ups, open the project's settings and turn off **Make a check-up each month** under **Monthly Check-Up**; an admin of the project or the owner of the workspace can do this.
+
 ---
 
 ## Notices about the project
