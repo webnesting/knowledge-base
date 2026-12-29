@@ -1,6 +1,6 @@
 # Bookings & Appointments
 
-**Last verified:** 2026-12-28 8:35pm
+**Last verified:** 2026-12-29 11:45am
 
 Let people book a time with you on your website. You say what they can book, who does it and when that person is free. Each booking shows in your workspace, where you can move or cancel it.
 
@@ -132,8 +132,8 @@ These emails go out by themselves. They need no marketing consent, because the p
 | Email | Who gets it, and when |
 |---|---|
 | **Booking Confirmed** | The person who booked, right after they book or when their deposit is paid |
-| **Booking Moved** | The person who booked, when your team gives the appointment a new time |
-| **Booking Cancelled** | The person who booked, when your team cancels. Your reason goes with it |
+| **Booking Moved** | The person who booked, when your team or an automation gives the appointment a new time |
+| **Booking Cancelled** | The person who booked, when your team or an automation cancels. Your team's reason goes with it |
 | **24 hours before** | The person who booked, as a reminder |
 | **1 hour before** | The person who booked, as a second reminder |
 | **New Booking** | The team member who is booked |
@@ -155,6 +155,8 @@ An email address that no longer works gets nothing.
 
 An email that you switch on counts from then on. Nobody gets an email late for the time that it was off.
 
+**The switch says that no email goes out now?** Then the automation behind it cannot be made, and the reason stands there. Bookings still come in. We try again every few minutes, and the emails that wait then go out, for up to 14 days. An appointment that is over by then gets none. You can still switch the email off. Then nothing waits any more.
+
 ### Change the words or the time
 
 Behind each switch is an [automation](automations.md). You need the right to use Automations to open it.
@@ -172,6 +174,10 @@ The switch then says that this one was changed in the builder. It still turns th
 In any automation, add the block **Email the Person Who Booked** and choose **Something Else**. Write the subject and the message yourself, for example how to find you or a thank-you after the visit.
 
 This email is about the booking, so it needs no marketing consent. Each person gets it once for each booking, until 14 days after the appointment or its cancellation. Offers belong in a [marketing email](../content-modules/email-marketing.md).
+
+### Let an automation move or cancel bookings
+
+An automation can move a booking to a free time, or cancel it. It does up to 20 in 24 hours and then asks you. It never gives a deposit back. You get a notice, the customer reads that your team will look at it, and you decide with **Give the Deposit Back** on the booking. See [Change a booking](automation-records.md#change-a-booking).
 
 ### Follow up on cancellations
 

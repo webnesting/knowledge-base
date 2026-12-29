@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-28 8:59pm
+**Last verified:** 2026-12-29 10:30am
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
@@ -698,6 +698,7 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 - These emails are about something that just happened. A ticket that came in, or was closed, more than 14 days ago gets none.
 - Automatic senders never get "we got your email", whatever you change in the automation. They also get no "resolved" email when an automation closes the ticket.
 - When an email is not sent, the history of the automation says why.
+- Sometimes an automation cannot be made. The ticket still opens or closes, and its email waits. The switch and the ticket then say why, and the people who may open automations get a notification. We try again every few minutes, and the email goes out when it works, for up to 14 days. A ticket that was answered or opened again by then gets none. You can still turn the switch off. Then nothing waits any more.
 
 See [Automations](automations.md).
 

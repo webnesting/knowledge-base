@@ -1,6 +1,6 @@
 # Test an automation and check its runs
 
-**Last verified:** 2026-12-28 8:00pm
+**Last verified:** 2026-12-29 10:55am
 
 You can try an automation before you turn it on. Later you can see what each run did, step by step, and undo a run that went wrong.
 
@@ -106,6 +106,8 @@ When a run changed the wrong records, you can put the fields back.
 4. Click **Undo**.
 
 A field that somebody changed after the run stays as it is now. On a website, the change goes back in the draft. Publish the draft to show it.
+
+A booking that was moved goes back when its old time is still free, and the customer gets an email about it. A booking that was cancelled stays cancelled.
 
 ---
 

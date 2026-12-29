@@ -1,6 +1,6 @@
 # Sell an online course
 
-**Last verified:** 2026-12-26 10:15am
+**Last verified:** 2026-12-29 10:30am
 
 Put your lessons in order on your own website and sell them or give them away. Students sign in, take the lessons and see how far they are.
 
@@ -185,6 +185,7 @@ To write your own words, click a block **Email the Student** in the builder and 
 
 - When the automation does more than the switches can show, the tab has one switch, **Emails to students**. It turns all emails of the automation on or off at once.
 - When somebody pauses or deletes the automation, no email goes out and the switches are off. Turn a switch on and publish the course to start it again.
+- Sometimes the automation cannot be made. Students still start the course, and a warning under the switches names the emails that wait and says why. We try again every few minutes, and the emails that wait then go out, for up to 14 days. You can still turn an email off. Then it does not wait any more.
 - Pausing or starting the automation also changes the switches of the course. If your website asks for approval first, a course that was approved but not published yet must be approved again.
 - A copy of a course starts with our standard emails. Your own words and added steps stay with the first course.
 

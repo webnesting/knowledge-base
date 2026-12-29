@@ -1,6 +1,6 @@
 # Records in an automation
 
-**Last verified:** 2026-12-28 8:00pm
+**Last verified:** 2026-12-29 11:45am
 
 A **record** is one thing in your workspace: a contact, a ticket, a task, an order, a booking, an article or an entry of your own collection. An automation can find, read, make, change and archive them. The same few blocks work for every kind.
 
@@ -74,6 +74,38 @@ For contacts you also find **Add Tag**, **Remove Tag**, **Add to List** and **Re
 ### Things on your website
 
 An article or another entry of a website stays a draft until **Publish** is on. Then the change shows on your website at once.
+
+---
+
+## Change a booking
+
+An automation can move a booking or cancel it.
+
+- **Move:** set **Starts** to the new time. The end follows by itself. It works only when the same person is free then.
+- **Cancel:** set **Status** to **Cancelled**.
+
+The customer gets the same email as when your team does it, as long as **Booking Moved** or **Booking Cancelled** is on in the [Bookings settings](bookings-and-appointments.md#turn-an-email-on-or-off).
+
+**At most 20 in 24 hours.** One automation can move and cancel up to 20 bookings in 24 hours, together. The rest waits, and you get a notice. Click the **Save** block and choose:
+
+- **Run All**: those that wait go on, and up to 20 more in the next 24 hours. Each one checks again that the time is still free.
+- **Drop All**: the bookings stay as they are, and the runs that wait end.
+
+**A deposit does not go back by itself.** When an automation cancels a booking with a paid deposit, you get a notice, at most one a day for each automation. This also holds for a deposit that is paid after the booking was cancelled. The customer reads that your team will look at the deposit. Open the booking in Bookings and select **Give the Deposit Back**.
+
+---
+
+## Change an email address
+
+An automation can give a contact another email address, when no other contact has it. A contact in the trash counts too.
+
+Sometimes a visitor is behind the change. A visitor started the automation, for example with a form, or the automation reads what visitors wrote, such as tickets. Then it cannot change the address of somebody who has an account, a membership, a course, an order, a booking, a ticket or a project with you. Only your team can. This keeps strangers out of your customers' accounts.
+
+---
+
+## What an automation can only read
+
+Orders, refunds, payments, invoices, tickets for events, memberships and course enrollments. An automation can read them and never change them. It can write a note on an order, and fill in fields that you added yourself.
 
 ---
 

@@ -1,6 +1,6 @@
 # Automations
 
-**Last verified:** 2026-12-28 8:59pm
+**Last verified:** 2026-12-29 11:45am
 
 An automation does work for you each time something happens. For example, a customer writes a ticket. The automation makes it urgent, tells your team, waits two days and sends a follow-up email. You build it once from blocks, and it runs by itself.
 
@@ -68,7 +68,7 @@ A block of a product that is not in your plan has a lock.
 - Click the name of a column to sort by it.
 - To keep your filters, save them as a view. The view then stands in the menu under **My Views**.
 
-The menu at the end of a row has **Edit**, **Turn On** or **Pause**, **Duplicate** and **Delete**. A copy is a draft without runs. **Delete** removes the automation and its list of runs. What it already did stays.
+The menu at the end of a row has **Edit**, **Turn On** or **Pause**, **Duplicate** and **Delete**. A copy is paused and has no runs. **Turn On** asks you first when the automation can move or cancel bookings, or change the email address of a contact. **Delete** removes the automation and its list of runs. What it already did stays.
 
 ---
 
@@ -99,6 +99,7 @@ Click **Needs Attention** in the menu. Each automation there says what is wrong.
 
 - **A run stopped at a step.** Open the automation, and then the panel **Runs**. Repair what is wrong, then choose **Try Again** or **Stop**. See [When a step fails](test-and-check-automation-runs.md#when-a-step-fails).
 - **Runs are on hold at an email.** Something is missing before the email can go out, such as your company address. They go on by themselves once it is there.
+- **It changed 20 bookings in 24 hours.** The rest waits for you. Click its **Save** block and choose **Run All** or **Drop All**. See [Change a booking](automation-records.md#change-a-booking).
 - **It is paused with runs in it.** They wait until you turn it on again.
 - **It would start itself again and again.** The start was stopped, so nothing runs in a circle. Change what starts it, or what it does.
 - **A product that it uses is off.** Turn the product on again, or remove its blocks.
