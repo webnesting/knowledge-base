@@ -1,6 +1,6 @@
 # Send events to your own address with webhooks
 
-**Last verified:** 2026-12-28
+**Last verified:** 2026-12-28 8:00pm
 
 A webhook sends a message to a web address you own each time something happens in your workspace. Use it to tell your own system about a new contact, a paid invoice or a published page. The message is signed, so your system can check that it came from WebNesting.
 
@@ -54,15 +54,11 @@ Open the menu on the webhook's row.
 - **Make a New Secret** replaces the secret. The old secret stops working at once, so give the new one to your system straight away.
 - **Delete** removes the webhook and its delivery log.
 
+Behind each webhook stands an automation. When somebody added more to it, such as another block, the menu also has **Edit Automation**. Change its events there.
+
 ## Do more with a webhook
 
-Each webhook is also an automation. You find it in **Automations** under the same name.
-
-1. Open the menu on the webhook's row.
-2. Select **Edit Automation**.
-3. Add steps, or choose when an event is sent. For example, send only the tickets of one team.
-
-After that, you change the events in the automation. The name, the address and the secret stay in the **Webhooks** tab. To delete the webhook, delete its automation.
+A webhook sends every event that you ticked. To send only some of them, or to send your own data, make an automation with the block **Call an API**. For example, send only the tickets of one team. See [Connect automations to other apps](connect-automations-to-other-apps.md).
 
 ## See what was sent
 

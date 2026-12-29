@@ -1,6 +1,6 @@
 # Connecting an AI tool
 
-**Last verified:** 2026-12-26 2:36pm
+**Last verified:** 2026-12-28 8:00pm
 
 You can connect an AI assistant, like Claude Desktop, Claude Code, or Cursor, directly to your WebNesting workspace. Once connected, you can ask the AI to look things up and make changes for you in plain language: "list my draft articles," "create a new event for next Friday," "what's my current usage this month." The AI works **as you**, with **your** permissions, and never sees your password.
 
@@ -94,7 +94,8 @@ The AI is signed in as **your** WebNesting account, so:
 - Do what the buttons on those pages do: add a contact to a list, assign or close a ticket, add an internal note, mark a task done, start a timer, copy a campaign, and more.
 - Send a campaign's test email, always to your own email address, never to anyone else.
 - Send a campaign, schedule it, pick an A/B test's winning version, email a ticket reply, merge two tags, or remove a contact from a site, but only after it shows you exactly what will happen (who gets the email, what it says, what is removed) and you say yes. If the email or its list of people changes before it goes out, the AI shows you the new version and asks again.
-- Turn on a Marketing automation, change one that is already on, or change a campaign that is scheduled or sending. Each of these also needs your yes. While a campaign is scheduled or an automation is on, the AI also asks before it changes an email template, a list's rules, the sender or the Helpdesk's automatic reply. It cannot edit the design of an email that a scheduled campaign or a running automation sends. It tells you to unschedule the campaign or turn the automation off first.
+- Make an automation, or change one that is off. Only a person can turn an automation on, start it, or stop its runs.
+- Change a campaign that is scheduled or sending. This also needs your yes. While a campaign is scheduled or an automation is on, the AI also asks before it changes an email template, a list's rules, the sender or the Helpdesk's automatic reply. It cannot edit the design of an email that a scheduled campaign or a running automation sends. It tells you to unschedule the campaign or turn the automation off first.
 - Set a contact who unsubscribed, or who never agreed, back to **Subscribed**, but only after it shows you when and why they left and you confirm that they asked to join again. It also asks before it marks a ticket solved when that emails the customer, and before it changes double opt-in or the address in your emails.
 - Read your Helpdesk, Tasks and campaign reports, and your Activity Log. A change the AI makes shows in the Activity Log with the name of the AI app and its address, for example "via Claude (claude.ai)".
 - Read and change your Site Settings: your social links, search and sharing text, Google tracking IDs, site messages, and your site's time zone. It sees the same settings you see in **Settings** and changes them one at a time by name. A secret, such as an ad platform token, is never shown to it. Plain words, such as your business name and your search title and description, change at once. Any other setting, such as a tracking ID, your site's status, the cookie banner or the time zone, needs your yes first. The AI shows you each setting's value now and its new value.

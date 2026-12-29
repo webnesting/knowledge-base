@@ -62,6 +62,7 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Workspace products](dashboard/workspace-products.md) | Enable and manage workspace products (Marketing, Helpdesk, Tasks, Internal Docs, Bookings, API Access) |
 | [Integrations](dashboard/integrations.md) | Connect Google, Microsoft, and GitHub: one page for all your connected apps |
 | [Send events with webhooks](dashboard/send-events-to-your-own-address-with-webhooks.md) | Send a signed message to your own address when a contact, invoice or page changes |
+| [Save keys for other services](dashboard/save-keys-for-other-services.md) | Keep the key of another service in one place, so your automations can sign in there |
 | [Connecting an AI tool](dashboard/connecting-ai-tools.md) | Connect Claude, ChatGPT, Cursor, or another AI assistant to your workspace |
 | [Connecting your email](dashboard/connecting-your-email.md) | Bring customer email into the Helpdesk, and send replies and campaigns from your own address |
 | [Helpdesk](dashboard/helpdesk.md) | Manage support tickets, knowledge base, SLA policies, and customer satisfaction |
@@ -69,6 +70,14 @@ Welcome to the WebNesting help center. These guides will help you build and mana
 | [Plan a website's launch](dashboard/plan-a-website-launch.md) | Get a project with the things to do before and after your website goes live |
 | [Share a project with clients](dashboard/client-portal.md) | Invite clients to a project, and choose what they see on your website |
 | [Automations](dashboard/automations.md) | Let WebNesting do work for you each time something happens, across contacts, forms, tickets, tasks and your store |
+| [What starts an automation](dashboard/what-starts-an-automation.md) | Choose the trigger: a record that changes, a time, an import, an activity, another app or your own click |
+| [Blocks and wires](dashboard/automation-blocks-and-wires.md) | Add blocks, join them with wires, and keep a big automation easy to read |
+| [Read and change records in an automation](dashboard/automation-records.md) | Get, find, make, change and delete contacts, tickets, tasks, orders and more |
+| [Decisions, waits and loops](dashboard/automation-decisions-waits-and-loops.md) | Take one way or another, wait for a time or an answer, and do a step for each record of a list |
+| [Ask someone in an automation](dashboard/ask-someone-in-an-automation.md) | Let a person decide, and go on with the answer |
+| [Connect automations to other apps](dashboard/connect-automations-to-other-apps.md) | Call another service, and let another app start an automation |
+| [Test an automation and check its runs](dashboard/test-and-check-automation-runs.md) | Try it without sending anything, see each run, try a step again and undo a run |
+| [Versions and working together](dashboard/automation-versions-and-teamwork.md) | Bring back an older version, and work on one automation with your team |
 | [Bookings and appointments](dashboard/bookings-and-appointments.md) | Let people book a time on your website, with staff hours, a calendar of appointments and reminder emails |
 | [Memberships](dashboard/memberships.md) | Coming soon: sell or give away member tiers, lock pages to them, and manage your members |
 | [Payment providers](dashboard/getting-paid.md) | Coming soon: connect your Stripe, PayPal or Square account and take payments on your websites |

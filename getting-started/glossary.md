@@ -1,6 +1,6 @@
 # Glossary of terms
 
-**Last verified:** 2026-12-23 1:20am
+**Last verified:** 2026-12-28 8:00pm
 
 This glossary explains common terms you will encounter while using WebNesting. If you come across a word you do not recognize, check here for a quick explanation.
 
@@ -9,6 +9,10 @@ This glossary explains common terms you will encounter while using WebNesting. I
 **Accordion**: An interactive component where sections expand and collapse when clicked. Useful for FAQs or content that you want to keep organized without taking up too much space on the page.
 
 **Alt Text**: A short text description of an image. Alt text is used by screen readers (assistive technology for visually impaired visitors) and helps search engines understand what the image shows.
+
+**Automation**: Work that WebNesting does by itself each time something happens, such as a form that is sent. You draw it with blocks and wires. See [Automations](../dashboard/automations.md).
+
+**Block** (in an automation): One part of an automation, such as **Send Email** or **Wait**. Blocks are joined with wires.
 
 **Blank box**: A layout block that holds other blocks inside it. Blank boxes help you group and organize content on your page.
 
@@ -50,6 +54,8 @@ This glossary explains common terms you will encounter while using WebNesting. I
 
 **Responsive Design**: Designing your site so it looks and works well on all screen sizes, including phones, tablets, and desktop computers.
 
+**Run**: One time that an automation did its work, from its start to its end. You find the runs in the automation.
+
 **Section**: A full-width layout component used to divide your page into major areas. Sections typically span the entire width of the page and contain other components inside them.
 
 **SEO**: Search Engine Optimization. A set of practices that help search engines like Google find, understand, and rank your site so that more people can discover it.
@@ -63,6 +69,10 @@ This glossary explains common terms you will encounter while using WebNesting. I
 **Synced section**: a section you save once and add to many pages. When you change it with **Edit everywhere**, every page that uses it changes too. Use **Stop syncing** on one page to give that page its own copy. See [Synced sections](../website-builder/synced-sections.md).
 
 **Theme**: a set of colors, fonts, and design choices that define your site's overall visual style. Changing your theme updates the look of your entire site at once.
+
+**Trigger**: The block that starts an automation, such as a new contact, a day of the week or a click by you.
+
+**Wire**: A line between two blocks of an automation. It says what comes next, or carries a value from one block to the other.
 
 **Workspace**: A container that groups one or more websites with a shared team, billing, and usage. Workspaces also hold optional workspace-level products like Marketing, Helpdesk, Tasks, and Contacts. You can belong to more than one workspace.
 

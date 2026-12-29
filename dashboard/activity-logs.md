@@ -1,6 +1,6 @@
 # Activity logs
 
-**Last verified:** 2026-12-27 3:44pm
+**Last verified:** 2026-12-28 2:15pm
 
 Activity logs keep a record of everything that happens on your site. Every time someone makes a change, whether it is editing a page, updating settings, or managing team members, it is recorded in the activity log.
 
@@ -12,7 +12,7 @@ The Activity Log shows recent actions taken in your site's dashboard, including 
 
 ## What activity logs track
 
-Your activity log captures actions taken by you and your team members in the dashboard. This includes things like:
+Your activity log captures each change to your content and records, whoever makes it. This includes things like:
 
 - Creating, editing, or deleting pages
 - Uploading or removing media files
@@ -21,8 +21,12 @@ Your activity log captures actions taken by you and your team members in the das
 - Adding or removing team members
 - Changing roles and permissions
 - Enabling or disabling modules
+- Orders, bookings, form entries and comments from your visitors
+- Changes by an automation, a connected app or a payment provider
 
 Each log entry includes what happened, who did it, and when it occurred. A change to content names the item by its own title, for example: Updated the "Summer Sale" Product. When you edit an item, the entry also lists the fields you changed, for example "Changed Price and Status". A change of a product's stock by hand has its own entry with the old and the new number, for example: Changed the stock of "Blue Mug" from 10 to 15.
+
+When no team member made the change, the entry says who did: a visitor, an automation, or a service such as your payment provider. An entry about a contact made this way shows a number instead of the person's name.
 
 When someone leaves your workspace, their entries keep their name. If they never saved a name, members see **Unknown**. The workspace owner and admins see that person's email address. The notification bell works the same way, and so do @-mentions in contact notes, tasks and tickets.
 
@@ -120,7 +124,7 @@ Each entry shows:
 - **Resource**: the type of content or setting that was affected
 
 Click any entry to open it. It shows:
-- **What changed**: the old and the new value of each field. Older entries do not have this part. You see this part only when you may open the item. For a contact, only the workspace owner and admins see the old and the new value, for 90 days. Everyone else sees which fields changed
+- **What changed**: the old and the new value of each field. Older entries do not have this part. You see this part only when you may open the item. For a contact, and for your own tables and collections, only the workspace owner and admins see the old and the new value, for 90 days. Everyone else sees which fields changed
 - Who did it, when, and from which browser and device
 - A button that opens the item, such as a ticket
 
@@ -223,9 +227,9 @@ WebNesting keeps each workspace and site activity log entry for 1 year, then del
 
 Entries about API access tokens in the workspace activity log go sooner: after 30 days, or 365 days on the Growth and Pro API plans.
 
-When someone changes a contact, the entry keeps the old and the new value for 90 days. This covers the name, email, phone, company, status, source, sites and email choices. After 90 days, the entry only says which fields changed. Custom fields are the exception: no value is kept.
+When someone changes a contact, the entry keeps the old and the new value for 90 days. This covers the name, email, phone, company, status, source, sites and email choices. After 90 days, the entry only says which fields changed. Your own custom fields follow the same rule. So do the values in your own tables and collections. For a note, the entry only says that the notes changed.
 
-An import has one entry with the number of contacts. If you chose **Update** or **Overwrite**, each contact it changed also has its own entry with the old and the new values, under the same rules. The log shows these entries as one line, for example "Updated a contact with an import · 12 contacts". Open the line to see each contact and what changed. A large import has one such line on each page of the log.
+An import has one entry with the number of contacts. Each new contact also has its own short entry. If you chose **Update** or **Overwrite**, each contact it changed also has its own entry with the old and the new values, under the same rules. The log shows these entries as one line, for example "Updated a contact with an import · 12 contacts". Open the line to see each contact and what changed. A large import has one such line on each page of the log.
 
 When you erase a contact with **Erase for Good**, their entries stay. WebNesting replaces their email address with **[erased]** in them, and deletes the old and new values at once.
 

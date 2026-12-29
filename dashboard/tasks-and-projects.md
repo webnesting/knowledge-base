@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-27 6:40pm
+**Last verified:** 2026-12-28 8:00pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines, all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -666,7 +666,7 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 
 ## Tasks that repeat, and rules
 
-**Make a task repeat.** Open the task and choose a time under **Repeat**: every day, every week on the days you choose, every month, every year, or some days after it is done. Choose **Never** to stop.
+**Make a task repeat.** Open the task and choose a time under **Repeat**: every day, every week on the days you choose, every month, every year, or some days after it is done. Choose **Never** to stop. When a repeat is paused, the task says so, and **Turn On** starts it again.
 
 The next copy comes early on that day, in your workspace's time zone. It comes also when the earlier task is still open. If you choose **After It Is Done**, it comes that many days after you finish the task.
 
@@ -674,7 +674,7 @@ The copy keeps the title, description, people, tags, custom fields and subtasks,
 
 A repeat stops while the task is in the Trash, or while its project is archived or completed. When you delete a task that repeats, the window tells you that it will not repeat any more. Bring the task back from the Trash, and its repeat goes on. The tasks that WebNesting made for a [website launch](plan-a-website-launch.md) can't repeat. A task that repeats has a repeat icon in every view. A subtask repeats together with its main task. You can set this on the Growth and Pro plans of Tasks.
 
-**Make an automation.** An automation can also make a new task every day, on the days of the week you choose, or once a month. Others assign a new task, change its status or add subtasks for you. You find them under **Automations** in the left rail. See [Automations](automations.md).
+**Make an automation.** An automation can also make a new task every day, week or month, and fill in each field. Others assign a new task, change its status or tell a team when a task is late. You find them under **Automations** in the left rail. See [Automations](automations.md) and [Make a new record](automation-records.md#make-a-new-record).
 
 ---
 

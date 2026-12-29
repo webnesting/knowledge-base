@@ -1,6 +1,6 @@
 # Contacts management
 
-**Last verified:** 2026-12-28 12:21am
+**Last verified:** 2026-12-28 2:15pm
 
 Contacts are your audience database in WebNesting. Every person who submits a form on your website, signs up for your newsletter, or is imported from a spreadsheet becomes a contact. Use the Contacts system to keep track of who your audience is, organize them into lists, and connect them to your marketing, forms, and support tools.
 
@@ -67,7 +67,7 @@ If you have an existing list of contacts in a spreadsheet, you can import them a
 
 After the import finishes, you will see a summary showing how many contacts were created, updated, and skipped.
 
-With **Update** or **Overwrite**, WebNesting keeps the old and the new values of each contact that changed for 90 days. You find them in the **Activity** tab of the contact and in the workspace's **Activity Log**. Only the workspace owner and admins see the values. Everyone else sees which fields changed. For a custom field, no value is kept.
+With **Update** or **Overwrite**, WebNesting keeps the old and the new values of each contact that changed for 90 days. You find them in the **Activity** tab of the contact and in the workspace's **Activity Log**. Only the workspace owner and admins see the values. Everyone else sees which fields changed. Your own custom fields follow the same rule.
 
 ### Preparing your CSV file
 

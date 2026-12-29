@@ -1,6 +1,6 @@
 # Build a form
 
-**Last verified:** 2026-12-28 10:12am
+**Last verified:** 2026-12-28 8:00pm
 
 You build a form right on the form itself. Click the part you want to change, and type. The form looks as your visitors see it, in your site's own fonts and colors.
 
@@ -175,9 +175,9 @@ Every answer is saved under **Submissions**. The **Automations** tab holds what 
 
 Leave **Subject** empty to use the subject that shows in gray. **Insert Field** puts an answer in it, such as the person's name.
 
-**More than the switches can do.** Your form builds one automation from the switches. Click **Open in Builder** below them to add a step, such as a wait or a second email. After that, the tab shows **This automation does more than these inputs can show**, and you change it there. An older form can show this too, when it already did more than the switches can show.
+**More than the switches can do.** Your form builds one automation from the switches. Click **Open in Builder** below them to add a step, such as a wait or a second email. When it then does more than the switches can show, the tab says so, and you change it in the builder.
 
-**Other automations.** The list at the bottom shows every automation that starts with this form. Click **+ Add Automation** to make another one.
+**Other automations.** The list **Automations** at the bottom shows every automation that starts with this form. Click **+ Add Automation** to make another one.
 
 **Who can use the switches.** A person who can edit forms and has **Simple automations** or **Automations** in their role. They also need to be able to read the form's submissions. If you cannot use the switches, a message above them says why. **Open in Builder** needs **Automations**. See [Simple automations](../dashboard/team-and-permissions.md#simple-automations).
 

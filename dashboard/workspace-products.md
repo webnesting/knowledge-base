@@ -1,6 +1,6 @@
 # Workspace products
 
-**Last verified:** 2026-12-27 9:19pm
+**Last verified:** 2026-12-28 8:00pm
 
 WebNesting's workspace includes optional products you can enable to add powerful features to your team's workflow. Seven products are available. Most are paid: you only pay for the ones you use. Two are switched on by default: **Websites**, for building your sites, and **Internal Docs**, which is completely free.
 
@@ -27,7 +27,7 @@ Email marketing with contacts, campaigns, and automations. When you enable Marke
 - **Email campaigns**: Create, design, and send email campaigns to your contacts
 - **Contact management**: Organize your audience with lists and tags
 - **Email templates**: Build beautiful emails with a visual editor
-- **Marketing automations**: Set up automated emails triggered by form submissions, contact tags, and more
+- **Marketing automations**: Emails that go out by themselves, for example when somebody sends a form or joins a list. See [Emails to your contacts with automations](marketing-automation.md)
 - **Campaign analytics**: Track opens, clicks, and engagement for every campaign
 
 ### Helpdesk
@@ -80,6 +80,8 @@ Programmatic REST API access to your workspace for developers. When you enable A
 - **API reference**: The **API Reference (OpenAPI)** button on the API Access page opens a description of every request a token can make, in the standard OpenAPI format that coding tools and AI assistants can read
 
 - **Tickets, tasks, campaigns and settings**: A token can list and read Helpdesk tickets, reply to one, and change its status. It can list, read, create, update and complete tasks. It can read your contact lists and email campaigns, plus each campaign's send state and results report. It can also read and change the workspace name, description, time zone and picture, and the Helpdesk email notification switches. A token acts as the person who made it, so it can do only what that person's role allows. Each area needs its product turned on.
+- **Saved Keys**: Keep the keys of other services, so your automations can sign in there. See [Save keys for other services](save-keys-for-other-services.md)
+- **Start automations**: Tick **Start automations** when you make a token to let another app start the automations that pick this token. No other choice gives this right
 - **Billing**: Tick **Billing** when you make a token to let it read your plan, invoices and saved cards. It can also change the billing contact and the default card, and make a link to a Stripe page where a person adds a card. The card number goes to Stripe on that page, so the token never sees it. You can give a token billing only if it covers the whole workspace and your role lets you see billing. Each billing change the token makes shows in the activity log with the token's name.
 
 > **Connecting an AI assistant (Claude, Cursor, or another MCP tool) is free and does not require API Access.** That is a separate, no-cost feature: see [Connecting AI Tools](connecting-ai-tools.md).

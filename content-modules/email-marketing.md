@@ -1,6 +1,6 @@
 # Email marketing
 
-**Last verified:** 2026-12-28 12:21am
+**Last verified:** 2026-12-28 8:00pm
 
 Email Marketing is a complete contact management and email marketing system. Use it to collect newsletter signups, manage mailing lists, organize contacts with tags, send email campaigns, and run automations, all from your workspace.
 
@@ -397,17 +397,7 @@ Your yes counts for one email only. If you copy the email, save it as a template
 
 **The language of "This link expires…"** You choose it when you share the file: English, Spanish, German or French. It starts in your own language. One language counts for the whole email. To change it, choose a private file again and pick another language.
 
-**Private files in an automation.** An automation can't turn on while one of its emails has a private file that nobody shared. The message names the step and the file, up to five files at a time. To share them:
-
-1. Open the automation. The box **Share a private file?** shows each file and its step.
-2. Click **Share It** and answer the question.
-3. Click **Activate**.
-
-You can also open the email template of that step and answer there, or choose another file. Your yes counts wherever an automation sends that template.
-
-If a file becomes private while the automation runs, the automation goes on. Its emails leave the file out, and its page shows the same box until you share the file.
-
-> **Note:** If you can't open the file yourself, the box doesn't show its name. Ask someone who can open it to share it.
+**Private files in an automation.** When an email of an automation has a private file that nobody shared, the email waits, and the automation stands under **Needs Attention**. Open the email template of that step, and share the file there or choose another file. Your yes counts wherever an automation sends that template. The email then goes out by itself.
 
 A private picture can't be the background of a block in an email, because many email apps don't show it there.
 
@@ -584,7 +574,7 @@ A small list with one bad address never pauses. A temporary bounce, such as a fu
 
 WebNesting sends an email when a campaign is paused, when a campaign did not send, and when automation emails are waiting for allowance. The workspace owner always gets these emails. Anyone else, an Admin too, gets them only as a member of a Team that the owner picked.
 
-You get a notice when an automation stops. An email step with no template (deleted or empty) stops it. So does a step that fails three times. WebNesting tries a failed step again after 5 minutes and after 30 minutes. The automation pauses at that step, so no email is skipped. You get one notice a day for each automation.
+You get a notice when an automation stops. This happens when a step fails and nothing is joined to its **If It Fails**, for example an email step whose template was deleted. The run stops at that step until you choose **Try Again**. You get one notice a day for each automation. See [When a step fails](../dashboard/test-and-check-automation-runs.md#when-a-step-fails).
 
 If you press **Send** again while a campaign is sending, the page says "This campaign is already sending." Your contacts get the email once. A campaign that stops part way finishes by itself within the hour. The emails that did not leave are marked failed and are not sent later. Their share of your allowance comes back.
 
