@@ -173,9 +173,22 @@ Each course has three switches on the **Course** tab:
 
 - **Welcome email:** when a student starts the course.
 - **Reminder email:** one time, when a student did not finish a lesson for 7 days.
-- **New lesson email:** when a lesson opens that had to wait some days. One email names all lessons that opened.
+- **New lesson email:** when a lesson opens that had to wait some days. One email names all lessons that opened. A new lesson without waiting days sends no email.
 
 Each reminder has a **Stop reminders** link. A student who presses it gets no more reminders about any course on your website. The other course emails still come. A contact who said no to all marketing email gets no reminder either.
+
+A change of a switch counts after you publish the course.
+
+**More than the switches can do.** One automation sends these emails for your course. Click **Open Automation** below the switches to write your own words, change the 7 days or add a step. The link shows once the course is published with an email switched on, and only if your role lets you open automations.
+
+To write your own words, click a block **Email the Student** in the builder and fill in its subject and text. Leave them empty to send our words, in the language of your website. Write only about the course here. Offers belong in a marketing email.
+
+- When the automation does more than the switches can show, the tab has one switch, **Emails to students**. It turns all emails of the automation on or off at once.
+- When somebody pauses or deletes the automation, no email goes out and the switches are off. Turn a switch on and publish the course to start it again.
+- Pausing or starting the automation also changes the switches of the course. If your website asks for approval first, a course that was approved but not published yet must be approved again.
+- A copy of a course starts with our standard emails. Your own words and added steps stay with the first course.
+
+Certificates, receipts and answers to a question do not depend on this automation.
 
 ---
 

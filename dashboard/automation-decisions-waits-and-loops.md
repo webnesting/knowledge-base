@@ -64,6 +64,8 @@ When a block can't work something out, such as a number divided by zero, it give
 
 **Wait Until** is good for reminders. For example, wait until the order is paid, but not longer than seven days. At **Too Late**, send the reminder.
 
+**Wait Until** looks again each time something that it reads is changed. A few figures that WebNesting keeps by itself, such as the last activity of a contact, start no new look. They count when something else on that record changes, or when the time of **At Most** is over.
+
 A run can wait for days or months. It goes on also when nobody has the automation open.
 
 ---

@@ -1,6 +1,6 @@
 # Connecting your email
 
-**Last verified:** 2026-12-25 3:42am
+**Last verified:** 2026-12-28 8:59pm
 
 This guide shows how to bring your customers' email into the Helpdesk, and how to send replies and campaigns from your own address. It starts with the choice of a way, then gives the steps for each one.
 
@@ -267,7 +267,7 @@ The window shows how many emails it could not read, as **not read**. Click **Imp
 Click the name of the inbox in **Settings > Email**, or open its **⋮** menu and choose **Edit Settings**. Here you change:
 
 - The **Name people see**, the **Team for new tickets** and the **Signature** that goes under every answer.
-- **Confirm we got their email**, the automatic reply to an email that opens a new ticket, and its **Message**.
+- **Confirm we got their email**, the automatic reply to an email that opens a new ticket, and its **Message**. When it is on, **Open Automation** shows the automation that sends it. See [Automatic emails](helpdesk.md#automatic-emails).
 - **Send a test email after a change**, so you notice a mistake at once.
 - The connection of a Gmail or Outlook account, or the details of your mail server.
 

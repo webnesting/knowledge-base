@@ -1,6 +1,6 @@
 # Automations
 
-**Last verified:** 2026-12-28 8:00pm
+**Last verified:** 2026-12-28 8:59pm
 
 An automation does work for you each time something happens. For example, a customer writes a ticket. The automation makes it urgent, tells your team, waits two days and sends a follow-up email. You build it once from blocks, and it runs by itself.
 
@@ -40,7 +40,7 @@ When something is still open, the builder says it before the automation turns on
 | **Follow Up on a Quote** | Somebody sends a form. Two days later they get an email |
 | **Welcome a New Customer** | A lead becomes a customer. They get a welcome, and a check-in after a week |
 | **Ticket Waiting Too Long** | An open ticket has no change for two days. It gets urgent, and its team hears about it |
-| **Booking Reminder** | The customer gets a reminder the day before. Bookings sends a reminder of its own, so turn off one of the two |
+| **Booking Reminder** | The customer gets a reminder the day before a booking. Bookings makes one of its own too, so turn off one of the two |
 | **Weekly Task List** | Every Monday morning, a team gets its open tasks in one message |
 | **Tell Another App** | A paid order goes to your accounting or shipping app |
 
@@ -62,7 +62,8 @@ A block of a product that is not in your plan has a lock.
 
 **All** opens the page **All Automations**. Each row shows what starts it, the products it uses, its status, how many runs are in it now, how many completed or are stuck, and its last run.
 
-- Click **Filters** to search by name, trigger or step, or to filter by **Trigger**, **Step**, **Product**, **Status**, **Created** or **Needs Attention**.
+- Click **Filters** to search by name, trigger or step, or to filter by **Trigger**, **Step**, **Product**, **Status**, **Created**, **Made By** or **Needs Attention**.
+- Some automations stand behind a switch of a form or a product, such as an automatic email of Helpdesk. The list says so under the name, for example **Made by Helpdesk**. To see only the ones that people made, set **Made By** to **A person**.
 - **Group by** puts the rows in groups, by the product that starts them or by status.
 - Click the name of a column to sort by it.
 - To keep your filters, save them as a view. The view then stands in the menu under **My Views**.

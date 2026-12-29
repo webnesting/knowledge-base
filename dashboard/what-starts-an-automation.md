@@ -24,6 +24,8 @@ Use the trigger **Record** for anything that your workspace keeps: tickets, cont
 | **Hasn’t Changed For** | When nothing changed for the time that you set, such as two days |
 | **Has a Date Coming Up** | Before, on or after a date on the record, such as a due date |
 
+**Sent Emails**, **Booking Hours**, **Carts** and **Order Events** offer only the last two. To start when somebody clicks a link in an email, use the trigger **Activity**. To start on a change of an order, pick **Orders**.
+
 ### Start only at some changes
 
 With **Is Changed**, set **Watch** to **Some Fields** and pick them. For each field you can say what it changes from and what it changes to. For example, **Status** changes to **Resolved**.
@@ -34,7 +36,7 @@ With **Is Changed**, set **Watch** to **Some Fields** and pick them. For each fi
 
 ### One website or all of them
 
-A record of a website has **Websites**. Leave it empty to start for each website and micro site. For form answers you also have **Form**. Leave it empty to start for each form.
+A record of a website has **Websites**. Leave it empty to start for each website and micro site. For form answers you also have **Form**. Leave it empty to start for each form. For the students of a course you also have **Course**.
 
 ### Changes by other automations
 

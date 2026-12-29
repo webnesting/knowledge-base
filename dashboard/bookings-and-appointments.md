@@ -1,6 +1,6 @@
 # Bookings & Appointments
 
-**Last verified:** 2026-12-26 10:20am
+**Last verified:** 2026-12-28 8:35pm
 
 Let people book a time with you on your website. You say what they can book, who does it and when that person is free. Each booking shows in your workspace, where you can move or cancel it.
 
@@ -127,26 +127,55 @@ The **Overview** also shows the last few appointments of the past week that have
 
 ## Emails about an appointment
 
-These emails go out by themselves:
+These emails go out by themselves. They need no marketing consent, because the person booked with you.
 
-- **It is booked.** The person who booked gets one email in your website's name, with the service, the person, the day and the time, in the language of the page they booked on. The time is in your website's time zone. To change or cancel, they contact you, and you do it on the **Calendar** page.
-- **It moved or it is cancelled.** They get an email with the new time, or one that says it is cancelled.
-- **Somebody booked with you.** The staff member gets one email with the customer's name, the service and the time, in their own time zone. If their role cannot open Bookings, the email leaves out the customer's name. A person who books a time with themselves gets none.
+| Email | Who gets it, and when |
+|---|---|
+| **Booking Confirmed** | The person who booked, right after they book or when their deposit is paid |
+| **Booking Moved** | The person who booked, when your team gives the appointment a new time |
+| **Booking Cancelled** | The person who booked, when your team cancels. Your reason goes with it |
+| **24 hours before** | The person who booked, as a reminder |
+| **1 hour before** | The person who booked, as a second reminder |
+| **New Booking** | The team member who is booked |
 
----
+The emails to the person who booked are in your website's name and time zone, in the language of the page they booked on. To change or cancel, they contact you, and you do it on the **Calendar** page.
 
-## Reminders
+The email to your team member has the customer's name, the service and the time, in their own time zone. If their role cannot open Bookings, the email leaves out the customer's name. A person who books a time with themselves gets none.
 
-WebNesting emails people before a confirmed appointment, so fewer forget it. The email is in your website's name and in the language the person booked in.
+Somebody who books less than 24 hours ahead, or pays the deposit that late, gets only the reminder of 1 hour before. Somebody who books in the last hour gets none. When you move an appointment, the reminders follow the new time.
+
+An email address that no longer works gets nothing.
+
+### Turn an email on or off
 
 1. In the Bookings settings, open the **Messages** tab.
-2. Switch **24 hours before** and **1 hour before** on or off. Both are on when you start.
-3. Select **Send Test** to get one yourself.
-4. Save your changes.
+2. Switch each email on or off. All of them are on when you start.
+3. To see a reminder yourself, select **Send Test**.
+4. Select **Save Changes**.
 
-Somebody who books less than 24 hours ahead gets only the reminder of 1 hour before. Somebody who books in the last hour gets none.
+An email that you switch on counts from then on. Nobody gets an email late for the time that it was off.
 
-**Follow up on cancellations.** On the same tab, switch on **Create a ticket on cancellation**. Your team then gets a ticket each time an appointment is cancelled. This needs [Helpdesk](helpdesk.md).
+### Change the words or the time
+
+Behind each switch is an [automation](automations.md). You need the right to use Automations to open it.
+
+1. On the **Messages** tab, select **Open Automation** under the switch.
+2. Click the block **Email the Person Who Booked**.
+3. Write your own **Subject** and **Message**. You can write them in each of your languages. The details of the booking always stand under your words.
+4. For another time, click the first block and change how long before the appointment it starts.
+5. Click **Save**.
+
+The switch then says that this one was changed in the builder. It still turns the email on and off.
+
+### Send another email about a booking
+
+In any automation, add the block **Email the Person Who Booked** and choose **Something Else**. Write the subject and the message yourself, for example how to find you or a thank-you after the visit.
+
+This email is about the booking, so it needs no marketing consent. Each person gets it once for each booking, until 14 days after the appointment or its cancellation. Offers belong in a [marketing email](../content-modules/email-marketing.md).
+
+### Follow up on cancellations
+
+On the same tab, switch on **Create a ticket on cancellation**. Your team then gets a ticket each time an appointment is cancelled. This needs [Helpdesk](helpdesk.md).
 
 ---
 

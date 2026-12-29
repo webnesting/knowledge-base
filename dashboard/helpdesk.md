@@ -1,6 +1,6 @@
 # Helpdesk
 
-**Last verified:** 2026-12-28 12:21am
+**Last verified:** 2026-12-28 8:59pm
 
 The Helpdesk gives your workspace a complete customer support system. Use it to manage support tickets, organize your team, build a knowledge base for self-service, and track how quickly your team responds to customers, all from your WebNesting workspace.
 
@@ -681,7 +681,7 @@ On a plan without this, customers can't open the list any more. Their tickets st
 
 ## Automatic emails
 
-Besides the replies your team writes, the Helpdesk sends a few emails on its own. You choose which ones in **Settings** in the Helpdesk menu, on the **Automatic Emails** tab, under **To customers** and **To your team**. Each is a switch that saves as soon as you flip it, and each shows the exact wording your customers will get.
+Besides the replies your team writes, the Helpdesk sends a few emails on its own. You choose which ones in **Settings** in the Helpdesk menu, on the **Automatic Emails** tab, under **To customers** and **To your team**. Each is a switch that saves as soon as you flip it, and each shows the exact wording your customers will get. The exception is an email whose automation you changed: its words are then in the automation.
 
 **To your customers:**
 
@@ -689,6 +689,17 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 |---|---|---|
 | **Confirm we got their email** | A customer emails you and a new ticket opens | For tickets your team starts, for form submissions (the form's own confirmation handles those), or to automated senders such as no-reply addresses, bounce messages, and out-of-office replies |
 | **Tell them when their ticket is resolved** | A ticket is marked resolved | For conversations your team started. When an automation closes the ticket, it is also not sent if a machine wrote the last message |
+
+**Each of these two emails has an automation behind it.** Click **Open Automation** under the switch to see it in the builder. There you can write your own words, wait before the email, or add steps, such as a task for your team. You see the link when your role allows you to open automations. "Confirm we got their email" has its own automation for each inbox.
+
+- The switch and the automation always agree. When you pause or delete the automation, the switch goes off and the email stops. Turn the switch on to start it again.
+- After you change the automation in the builder, the switch says **This one was changed in the builder. Edit it there.** The page then no longer shows the text of the email, because the text is in the automation. You can still turn it on and off.
+- Each ticket gets one "we got your email", and one "resolved" email each time it is closed. That stays so when you copy the automation, or when several automations send the same email.
+- These emails are about something that just happened. A ticket that came in, or was closed, more than 14 days ago gets none.
+- Automatic senders never get "we got your email", whatever you change in the automation. They also get no "resolved" email when an automation closes the ticket.
+- When an email is not sent, the history of the automation says why.
+
+See [Automations](automations.md).
 
 **Answers your automations send.** An automation can answer a customer with a canned response. That is an automatic email too. You find your automations under **Automations** in the left rail. See [Automations](automations.md#emails-to-your-customers).
 
@@ -701,11 +712,11 @@ Besides the replies your team writes, the Helpdesk sends a few emails on its own
 
 Your team is also notified inside the app either way, so turning a team email off doesn't mean anyone misses anything.
 
-**Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. Answers your rules send, and the "resolved" email when a rule closes a ticket, count toward the same 100. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
+**Up to 100 automatic replies a day per workspace.** After the 100th "Confirm we got their email" of the day, new tickets still open and your team still gets its emails, but customers get no automatic reply until the next day. The day follows your workspace's time zone. A real business rarely gets near 100; the limit stops a flood of spam emails from sending replies without end. Answers your automations send count toward the same 100. So does the "resolved" email when an automation closes the ticket, when you wrote your own words for it, or when its automation starts at something other than the closing. The standard "resolved" email after a person closes a ticket does not count. An automatic reply that is delivered counts its ticket on your plan, the same as a reply from your team. See [Usage and billing](../account/usage-and-billing.md#plans).
 
 **When automatic emails come back.** If too many automatic emails from one inbox go to addresses that do not work, or get marked as spam, we pause the automatic emails of that inbox and email everyone who manages billing. New tickets still open. To start them again, open **Settings**, then **Email**, look at your latest tickets for made-up addresses, and click **Turn Back On** beside the inbox. An inbox connected to Gmail or Outlook is never paused this way.
 
-**When an automatic email could not be sent.** The ticket says so, with the reason. Open the ticket and look for the line in its activity. The customer did not get the email, so write a reply if they need to know.
+**When an automatic email could not be sent.** We try it again a few times. If it still does not leave, the ticket says so, with the reason, and the automation shows it under **Needs Attention**. Open the ticket and look for the line in its activity. The customer did not get the email, so write a reply if they need to know.
 
 **Your team's own replies ignore these switches.** Someone chose to send them, so turning an automatic email off never holds back a reply.
 

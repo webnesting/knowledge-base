@@ -1,6 +1,6 @@
 # Tasks and projects
 
-**Last verified:** 2026-12-28 8:00pm
+**Last verified:** 2026-12-28 9:15pm
 
 WebNesting Tasks helps you and your team organize work, track progress, and stay on top of deadlines, all from within your workspace. Create projects, break work into tasks, assign team members, and see everything come together across multiple views.
 
@@ -119,6 +119,8 @@ People get the question in the bell and by email. Each person can change that in
 **To answer:** open the notice, or open **Check-ins** and look for **Your turn**. Write your answer and click **Send Answer**. You can answer before you are asked, too: click **+ Answer for Today**. Everyone who can open the project can read the answers. You can edit your own answer later.
 
 **To stop for a while:** open the check-in's **⋮** menu and choose **Pause**. Choose **Resume** to start again. WebNesting does not send the questions from the time between.
+
+**To change more:** each check-in has an [automation](automations.md) behind it. Click **Open Automation** on the check-in to add steps of your own, such as a message to another team. Pausing the check-in pauses the automation too.
 
 Nobody is asked while a project is completed, archived or deleted, or while **Check-ins** is turned off in its tools.
 
@@ -667,6 +669,8 @@ If you turn Tasks off from **Settings → Products**, nobody on your team can op
 ## Tasks that repeat, and rules
 
 **Make a task repeat.** Open the task and choose a time under **Repeat**: every day, every week on the days you choose, every month, every year, or some days after it is done. Choose **Never** to stop. When a repeat is paused, the task says so, and **Turn On** starts it again.
+
+**Change more than the days.** Each task that repeats has an [automation](automations.md) behind it. Click **Open Automation** under **Repeat** to see it and to add steps of your own. If you change its days there in a way that the **Repeat** field can't show, the field says **As Its Automation Says**. You can still turn the repeat off with **Never**.
 
 The next copy comes early on that day, in your workspace's time zone. It comes also when the earlier task is still open. If you choose **After It Is Done**, it comes that many days after you finish the task.
 
